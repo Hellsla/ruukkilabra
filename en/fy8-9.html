@@ -178,6 +178,14 @@
 <p>where $\ln 2 \approx 0.693$. For example, for technetium-$99\text{m}$ $\lambda = \tfrac{0.693}{6.01 \cdot 3600\,\text{s}} \approx 3.20 \cdot 10^{-5}\,\tfrac{1}{\text{s}}$: of a million nuclei, on average about $32$ decay per second. Because $A = \lambda N$ and $\lambda$ is constant, the activity decreases according to the same law as the number of nuclei:</p>
 <p>$$A = A_0 \left(\frac{1}{2}\right)^{t/T_{1/2}}$$</p>
 <p>where $A_0$ is the activity at the time $t = 0$. The mass of the undecayed substance decreases in the same way, because it is proportional to the number of nuclei.</p>
+<h4>Time from the decay law</h4>
+<p>If the fraction of nuclei that remains is known and the elapsed time is wanted, the exponent $t/T_{1/2}$ has to be brought out of the power. This is done by taking the natural logarithm $\ln$ of both sides, because $\ln(a^b) = b\ln a$. The starting point is $N = N_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}}$, which is first divided by $N_0$:</p>
+<p>$$\begin{aligned}
+\frac{N}{N_0} &= \left(\frac{1}{2}\right)^{t/T_{1/2}} \\
+\ln\frac{N}{N_0} &= \frac{t}{T_{1/2}}\ln\frac{1}{2} = -\frac{t}{T_{1/2}}\ln 2 \\
+t &= T_{1/2}\,\frac{\ln(N_0/N)}{\ln 2}
+\end{aligned}$$</p>
+<p>The same formula works for activity when $N_0/N$ is replaced by the ratio $A_0/A$, and for mass with the ratio $m_0/m$. When the time is solved with this formula, $T_{1/2}$ and $t$ are in the same unit, and the ratio $N_0/N$ must be greater than $1$.</p>
 <aside class="stop-think"><p class="stop-think-label">Stop and think</p><p class="stop-think-q">The half-life of substance B is twice the half-life of substance A. Which has the larger decay constant, and by what factor?</p><details class="stop-think-a"><summary>Answer</summary><p>Substance A has twice the decay constant, because $\lambda = \tfrac{\ln 2}{T_{1/2}}$ is inversely proportional to the half-life.</p></details></aside>
 
 <h4>Fitting an exponential function to measurement data</h4>
