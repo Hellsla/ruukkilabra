@@ -59,7 +59,7 @@
 <p>Hypoteesi on perusteltu ennuste, jonka mittaus voi osoittaa vääräksi. Tässä tutkimuksessa hypoteesista tehdään malli: yhtälö, joka kertoo, millaisia mittaustuloksia pitäisi tulla, jos hypoteesi pitää paikkansa. Ennen kuin luet eteenpäin, kirjaa:</p>
 <ol>
 <li>Mitkä energiamuodot muuttuvat toisikseen, kun auto laskee rataa alas? Kirjoita energiaperiaatteen avulla yhtälö, joka liittää nopeuden lähtökorkeuteen, kun energiaa ei mene muualle.</li>
-<li>Millaisen kuvaajan pitäisi mallisi mukaan olla origon kautta kulkeva suora? Mitä sen kulmakertoimen pitäisi olla?</li>
+<li>Millaisen kuvaajan piirtämällä mallin testaaminen on helppoa, ja mitä sen pitäisi mallisi mukaan näyttää? Perustele akselien valinta.</li>
 <li>Mitä mittaamalla saat nopeuden ja korkeuden selville, ja mistä kohdasta autoa korkeus kannattaa mitata?</li>
 </ol>
 </section><section class="inv-section" id="teoriaa-lyhyesti"><h2 id="h-teoriaa-lyhyesti">Teoriaa lyhyesti</h2>
@@ -168,9 +168,9 @@
 <p>Mittaa lähtökorkeudet satunnaisessa järjestyksessä, älä pienimmästä suurimpaan. Silloin vähittäinen muutos, esimerkiksi radan tukien painuminen tai renkaiden lämpeneminen, ei näy kuvaajassa järjestelmällisenä vinoumana.</p></div>
 <p>Muista mittausepävarmuus: arvioi, kuinka tarkasti mittaat lähtökorkeuden ja nopeuden määrittämiseen tarvittavat suureet, ja kirjaa arviot ylös. Toistomittausten hajonta kertoo, kuinka paljon auton nopeus vaihtelee samalta korkeudelta.</p><span class="inv-help">Tarvitsetko apua? → <a href="fy1-3.html">Toistomittausten keskiarvo ja epävarmuus</a></span>
 </section><section class="inv-section" id="kasittele-tulokset"><h2 id="h-kasittele-tulokset">Käsittele tulokset</h2>
-<p>Testaa mallisi: piirrä mittaustuloksista kuvaaja, jonka pitäisi mallisi mukaan olla origon kautta kulkeva suora, ja määritä sen kulmakerroin. Merkitse akseleille suureet ja yksiköt. Piirrä mittauspisteet, älä yhdistä niitä murtoviivalla, ja sovita pisteisiin suora.</p><span class="inv-help">Tarvitsetko apua? → <a href="fy1-4.html">Suoran sovittaminen ja kulmakertoimen tulkinta</a></span>
+<p>Testaa mallisi: piirrä mittaustuloksista kuvaaja, jolla voit testata mallia, ja määritä siitä mallin ennustama tunnusluku. Merkitse akseleille suureet ja yksiköt. Piirrä mittauspisteet, älä yhdistä niitä murtoviivalla, ja sovita pisteisiin suora.</p><span class="inv-help">Tarvitsetko apua? → <a href="fy1-4.html">Suoran sovittaminen ja kulmakertoimen tulkinta</a></span>
 <div class="inv-tuki" data-modes="O"><p>Piirrä ensin kuvaaja, jossa pystyakselilla on nopeus $v$ ja vaaka-akselilla lähtökorkeus $h$, ja katso sen muotoa. Laske sitten jokaiselle korkeudelle nopeuden neliö $v^2$ ja piirrä toinen kuvaaja, jossa pystyakselilla on $v^2$ ja vaaka-akselilla $h$. Sovita suora tähän kuvaajaan.</p></div>
-<p>Kirjoita sovitetun suoran yhtälö ja vastaa:</p>
+<p>Kirjoita sovituksen yhtälö ja vastaa:</p>
 <ol>
 <li>Ovatko pisteet suoralla? Jos eivät, millä lähtökorkeuksilla ne poikkeavat, ja mihin suuntaan?</li>
 <li>Mikä on kulmakertoimen yksikkö? Vertaa kulmakerrointa mallin ennustamaan arvoon.</li>
@@ -195,13 +195,13 @@
 <p><strong>Liuskan leveys.</strong> Virhe liuskan leveydessä $L$ ei näy pisteiden hajontana, vaan muuttaa kaikkia nopeuksia samassa suhteessa. Koska nopeus korotetaan toiseen, kulmakertoimen suhteellinen virhe on kaksi kertaa leveyden suhteellinen virhe. Sovitus ei sisällä tätä virhettä, joten lisää se sovituksesta saatuun suhteelliseen epävarmuuteen: $\dfrac{\Delta k}{k} = \left(\dfrac{\Delta k}{k}\right)_\text{sovitus} + 2\cdot\dfrac{\Delta L}{L}$.</p></div>
 <p>Pohdi sitten luotettavuutta konkreettisesti: johtuiko toistojen hajonta mittaamisesta vai siitä, että auto todella kulki eri tavalla, esimerkiksi osui radan reunaan? Mitkä virheet olivat satunnaisia ja mitkä systemaattisia, ja mihin suuntaan systemaattiset virheet olisivat muuttaneet kulmakerrointa? Miten parantaisit mittausta?</p>
 </section><section class="inv-section" id="johtopaatokset"><h2 id="h-johtopaatokset">Johtopäätökset</h2>
-<p>Vastaa tutkimuskysymykseen mittaustesi perusteella. Tukevatko mittaukset mallia, jossa nopeuden neliö on suoraan verrannollinen lähtökorkeuteen? Onko kulmakerroin epävarmuuksineen sopusoinnussa häviöttömän mallin kanssa, vai näkyykö tuloksissa energiahäviöitä, ja mihin auton potentiaalienergia silloin joutui? Viittaa kuvaajaan, esimerkiksi "kuvaajasta 2 nähdään, että …". Vertaa tulosta ennusteeseesi ja hypoteesiisi: mikä osui oikeaan ja mikä ei?</p>
+<p>Vastaa tutkimuskysymykseen mittaustesi perusteella. Tukevatko mittaukset mallia, jonka johdit? Onko kulmakerroin epävarmuuksineen sopusoinnussa häviöttömän mallin kanssa, vai näkyykö tuloksissa energiahäviöitä, ja mihin auton potentiaalienergia silloin joutui? Viittaa kuvaajaan, esimerkiksi "kuvaajasta 2 nähdään, että …". Vertaa tulosta ennusteeseesi ja hypoteesiisi: mikä osui oikeaan ja mikä ei?</p>
 </section><section class="inv-section" id="raportoi"><h2 id="h-raportoi">Raportoi</h2>
 <p>Kirjoita työstä työselostus FY10:n työselostuspohjalla ja käy läpi sen kaikki osat. Kuvaajien ja tulosten esittämisessä auttaa ohje <a class="tvt-link" href="tvt-tyoselostus.html">Kuvaajat ja tulokset työselostukseen</a>. Tässä tutkimuksessa erityisen tärkeitä ovat nämä:</p>
 <ul>
 <li><strong>Hypoteesi ja teoria:</strong> hypoteesisi ja se, miten johdit mallin energiaperiaatteesta ennen mittaamista.</li>
 <li><strong>Koejärjestely ja menetelmä:</strong> mitä muutit, mitä mittasit ja mitä pidit vakiona, mistä kohdasta autoa mittasit korkeuden ja miten määritit nopeuden.</li>
-<li><strong>Tulosten käsittely:</strong> miksi valitsit juuri nämä akselit ja miten linearisointi testaa mallia.</li>
+<li><strong>Tulosten käsittely:</strong> miksi valitsit juuri nämä akselit ja miten valitsemasi akselit testaavat mallia.</li>
 <li><strong>Tulos:</strong> kulmakerroin ja nopeudessa näkyvän energian osuus epävarmuuksineen oikein pyöristettyinä.</li>
 <li><strong>Johtopäätökset ja luotettavuus:</strong> tukivatko mittaukset hypoteesia, ja mitkä konkreettiset epävarmuuden lähteet ja energiahäviöt selittävät poikkeamat mallista.</li>
 </ul>
