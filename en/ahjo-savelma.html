@@ -2,13 +2,13 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>A buzzer tune — Ruukkilabra</title>
 <meta name="description" content="The Arduino plays a melody on a passive piezo buzzer, and the frequencies of the notes are worked out with a formula.">
-<link rel="canonical" href="https://ruukkilab.fi/en/ahjo-savelma.html">
+<link rel="canonical" href="https://ruukkilab.fi/en/ahjo-savelma">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ruukkilabra">
 <meta property="og:locale" content="en_GB">
 <meta property="og:title" content="A buzzer tune">
 <meta property="og:description" content="The Arduino plays a melody on a passive piezo buzzer, and the frequencies of the notes are worked out with a formula.">
-<meta property="og:url" content="https://ruukkilab.fi/en/ahjo-savelma.html">
+<meta property="og:url" content="https://ruukkilab.fi/en/ahjo-savelma">
 <meta property="og:image" content="https://ruukkilab.fi/brand/ruukkilabra-jakokuva-en.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
@@ -22,15 +22,15 @@
 <link rel="apple-touch-icon" href="../brand/ahjo-180.png">
 <link rel="stylesheet" href="../vendor/katex/katex.min.css">
 <link rel="stylesheet" href="../site.css?v=edc6efbe">
-</head><body>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
 <a class="skip" href="#sisalto">Skip to content</a>
 <div class="page">
 <header class="top">
-  <a class="brand" href="index.html" aria-label="Ruukkilabra, home page"><img class="brand-mark" src="../brand/ruukkilabra-symboli-kiviruukki.svg" alt="" width="40" height="40"><span class="brand-name">Ruukkilabra<small>Upper secondary physics</small></span></a>
-  <nav aria-label="Main menu"><a class="nav-modules" href="index.html#moduulit">Modules</a><a class="nav-study" href="nain-opiskelet.html">How to study</a><a class="nav-reading" href="lukuvinkit.html">Book tips</a><a class="nav-media" href="podcastit.html">Listen &amp; Watch</a><a class="nav-booklets" href="vihkot.html">Booklets</a><a class="nav-teacher" href="tyokalut.html">For teachers</a><details class="nav-menu"><summary><span class="nav-menu-t">Menu</span></summary><ul class="nav-list"><li><a href="index.html#moduulit">Modules</a></li><li><a href="nain-opiskelet.html">How to study</a></li><li><a href="lukuvinkit.html">Book tips</a></li><li><a href="podcastit.html">Listen &amp; Watch</a></li><li><a href="vihkot.html">Booklets</a></li><li><a href="tyokalut.html">For teachers</a></li><li><a href="tietoa.html">About</a></li></ul></details><details class="lang-menu"><summary><span class="visually-hidden">Language: </span><span class="lang-current">English</span></summary><ul class="lang-list" aria-label="Choose a language"><li><a class="lang" href="../ahjo-savelma.html" hreflang="fi" lang="fi">Suomi</a></li><li><a class="lang" href="../fi-easy/ahjo-savelma.html" hreflang="fi" lang="fi">Selkeä suomi</a></li></ul></details></nav>
+  <a class="brand" href="./" aria-label="Ruukkilabra, home page"><img class="brand-mark" src="../brand/ruukkilabra-symboli-kiviruukki.svg" alt="" width="40" height="40"><span class="brand-name">Ruukkilabra<small>Upper secondary physics</small></span></a>
+  <nav aria-label="Main menu"><a class="nav-modules" href="./#moduulit">Modules</a><a class="nav-study" href="nain-opiskelet">How to study</a><a class="nav-reading" href="lukuvinkit">Book tips</a><a class="nav-media" href="podcastit">Listen &amp; Watch</a><a class="nav-booklets" href="vihkot">Booklets</a><a class="nav-teacher" href="tyokalut">For teachers</a><details class="nav-menu"><summary><span class="nav-menu-t">Menu</span></summary><ul class="nav-list"><li><a href="./#moduulit">Modules</a></li><li><a href="nain-opiskelet">How to study</a></li><li><a href="lukuvinkit">Book tips</a></li><li><a href="podcastit">Listen &amp; Watch</a></li><li><a href="vihkot">Booklets</a></li><li><a href="tyokalut">For teachers</a></li><li><a href="tietoa">About</a></li></ul></details><details class="lang-menu"><summary><span class="visually-hidden">Language: </span><span class="lang-current">English</span></summary><ul class="lang-list" aria-label="Choose a language"><li><a class="lang" href="../ahjo-savelma" hreflang="fi" lang="fi">Suomi</a></li><li><a class="lang" href="../fi-easy/ahjo-savelma" hreflang="fi" lang="fi">Selkeä suomi</a></li></ul></details></nav>
 </header>
-<nav class="crumbs" aria-label="Path"><a href="index.html">Ruukkilabra</a> › <a href="ahjo.html">Ahjo Makerspace</a> › <a href="ahjo-materiaalit.html">Resource bank</a> › A buzzer tune</nav>
-<main class="reading ahjo-page" id="sisalto"><header class="ahjo-hero"><img class="ahjo-logo" src="../brand/ahjo-makerspace-logo.svg" alt="Ahjo – Kiviruukin Makerspace" width="124" height="124"><div class="ahjo-hero-text"><p class="ahjo-eyebrow">Kiviruukin lukio&#x27;s makerspace</p><h1>A buzzer tune</h1><p class="ahjo-lead">The Arduino plays a melody on a passive piezo buzzer, and the frequencies of the notes are worked out with a formula.</p></div></header><nav class="ahjo-nav" aria-label="Ahjo Makerspace"><ul><li><a href="ahjo.html">Ahjo</a></li><li><a href="ahjo.html#opintojaksot">Courses</a></li><li><a href="ahjo-materiaalit.html" aria-current="page">Resource bank</a></li><li><a href="ahjo-projektit.html">Projects</a></li><li><a href="ahjo.html#laitteisto">Equipment</a></li><li><a href="ahjo-turvallisuus.html">Safety</a></li></ul></nav><p class="ahjo-from" hidden><a class="ahjo-cta ahjo-cta-quiet" href="ahjo-1.html"><span aria-hidden="true">← </span>Back to the lesson</a></p><p class="ahjo-draft" role="note"><svg class="ahjo-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M6 3h11a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6zM9 3v18M12 8h3.5M12 12h3.5"/></svg><span><strong>Draft.</strong> This guide has not yet been tried on Ahjo&#x27;s own devices. Device models, settings and times will be confirmed once the devices have been acquired. Always follow your teacher&#x27;s instructions and the device-specific induction.</span></p><article class="ahjo-guide"><section class="ahjo-quick" aria-labelledby="pikastartti"><h2 id="pikastartti">Quick start</h2>
+<nav class="crumbs" aria-label="Path"><a href="./">Ruukkilabra</a> › <a href="ahjo">Ahjo Makerspace</a> › <a href="ahjo-materiaalit">Resource bank</a> › A buzzer tune</nav>
+<main class="reading ahjo-page" id="sisalto"><header class="ahjo-hero"><img class="ahjo-logo" src="../brand/ahjo-makerspace-logo.svg" alt="Ahjo – Kiviruukin Makerspace" width="124" height="124"><div class="ahjo-hero-text"><p class="ahjo-eyebrow">Kiviruukin lukio&#x27;s makerspace</p><h1>A buzzer tune</h1><p class="ahjo-lead">The Arduino plays a melody on a passive piezo buzzer, and the frequencies of the notes are worked out with a formula.</p></div></header><nav class="ahjo-nav" aria-label="Ahjo Makerspace"><ul><li><a href="ahjo">Ahjo</a></li><li><a href="ahjo#opintojaksot">Courses</a></li><li><a href="ahjo-materiaalit" aria-current="page">Resource bank</a></li><li><a href="ahjo-projektit">Projects</a></li><li><a href="ahjo#laitteisto">Equipment</a></li><li><a href="ahjo-turvallisuus">Safety</a></li></ul></nav><p class="ahjo-from" hidden><a class="ahjo-cta ahjo-cta-quiet" href="ahjo-1"><span aria-hidden="true">← </span>Back to the lesson</a></p><p class="ahjo-draft" role="note"><svg class="ahjo-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M6 3h11a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6zM9 3v18M12 8h3.5M12 12h3.5"/></svg><span><strong>Draft.</strong> This guide has not yet been tried on Ahjo&#x27;s own devices. Device models, settings and times will be confirmed once the devices have been acquired. Always follow your teacher&#x27;s instructions and the device-specific induction.</span></p><article class="ahjo-guide"><section class="ahjo-quick" aria-labelledby="pikastartti"><h2 id="pikastartti">Quick start</h2>
 <p>You get the Arduino playing a tune in about ten minutes, and you do not have to write any code yourself. Your teacher has installed the Arduino IDE and saved a ready-made program. Always make connections with the USB cable unplugged.</p>
 <ol>
 <li>Connect the plus leg or the red wire of the piezo buzzer to the Arduino's pin 8 and the other leg to a GND pin.</li>
@@ -56,7 +56,7 @@
 <li>work out the frequency of a note with the formula of equal temperament.</li>
 </ul>
 <h2>Starting level and prior skills</h2>
-<p>You have done <a href="ahjo-arduino.html">First steps with Arduino</a> or you know how to upload a program to an Arduino. Sound and frequency are explained in the chapter <a href="fy5-14.html">Sound as a wave: pitch, timbre and the Doppler effect</a>.</p>
+<p>You have done <a href="ahjo-arduino">First steps with Arduino</a> or you know how to upload a program to an Arduino. Sound and frequency are explained in the chapter <a href="fy5-14">Sound as a wave: pitch, timbre and the Doppler effect</a>.</p>
 <h2>Equipment and materials</h2>
 <table>
 <thead>
@@ -86,7 +86,7 @@
 </table>
 <p>Use a passive buzzer. An active buzzer only plays its own fixed sound and does not follow the frequency of the <code>tone()</code> command. You can often recognise a passive buzzer by the circuit board visible underneath it, and it only clicks when you connect it straight to $5\,\text{V}$.</p>
 <h2>Safety and induction</h2>
-<p>Ahjo's safety instructions are still being prepared. See the topic <a href="ahjo-turvallisuus.html#elektroniikka">Soldering and electronics work</a> and follow your teacher's induction.</p>
+<p>Ahjo's safety instructions are still being prepared. See the topic <a href="ahjo-turvallisuus#elektroniikka">Soldering and electronics work</a> and follow your teacher's induction.</p>
 <ul>
 <li>Make and change connections only when the USB cable is unplugged.</li>
 <li>Close to the ear the sound of a buzzer is loud. Keep the buzzer on the table and do not put it next to your ear.</li>
@@ -196,7 +196,7 @@ void loop() {
 <h2>Extension</h2>
 <ol>
 <li>A calculated scale. Calculate the frequencies in the program: <code>440.0 * pow(2.0, n / 12.0)</code>. Play all 13 notes from C4 to C5 with a loop.</li>
-<li>A button instrument. Connect two push buttons to pins 2 and 3 as in the extension of <a href="ahjo-arduino.html">First steps with Arduino</a> and make an instrument in which each button plays a different note.</li>
+<li>A button instrument. Connect two push buttons to pins 2 and 3 as in the extension of <a href="ahjo-arduino">First steps with Arduino</a> and make an instrument in which each button plays a different note.</li>
 <li>A light theremin. Read the value of a light-dependent resistor from an analogue pin and turn it into a frequency with the <code>map()</code> command. The pitch changes when you move your hand over the sensor. This suits lesson 10.</li>
 </ol>
 <h2>Document your work</h2>
@@ -212,10 +212,10 @@ void loop() {
 <li>This is a draft: the guide has not been tried on Ahjo's own devices. Test the program and the buzzer before the lesson.</li>
 <li>Get passive piezo buzzers. Active buzzers do not follow the frequency of the <code>tone()</code> command. Mark the passive ones if both kinds are in the same box.</li>
 <li>Save the example program on the school computers in advance, so that the quick start works without typing.</li>
-<li>The work suits lesson 9 of Ahjo 1 as an alternative task or an extra challenge. It links the work with music and the physics chapter <a href="fy5-14.html">Sound as a wave: pitch, timbre and the Doppler effect</a>.</li>
+<li>The work suits lesson 9 of Ahjo 1 as an alternative task or an extra challenge. It links the work with music and the physics chapter <a href="fy5-14">Sound as a wave: pitch, timbre and the Doppler effect</a>.</li>
 <li>The folk song Ukko Nooa is free to use. The text, figure and code of the guide were written for Ruukkilabra.</li>
-</ul></article><script src="../ahjo.js?v=0986e84a"></script></main>
-<footer class="bottom"><span>Ruukkilabra</span><a href="tyokalut.html">Tools</a><a href="tietosuoja.html">Privacy</a><span class="copyright">© 2026 Lauri Hellsten</span><span class="rights">All rights reserved.</span></footer>
+</ul></article><script src="../ahjo.js?v=34175663"></script></main>
+<footer class="bottom"><span>Ruukkilabra</span><a href="tyokalut">Tools</a><a href="tietosuoja">Privacy</a><span class="copyright">© 2026 Lauri Hellsten</span><span class="rights">All rights reserved.</span></footer>
 </div>
 <script src="../offline.js?v=43b02848" defer></script>
 <script src="../vendor/katex/katex.min.js"></script><script src="../vendor/katex/contrib/auto-render.min.js" onload="renderMathInElement(document.querySelector('main'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script>
