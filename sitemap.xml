@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://ruukkilab.fi/FY1-koe</loc></url>
+  <url><loc>https://ruukkilab.fi/FY1-rutiinit</loc></url>
   <url><loc>https://ruukkilab.fi/FY1-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/FY1</loc></url>
   <url><loc>https://ruukkilab.fi/FY10</loc></url>
@@ -102,6 +103,7 @@
   <url><loc>https://ruukkilab.fi/dronelabra-tunti-8</loc></url>
   <url><loc>https://ruukkilab.fi/dronelabra-tunti-9</loc></url>
   <url><loc>https://ruukkilab.fi/dronelabra</loc></url>
+  <url><loc>https://ruukkilab.fi/en/FY1-rutiinit</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY1-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY1</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY14</loc></url>
@@ -439,6 +441,7 @@
   <url><loc>https://ruukkilab.fi/esitykset/reflective-education-in-the-ai-era</loc></url>
   <url><loc>https://ruukkilab.fi/esitykset/ruukkilabran-pedagogiikka</loc></url>
   <url><loc>https://ruukkilab.fi/esitykset/tekoalyagentit</loc></url>
+  <url><loc>https://ruukkilab.fi/fi-easy/FY1-rutiinit</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY1-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY1</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY14</loc></url>
