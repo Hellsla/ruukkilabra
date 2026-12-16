@@ -1,0 +1,240 @@
+[
+ {
+  "id": "kielitietoinen-fysiikan-opetus",
+  "file": "kielitietoinen-fysiikan-opetus.html",
+  "slides": 18,
+  "kind": "slides",
+  "steps": 20,
+  "langs": [
+   "fi",
+   "en"
+  ],
+  "group": 1,
+  "minutes": 30,
+  "updated": "2026-12-16",
+  "preview": {
+   "fi": "esikatselu/kielitietoinen-fysiikan-opetus-fi.webp",
+   "en": "esikatselu/kielitietoinen-fysiikan-opetus-en.webp"
+  },
+  "title": {
+   "fi": "Kielitietoinen fysiikan opetus",
+   "en": "Language-aware physics teaching"
+  },
+  "kortti": {
+   "fi": "Käytänteitä akateemisen kielitaidon vahvistamiseen lukion fysiikassa.",
+   "en": "Practices for strengthening academic language skills in upper secondary physics."
+  },
+  "kysymys": {
+   "fi": "Miten fysiikan akateeminen kieli opitaan fysiikan tunnilla?",
+   "en": "How is the academic language of physics learned in a physics lesson?"
+  },
+  "yleisö": {
+   "fi": "Opettajat",
+   "en": "Teachers"
+  }
+ },
+ {
+  "id": "flare",
+  "file": "flare.html",
+  "slides": 12,
+  "kind": "slides",
+  "steps": 2,
+  "langs": [
+   "fi",
+   "en"
+  ],
+  "group": 1,
+  "minutes": 20,
+  "updated": "2026-12-16",
+  "preview": {
+   "fi": "esikatselu/flare-fi.webp",
+   "en": "esikatselu/flare-en.webp"
+  },
+  "title": {
+   "fi": "FLARE – käänteinen oppiminen ja tekoäly reflektoivassa opetuksessa",
+   "en": "FLARE – Flipped Learning & AI for Reflective Education"
+  },
+  "kortti": {
+   "fi": "Käänteinen oppiminen, ohjattu itsearviointi ja tekoälyn paikka opetuksessa.",
+   "en": "Flipped learning, guided self-assessment and the place of AI in teaching."
+  },
+  "kysymys": {
+   "fi": "Miten ohjattu itsearviointi tukee oppimista ja mikä on tekoälyn paikka siinä?",
+   "en": "How does guided self-assessment support learning, and where does AI fit in?"
+  },
+  "yleisö": {
+   "fi": "Opettajat ja opetuksen kehittäjät",
+   "en": "Teachers and educational developers"
+  }
+ },
+ {
+  "id": "ruukkilabran-pedagogiikka",
+  "file": "ruukkilabran-pedagogiikka.html",
+  "slides": 11,
+  "kind": "slides",
+  "steps": 0,
+  "langs": [
+   "fi",
+   "en"
+  ],
+  "group": 2,
+  "minutes": 15,
+  "updated": "2026-12-16",
+  "preview": {
+   "fi": "esikatselu/ruukkilabran-pedagogiikka-fi.webp",
+   "en": "esikatselu/ruukkilabran-pedagogiikka-en.webp"
+  },
+  "title": {
+   "fi": "Ruukkilabran pedagoginen idea",
+   "en": "The pedagogical idea of Ruukkilabra"
+  },
+  "kortti": {
+   "fi": "Tutki, oivalla, sovella: luvun kulku, ennuste ennen näyttöä ja itsearviointi.",
+   "en": "Investigate, understand, apply: how a chapter runs, prediction before evidence, and self-assessment."
+  },
+  "kysymys": {
+   "fi": "Miten Ruukkilabran luku johdattaa tutkimaan, oivaltamaan ja soveltamaan?",
+   "en": "How does a Ruukkilabra chapter lead students to investigate, understand and apply?"
+  },
+  "yleisö": {
+   "fi": "Opettajat",
+   "en": "Teachers"
+  }
+ },
+ {
+  "id": "reflective-education-in-the-ai-era",
+  "file": "reflective-education-in-the-ai-era.html",
+  "slides": 28,
+  "kind": "slides",
+  "steps": 17,
+  "langs": [
+   "fi",
+   "en"
+  ],
+  "group": 3,
+  "minutes": 45,
+  "updated": "2026-12-16",
+  "preview": {
+   "fi": "esikatselu/reflective-education-in-the-ai-era-fi.webp",
+   "en": "esikatselu/reflective-education-in-the-ai-era-en.webp"
+  },
+  "title": {
+   "fi": "Reflektoiva opetus tekoälyn aikakaudella",
+   "en": "Reflective Education in the AI Era"
+  },
+  "kortti": {
+   "fi": "Itsearviointiväittämien laatiminen tekoälyn avulla: tausta, käytänteet ja esimerkkikehote.",
+   "en": "Writing self-assessment statements with AI: background, practices and an example prompt."
+  },
+  "kysymys": {
+   "fi": "Miten tekoäly auttaa laatimaan itsearviointiväittämiä?",
+   "en": "How can AI help to write self-assessment statements?"
+  },
+  "yleisö": {
+   "fi": "Opettajat",
+   "en": "Teachers"
+  }
+ },
+ {
+  "id": "tekoalyagentit",
+  "file": "tekoalyagentit.html",
+  "slides": 18,
+  "kind": "slides",
+  "steps": 78,
+  "langs": [
+   "fi",
+   "en"
+  ],
+  "group": 3,
+  "minutes": 30,
+  "updated": "2026-12-16",
+  "preview": {
+   "fi": "esikatselu/tekoalyagentit-fi.webp",
+   "en": "esikatselu/tekoalyagentit-en.webp"
+  },
+  "title": {
+   "fi": "Funktio, LLM, agentit ja harness",
+   "en": "Function, LLM, agents and harness"
+  },
+  "kortti": {
+   "fi": "Funktiosta kielimalliin, agenttiin ja harnessiin: kuka päättää askeleet.",
+   "en": "From a function to a language model, an agent and a harness: who decides the steps."
+  },
+  "kysymys": {
+   "fi": "Mikä erottaa funktion, kielimallin, agentin ja harnessin toisistaan?",
+   "en": "What separates a function, a language model, an agent and a harness?"
+  },
+  "yleisö": {
+   "fi": "Opettajat ja tekoälystä kiinnostuneet",
+   "en": "Teachers and anyone interested in AI"
+  }
+ },
+ {
+  "id": "kehitystyon-organisointi",
+  "file": "kehitystyon-organisointi.html",
+  "slides": 10,
+  "kind": "scenes",
+  "steps": 0,
+  "langs": [
+   "fi",
+   "en"
+  ],
+  "group": 3,
+  "minutes": 15,
+  "updated": "2026-12-16",
+  "preview": {
+   "fi": "esikatselu/kehitystyon-organisointi-fi.webp",
+   "en": "esikatselu/kehitystyon-organisointi-en.webp"
+  },
+  "title": {
+   "fi": "Kehitystyön organisointi",
+   "en": "How the development work is organised"
+  },
+  "kortti": {
+   "fi": "Zoomattava animaatio: opettaja, tekoälyagentit, työjono, tarkistukset ja julkaisu.",
+   "en": "A zooming animation: the teacher, AI agents, the queue, checks and publishing."
+  },
+  "kysymys": {
+   "fi": "Miten tekoälyagentit ja ihminen tekevät Ruukkilabraa yhdessä?",
+   "en": "How do AI agents and a person build Ruukkilabra together?"
+  },
+  "yleisö": {
+   "fi": "Opettajat ja Ruukkilabran kehittäjät",
+   "en": "Teachers and developers of Ruukkilabra"
+  }
+ },
+ {
+  "id": "kiviruukin-lukion-painotus",
+  "file": "kiviruukin-lukion-painotus.html",
+  "slides": 11,
+  "kind": "slides",
+  "steps": 19,
+  "langs": [
+   "fi",
+   "en"
+  ],
+  "group": 4,
+  "minutes": 15,
+  "updated": "2026-12-16",
+  "preview": {
+   "fi": "esikatselu/kiviruukin-lukion-painotus-fi.webp",
+   "en": "esikatselu/kiviruukin-lukion-painotus-en.webp"
+  },
+  "title": {
+   "fi": "Kiviruukin lukio: tiede, teknologia ja yrittäjyys",
+   "en": "Kiviruukki upper secondary school: science, technology and entrepreneurship"
+  },
+  "kortti": {
+   "fi": "Tiede, teknologia ja yrittäjyys: kaksi polkua, Ahjo-makerspace ja kumppanit.",
+   "en": "Science, technology and entrepreneurship: two paths, the Ahjo makerspace and partners."
+  },
+  "kysymys": {
+   "fi": "Mitä tiede-, teknologia- ja yrittäjyyspainotus tarkoittaa opiskelijalle?",
+   "en": "What does the science, technology and entrepreneurship emphasis mean for a student?"
+  },
+  "yleisö": {
+   "fi": "Opinto-ohjaajat",
+   "en": "Guidance counsellors"
+  }
+ }
+]
