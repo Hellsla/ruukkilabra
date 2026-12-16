@@ -243,5 +243,40 @@
    "fi": "Opinto-ohjaajat",
    "en": "Guidance counsellors"
   }
+ },
+ {
+  "id": "kiviruukin-lukio-9lk",
+  "file": "kiviruukin-lukio-9lk.html",
+  "slides": 12,
+  "kind": "slides",
+  "steps": 0,
+  "read": true,
+  "langs": [
+   "fi",
+   "en"
+  ],
+  "group": 4,
+  "minutes": 10,
+  "updated": "2026-12-16",
+  "preview": {
+   "fi": "esikatselu/kiviruukin-lukio-9lk-fi.webp",
+   "en": "esikatselu/kiviruukin-lukio-9lk-en.webp"
+  },
+  "title": {
+   "fi": "Kiviruukin lukio: tiede, teknologia ja yrittäjyys 9. luokkalaisille",
+   "en": "Kiviruukki upper secondary school: science, technology and entrepreneurship for 9th graders"
+  },
+  "kortti": {
+   "fi": "Mitä haluaisit kokeilla lukiossa? Tiede, teknologia ja yrittäjyys opintopolkuina.",
+   "en": "What would you like to try in upper secondary school? Science, technology and entrepreneurship as study paths."
+  },
+  "kysymys": {
+   "fi": "Mitä sinä haluaisit kokeilla lukiossa?",
+   "en": "What would you like to try in upper secondary school?"
+  },
+  "yleisö": {
+   "fi": "9. luokkalaiset",
+   "en": "9th graders"
+  }
  }
 ]
