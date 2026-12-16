@@ -5,6 +5,7 @@
   "slides": 18,
   "kind": "slides",
   "steps": 20,
+  "read": true,
   "langs": [
    "fi",
    "en"
@@ -39,6 +40,7 @@
   "slides": 12,
   "kind": "slides",
   "steps": 2,
+  "read": true,
   "langs": [
    "fi",
    "en"
@@ -73,6 +75,7 @@
   "slides": 11,
   "kind": "slides",
   "steps": 0,
+  "read": false,
   "langs": [
    "fi",
    "en"
@@ -107,6 +110,7 @@
   "slides": 28,
   "kind": "slides",
   "steps": 17,
+  "read": true,
   "langs": [
    "fi",
    "en"
@@ -141,6 +145,7 @@
   "slides": 18,
   "kind": "slides",
   "steps": 78,
+  "read": true,
   "langs": [
    "fi",
    "en"
@@ -175,6 +180,7 @@
   "slides": 10,
   "kind": "scenes",
   "steps": 0,
+  "read": false,
   "langs": [
    "fi",
    "en"
@@ -209,6 +215,7 @@
   "slides": 11,
   "kind": "slides",
   "steps": 19,
+  "read": true,
   "langs": [
    "fi",
    "en"
