@@ -39,7 +39,7 @@
   "file": "flare.html",
   "slides": 12,
   "kind": "slides",
-  "steps": 2,
+  "steps": 8,
   "read": true,
   "langs": [
    "fi",
@@ -47,7 +47,7 @@
   ],
   "group": 1,
   "minutes": 20,
-  "updated": "2026-12-16",
+  "updated": "2026-12-19",
   "preview": {
    "fi": "esikatselu/flare-fi.webp",
    "en": "esikatselu/flare-en.webp"
