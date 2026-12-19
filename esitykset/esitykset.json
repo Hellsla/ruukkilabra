@@ -4,7 +4,7 @@
   "file": "kielitietoinen-fysiikan-opetus.html",
   "slides": 18,
   "kind": "slides",
-  "steps": 20,
+  "steps": 28,
   "read": true,
   "langs": [
    "fi",
@@ -12,7 +12,7 @@
   ],
   "group": 1,
   "minutes": 30,
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "preview": {
    "fi": "esikatselu/kielitietoinen-fysiikan-opetus-fi.webp",
    "en": "esikatselu/kielitietoinen-fysiikan-opetus-en.webp"
