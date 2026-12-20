@@ -144,7 +144,7 @@
   "file": "tekoalyagentit.html",
   "slides": 18,
   "kind": "slides",
-  "steps": 78,
+  "steps": 50,
   "read": true,
   "langs": [
    "fi",
@@ -152,7 +152,7 @@
   ],
   "group": 3,
   "minutes": 30,
-  "updated": "2026-12-17",
+  "updated": "2026-12-20",
   "preview": {
    "fi": "esikatselu/tekoalyagentit-fi.webp",
    "en": "esikatselu/tekoalyagentit-en.webp"
