@@ -212,9 +212,9 @@
  {
   "id": "kiviruukin-lukion-painotus",
   "file": "kiviruukin-lukion-painotus.html",
-  "slides": 11,
+  "slides": 12,
   "kind": "slides",
-  "steps": 19,
+  "steps": 33,
   "read": true,
   "langs": [
    "fi",
@@ -222,7 +222,7 @@
   ],
   "group": 4,
   "minutes": 15,
-  "updated": "2026-12-16",
+  "updated": "2026-12-21",
   "preview": {
    "fi": "esikatselu/kiviruukin-lukion-painotus-fi.webp",
    "en": "esikatselu/kiviruukin-lukion-painotus-en.webp"
@@ -232,8 +232,8 @@
    "en": "Kiviruukki upper secondary school: science, technology and entrepreneurship"
   },
   "kortti": {
-   "fi": "Tiede, teknologia ja yrittäjyys: kaksi polkua, Ahjo-makerspace ja kumppanit.",
-   "en": "Science, technology and entrepreneurship: two paths, the Ahjo makerspace and partners."
+   "fi": "Tiede, teknologia ja yrittäjyys: kaksi polkua, Ahjo-makerspace ja alueen toimijat.",
+   "en": "Science, technology and entrepreneurship: two paths, the Ahjo makerspace and local organisations."
   },
   "kysymys": {
    "fi": "Mitä tiede-, teknologia- ja yrittäjyyspainotus tarkoittaa opiskelijalle?",
