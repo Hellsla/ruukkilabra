@@ -2,7 +2,7 @@
  {
   "id": "kielitietoinen-fysiikan-opetus",
   "file": "kielitietoinen-fysiikan-opetus.html",
-  "slides": 18,
+  "slides": 19,
   "kind": "slides",
   "steps": 28,
   "read": true,
@@ -37,7 +37,7 @@
  {
   "id": "flare",
   "file": "flare.html",
-  "slides": 12,
+  "slides": 13,
   "kind": "slides",
   "steps": 8,
   "read": true,
@@ -72,7 +72,7 @@
  {
   "id": "ruukkilabran-pedagogiikka",
   "file": "ruukkilabran-pedagogiikka.html",
-  "slides": 11,
+  "slides": 12,
   "kind": "slides",
   "steps": 0,
   "read": false,
@@ -107,7 +107,7 @@
  {
   "id": "reflective-education-in-the-ai-era",
   "file": "reflective-education-in-the-ai-era.html",
-  "slides": 28,
+  "slides": 29,
   "kind": "slides",
   "steps": 17,
   "read": true,
@@ -142,7 +142,7 @@
  {
   "id": "tekoalyagentit",
   "file": "tekoalyagentit.html",
-  "slides": 18,
+  "slides": 19,
   "kind": "slides",
   "steps": 50,
   "read": true,
@@ -152,7 +152,7 @@
   ],
   "group": 3,
   "minutes": 30,
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "preview": {
    "fi": "esikatselu/tekoalyagentit-fi.webp",
    "en": "esikatselu/tekoalyagentit-en.webp"
@@ -212,7 +212,7 @@
  {
   "id": "kiviruukin-lukion-painotus",
   "file": "kiviruukin-lukion-painotus.html",
-  "slides": 12,
+  "slides": 13,
   "kind": "slides",
   "steps": 33,
   "read": true,
@@ -247,7 +247,7 @@
  {
   "id": "kiviruukin-lukio-9lk",
   "file": "kiviruukin-lukio-9lk.html",
-  "slides": 15,
+  "slides": 16,
   "kind": "slides",
   "steps": 0,
   "read": true,
