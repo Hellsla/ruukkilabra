@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Multimeter: voltage and current — Ruukkilabra</title>
+<meta name="description" content="You measure a battery&#x27;s voltage and an LED circuit&#x27;s current and estimate how long the battery lasts.">
+<link rel="canonical" href="https://ruukkilab.fi/en/ahjo-yleismittari">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ruukkilabra">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Multimeter: voltage and current">
+<meta property="og:description" content="You measure a battery&#x27;s voltage and an LED circuit&#x27;s current and estimate how long the battery lasts.">
+<meta property="og:url" content="https://ruukkilab.fi/en/ahjo-yleismittari">
+<meta property="og:image" content="https://ruukkilab.fi/brand/ruukkilabra-jakokuva-en.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ruukkilabra: Upper secondary physics through investigation.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f7f3ec">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="../brand/ahjo-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../brand/ahjo-makerspace-merkki.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../brand/ahjo-180.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../site.css?v=af2d8292">
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<a class="skip" href="#sisalto">Skip to content</a>
+<div class="page">
+<header class="top">
+  <a class="brand" href="./" aria-label="Ruukkilabra, home page"><img class="brand-mark" src="../brand/ruukkilabra-symboli-kiviruukki.svg" alt="" width="40" height="40"><span class="brand-name">Ruukkilabra<small>Upper secondary physics</small></span></a>
+  <nav aria-label="Main menu"><a class="nav-modules" href="./#moduulit">Modules</a><a class="nav-study" href="nain-opiskelet">How to study</a><a class="nav-reading" href="lukuvinkit">Book tips</a><a class="nav-media" href="podcastit">Listen &amp; Watch</a><a class="nav-booklets" href="vihkot">Booklets</a><a class="nav-teacher" href="tyokalut">For teachers</a><a class="nav-search" href="haku.html" aria-label="Search"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a><details class="nav-menu"><summary><span class="nav-menu-t">Menu</span></summary><ul class="nav-list"><li class="nav-search-item"><a href="haku.html">Search</a></li><li><a href="./#moduulit">Modules</a></li><li><a href="nain-opiskelet">How to study</a></li><li><a href="lukuvinkit">Book tips</a></li><li><a href="podcastit">Listen &amp; Watch</a></li><li><a href="vihkot">Booklets</a></li><li><a href="tyokalut">For teachers</a></li><li><a href="tietoa">About</a></li></ul></details><details class="lang-menu"><summary><span class="visually-hidden">Language: </span><span class="lang-current">English</span></summary><ul class="lang-list" aria-label="Choose a language"><li><a class="lang" href="../ahjo-yleismittari" hreflang="fi" lang="fi">Suomi</a></li><li><a class="lang" href="../fi-easy/ahjo-yleismittari" hreflang="fi" lang="fi">Selkeä suomi</a></li></ul></details></nav>
+</header>
+<nav class="crumbs" aria-label="Path"><a href="./">Ruukkilabra</a> › <a href="ahjo">Ahjo Makerspace</a> › <a href="ahjo-materiaalit">Resource bank</a> › Multimeter: voltage and current</nav>
+<main class="reading ahjo-page" id="sisalto"><header class="ahjo-hero"><img class="ahjo-logo" src="../brand/ahjo-makerspace-logo.svg" alt="Ahjo – Kiviruukin Makerspace" width="124" height="124"><div class="ahjo-hero-text"><p class="ahjo-eyebrow">Kiviruukin lukio&#x27;s makerspace</p><h1>Multimeter: voltage and current</h1><p class="ahjo-lead">You measure a battery&#x27;s voltage and an LED circuit&#x27;s current and estimate how long the battery lasts.</p></div></header><nav class="ahjo-nav" aria-label="Ahjo Makerspace"><ul><li><a href="ahjo">Ahjo</a></li><li><a href="ahjo#opintojaksot">Courses</a></li><li><a href="ahjo-materiaalit" aria-current="page">Resource bank</a></li><li><a href="ahjo-projektit">Projects</a></li><li><a href="ahjo#laitteisto">Equipment</a></li><li><a href="ahjo-turvallisuus">Safety</a></li></ul></nav><p class="ahjo-from" hidden><a class="ahjo-cta ahjo-cta-quiet" href="ahjo-1"><span aria-hidden="true">← </span>Back to the lesson</a></p><p class="ahjo-draft" role="note"><svg class="ahjo-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M6 3h11a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6zM9 3v18M12 8h3.5M12 12h3.5"/></svg><span><strong>Draft.</strong> This guide has not yet been tried on Ahjo&#x27;s own devices. Device models, settings and times will be confirmed once the devices have been acquired. Always follow your teacher&#x27;s instructions and the device-specific induction.</span></p><article class="ahjo-guide"><section class="ahjo-quick" aria-labelledby="pikastartti"><h2 id="pikastartti">Quick start</h2>
+<ol>
+<li>Turn the meter to a DC voltage range (V with a straight line). The black lead is in the COM jack and the red one in the V jack.</li>
+<li>Touch the plus terminal of an AA battery with the red probe and the minus terminal with the black one.</li>
+<li>Read the voltage and write it down with its unit.</li>
+</ol>
+<h3>Try</h3>
+<p>Connect a red LED and a $330\,\Omega$ resistor to the battery holder. Measure the voltage in parallel and the current in series (first move the red lead to the mA jack, if it is a separate one (not the 10 A jack), and turn the dial to the mA range, Steps 3–6). Estimate the battery life.</p>
+<h3>Modify</h3>
+<p>Take out a battery before the change. Replace the LED and the resistor with a buzzer. Connect the buzzer's plus leg to the battery holder's plus terminal through the meter. Measure its current by repeating Steps 3–6.</p>
+<h3>Challenge yourself</h3>
+<p>Compare the battery life estimates for the LED and the buzzer. Think about why the real life can differ from the estimate.</p>
+</section><div class="ahjo-more-band"><h2 id="opi-lisaa">Learn more</h2><p>This part goes through the work thoroughly: why it works, the exact steps, measurements and solving problems.</p></div><h2>Challenge</h2>
+<p>You find out by measuring how many hours the battery could keep the LED lit.</p>
+<h2>Learning goals</h2>
+<p>After this work you can</p>
+<ul>
+<li>measure a voltage with the meter connected in parallel</li>
+<li>measure a current with the meter connected in series</li>
+<li>estimate a battery's life from its capacity and the current.</li>
+</ul>
+<h2>Starting level and prior skills</h2>
+<p>You have built the LED circuit of lesson 7. The way of measuring is explained in the chapter <a href="fy6-2">Measurements in a circuit</a>.</p>
+<h2>Equipment and materials</h2>
+<p>Ahjo's equipment is still being bought, so the models of the supplies will be settled later. You need a multimeter, a new and a used AA battery, two good AA batteries and a holder for them, a red LED, a $330\,\Omega$ resistor, a 3 V active buzzer and wires.</p>
+<h2>Safety and induction</h2>
+<p>Ahjo's safety instructions are still being prepared. See the topic <a href="ahjo-turvallisuus#elektroniikka">Soldering and electronics work</a>, and follow the teacher's induction.</p>
+<p>Measure voltage by connecting the meter in parallel with the part you measure. Measure current only by connecting the meter in series in the circuit. Do not connect a meter set to a current range straight across the battery's terminals: that is a short circuit and can blow the meter's fuse.</p>
+<h2>Steps</h2>
+<ol>
+<li>Measure the battery's voltage as in the quick start.</li>
+<li>Build the circuit: battery holder, resistor and LED in series. Make sure the LED is lit.</li>
+<li>Take out a battery. Move the red lead to the meter's mA jack and choose the largest DC mA range.</li>
+<li>Open the circuit at one point and connect the meter into the gap so that the current goes through it.</li>
+<li>Put the battery back, read the current and take the battery out.</li>
+<li>Move the red lead back to the V jack.</li>
+</ol>
+<h2>Diagrams and example code</h2>
+<p>On the left the meter measures the voltage of the battery holder in parallel, on the right the current of the circuit in series. No code is needed.</p>
+<div class="fig ahjo-fig"><svg width="600" viewBox="0 0 600 410" role="img" aria-label="Two circuit diagrams of the same circuit: a battery holder, a 330-ohm resistor and an LED in one loop. On the left the voltmeter V is connected in parallel with the battery holder: the red lead to the holder&#x27;s plus terminal and the black one to its minus terminal. On the right the ammeter mA is connected in series in the loop between the battery&#x27;s plus terminal and the resistor: the red lead on the battery&#x27;s side and the black one on the resistor&#x27;s side." style="max-width:100%;font-size:24px">
+  <line x1="300" y1="20" x2="300" y2="390" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <polyline points="138,220 40,220 40,90 250,90 250,220 152,220" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="119" y="80" width="52" height="20" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="115" y="50" width="60" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:20px">$330\,\Omega$</div></foreignObject>
+  <path d="M236,143 L264,143 L250,167 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="235" y1="167" x2="265" y2="167" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="268" y1="147" x2="278.5" y2="138.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M284,134 L280,142 L275.5,136.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="268" y1="158" x2="278.5" y2="149.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M284,145 L280,153 L275.5,147.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="138" y1="196" x2="138" y2="244" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="152" y1="208" x2="152" y2="232" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <foreignObject x="107" y="175.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$+$</div></foreignObject>
+  <foreignObject x="163" y="175.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$-$</div></foreignObject>
+  <polyline points="85,220 85,305 121,305" fill="none" stroke="#c92a2a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="205,220 205,305 169,305" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="85" cy="220" r="5" fill="#1f2933"/>
+  <circle cx="205" cy="220" r="5" fill="#1f2933"/>
+  <circle cx="145" cy="305" r="24" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="135.5" y="292" width="19" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:22px">$\text{V}$</div></foreignObject>
+  <foreignObject x="59" y="317" width="42" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:22px;color:#c92a2a">$\text{red}$</div></foreignObject>
+  <foreignObject x="179.5" y="317" width="65" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:22px">$\text{black}$</div></foreignObject>
+  <foreignObject x="28.5" y="363.5" width="233" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{voltage: in parallel}$</div></foreignObject>
+  <polyline points="443,220 360,220 360,179" fill="none" stroke="#c92a2a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="360,131 360,90 540,90 540,220 457,220" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="424" y="80" width="52" height="20" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="420" y="50" width="60" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:20px">$330\,\Omega$</div></foreignObject>
+  <path d="M526,143 L554,143 L540,167 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="525" y1="167" x2="555" y2="167" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="558" y1="147" x2="568.5" y2="138.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M574,134 L570,142 L565.5,136.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="558" y1="158" x2="568.5" y2="149.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M574,145 L570,153 L565.5,147.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="443" y1="196" x2="443" y2="244" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="457" y1="208" x2="457" y2="232" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <foreignObject x="412" y="175.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$+$</div></foreignObject>
+  <foreignObject x="468" y="175.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$-$</div></foreignObject>
+  <circle cx="360" cy="155" r="24" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="344.5" y="142" width="31" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:22px">$\text{mA}$</div></foreignObject>
+  <foreignObject x="347" y="237" width="42" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:22px;color:#c92a2a">$\text{red}$</div></foreignObject>
+  <foreignObject x="368" y="99" width="65" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:22px">$\text{black}$</div></foreignObject>
+  <foreignObject x="346" y="363.5" width="208" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{current: in series}$</div></foreignObject>
+</svg></div>
+<h2>Test and measure</h2>
+<p>Estimate: the life in hours is the capacity (mAh) divided by the current (mA). If the capacity is, for example, $2000\,\text{mAh}$ and the current $4\,\text{mA}$, the estimate is about $500\,\text{h}$. The result is rough, because a battery's real capacity depends on the current and the temperature, and its voltage drops as it runs down.</p>
+<h2>If something does not work</h2>
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Likely cause</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The reading is negative</td>
+<td>The probes are the wrong way round</td>
+<td>Swap the probes.</td>
+</tr>
+<tr>
+<td>The current is zero</td>
+<td>The circuit is broken or the LED is the wrong way round</td>
+<td>Check the connections and the LED's direction.</td>
+</tr>
+<tr>
+<td>The current is zero although the LED was fine</td>
+<td>The meter's fuse has blown or the red lead is in the wrong jack</td>
+<td>Tell the teacher.</td>
+</tr>
+</tbody>
+</table>
+<h2>Extension</h2>
+<p>Change to a larger resistor, measure the current again and work out a new estimate.</p>
+<h2>Document your work</h2>
+<p>Write down the voltages and the current with their units, the estimate and one reason why the real life can differ from it.</p>
+<h2>For the teacher: preparation</h2>
+<p>This is a draft: the guide has not yet been tried with Ahjo's own equipment. The names of the jacks vary between meters, so check them on your own meters. Check the fuses of the current range before the lesson.</p></article><script src="../ahjo.js?v=34175663"></script></main>
+<footer class="bottom"><span>Ruukkilabra</span><a href="tyokalut">Tools</a><a href="tietosuoja">Privacy</a><span class="privacy-line">Free. No sign-in. No ads. Your progress is saved on your own device.</span><span class="copyright">© 2026 Lauri Hellsten</span><span class="rights">All rights reserved.</span></footer>
+</div>
+<script src="../offline.js?v=43b02848" defer></script>
+<script src="../haku.js?v=8b28cf71" defer></script>
+<script src="../vendor/katex/katex.min.js"></script><script src="../vendor/katex/contrib/auto-render.min.js" onload="renderMathInElement(document.querySelector('main'),{delimiters:[{left:'$',right:'$',display:false}],throwOnError:false})"></script>
+</body></html>

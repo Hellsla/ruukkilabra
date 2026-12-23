@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="fi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yleismittari: jännite ja virta — Ruukkilabra</title>
+<meta name="description" content="Mittaat pariston jännitteen ja LED-piirin virran. Arvioit, kuinka kauan paristo kestää.">
+<link rel="canonical" href="https://ruukkilab.fi/fi-easy/ahjo-yleismittari">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ruukkilabra">
+<meta property="og:locale" content="fi_FI">
+<meta property="og:title" content="Yleismittari: jännite ja virta">
+<meta property="og:description" content="Mittaat pariston jännitteen ja LED-piirin virran. Arvioit, kuinka kauan paristo kestää.">
+<meta property="og:url" content="https://ruukkilab.fi/fi-easy/ahjo-yleismittari">
+<meta property="og:image" content="https://ruukkilab.fi/brand/ruukkilabra-jakokuva-fi.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ruukkilabra: Lukion fysiikkaa tutkimalla.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f7f3ec">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="../brand/ahjo-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../brand/ahjo-makerspace-merkki.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../brand/ahjo-180.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../site.css?v=af2d8292">
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<a class="skip" href="#sisalto">Siirry sisältöön</a>
+<div class="page">
+<header class="top">
+  <a class="brand" href="./" aria-label="Ruukkilabra, etusivu"><img class="brand-mark" src="../brand/ruukkilabra-symboli-kiviruukki.svg" alt="" width="40" height="40"><span class="brand-name">Ruukkilabra<small>Lukion fysiikka</small></span></a>
+  <nav aria-label="Päävalikko"><a class="nav-modules" href="./#moduulit">Moduulit</a><a class="nav-study" href="nain-opiskelet">Näin opiskelet</a><a class="nav-reading" href="lukuvinkit">Kirjavinkit</a><a class="nav-media" href="podcastit">Kuuntele ja katso</a><a class="nav-booklets" href="vihkot">Vihkot</a><a class="nav-teacher" href="tyokalut">Opettajalle</a><a class="nav-search" href="haku.html" aria-label="Haku"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a><details class="nav-menu"><summary><span class="nav-menu-t">Valikko</span></summary><ul class="nav-list"><li class="nav-search-item"><a href="haku.html">Haku</a></li><li><a href="./#moduulit">Moduulit</a></li><li><a href="nain-opiskelet">Näin opiskelet</a></li><li><a href="lukuvinkit">Kirjavinkit</a></li><li><a href="podcastit">Kuuntele ja katso</a></li><li><a href="vihkot">Vihkot</a></li><li><a href="tyokalut">Opettajalle</a></li><li><a href="tietoa">Sivustosta</a></li></ul></details><details class="lang-menu"><summary><span class="visually-hidden">Kieli: </span><span class="lang-current">Selkeä suomi</span></summary><ul class="lang-list" aria-label="Valitse kieli"><li><a class="lang" href="../ahjo-yleismittari" hreflang="fi" lang="fi">Suomi</a></li><li><a class="lang" href="../en/ahjo-yleismittari" hreflang="en" lang="en">English</a></li></ul></details></nav>
+</header>
+<nav class="crumbs" aria-label="Polku"><a href="./">Ruukkilabra</a> › <a href="ahjo">Ahjo Makerspace</a> › <a href="ahjo-materiaalit">Materiaalipankki</a> › Yleismittari: jännite ja virta</nav>
+<main class="reading ahjo-page" id="sisalto"><header class="ahjo-hero"><img class="ahjo-logo" src="../brand/ahjo-makerspace-logo.svg" alt="Ahjo – Kiviruukin Makerspace" width="124" height="124"><div class="ahjo-hero-text"><p class="ahjo-eyebrow">Kiviruukin lukion makerspace</p><h1>Yleismittari: jännite ja virta</h1><p class="ahjo-lead">Mittaat pariston jännitteen ja LED-piirin virran. Arvioit, kuinka kauan paristo kestää.</p></div></header><nav class="ahjo-nav" aria-label="Ahjo Makerspace"><ul><li><a href="ahjo">Ahjo</a></li><li><a href="ahjo#opintojaksot">Opintojaksot</a></li><li><a href="ahjo-materiaalit" aria-current="page">Materiaalipankki</a></li><li><a href="ahjo-projektit">Projektit</a></li><li><a href="ahjo#laitteisto">Laitteisto</a></li><li><a href="ahjo-turvallisuus">Turvallisuus</a></li></ul></nav><p class="ahjo-from" hidden><a class="ahjo-cta ahjo-cta-quiet" href="ahjo-1"><span aria-hidden="true">← </span>Takaisin oppituntiin</a></p><p class="ahjo-draft" role="note"><svg class="ahjo-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M6 3h11a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6zM9 3v18M12 8h3.5M12 12h3.5"/></svg><span><strong>Luonnos.</strong> Tätä ohjetta ei ole vielä kokeiltu Ahjon omilla laitteilla. Laitemallit, asetukset ja ajat tarkentuvat, kun laitteet on hankittu. Noudata aina opettajan antamia ohjeita ja laitekohtaista perehdytystä.</span></p><article class="ahjo-guide"><section class="ahjo-quick" aria-labelledby="pikastartti"><h2 id="pikastartti">Pikastartti</h2>
+<ol>
+<li>Käännä mittarin valitsin tasajännitteen alueelle. Sen merkki on V ja suora viiva. Musta johto on COM-reiässä ja punainen johto V-reiässä.</li>
+<li>Kosketa punaisella mittapäällä AA-pariston plusnapaa. Kosketa mustalla mittapäällä miinusnapaa.</li>
+<li>Lue jännite. Kirjoita luku ja yksikkö muistiin.</li>
+</ol>
+<h3>Kokeile</h3>
+<p>Kytke punainen LED ja $330\,\Omega$:n vastus paristokoteloon. Mittaa jännite rinnan. Mittaa virta sarjassa. Siirrä ensin punainen johto mA-reikään, jos se on erillinen. Älä käytä 10 A:n reikää. Käännä valitsin mA-alueelle (Työvaiheet 3–6). Arvioi, kuinka kauan paristo kestää.</p>
+<h3>Muokkaa</h3>
+<p>Ota yksi paristo pois ennen vaihtoa. Vaihda LEDin ja vastuksen tilalle summeri. Kytke summerin plusjalka mittarin kautta paristokotelon plusnapaan. Mittaa summerin virta. Tee työvaiheet 3–6 uudelleen.</p>
+<h3>Haasta itsesi</h3>
+<p>Vertaa LEDin ja summerin kestoarvioita. Mieti, miksi oikea kesto voi olla erilainen kuin arvio.</p>
+</section><div class="ahjo-more-band"><h2 id="opi-lisaa">Opi lisää</h2><p>Tässä osassa työ tehdään perusteellisesti: miksi se toimii, tarkat työvaiheet, mittaukset ja ongelmien ratkaisu.</p></div><h2>Haaste</h2>
+<p>Selvität mittaamalla, kuinka monta tuntia paristo jaksaa pitää LEDin päällä.</p>
+<h2>Oppimistavoitteet</h2>
+<p>Työn jälkeen osaat</p>
+<ul>
+<li>mitata jännitteen. Mittari kytketään silloin rinnan.</li>
+<li>mitata virran. Mittari kytketään silloin sarjaan.</li>
+<li>arvioida pariston keston kapasiteetin ja virran avulla. Kapasiteetti kertoo, kuinka paljon sähkövarausta paristo voi antaa.</li>
+</ul>
+<h2>Lähtötaso ja ennakkotaidot</h2>
+<p>Olet rakentanut tunnin 7 LED-piirin. Mittaamisesta kerrotaan luvussa <a href="fy6-2">Mittaukset virtapiirissä</a>.</p>
+<h2>Laitteet ja materiaalit</h2>
+<p>Ahjon laitteet ovat vielä hankinnassa. Siksi tarvikkeiden mallit selviävät myöhemmin. Tarvitset yleismittarin, uuden ja käytetyn AA-pariston, kaksi hyväkuntoista AA-paristoa ja niiden paristokotelon, punaisen LEDin, $330\,\Omega$:n vastuksen, 3 V:n aktiivisen summerin ja johtoja.</p>
+<h2>Turvallisuus ja perehdytys</h2>
+<p>Ahjon turvallisuusohjeet ovat vielä valmisteilla. Katso aihe <a href="ahjo-turvallisuus#elektroniikka">Juottaminen ja elektroniikkatyöskentely</a>. Noudata opettajan perehdytystä.</p>
+<p>Kun mittaat jännitettä, kytke mittari rinnan mitattavan osan kanssa. Kun mittaat virtaa, kytke mittari aina sarjaan piiriin. Älä kytke virta-alueella olevaa mittaria suoraan pariston napoihin. Se on oikosulku, ja mittarin sulake voi palaa.</p>
+<h2>Työvaiheet</h2>
+<ol>
+<li>Mittaa pariston jännite pikastartin ohjeen mukaan.</li>
+<li>Rakenna piiri: paristokotelo, vastus ja LED sarjaan. Tarkista, että LED palaa.</li>
+<li>Ota yksi paristo pois. Siirrä punainen johto mittarin mA-reikään. Valitse tasavirran suurin mA-alue.</li>
+<li>Avaa piiri yhdestä kohdasta. Kytke mittari aukkoon niin, että virta kulkee mittarin läpi.</li>
+<li>Laita paristo takaisin. Lue virta. Ota paristo pois.</li>
+<li>Siirrä punainen johto takaisin V-reikään.</li>
+</ol>
+<h2>Kuvat ja esimerkkikoodi</h2>
+<p>Vasemmalla mittari mittaa paristokotelon jännitettä rinnan. Oikealla mittari mittaa piirin virtaa sarjassa. Koodia ei tarvita.</p>
+<div class="fig ahjo-fig"><svg width="600" viewBox="0 0 600 410" role="img" aria-label="Kaksi kytkentäkaaviota samasta piiristä: paristokotelo, 330 ohmin vastus ja LED samassa silmukassa. Vasemmalla jännitemittari V on kytketty paristokotelon rinnalle: punainen johto paristokotelon plusnapaan ja musta miinusnapaan. Oikealla virtamittari mA on kytketty silmukkaan sarjaan pariston plusnavan ja vastuksen väliin: punainen johto pariston puolelle ja musta vastuksen puolelle." style="max-width:100%;font-size:24px">
+  <line x1="300" y1="20" x2="300" y2="390" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <polyline points="138,220 40,220 40,90 250,90 250,220 152,220" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="119" y="80" width="52" height="20" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="115" y="50" width="60" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:20px">$330\,\Omega$</div></foreignObject>
+  <path d="M236,143 L264,143 L250,167 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="235" y1="167" x2="265" y2="167" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="268" y1="147" x2="278.5" y2="138.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M284,134 L280,142 L275.5,136.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="268" y1="158" x2="278.5" y2="149.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M284,145 L280,153 L275.5,147.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="138" y1="196" x2="138" y2="244" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="152" y1="208" x2="152" y2="232" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <foreignObject x="107" y="175.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$+$</div></foreignObject>
+  <foreignObject x="163" y="175.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$-$</div></foreignObject>
+  <polyline points="85,220 85,305 121,305" fill="none" stroke="#c92a2a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="205,220 205,305 169,305" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="85" cy="220" r="5" fill="#1f2933"/>
+  <circle cx="205" cy="220" r="5" fill="#1f2933"/>
+  <circle cx="145" cy="305" r="24" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="135.5" y="292" width="19" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:22px">$\text{V}$</div></foreignObject>
+  <foreignObject x="30" y="317" width="100" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:22px;color:#c92a2a">$\text{punainen}$</div></foreignObject>
+  <foreignObject x="179.5" y="317" width="65" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:22px">$\text{musta}$</div></foreignObject>
+  <foreignObject x="53.5" y="363.5" width="183" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{jännite: rinnan}$</div></foreignObject>
+  <polyline points="443,220 360,220 360,179" fill="none" stroke="#c92a2a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="360,131 360,90 540,90 540,220 457,220" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="424" y="80" width="52" height="20" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="420" y="50" width="60" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:20px">$330\,\Omega$</div></foreignObject>
+  <path d="M526,143 L554,143 L540,167 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="525" y1="167" x2="555" y2="167" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="558" y1="147" x2="568.5" y2="138.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M574,134 L570,142 L565.5,136.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="558" y1="158" x2="568.5" y2="149.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M574,145 L570,153 L565.5,147.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="443" y1="196" x2="443" y2="244" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="457" y1="208" x2="457" y2="232" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <foreignObject x="412" y="175.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$+$</div></foreignObject>
+  <foreignObject x="468" y="175.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$-$</div></foreignObject>
+  <circle cx="360" cy="155" r="24" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="344.5" y="142" width="31" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:22px">$\text{mA}$</div></foreignObject>
+  <foreignObject x="318" y="237" width="100" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:22px;color:#c92a2a">$\text{punainen}$</div></foreignObject>
+  <foreignObject x="368" y="99" width="65" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:22px">$\text{musta}$</div></foreignObject>
+  <foreignObject x="365" y="363.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{virta: sarjaan}$</div></foreignObject>
+</svg></div>
+<h2>Testaa ja mittaa</h2>
+<p>Arvio: jaa kapasiteetti (mAh) virralla (mA). Saat keston tunteina. Jos kapasiteetti on esimerkiksi $2000\,\text{mAh}$ ja virta $4\,\text{mA}$, kesto on noin $500\,\text{h}$. Tulos on vain arvio. Pariston oikea kapasiteetti riippuu virrasta ja lämpötilasta. Lisäksi jännite laskee, kun paristo tyhjenee.</p>
+<h2>Jos jokin ei toimi</h2>
+<table>
+<thead>
+<tr>
+<th>Oire</th>
+<th>To­den­nä­köi­nen syy</th>
+<th>Korjaus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lukema on ne­ga­tii­vi­nen</td>
+<td>Mit­ta­päät ovat väärin päin</td>
+<td>Vaihda mit­ta­päät toisin päin.</td>
+</tr>
+<tr>
+<td>Virta on nolla</td>
+<td>Piiri on poikki tai LED on väärin päin</td>
+<td>Tarkista kyt­ken­nät ja LEDin suunta.</td>
+</tr>
+<tr>
+<td>Virta on nolla, vaikka LED oli kunnossa</td>
+<td>Mittarin sulake on palanut tai punainen johto on väärässä reiässä</td>
+<td>Kerro opet­ta­jal­le.</td>
+</tr>
+</tbody>
+</table>
+<h2>Jatkotehtävä</h2>
+<p>Vaihda tilalle suurempi vastus. Mittaa virta uudelleen ja laske uusi arvio.</p>
+<h2>Dokumentoi</h2>
+<p>Kirjoita muistiin jännitteet ja virta yksikköineen. Kirjoita arvio. Kirjoita yksi syy, miksi oikea kesto voi olla erilainen.</p>
+<h2>Opettajalle: valmistelu</h2>
+<p>Tämä on luonnos. Ohjetta ei ole vielä kokeiltu Ahjon omilla laitteilla. Mittarin reikien nimet voivat olla erilaiset eri mittareissa, joten tarkista ne. Tarkista virta-alueen sulakkeet ennen tuntia.</p></article><script src="../ahjo.js?v=34175663"></script></main>
+<footer class="bottom"><span>Ruukkilabra</span><a href="tyokalut">Työkalut</a><a href="tietosuoja">Tietosuoja</a><span class="privacy-line">Ilmainen. Et kirjaudu. Ei mainoksia. Edistymisesi tallentuu omalle laitteellesi.</span><span class="copyright">© 2026 Lauri Hellsten</span><span class="rights">Älä kopioi ilman lupaa.</span></footer>
+</div>
+<script src="../offline.js?v=43b02848" defer></script>
+<script src="../haku.js?v=8b28cf71" defer></script>
+<script src="../vendor/katex/katex.min.js"></script><script src="../vendor/katex/contrib/auto-render.min.js" onload="renderMathInElement(document.querySelector('main'),{delimiters:[{left:'$',right:'$',display:false}],throwOnError:false})"></script>
+</body></html>

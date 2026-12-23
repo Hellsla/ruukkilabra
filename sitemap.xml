@@ -12,21 +12,27 @@
   <url><loc>https://ruukkilab.fi/FY2-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/FY2</loc></url>
   <url><loc>https://ruukkilab.fi/FY3-koe</loc></url>
+  <url><loc>https://ruukkilab.fi/FY3-rutiinit</loc></url>
   <url><loc>https://ruukkilab.fi/FY3-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/FY3</loc></url>
   <url><loc>https://ruukkilab.fi/FY4-koe</loc></url>
+  <url><loc>https://ruukkilab.fi/FY4-rutiinit</loc></url>
   <url><loc>https://ruukkilab.fi/FY4-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/FY4</loc></url>
   <url><loc>https://ruukkilab.fi/FY5-koe</loc></url>
+  <url><loc>https://ruukkilab.fi/FY5-rutiinit</loc></url>
   <url><loc>https://ruukkilab.fi/FY5-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/FY5</loc></url>
   <url><loc>https://ruukkilab.fi/FY6-koe</loc></url>
+  <url><loc>https://ruukkilab.fi/FY6-rutiinit</loc></url>
   <url><loc>https://ruukkilab.fi/FY6-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/FY6</loc></url>
   <url><loc>https://ruukkilab.fi/FY7-koe</loc></url>
+  <url><loc>https://ruukkilab.fi/FY7-rutiinit</loc></url>
   <url><loc>https://ruukkilab.fi/FY7-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/FY7</loc></url>
   <url><loc>https://ruukkilab.fi/FY8-koe</loc></url>
+  <url><loc>https://ruukkilab.fi/FY8-rutiinit</loc></url>
   <url><loc>https://ruukkilab.fi/FY8-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/FY8</loc></url>
   <url><loc>https://ruukkilab.fi/FY9-rutiinit</loc></url>
@@ -88,6 +94,7 @@
   <url><loc>https://ruukkilab.fi/ahjo-servo</loc></url>
   <url><loc>https://ruukkilab.fi/ahjo-turvallisuus</loc></url>
   <url><loc>https://ruukkilab.fi/ahjo-valokortti</loc></url>
+  <url><loc>https://ruukkilab.fi/ahjo-yleismittari</loc></url>
   <url><loc>https://ruukkilab.fi/ahjo</loc></url>
   <url><loc>https://ruukkilab.fi/dronelabra-tunti-1</loc></url>
   <url><loc>https://ruukkilab.fi/dronelabra-tunti-10</loc></url>
@@ -116,21 +123,27 @@
   <url><loc>https://ruukkilab.fi/en/FY2-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY2</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY3-koe</loc></url>
+  <url><loc>https://ruukkilab.fi/en/FY3-rutiinit</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY3-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY3</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY4-koe</loc></url>
+  <url><loc>https://ruukkilab.fi/en/FY4-rutiinit</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY4-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY4</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY5-koe</loc></url>
+  <url><loc>https://ruukkilab.fi/en/FY5-rutiinit</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY5-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY5</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY6-koe</loc></url>
+  <url><loc>https://ruukkilab.fi/en/FY6-rutiinit</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY6-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY6</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY7-koe</loc></url>
+  <url><loc>https://ruukkilab.fi/en/FY7-rutiinit</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY7-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY7</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY8-koe</loc></url>
+  <url><loc>https://ruukkilab.fi/en/FY8-rutiinit</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY8-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY8</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY9-rutiinit</loc></url>
@@ -192,6 +205,7 @@
   <url><loc>https://ruukkilab.fi/en/ahjo-servo</loc></url>
   <url><loc>https://ruukkilab.fi/en/ahjo-turvallisuus</loc></url>
   <url><loc>https://ruukkilab.fi/en/ahjo-valokortti</loc></url>
+  <url><loc>https://ruukkilab.fi/en/ahjo-yleismittari</loc></url>
   <url><loc>https://ruukkilab.fi/en/ahjo</loc></url>
   <url><loc>https://ruukkilab.fi/en/dronelabra-tunti-1</loc></url>
   <url><loc>https://ruukkilab.fi/en/dronelabra-tunti-10</loc></url>
@@ -479,21 +493,27 @@
   <url><loc>https://ruukkilab.fi/fi-easy/FY2-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY2</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY3-koe</loc></url>
+  <url><loc>https://ruukkilab.fi/fi-easy/FY3-rutiinit</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY3-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY3</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY4-koe</loc></url>
+  <url><loc>https://ruukkilab.fi/fi-easy/FY4-rutiinit</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY4-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY4</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY5-koe</loc></url>
+  <url><loc>https://ruukkilab.fi/fi-easy/FY5-rutiinit</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY5-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY5</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY6-koe</loc></url>
+  <url><loc>https://ruukkilab.fi/fi-easy/FY6-rutiinit</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY6-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY6</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY7-koe</loc></url>
+  <url><loc>https://ruukkilab.fi/fi-easy/FY7-rutiinit</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY7-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY7</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY8-koe</loc></url>
+  <url><loc>https://ruukkilab.fi/fi-easy/FY8-rutiinit</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY8-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY8</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY9-rutiinit</loc></url>
@@ -555,6 +575,7 @@
   <url><loc>https://ruukkilab.fi/fi-easy/ahjo-servo</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/ahjo-turvallisuus</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/ahjo-valokortti</loc></url>
+  <url><loc>https://ruukkilab.fi/fi-easy/ahjo-yleismittari</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/ahjo</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/dronelabra-tunti-1</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/dronelabra-tunti-10</loc></url>
