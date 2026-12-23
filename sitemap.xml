@@ -7,6 +7,7 @@
   <url><loc>https://ruukkilab.fi/FY10</loc></url>
   <url><loc>https://ruukkilab.fi/FY14</loc></url>
   <url><loc>https://ruukkilab.fi/FY2-koe</loc></url>
+  <url><loc>https://ruukkilab.fi/FY2-rutiinit</loc></url>
   <url><loc>https://ruukkilab.fi/FY2-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/FY2</loc></url>
   <url><loc>https://ruukkilab.fi/FY3-koe</loc></url>
@@ -110,6 +111,7 @@
   <url><loc>https://ruukkilab.fi/en/FY1</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY14</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY2-koe</loc></url>
+  <url><loc>https://ruukkilab.fi/en/FY2-rutiinit</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY2-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY2</loc></url>
   <url><loc>https://ruukkilab.fi/en/FY3-koe</loc></url>
@@ -392,6 +394,7 @@
   <url><loc>https://ruukkilab.fi/en/fy9-voimat</loc></url>
   <url><loc>https://ruukkilab.fi/en/fy9-ympyraliike-pankki</loc></url>
   <url><loc>https://ruukkilab.fi/en/fy9-ympyraliike</loc></url>
+  <url><loc>https://ruukkilab.fi/en/haku.html</loc></url>
   <url><loc>https://ruukkilab.fi/en/</loc></url>
   <url><loc>https://ruukkilab.fi/en/kaavat</loc></url>
   <url><loc>https://ruukkilab.fi/en/kasitteet</loc></url>
@@ -471,6 +474,7 @@
   <url><loc>https://ruukkilab.fi/fi-easy/FY1</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY14</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY2-koe</loc></url>
+  <url><loc>https://ruukkilab.fi/fi-easy/FY2-rutiinit</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY2-sovella</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY2</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/FY3-koe</loc></url>
@@ -724,6 +728,7 @@
   <url><loc>https://ruukkilab.fi/fi-easy/fy9-voimat</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/fy9-ympyraliike-pankki</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/fy9-ympyraliike</loc></url>
+  <url><loc>https://ruukkilab.fi/fi-easy/haku.html</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/kaavat</loc></url>
   <url><loc>https://ruukkilab.fi/fi-easy/kasitteet</loc></url>
@@ -970,6 +975,7 @@
   <url><loc>https://ruukkilab.fi/fy9-voimat</loc></url>
   <url><loc>https://ruukkilab.fi/fy9-ympyraliike-pankki</loc></url>
   <url><loc>https://ruukkilab.fi/fy9-ympyraliike</loc></url>
+  <url><loc>https://ruukkilab.fi/haku.html</loc></url>
   <url><loc>https://ruukkilab.fi/</loc></url>
   <url><loc>https://ruukkilab.fi/kaavat</loc></url>
   <url><loc>https://ruukkilab.fi/kasitteet</loc></url>
