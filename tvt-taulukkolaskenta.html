@@ -97,7 +97,7 @@
 </svg></p>
 </li>
 <li>
-<p><strong>Kirjoita vakio lukuna.</strong> Lausekkeessa ei voi käyttää muuttuvia parametreja, kuten $A$ tai $B$, joten kirjoita vakio lukuarvona. Esimerkiksi painon $G = mg$ lauseke on <code>"m"*9.81</code>, kun massa on kilogrammoina. Jos ohjelma ei hyväksy desimaalipistettä, kokeile pilkkua. Trigonometriset funktiot käyttävät radiaaneja, joten muunna asteina mitattu kulma ensin radiaaneiksi.</p>
+<p><strong>Kirjoita vakio lukuna.</strong> Lausekkeessa ei voi käyttää muuttuvia parametreja, kuten $A$ tai $B$, joten kirjoita vakio lukuarvona. Esimerkiksi painon $G = mg$ lauseke on <code>"m"*9.81</code>, kun massa on kilogrammoina. Jos ohjelma ei hyväksy desimaalipistettä, kokeile pilkkua. Trigonometriset funktiot käyttävät radiaaneja, joten muunna asteina mitattu kulma ensin radiaaneiksi kertomalla se luvulla $\tfrac{\pi}{180^\circ}$. Jos kulmasarakkeen nimi on <code>a</code> ja kulmat ovat asteina, sinin lauseke on <code>sin("a"*3.14159/180)</code>. Tarkista: kulman $30^\circ$ sini on $0{,}5$.</p>
 </li>
 <li>
 <p><strong>Laske muutos ja kertyvä summa.</strong> Lauseke <code>delta("x")</code> antaa rivin arvon ja edellisen rivin arvon erotuksen, joten ensimmäinen rivi jää tyhjäksi. Lauseke <code>sum("x")</code> laskee sarakkeen arvot yhteen ensimmäisestä rivistä nykyiseen riviin asti eli antaa kertyvän summan.</p>
@@ -121,7 +121,7 @@
 </section><section class="inv-section" id="tavallisimmat-virheet"><h2 id="h-tavallisimmat-virheet">Tavallisimmat virheet</h2>
 <ul>
 <li><strong>Sarakkeen nimi on lausekkeessa väärin.</strong> Lauseke antaa virheilmoituksen tai tyhjän sarakkeen. Kirjoita nimi lainausmerkkeihin täsmälleen kuten sarakkeen otsikossa.</li>
-<li><strong>Liitetyt luvut eivät ole lukuja.</strong> Pisteet eivät näy kuvaajassa, tai sarake on tyhjä. Syy on yleensä desimaalierotin: CSV-tiedostossa se on usein piste.</li>
+<li><strong>Liitetyt luvut eivät ole lukuja.</strong> Pisteet eivät näy kuvaajassa, tai sarake on tyhjä. Syy on yleensä desimaalierotin: CSV-tiedostossa se on usein piste. Kokeile yhdellä luvulla, hyväksyykö taulukko pisteen vai pilkun, ja vaihda erotin kaikkiin lukuihin ennen liittämistä.</li>
 <li><strong>Lasketulla sarakkeella ei ole yksikköä.</strong> Akselin otsikosta puuttuu yksikkö. Anna yksikkö sarakkeen valikon kohdassa <strong>Sarakkeen ominaisuudet</strong>.</li>
 <li><strong>Kulma on lausekkeessa asteina.</strong> Sinin tai kosinin arvot ovat järjettömiä. Muunna kulma radiaaneiksi.</li>
 <li><strong>Mitatut arvot on korvattu lasketuilla.</strong> Laskua ei voi enää tarkistaa. Pidä mitatut arvot omissa sarakkeissaan.</li>
