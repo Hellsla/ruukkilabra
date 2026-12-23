@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://ruukkilab.fi/CSI</loc></url>
   <url><loc>https://ruukkilab.fi/FY1-koe</loc></url>
   <url><loc>https://ruukkilab.fi/FY1-rutiinit</loc></url>
   <url><loc>https://ruukkilab.fi/FY1-sovella</loc></url>
@@ -1048,6 +1049,7 @@
   <url><loc>https://ruukkilab.fi/tvt-tyoselostus</loc></url>
   <url><loc>https://ruukkilab.fi/tvt-videoanalyysi</loc></url>
   <url><loc>https://ruukkilab.fi/tyokalut/arviointi-2026-27-p1</loc></url>
+  <url><loc>https://ruukkilab.fi/tyokalut/csi/</loc></url>
   <url><loc>https://ruukkilab.fi/tyokalut/kehaajastin</loc></url>
   <url><loc>https://ruukkilab.fi/tyokalut/kysely/</loc></url>
   <url><loc>https://ruukkilab.fi/tyokalut/lib/abicus/</loc></url>
