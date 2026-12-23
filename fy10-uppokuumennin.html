@@ -183,7 +183,7 @@
 </tbody>
 </table>
 <p>Jos lämpötila-anturi kirjaa lämpötilan itse, kirjaa jännite ja sähkövirta käsin muutaman kerran mittauksen aikana. Jos ne muuttuvat, laske sähköenergia osissa.</p></div>
-<p>Muista mittausepävarmuus: kirjaa, kuinka tarkasti voit lukea lämpötilan, ja selvitä mittarien tarkkuus mittarin ohjeesta tai opettajalta. Jos lasket hyötysuhteen yksittäisestä lukemasta, lämpötilan muutoksen epävarmuuteen vaikuttavat molemmat lukemat, sekä $T$ että $T_0$. Kuvaajan kulmakertoimeen alkulämpötilan virhe ei vaikuta, koska se siirtää kaikkia pisteitä yhtä paljon.</p><span class="inv-help">Tarvitsetko apua? → <a href="fy1-3">Mittausepävarmuuden arvioiminen</a></span>
+<p>Muista mittausepävarmuus: kirjaa, kuinka tarkasti voit lukea lämpötilan, ja selvitä mittarien tarkkuus mittarin ohjeesta tai opettajalta. Jos lasket hyötysuhteen yksittäisestä lukemasta, lämpötilan muutoksen epävarmuuteen vaikuttavat molemmat lukemat, sekä veden lämpötila $T$ että alkulämpötila $T_0$. Kuvaajan kulmakertoimeen alkulämpötilan virhe ei vaikuta, koska se siirtää kaikkia pisteitä yhtä paljon.</p><span class="inv-help">Tarvitsetko apua? → <a href="fy1-3">Mittausepävarmuuden arvioiminen</a></span>
 </section><section class="inv-section" id="kasittele-tulokset"><h2 id="h-kasittele-tulokset">Käsittele tulokset</h2>
 <p>Piirrä mittaustuloksista kuvaaja, josta hyötysuhde saadaan kulmakertoimena tai lasketaan kulmakertoimesta. Merkitse akseleille suureet ja yksiköt. Piirrä mittauspisteet, älä yhdistä niitä murtoviivalla, ja sovita pisteisiin suora.</p><span class="inv-help">Tarvitsetko apua? → <a href="fy1-4">Suoran sovittaminen ja kulmakertoimen tulkinta</a></span>
 <div class="inv-tuki" data-modes="O"><p>Laske jokaiselle riville sähköenergia $E$ ja veden saama lämpö $Q$. Valitse pystyakselille $Q$ ja vaaka-akselille $E$. Hyötysuhde on sovitetun suoran kulmakerroin.</p></div>
@@ -208,7 +208,7 @@
 <div class="eq-chain"><div class="eq-row"><span class="eq-l">$\Delta a$</span><span class="eq-r">$= \dfrac{a_\text{max} - a_\text{min}}{2}$</span></div></div>
 </li>
 </ul>
-<p>Sovitus näkee vain pisteiden hajonnan. Jos veden massa, jännite tai sähkövirta on mitattu hieman väärin, kaikki pisteet siirtyvät samassa suhteessa, ja kulmakerroin muuttuu ilman, että pisteet hajoavat. Lisää siksi niiden suhteelliset epävarmuudet kulmakertoimen suhteelliseen epävarmuuteen. Kummassakin mallissa</p>
+<p>Sovitus näkee vain pisteiden hajonnan. Jos veden massa, jännite tai sähkövirta on mitattu hieman väärin, hyötysuhde muuttuu ilman, että pisteet hajoavat: mallissa 1 kaikki pisteet siirtyvät samassa suhteessa ja kulmakerroin muuttuu, mallissa 2 virhe tulee mukaan vasta, kun $\eta$ lasketaan kulmakertoimesta. Lisää siksi niiden suhteelliset epävarmuudet kulmakertoimen suhteelliseen epävarmuuteen. Kummassakin mallissa</p>
 <p>$$\frac{\Delta \eta}{\eta} \approx \frac{\Delta a}{a} + \frac{\Delta m}{m} + \frac{\Delta U}{U} + \frac{\Delta I}{I}$$</p>
 <p>missä $a$ on käyttämäsi kuvaajan kulmakerroin (mallissa 1 $a = \eta$). Alkulämpötilan $T_0$ virhe siirtää kaikkia pisteitä yhtä paljon, joten se ei muuta kulmakerrointa.</p>
 <p>Pyöristä $\Delta\eta$ yhteen merkitsevään numeroon ja $\eta$ samaan desimaaliin.</p></div>
@@ -221,7 +221,7 @@
 <li><strong>Tausta ja teoria:</strong> miten sähköenergia ja veden saama lämpö lasketaan ja miksi valitsemasi kuvaajan kulmakertoimesta saadaan hyötysuhde.</li>
 <li><strong>Koejärjestely ja menetelmä:</strong> kytkentäkaavio, jossa näkyy, miten mittarit on kytketty, sekä työturvallisuus.</li>
 <li><strong>Mittaustulokset:</strong> alkuperäiset lukemat omissa sarakkeissaan ja johdetut suureet niiden oikealla puolella, sekä veden massa, alkulämpötila ja huoneen lämpötila.</li>
-<li><strong>Tulosten käsittely ja tulos:</strong> kuvaaja, sovitettu suora, mahdollisesti pois jätetyt pisteet perusteluineen $\eta \pm \Delta\eta$ oikein pyöristettynä sekä perustelu sille, miksi tulos määritettiin kulmakertoimesta eikä yksittäisestä pisteestä.</li>
+<li><strong>Tulosten käsittely ja tulos:</strong> kuvaaja, sovitettu suora, mahdollisesti pois jätetyt pisteet perusteluineen, $\eta \pm \Delta\eta$ oikein pyöristettynä sekä perustelu sille, miksi tulos määritettiin kulmakertoimesta eikä yksittäisestä pisteestä.</li>
 <li><strong>Luotettavuus:</strong> konkreettiset epävarmuuden lähteet ja niiden vaikutuksen suunta.</li>
 </ul>
 </section><section class="inv-section" id="laajennus-eristyksen-vaikutus"><h2 id="h-laajennus-eristyksen-vaikutus">Laajennus: eristyksen vaikutus</h2>
