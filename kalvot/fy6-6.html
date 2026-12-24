@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fi" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="fi" data-kalvot="notes window"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
 <title>Ruukkilabra | Sähköteho ja vastuksen lämpeneminen (oppituntikalvot)</title>
 <link rel="icon" href="../brand/ruukkilabra-32.png">
@@ -376,7 +376,7 @@
   <path d="M210,70 L190,62 L190,78 Z" fill="#7048e8" stroke-linejoin="round"/>
   <path d="M300,125 L292,105 L308,105 Z" fill="#7048e8" stroke-linejoin="round"/>
   <path d="M470,125 L462,105 L478,105 Z" fill="#7048e8" stroke-linejoin="round"/>
-</svg></figure><iframe data-src="fy6-6-sim.html" title="Rinnan: valitse kytkennäksi rinnan"></iframe></div><aside class="notes"><p>Vaihda kytkentä rinnan ja käynnistä. Vertaa tehopalkkeja ja lämpötiloja sarjaankytkentään. Vastusten tehot ovat yhteensä lähteen teho.</p></aside></section>
+</svg></figure><iframe data-src="fy6-6-sim.html" data-start="{&quot;Kytkentä&quot;: &quot;rinnan&quot;}" title="Rinnan: valitse kytkennäksi rinnan"></iframe></div><aside class="notes"><p>Vaihda kytkentä rinnan ja käynnistä. Vertaa tehopalkkeja ja lämpötiloja sarjaankytkentään. Vastusten tehot ovat yhteensä lähteen teho.</p></aside></section>
 <section class="slide k-muisti haspen" id="jako"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Tehon jakautuminen</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p><b>Sarjaan:</b> sama virta, <span class="nw">$P = RI^2$.</span> <b>Suurempi</b> resistanssi saa suuremman tehon.</p><p class="f"><b>Rinnan:</b> sama jännite, <span class="nw">$P = \dfrac{U^2}{R}$.</span> <b>Pienempi</b> resistanssi saa suuremman tehon.</p><p class="f">Vastusten tehot ovat yhteensä lähteen teho <span class="nw">$UI$,</span> koska energia säilyy.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="20 0 570 366" role="img" aria-label="Vaakapylväskuvaaja mittakaavassa: vastusten 4 ohmia ja 8 ohmia tehot P watteina, kun ne on kytketty 12 voltin jännitelähteeseen. Ylhäällä sarjaankytkentä, jossa molempien läpi kulkee sama virta 1,0 A: 4 ohmin vastuksen teho on 4,0 W ja 8 ohmin vastuksen 8,0 W, eli suurempi resistanssi saa suuremman tehon. Alhaalla rinnankytkentä, jossa molempien yli on sama jännite 12 V: 4 ohmin vastuksen teho on 36 W ja 8 ohmin vastuksen 18 W, eli pienempi resistanssi saa suuremman tehon." style="max-width:100%;font-size:24px">
   <line x1="247.5" y1="318" x2="247.5" y2="24" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="325" y1="318" x2="325" y2="24" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -497,7 +497,7 @@
 <script src="../vendor/katex/contrib/auto-render.min.js"></script>
 <script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
 renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
-trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+trust:function(c){return c.command==='\\htmlClass';}});
 document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
 <script src="../esitykset/kalvot.js"></script>
 <script src="nimiot.js"></script>

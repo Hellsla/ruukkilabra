@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en" data-kalvot="notes window"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
 <title>Ruukkilabra | Electric power and resistor heating (lesson slides)</title>
 <link rel="icon" href="../brand/ruukkilabra-32.png">
@@ -376,7 +376,7 @@
   <path d="M210,70 L190,62 L190,78 Z" fill="#7048e8" stroke-linejoin="round"/>
   <path d="M300,125 L292,105 L308,105 Z" fill="#7048e8" stroke-linejoin="round"/>
   <path d="M470,125 L462,105 L478,105 Z" fill="#7048e8" stroke-linejoin="round"/>
-</svg></figure><iframe data-src="fy6-6-en-sim.html" title="Parallel: choose the connection in parallel"></iframe></div><aside class="notes"><p>Change the connection to in parallel and press Start. Compare the power bars and temperatures with the series connection. The powers of the resistors add up to the power of the source.</p></aside></section>
+</svg></figure><iframe data-src="fy6-6-en-sim.html" data-start="{&quot;Connection&quot;: &quot;rinnan&quot;}" title="Parallel: choose the connection in parallel"></iframe></div><aside class="notes"><p>Change the connection to in parallel and press Start. Compare the power bars and temperatures with the series connection. The powers of the resistors add up to the power of the source.</p></aside></section>
 <section class="slide k-muisti haspen" id="jako"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>How power is shared</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p><b>In series:</b> same current, <span class="nw">$P = RI^2$.</span> A <b>larger</b> resistance gets a larger power.</p><p class="f"><b>In parallel:</b> same voltage, <span class="nw">$P = \dfrac{U^2}{R}$.</span> A <b>smaller</b> resistance gets a larger power.</p><p class="f">The powers of the resistors add up to the power of the source <span class="nw">$UI$,</span> because energy is conserved.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="20 0 570 366" role="img" aria-label="Horizontal bar graph to scale: the powers P in watts of resistors of 4 ohms and 8 ohms connected to a 12 volt voltage source. At the top the series connection, where the same current 1.0 A flows through both: the power of the 4 ohm resistor is 4.0 W and that of the 8 ohm resistor 8.0 W, so the larger resistance gets the larger power. At the bottom the parallel connection, where the same voltage 12 V is across both: the power of the 4 ohm resistor is 36 W and that of the 8 ohm resistor 18 W, so the smaller resistance gets the larger power." style="max-width:100%;font-size:24px">
   <line x1="247.5" y1="318" x2="247.5" y2="24" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="325" y1="318" x2="325" y2="24" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -497,7 +497,7 @@
 <script src="../vendor/katex/contrib/auto-render.min.js"></script>
 <script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
 renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
-trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+trust:function(c){return c.command==='\\htmlClass';}});
 document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
 <script src="../esitykset/kalvot.js"></script>
 <script src="nimiot.js"></script>

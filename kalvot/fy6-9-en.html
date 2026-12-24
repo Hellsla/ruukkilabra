@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en" data-kalvot="notes window"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
 <title>Ruukkilabra | Batteries and the charging circuit (lesson slides)</title>
 <link rel="icon" href="../brand/ruukkilabra-32.png">
@@ -419,7 +419,7 @@
   <path d="M250,300 L270,292 L270,308 Z" fill="#7048e8" stroke-linejoin="round"/>
   <path d="M430,206 L422,186 L438,186 Z" fill="#7048e8" stroke-linejoin="round"/>
   <foreignObject x="138" y="41.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
-</svg></figure><iframe data-src="fy6-9-en-sim.html" title="Experiment 2: change only the charger voltage"></iframe></div><aside class="notes"><p>Charge level at the start <span class="nw">$80\,\%$,</span> duration <span class="nw">$0$,</span> <span class="nw">$R = 0.40\,\Omega$.</span> <span class="nw">$U_\text{ch} = 3.6$,</span> <span class="nw">$4.0$,</span> $4.2$ and <span class="nw">$4.6\,\text{V}$.</span> Current of the model: <span class="nw">$-0.88$,</span> <span class="nw">$-0.08$,</span> $0.32$ and <span class="nw">$1.12\,\text{A}$.</span></p></aside></section>
+</svg></figure><iframe data-src="fy6-9-en-sim.html" data-start="{&quot;Charger voltage Uch&quot;: 3.6, &quot;Charge level at the start&quot;: 80}" title="Experiment 2: change only the charger voltage"></iframe></div><aside class="notes"><p>Charge level at the start <span class="nw">$80\,\%$,</span> duration <span class="nw">$0$,</span> <span class="nw">$R = 0.40\,\Omega$.</span> <span class="nw">$U_\text{ch} = 3.6$,</span> <span class="nw">$4.0$,</span> $4.2$ and <span class="nw">$4.6\,\text{V}$.</span> Current of the model: <span class="nw">$-0.88$,</span> <span class="nw">$-0.08$,</span> $0.32$ and <span class="nw">$1.12\,\text{A}$.</span></p></aside></section>
 <section class="slide k-ennusta" id="hidastuu"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>Explain now: why does charging slow down?</h2></header><div class="cols c46"><div class="stack"><p>The voltage of the charger stays the same.</p><p class="f" data-f="a">The source voltage $E$ of the battery <b>grows</b> as the battery charges.</p><p class="f" data-f="a">The difference $U_\text{ch} - E$ decreases, so the current $I$ decreases.</p><p class="f" data-f="b">(The graph is from the model.) A real Li-ion battery: first the current is roughly constant, and at the upper voltage limit the current gradually decreases.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="45 5 560 440" role="img" aria-label="Charging current of the model as a function of time: an empty cell, a 4.5 V charger. The current is 2.2 A at the start, about 1.0 A after an hour and 0.60 A just before the cell is full, when the charger cuts off the current." style="max-width:100%;font-size:34px">
   <line x1="100" y1="252" x2="550" y2="252" stroke="#e3dccb" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="42" y="231.5" width="40" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:34px">$1$</div></foreignObject>
@@ -478,7 +478,7 @@
 <script src="../vendor/katex/contrib/auto-render.min.js"></script>
 <script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
 renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
-trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+trust:function(c){return c.command==='\\htmlClass';}});
 document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
 <script src="../esitykset/kalvot.js"></script>
 <script src="nimiot.js"></script>

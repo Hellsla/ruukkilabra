@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fi" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="fi" data-kalvot="notes window"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
 <title>Ruukkilabra | Teho (oppituntikalvot)</title>
 <link rel="icon" href="../brand/ruukkilabra-32.png">
@@ -222,7 +222,7 @@
   <foreignObject x="484" y="55.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c">$2000\,\text{W}$</div></foreignObject>
   <foreignObject x="484" y="165.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$1000\,\text{W}$</div></foreignObject>
   <foreignObject x="406" y="240.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$80\,\text{W}$</div></foreignObject>
-</svg></figure><iframe data-src="fy2-3-sim.html" title="Kaksi laitetta, kaksi mittaria"></iframe></div><aside class="notes"><p>Vertaa: lamppu 10 W 900 min ja hiustenkuivain 1800 W 5 min. Kysy ennen näyttämistä, kumpi muuntaa enemmän energiaa.</p></aside></section>
+</svg></figure><iframe data-src="fy2-3-sim.html" data-start="{&quot;Käyttöaika tB&quot;: 900}" title="Kaksi laitetta, kaksi mittaria"></iframe></div><aside class="notes"><p>Vertaa: lamppu 10 W 900 min ja hiustenkuivain 1800 W 5 min. Kysy ennen näyttämistä, kumpi muuntaa enemmän energiaa.</p></aside></section>
 <section class="slide k-muisti haspen" id="kaavat"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Energia ja aika tehosta</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><p>Kun teho on tasaista:</p><div class="math key f">$$E = P\,t$$</div><div class="math key f">$$t = \frac{E}{P}$$</div><p class="f">$1\,\text{kW} = 1000\,\text{W}$ ja <span class="nw">$1\,\text{MW} = 10^{6}\,\text{W}$.</span></p><p class="f">Olkiluoto 3:n sähköteho on noin <span class="nw">$1600\,\text{MW}$,</span> noin $800\,000$ vedenkeittimen verran.</p><p class="f"><b>Teho ei kerro</b>, kuinka paljon energiaa yhteensä käytetään.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 600" role="img" aria-label="Kaavakuva: vedenkeitin, teho 2000 W. Olkiluoto 3:n sähköteho noin 1600 MW vastaa noin 800 000 vedenkeitintä." style="max-width:100%;font-size:42px">
   <path d="M160,180 H380 L410,440 H130 Z" fill="#eef0f2" stroke="#1f2933" stroke-width="7" stroke-linejoin="round"/>
   <path d="M152,270 H388 L404,434 H136 Z" fill="#1971c2" stroke-linejoin="round"/>
@@ -326,7 +326,7 @@
 <script src="../vendor/katex/contrib/auto-render.min.js"></script>
 <script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
 renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
-trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+trust:function(c){return c.command==='\\htmlClass';}});
 document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
 <script src="../esitykset/kalvot.js"></script>
 <script src="nimiot.js"></script>

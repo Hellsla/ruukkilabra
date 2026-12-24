@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fi" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="fi" data-kalvot="notes window"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
 <title>Ruukkilabra | Mittaukset virtapiirissä (oppituntikalvot)</title>
 <link rel="icon" href="../brand/ruukkilabra-32.png">
@@ -241,7 +241,7 @@
   <g class="f" data-f="v">
   <foreignObject x="140" y="9.5" width="220" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$1{,}50\,\text{V}$</div></foreignObject>
   </g>
-</svg></figure><iframe data-src="fy6-2-sim.html" title="Jännitemittari rinnalle ja sarjaan"></iframe></div><aside class="notes"><p>Simulaatio alkaa virta-alueelta: vaihda valitsin ensin alueelle 20 V. Kolme paristoa, mallin arvot (30 Ω:n vastus sarjassa lampun kanssa). Lampun rinnalla 1{,}50 V: lamppu palaa, lukema on lampun jännite. Sarjassa 4{,}50 V: lamppu ei pala, lukema on suunnilleen pariston jännite.</p></aside></section>
+</svg></figure><iframe data-src="fy6-2-sim.html" data-start="{&quot;Mittarin kytkentä&quot;: &quot;lamppu&quot;, &quot;Valitsin&quot;: &quot;V20&quot;}" title="Jännitemittari rinnalle ja sarjaan"></iframe></div><aside class="notes"><p>Valitsin on valmiiksi alueella 20 V. Kolme paristoa, mallin arvot (30 Ω:n vastus sarjassa lampun kanssa). Lampun rinnalla 1{,}50 V: lamppu palaa, lukema on lampun jännite. Sarjassa 4{,}50 V: lamppu ei pala, lukema on suunnilleen pariston jännite.</p></aside></section>
 <section class="slide k-muisti haspen" id="resistanssi"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Mittari vaikuttaa piiriin</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p>Virtamittarin resistanssi on <b>hyvin pieni</b>.</p><p class="f">Jännitemittarin resistanssi on <b>hyvin suuri</b>, esimerkiksi <span class="nw">$10\,\text{M}\Omega$.</span></p><p class="f">Virtamittaria <b>ei saa</b> kytkeä jännitelähteen napojen rinnalle.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="20 8 560 340" role="img" aria-label="Kaksi väärää kytkentää. Vasemmalla virtamittari A on kytketty lampun rinnalle. Virta kulkee lähes kokonaan pienen resistanssin virtamittarin kautta, mitä kuvaa paksu violetti nuoli: lamppu ei pala, ja virta on suuri. Oikealla jännitemittari V on sarjassa lampun kanssa. Mittarin suuri resistanssi pienentää virran lähes nollaan, joten lamppu ei pala eikä virtanuolia ole." style="max-width:100%;font-size:24px">
   <line x1="300" y1="16" x2="300" y2="336" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
   <polyline points="138,236 40,236 40,112 130,112" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
@@ -383,7 +383,7 @@
 <script src="../vendor/katex/contrib/auto-render.min.js"></script>
 <script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
 renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
-trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+trust:function(c){return c.command==='\\htmlClass';}});
 document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
 <script src="../esitykset/kalvot.js"></script>
 <script src="nimiot.js"></script>

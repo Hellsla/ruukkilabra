@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fi" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="fi" data-kalvot="notes window"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
 <title>Ruukkilabra | Liikemäärän säilyminen ja yksiulotteiset törmäykset (oppituntikalvot)</title>
 <link rel="icon" href="../brand/ruukkilabra-32.png">
@@ -347,7 +347,7 @@
   <path d="M240,130 L220,139 L220,121 Z" fill="#1971c2" stroke-linejoin="round"/>
   <foreignObject x="250" y="109.5" width="61" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px;color:#1971c2">$\overline{v}_1$</div></foreignObject>
   <foreignObject x="320" y="109.5" width="200" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#1971c2">$\overline{v}_2 = \overline{0}$</div></foreignObject>
-</svg></figure><iframe data-src="fy4-10-sim.html" title="Testaa ennusteet"></iframe></div><aside class="notes"><p>Aja tarranauha ja jousipuskuri, <span class="nw">$m = 0{,}40\,\text{kg}$,</span> <span class="nw">$v_1 = 0{,}60\,\text{m/s}$,</span> <span class="nw">$v_2 = 0$.</span> Vertaa pylväitä ennen ja nyt: $p_\text{kok}$ ja <span class="nw">$E_\text{k}$.</span> Sano lukemat ääneen: tarranauha $0{,}240\,\text{kg}\cdot\text{m/s}$ ja <span class="nw">$0{,}036\,\text{J}$,</span> jousi $0{,}240\,\text{kg}\cdot\text{m/s}$ ja <span class="nw">$0{,}072\,\text{J}$.</span> Vaihda sitten massoja.</p></aside></section>
+</svg></figure><iframe data-src="fy4-10-sim.html" data-start="{&quot;Tilanne&quot;: &quot;tarra&quot;}" title="Testaa ennusteet"></iframe></div><aside class="notes"><p>Aja tarranauha ja jousipuskuri, <span class="nw">$m = 0{,}40\,\text{kg}$,</span> <span class="nw">$v_1 = 0{,}60\,\text{m/s}$,</span> <span class="nw">$v_2 = 0$.</span> Vertaa pylväitä ennen ja nyt: $p_\text{kok}$ ja <span class="nw">$E_\text{k}$.</span> Sano lukemat ääneen: tarranauha $0{,}240\,\text{kg}\cdot\text{m/s}$ ja <span class="nw">$0{,}036\,\text{J}$,</span> jousi $0{,}240\,\text{kg}\cdot\text{m/s}$ ja <span class="nw">$0{,}072\,\text{J}$.</span> Vaihda sitten massoja.</p></aside></section>
 <section class="slide k-tilanne" id="miksi"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Tilanne</span><h2>Miksi kokonaisliikemäärä säilyy?</h2></header><div class="cols c46"><div class="stack"><p>Vaunu 1 työntää vaunua 2 voimalla <span class="nw">$\qf{\overline{F}}$,</span> vaunu 2 vaunua 1 voimalla $-\qf{\overline{F}}$ (<b>Newtonin III laki</b>).</p><p class="f">Voimat vaikuttavat <b>saman ajan</b> <span class="nw">$\Delta t$.</span></p><p class="f">Liikemäärien muutokset ovat yhtä suuret ja vastakkaissuuntaiset: summa ei muutu.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="10 0 580 346" role="img" aria-label="Kaavakuva, ei mittakaavassa: kaksi ilmatyynyradan vaunua törmäyksen aikana. Punainen voimanuoli F koskee vaunun 2 vasenta reunaa ja osoittaa oikealle, yhtä pitkä voimanuoli −F koskee vaunun 1 oikeaa reunaa ja osoittaa vasemmalle. Alhaalla violetit liikemäärien muutokset ovat yhtä pitkät ja vastakkaissuuntaiset." style="max-width:100%;font-size:34px">
   <rect x="20" y="172" width="560" height="14" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
   <circle cx="34" cy="179" r="1.8" fill="#8a96a3"/>
@@ -862,7 +862,7 @@
 <script src="../vendor/katex/contrib/auto-render.min.js"></script>
 <script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
 renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
-trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+trust:function(c){return c.command==='\\htmlClass';}});
 document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
 <script src="../esitykset/kalvot.js"></script>
 <script src="nimiot.js"></script>

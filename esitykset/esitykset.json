@@ -72,7 +72,7 @@
  {
   "id": "ruukkilabran-pedagogiikka",
   "file": "ruukkilabran-pedagogiikka.html",
-  "slides": 12,
+  "slides": 13,
   "kind": "slides",
   "steps": 0,
   "read": false,
@@ -82,7 +82,7 @@
   ],
   "group": 2,
   "minutes": 15,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "preview": {
    "fi": "esikatselu/ruukkilabran-pedagogiikka-fi.webp",
    "en": "esikatselu/ruukkilabran-pedagogiikka-en.webp"
@@ -187,7 +187,7 @@
   ],
   "group": 3,
   "minutes": 15,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "preview": {
    "fi": "esikatselu/kehitystyon-organisointi-fi.webp",
    "en": "esikatselu/kehitystyon-organisointi-en.webp"

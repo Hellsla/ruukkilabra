@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fi" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="fi" data-kalvot="notes window"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
 <title>Ruukkilabra | Voima virtajohtimeen: sähkömoottori ja kaiutin (oppituntikalvot)</title>
 <link rel="icon" href="../brand/ruukkilabra-32.png">
@@ -307,7 +307,7 @@
   <line x1="292" y1="172" x2="308" y2="188" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt"/>
   <line x1="308" y1="172" x2="292" y2="188" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt"/>
   <foreignObject x="320" y="201.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{F}$</span></div></foreignObject>
-</svg></figure><iframe data-src="fy7-4-sim.html" title="$I = 6{,}0\,\text{A}$: kulma $90^\circ \to 30^\circ \to 0^\circ$. Miten lukema muuttuu?"></iframe></div><aside class="notes"><p>Aseta Virta <span class="nw">$6{,}0\,\text{A}$.</span> Kysy ennuste, ja säädä sitten Kulma $90^\circ$ → $30^\circ$ → <span class="nw">$0^\circ$.</span> Lopuksi vaihda Magneetti tai Johdinta kentässä.</p></aside></section>
+</svg></figure><iframe data-src="fy7-4-sim.html" data-start="{&quot;Virta I&quot;: 6}" title="$I = 6{,}0\,\text{A}$: kulma $90^\circ \to 30^\circ \to 0^\circ$. Miten lukema muuttuu?"></iframe></div><aside class="notes"><p>Aseta Virta <span class="nw">$6{,}0\,\text{A}$.</span> Kysy ennuste, ja säädä sitten Kulma $90^\circ$ → $30^\circ$ → <span class="nw">$0^\circ$.</span> Lopuksi vaihda Magneetti tai Johdinta kentässä.</p></aside></section>
 <section class="slide k-muisti haspen" id="johtimet"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Kaksi rinnakkaista virtajohdinta</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><p>Johdin 2 on pitkän suoran johtimen 1 magneettikentässä:</p><div class="math f" data-f="j1">$$B_1 = \frac{\mu_0 I_1}{2\pi r}, \qquad \qf{F} = I_2 l B_1$$</div><div class="math key f">$$\qf{F} = \frac{\mu_0 I_1 I_2 l}{2\pi r}$$</div><dl class="sym long f"><div><dt>$r$</dt><dd>johtimien väli ($\text{m}$)</dd></div><div><dt>$l$</dt><dd>rinnakkainen osa ($\text{m}$)</dd></div></dl><p class="f"><b>Samansuuntaiset</b> virrat vetävät toisiaan puoleensa, <b>vastakkaissuuntaiset</b> hylkivät.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 500 690" role="img" aria-label="Kaksi periaatekuvaa rinnakkaisista johtimista päästä päin. Ylhäällä virrat samaan suuntaan paperista ulos: johtimet vetävät toisiaan. Alhaalla virrat vastakkaisiin suuntiin: johtimet hylkivät." style="max-width:100%;font-size:36px">
   <circle cx="190" cy="180" r="150" fill="none" stroke="#2b8a3e" stroke-width="3"/>
   <path d="M190,30 l20,-11 v22 Z" fill="#2b8a3e" stroke-linejoin="round"/>
@@ -495,7 +495,7 @@
 <script src="../vendor/katex/contrib/auto-render.min.js"></script>
 <script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
 renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
-trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+trust:function(c){return c.command==='\\htmlClass';}});
 document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
 <script src="../esitykset/kalvot.js"></script>
 <script src="nimiot.js"></script>
