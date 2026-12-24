@@ -1,0 +1,791 @@
+<!doctype html>
+<html lang="fi" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | Energian­tuotanto­tavat ja niiden vertailu (oppituntikalvot)</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+<section class="slide dark k-title" id="otsikko"><div class="title-grid"><div><p class="eyebrow">FY2 · luku 6</p><h1>Energian­tuotanto­tavat ja niiden vertailu</h1><ul class="keys"><li><b>Voimalaitos</b> muuttaa luonnonvaran energian sähköksi</li><li>$E = Pt$</li><li><b>Nimellisteho</b> ja <b>keskiteho</b></li></ul><p class="penline"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg><span>= kirjoita vihkoon</span></p></div><figure class="fig"><svg style="--ar:2.0000" class="sfig" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: suomalainen maisema, jossa on ydinvoimala meren rannalla, vesivoimala joen padolla, tuulivoimaloita ja savupiipullinen polttoainevoimala. Kaikista lähtevät voimalinjat samaan verkkoon, joka vie sähkön kaupunkiin." class="fig-hero" style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy26h-sky-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a5d8ff"/><stop offset="1" stop-color="#eef5f9"/></linearGradient><linearGradient id="fy26h-land-k1" gradientUnits="userSpaceOnUse" x1="0" y1="336" x2="0" y2="600"><stop offset="0" stop-color="#b2f2bb"/><stop offset="1" stop-color="#f1dfb5"/></linearGradient><linearGradient id="fy26h-sea-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy26h-turb-k1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a96a3"/><stop offset="0.3" stop-color="#ffffff"/><stop offset="0.65" stop-color="#c4ccd4"/><stop offset="1" stop-color="#8a96a3"/></linearGradient><linearGradient id="fy26h-dome-k1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c4ccd4"/></linearGradient><linearGradient id="fy26h-res-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy26h-dam-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3dccb"/><stop offset="1" stop-color="#c9c2b2"/></linearGradient><linearGradient id="fy26h-riv-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy26h-chp-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1dfb5"/><stop offset="1" stop-color="#e9c98a"/></linearGradient></defs>
+  <rect x="0" y="0" width="1200" height="360" fill="url(#fy26h-sky-k1)"/>
+  <path d="M237,84 Q235.5,60 263.5,63 Q275,38 303,46 Q328,32 342,59 Q367,61.5 364.5,84 Z" fill="#ffffff" stroke-linejoin="round"/>
+  <path d="M706,62 Q705,41.5 729,44 Q738.5,22.5 762.5,29.5 Q784,17.5 796,40.5 Q817.5,43 815,62 Z" fill="#ffffff" stroke-linejoin="round"/>
+  <path d="M0,250 Q100,203.5 200,253 Q300,208.5 400,252 Q500,235 600,247 Q700,235.5 800,247 Q900,208.5 1000,252 Q1100,233.5 1200,247 Q1300,227.5 1400,248.5 V600 H0 Z" fill="#c4ccd4" stroke-linejoin="round"/>
+  <path d="M0,280.5 Q100,242 200,278 Q300,238.5 400,278 Q500,243.5 600,283.5 Q700,237 800,281 Q900,250.5 1000,282.5 Q1100,238.5 1200,280 Q1300,256 1400,282.5 V600 H0 Z" fill="#8a96a3" stroke-linejoin="round"/>
+  <path d="M0,320 L9.5,299.5 L18.5,320 L27.5,299.5 L37,320 L52,282 L66.5,320 L79,290 L91.5,320 L105.5,284.5 L119.5,320 L130.5,293.5 L142,320 L155.5,285.5 L169.5,320 L178,300.5 L187,320 L201.5,283.5 L216,320 L231,281.5 L246,320 L255.5,299 L265,320 L280,282 L295,320 L304,300 L313,320 L325.5,290.5 L337.5,320 L352.5,282 L367.5,320 L380,289.5 L392.5,320 L406,286.5 L419.5,320 L433.5,284 L448,320 L461.5,286 L475,320 L490.5,280.5 L506,320 L516,297 L526,320 L539.5,287 L552.5,320 L562,298.5 L572,320 L580.5,300.5 L589.5,320 L602.5,288 L615.5,320 L629.5,285.5 L643,320 L657.5,284.5 L671.5,320 L681,298 L691,320 L701.5,295 L712,320 L722.5,296 L733,320 L741.5,301.5 L750,320 L760.5,296.5 L770.5,320 L782.5,290.5 L794.5,320 L806,292.5 L817.5,320 L829.5,291 L841.5,320 L855,286 L869,320 L879.5,296 L889.5,320 L905,281.5 L920,320 L929,300 L938,320 L950,291.5 L961.5,320 L973,293.5 L984,320 L996,291 L1008,320 L1021,287.5 L1034.5,320 L1043.5,300 L1052.5,320 L1063,295.5 L1073.5,320 L1083,299 L1092.5,320 L1101,301.5 L1109.5,320 L1118,301.5 L1126.5,320 L1139,289.5 L1151.5,320 L1163,293 L1174.5,320 L1188.5,284.5 L1202.5,320 V340 H0 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <rect x="0" y="336" width="1200" height="264" fill="url(#fy26h-land-k1)"/>
+  <path d="M0,380 Q140,372 300,392 Q250,480 260,600 H0 Z" fill="url(#fy26h-sea-k1)" stroke-linejoin="round"/>
+  <path d="M40,420 q20,-6 40,0 t40,0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.7"/>
+  <path d="M120,470 q20,-6 40,0 t40,0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.7"/>
+  <path d="M60,530 q20,-6 40,0 t40,0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.7"/>
+  <rect x="30" y="300" width="130" height="80" fill="url(#fy26h-turb-k1)" stroke="#1f2933" stroke-width="3"/>
+  <rect x="42" y="316" width="18" height="20" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="72" y="316" width="18" height="20" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="102" y="316" width="18" height="20" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="132" y="316" width="18" height="20" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <path d="M150,380 V290 Q190,228 230,290 V380 Z" fill="url(#fy26h-dome-k1)" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="80" y="262" width="16" height="40" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <path d="M330,346 Q420,330 520,346 L500,372 H350 Z" fill="url(#fy26h-res-k1)" stroke="#2f74b5" stroke-width="2"/>
+  <path d="M340,372 H510 L520,410 H330 Z" fill="url(#fy26h-dam-k1)" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="380" y="410" width="90" height="44" fill="#f1dfb5" stroke="#1f2933" stroke-width="3"/>
+  <path d="M374,410 H476 L462,396 H388 Z" fill="#6c757d" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="390" y="420" width="16" height="22" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="416" y="420" width="16" height="22" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="442" y="420" width="16" height="22" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <path d="M400,454 Q370,520 330,600 H470 Q450,520 460,454 Z" fill="url(#fy26h-riv-k1)" stroke-linejoin="round"/>
+  <path d="M603.5,380 L607,150 H613 L616.5,380 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M614.5,152 Q637,115 665.5,18.5 L605.5,148 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M606,153 Q626.5,191 696,264 L614,147 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M609.5,145.5 Q566,144 468.5,167.5 L610.5,154.5 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="610" cy="150" r="6.65" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <path d="M693.5,380 L697,190 H703 L706.5,380 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M699.5,194.5 Q733.5,206 817,205 L700.5,185.5 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M696,187 Q669.5,211 628.5,283.5 L704,193 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M704.5,188 Q697,153 654.5,81 L695.5,192 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="700" cy="190" r="6.65" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <path d="M783.5,380 L787,166 H793 L796.5,380 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M785.5,166.5 Q784.5,207 808.5,297.5 L794.5,165.5 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M792,161.5 Q757.5,140.5 667,116.5 L788,170.5 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M793,169.5 Q828.5,150.5 894.5,84 L787,162.5 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="790" cy="166" r="6.65" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <rect x="850" y="300" width="140" height="90" fill="url(#fy26h-chp-k1)" stroke="#1f2933" stroke-width="3"/>
+  <rect x="866" y="324" width="26" height="34" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="906" y="324" width="26" height="34" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="946" y="324" width="26" height="34" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="960" y="150" width="30" height="150" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <rect x="960" y="166" width="30" height="12" fill="#f2a69c" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="960" y="210" width="30" height="12" fill="#f2a69c" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="960" y="254" width="30" height="12" fill="#f2a69c" stroke="#1f2933" stroke-width="1.5"/>
+  <circle cx="976" cy="132" r="17.5" fill="#c9c2b2" fill-opacity="0.8"/>
+  <circle cx="997" cy="105" r="24" fill="#c9c2b2" fill-opacity="0.8"/>
+  <circle cx="1025.5" cy="76" r="30.5" fill="#c9c2b2" fill-opacity="0.8"/>
+  <circle cx="1062.5" cy="52" r="37" fill="#c9c2b2" fill-opacity="0.8"/>
+  <rect x="1030" y="250" width="54" height="140" fill="#d0e6fb" stroke="#1f2933" stroke-width="3"/>
+  <rect x="1037" y="262" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1055" y="262" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1037" y="294" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1055" y="294" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1037" y="326" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1055" y="326" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1037" y="358" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1055" y="358" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1086" y="210" width="44" height="180" fill="#f1dfb5" stroke="#1f2933" stroke-width="3"/>
+  <rect x="1093" y="222" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1093" y="254" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1093" y="286" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1093" y="318" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1093" y="350" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1132" y="280" width="64" height="110" fill="#f2a69c" stroke="#1f2933" stroke-width="3"/>
+  <rect x="1139" y="292" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1157" y="292" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1175" y="292" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1139" y="324" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1157" y="324" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1175" y="324" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1139" y="356" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1157" y="356" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1175" y="356" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <path d="M224.5,540 L245.5,420 H254.5 L275.5,540" fill="none" stroke="#6c757d" stroke-width="2.25" stroke-linejoin="round"/>
+  <line x1="224.5" y1="540" x2="271.5" y2="516" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="275.5" y1="540" x2="228.5" y2="516" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="228.5" y1="516" x2="267" y2="492" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="271.5" y1="516" x2="233" y2="492" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="233" y1="492" x2="263" y2="468" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="267" y1="492" x2="237" y2="468" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="237" y1="468" x2="258.5" y2="444" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="263" y1="468" x2="241.5" y2="444" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="211" y1="444" x2="289" y2="444" stroke="#6c757d" stroke-width="2.25" stroke-linecap="butt"/>
+  <line x1="211" y1="444" x2="211" y2="454.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="289" y1="444" x2="289" y2="454.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="224.5" y1="420" x2="275.5" y2="420" stroke="#6c757d" stroke-width="2.25" stroke-linecap="butt"/>
+  <line x1="224.5" y1="420" x2="224.5" y2="430.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="275.5" y1="420" x2="275.5" y2="430.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M534.5,530 L555.5,410 H564.5 L585.5,530" fill="none" stroke="#6c757d" stroke-width="2.25" stroke-linejoin="round"/>
+  <line x1="534.5" y1="530" x2="581.5" y2="506" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="585.5" y1="530" x2="538.5" y2="506" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="538.5" y1="506" x2="577" y2="482" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="581.5" y1="506" x2="543" y2="482" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="543" y1="482" x2="573" y2="458" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="577" y1="482" x2="547" y2="458" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="547" y1="458" x2="568.5" y2="434" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="573" y1="458" x2="551.5" y2="434" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="521" y1="434" x2="599" y2="434" stroke="#6c757d" stroke-width="2.25" stroke-linecap="butt"/>
+  <line x1="521" y1="434" x2="521" y2="444.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="599" y1="434" x2="599" y2="444.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="534.5" y1="410" x2="585.5" y2="410" stroke="#6c757d" stroke-width="2.25" stroke-linecap="butt"/>
+  <line x1="534.5" y1="410" x2="534.5" y2="420.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="585.5" y1="410" x2="585.5" y2="420.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M814.5,540 L835.5,420 H844.5 L865.5,540" fill="none" stroke="#6c757d" stroke-width="2.25" stroke-linejoin="round"/>
+  <line x1="814.5" y1="540" x2="861.5" y2="516" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="865.5" y1="540" x2="818.5" y2="516" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="818.5" y1="516" x2="857" y2="492" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="861.5" y1="516" x2="823" y2="492" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="823" y1="492" x2="853" y2="468" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="857" y1="492" x2="827" y2="468" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="827" y1="468" x2="848.5" y2="444" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="853" y1="468" x2="831.5" y2="444" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="801" y1="444" x2="879" y2="444" stroke="#6c757d" stroke-width="2.25" stroke-linecap="butt"/>
+  <line x1="801" y1="444" x2="801" y2="454.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="879" y1="444" x2="879" y2="454.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="814.5" y1="420" x2="865.5" y2="420" stroke="#6c757d" stroke-width="2.25" stroke-linecap="butt"/>
+  <line x1="814.5" y1="420" x2="814.5" y2="430.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="865.5" y1="420" x2="865.5" y2="430.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M1034.5,530 L1055.5,410 H1064.5 L1085.5,530" fill="none" stroke="#6c757d" stroke-width="2.25" stroke-linejoin="round"/>
+  <line x1="1034.5" y1="530" x2="1081.5" y2="506" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="1085.5" y1="530" x2="1038.5" y2="506" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="1038.5" y1="506" x2="1077" y2="482" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="1081.5" y1="506" x2="1043" y2="482" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="1043" y1="482" x2="1073" y2="458" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="1077" y1="482" x2="1047" y2="458" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="1047" y1="458" x2="1068.5" y2="434" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="1073" y1="458" x2="1051.5" y2="434" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="1021" y1="434" x2="1099" y2="434" stroke="#6c757d" stroke-width="2.25" stroke-linecap="butt"/>
+  <line x1="1021" y1="434" x2="1021" y2="444.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="1099" y1="434" x2="1099" y2="444.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="1034.5" y1="410" x2="1085.5" y2="410" stroke="#6c757d" stroke-width="2.25" stroke-linecap="butt"/>
+  <line x1="1034.5" y1="410" x2="1034.5" y2="420.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="1085.5" y1="410" x2="1085.5" y2="420.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M211,454.5 Q366,463.5 521,444.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M289,454.5 Q444,463.5 599,444.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M224.5,430.5 Q379.5,439.5 534.5,420.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M275.5,430.5 Q430.5,439.5 585.5,420.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M521,444.5 Q661,463.5 801,454.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M599,444.5 Q739,463.5 879,454.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M534.5,420.5 Q674.5,439.5 814.5,430.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M585.5,420.5 Q725.5,439.5 865.5,430.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M801,454.5 Q911,463.5 1021,444.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M879,454.5 Q989,463.5 1099,444.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M814.5,430.5 Q924.5,439.5 1034.5,420.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M865.5,430.5 Q975.5,439.5 1085.5,420.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M224.5,430.5 Q212,386 200,330" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M534.5,420.5 Q505,431 476,430" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M585.5,420.5 Q643,411 700,390" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M865.5,430.5 Q893,416 920,390" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M1085.5,420.5 Q1088,411 1090,390" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+</svg></figure></div></section>
+<section class="slide k-ennusta" id="miksi"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Miksi tarvitaan monta erilaista voimalaa?</h2></header><div class="cols "><div class="stack"><p>Pakkasaamuna kello kahdeksan sähköä kuluu paljon.</p><p class="f">Tuulee heikosti, ja aurinko ei ole vielä noussut.</p><p class="f">Mistä sähkö silloin tulee?</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="420 0 520 450" role="img" aria-label="Kuvitus: suomalainen maisema, jossa on ydinvoimala meren rannalla, vesivoimala joen padolla, tuulivoimaloita ja savupiipullinen polttoainevoimala. Kaikista lähtevät voimalinjat samaan verkkoon, joka vie sähkön kaupunkiin." class="fig-hero" style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy26h-sky-k2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a5d8ff"/><stop offset="1" stop-color="#eef5f9"/></linearGradient><linearGradient id="fy26h-land-k2" gradientUnits="userSpaceOnUse" x1="0" y1="336" x2="0" y2="600"><stop offset="0" stop-color="#b2f2bb"/><stop offset="1" stop-color="#f1dfb5"/></linearGradient><linearGradient id="fy26h-sea-k2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy26h-turb-k2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a96a3"/><stop offset="0.3" stop-color="#ffffff"/><stop offset="0.65" stop-color="#c4ccd4"/><stop offset="1" stop-color="#8a96a3"/></linearGradient><linearGradient id="fy26h-dome-k2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c4ccd4"/></linearGradient><linearGradient id="fy26h-res-k2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy26h-dam-k2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3dccb"/><stop offset="1" stop-color="#c9c2b2"/></linearGradient><linearGradient id="fy26h-riv-k2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy26h-chp-k2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1dfb5"/><stop offset="1" stop-color="#e9c98a"/></linearGradient></defs>
+  <rect x="0" y="0" width="1200" height="360" fill="url(#fy26h-sky-k2)"/>
+  <path d="M237,84 Q235.5,60 263.5,63 Q275,38 303,46 Q328,32 342,59 Q367,61.5 364.5,84 Z" fill="#ffffff" stroke-linejoin="round"/>
+  <path d="M706,62 Q705,41.5 729,44 Q738.5,22.5 762.5,29.5 Q784,17.5 796,40.5 Q817.5,43 815,62 Z" fill="#ffffff" stroke-linejoin="round"/>
+  <path d="M0,250 Q100,203.5 200,253 Q300,208.5 400,252 Q500,235 600,247 Q700,235.5 800,247 Q900,208.5 1000,252 Q1100,233.5 1200,247 Q1300,227.5 1400,248.5 V600 H0 Z" fill="#c4ccd4" stroke-linejoin="round"/>
+  <path d="M0,280.5 Q100,242 200,278 Q300,238.5 400,278 Q500,243.5 600,283.5 Q700,237 800,281 Q900,250.5 1000,282.5 Q1100,238.5 1200,280 Q1300,256 1400,282.5 V600 H0 Z" fill="#8a96a3" stroke-linejoin="round"/>
+  <path d="M0,320 L9.5,299.5 L18.5,320 L27.5,299.5 L37,320 L52,282 L66.5,320 L79,290 L91.5,320 L105.5,284.5 L119.5,320 L130.5,293.5 L142,320 L155.5,285.5 L169.5,320 L178,300.5 L187,320 L201.5,283.5 L216,320 L231,281.5 L246,320 L255.5,299 L265,320 L280,282 L295,320 L304,300 L313,320 L325.5,290.5 L337.5,320 L352.5,282 L367.5,320 L380,289.5 L392.5,320 L406,286.5 L419.5,320 L433.5,284 L448,320 L461.5,286 L475,320 L490.5,280.5 L506,320 L516,297 L526,320 L539.5,287 L552.5,320 L562,298.5 L572,320 L580.5,300.5 L589.5,320 L602.5,288 L615.5,320 L629.5,285.5 L643,320 L657.5,284.5 L671.5,320 L681,298 L691,320 L701.5,295 L712,320 L722.5,296 L733,320 L741.5,301.5 L750,320 L760.5,296.5 L770.5,320 L782.5,290.5 L794.5,320 L806,292.5 L817.5,320 L829.5,291 L841.5,320 L855,286 L869,320 L879.5,296 L889.5,320 L905,281.5 L920,320 L929,300 L938,320 L950,291.5 L961.5,320 L973,293.5 L984,320 L996,291 L1008,320 L1021,287.5 L1034.5,320 L1043.5,300 L1052.5,320 L1063,295.5 L1073.5,320 L1083,299 L1092.5,320 L1101,301.5 L1109.5,320 L1118,301.5 L1126.5,320 L1139,289.5 L1151.5,320 L1163,293 L1174.5,320 L1188.5,284.5 L1202.5,320 V340 H0 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <rect x="0" y="336" width="1200" height="264" fill="url(#fy26h-land-k2)"/>
+  <path d="M0,380 Q140,372 300,392 Q250,480 260,600 H0 Z" fill="url(#fy26h-sea-k2)" stroke-linejoin="round"/>
+  <path d="M40,420 q20,-6 40,0 t40,0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.7"/>
+  <path d="M120,470 q20,-6 40,0 t40,0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.7"/>
+  <path d="M60,530 q20,-6 40,0 t40,0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.7"/>
+  <rect x="30" y="300" width="130" height="80" fill="url(#fy26h-turb-k2)" stroke="#1f2933" stroke-width="3"/>
+  <rect x="42" y="316" width="18" height="20" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="72" y="316" width="18" height="20" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="102" y="316" width="18" height="20" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="132" y="316" width="18" height="20" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <path d="M150,380 V290 Q190,228 230,290 V380 Z" fill="url(#fy26h-dome-k2)" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="80" y="262" width="16" height="40" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <path d="M330,346 Q420,330 520,346 L500,372 H350 Z" fill="url(#fy26h-res-k2)" stroke="#2f74b5" stroke-width="2"/>
+  <path d="M340,372 H510 L520,410 H330 Z" fill="url(#fy26h-dam-k2)" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="380" y="410" width="90" height="44" fill="#f1dfb5" stroke="#1f2933" stroke-width="3"/>
+  <path d="M374,410 H476 L462,396 H388 Z" fill="#6c757d" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="390" y="420" width="16" height="22" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="416" y="420" width="16" height="22" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="442" y="420" width="16" height="22" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <path d="M400,454 Q370,520 330,600 H470 Q450,520 460,454 Z" fill="url(#fy26h-riv-k2)" stroke-linejoin="round"/>
+  <path d="M603.5,380 L607,150 H613 L616.5,380 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M614.5,152 Q637,115 665.5,18.5 L605.5,148 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M606,153 Q626.5,191 696,264 L614,147 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M609.5,145.5 Q566,144 468.5,167.5 L610.5,154.5 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="610" cy="150" r="6.65" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <path d="M693.5,380 L697,190 H703 L706.5,380 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M699.5,194.5 Q733.5,206 817,205 L700.5,185.5 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M696,187 Q669.5,211 628.5,283.5 L704,193 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M704.5,188 Q697,153 654.5,81 L695.5,192 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="700" cy="190" r="6.65" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <path d="M783.5,380 L787,166 H793 L796.5,380 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M785.5,166.5 Q784.5,207 808.5,297.5 L794.5,165.5 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M792,161.5 Q757.5,140.5 667,116.5 L788,170.5 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M793,169.5 Q828.5,150.5 894.5,84 L787,162.5 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="790" cy="166" r="6.65" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <rect x="850" y="300" width="140" height="90" fill="url(#fy26h-chp-k2)" stroke="#1f2933" stroke-width="3"/>
+  <rect x="866" y="324" width="26" height="34" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="906" y="324" width="26" height="34" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="946" y="324" width="26" height="34" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="960" y="150" width="30" height="150" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <rect x="960" y="166" width="30" height="12" fill="#f2a69c" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="960" y="210" width="30" height="12" fill="#f2a69c" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="960" y="254" width="30" height="12" fill="#f2a69c" stroke="#1f2933" stroke-width="1.5"/>
+  <circle cx="976" cy="132" r="17.5" fill="#c9c2b2" fill-opacity="0.8"/>
+  <circle cx="997" cy="105" r="24" fill="#c9c2b2" fill-opacity="0.8"/>
+  <circle cx="1025.5" cy="76" r="30.5" fill="#c9c2b2" fill-opacity="0.8"/>
+  <circle cx="1062.5" cy="52" r="37" fill="#c9c2b2" fill-opacity="0.8"/>
+  <rect x="1030" y="250" width="54" height="140" fill="#d0e6fb" stroke="#1f2933" stroke-width="3"/>
+  <rect x="1037" y="262" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1055" y="262" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1037" y="294" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1055" y="294" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1037" y="326" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1055" y="326" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1037" y="358" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1055" y="358" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1086" y="210" width="44" height="180" fill="#f1dfb5" stroke="#1f2933" stroke-width="3"/>
+  <rect x="1093" y="222" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1093" y="254" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1093" y="286" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1093" y="318" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1093" y="350" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1132" y="280" width="64" height="110" fill="#f2a69c" stroke="#1f2933" stroke-width="3"/>
+  <rect x="1139" y="292" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1157" y="292" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1175" y="292" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1139" y="324" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1157" y="324" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1175" y="324" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1139" y="356" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1157" y="356" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1175" y="356" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <path d="M224.5,540 L245.5,420 H254.5 L275.5,540" fill="none" stroke="#6c757d" stroke-width="2.25" stroke-linejoin="round"/>
+  <line x1="224.5" y1="540" x2="271.5" y2="516" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="275.5" y1="540" x2="228.5" y2="516" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="228.5" y1="516" x2="267" y2="492" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="271.5" y1="516" x2="233" y2="492" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="233" y1="492" x2="263" y2="468" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="267" y1="492" x2="237" y2="468" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="237" y1="468" x2="258.5" y2="444" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="263" y1="468" x2="241.5" y2="444" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="211" y1="444" x2="289" y2="444" stroke="#6c757d" stroke-width="2.25" stroke-linecap="butt"/>
+  <line x1="211" y1="444" x2="211" y2="454.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="289" y1="444" x2="289" y2="454.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="224.5" y1="420" x2="275.5" y2="420" stroke="#6c757d" stroke-width="2.25" stroke-linecap="butt"/>
+  <line x1="224.5" y1="420" x2="224.5" y2="430.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="275.5" y1="420" x2="275.5" y2="430.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M534.5,530 L555.5,410 H564.5 L585.5,530" fill="none" stroke="#6c757d" stroke-width="2.25" stroke-linejoin="round"/>
+  <line x1="534.5" y1="530" x2="581.5" y2="506" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="585.5" y1="530" x2="538.5" y2="506" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="538.5" y1="506" x2="577" y2="482" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="581.5" y1="506" x2="543" y2="482" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="543" y1="482" x2="573" y2="458" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="577" y1="482" x2="547" y2="458" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="547" y1="458" x2="568.5" y2="434" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="573" y1="458" x2="551.5" y2="434" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="521" y1="434" x2="599" y2="434" stroke="#6c757d" stroke-width="2.25" stroke-linecap="butt"/>
+  <line x1="521" y1="434" x2="521" y2="444.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="599" y1="434" x2="599" y2="444.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="534.5" y1="410" x2="585.5" y2="410" stroke="#6c757d" stroke-width="2.25" stroke-linecap="butt"/>
+  <line x1="534.5" y1="410" x2="534.5" y2="420.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="585.5" y1="410" x2="585.5" y2="420.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M814.5,540 L835.5,420 H844.5 L865.5,540" fill="none" stroke="#6c757d" stroke-width="2.25" stroke-linejoin="round"/>
+  <line x1="814.5" y1="540" x2="861.5" y2="516" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="865.5" y1="540" x2="818.5" y2="516" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="818.5" y1="516" x2="857" y2="492" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="861.5" y1="516" x2="823" y2="492" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="823" y1="492" x2="853" y2="468" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="857" y1="492" x2="827" y2="468" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="827" y1="468" x2="848.5" y2="444" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="853" y1="468" x2="831.5" y2="444" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="801" y1="444" x2="879" y2="444" stroke="#6c757d" stroke-width="2.25" stroke-linecap="butt"/>
+  <line x1="801" y1="444" x2="801" y2="454.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="879" y1="444" x2="879" y2="454.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="814.5" y1="420" x2="865.5" y2="420" stroke="#6c757d" stroke-width="2.25" stroke-linecap="butt"/>
+  <line x1="814.5" y1="420" x2="814.5" y2="430.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="865.5" y1="420" x2="865.5" y2="430.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M1034.5,530 L1055.5,410 H1064.5 L1085.5,530" fill="none" stroke="#6c757d" stroke-width="2.25" stroke-linejoin="round"/>
+  <line x1="1034.5" y1="530" x2="1081.5" y2="506" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="1085.5" y1="530" x2="1038.5" y2="506" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="1038.5" y1="506" x2="1077" y2="482" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="1081.5" y1="506" x2="1043" y2="482" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="1043" y1="482" x2="1073" y2="458" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="1077" y1="482" x2="1047" y2="458" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="1047" y1="458" x2="1068.5" y2="434" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="1073" y1="458" x2="1051.5" y2="434" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="1021" y1="434" x2="1099" y2="434" stroke="#6c757d" stroke-width="2.25" stroke-linecap="butt"/>
+  <line x1="1021" y1="434" x2="1021" y2="444.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="1099" y1="434" x2="1099" y2="444.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="1034.5" y1="410" x2="1085.5" y2="410" stroke="#6c757d" stroke-width="2.25" stroke-linecap="butt"/>
+  <line x1="1034.5" y1="410" x2="1034.5" y2="420.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="1085.5" y1="410" x2="1085.5" y2="420.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M211,454.5 Q366,463.5 521,444.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M289,454.5 Q444,463.5 599,444.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M224.5,430.5 Q379.5,439.5 534.5,420.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M275.5,430.5 Q430.5,439.5 585.5,420.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M521,444.5 Q661,463.5 801,454.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M599,444.5 Q739,463.5 879,454.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M534.5,420.5 Q674.5,439.5 814.5,430.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M585.5,420.5 Q725.5,439.5 865.5,430.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M801,454.5 Q911,463.5 1021,444.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M879,454.5 Q989,463.5 1099,444.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M814.5,430.5 Q924.5,439.5 1034.5,420.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M865.5,430.5 Q975.5,439.5 1085.5,420.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M224.5,430.5 Q212,386 200,330" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M534.5,420.5 Q505,431 476,430" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M585.5,420.5 Q643,411 700,390" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M865.5,430.5 Q893,416 920,390" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M1085.5,420.5 Q1088,411 1090,390" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+</svg></figure></div></div></div></section>
+<section class="slide k-muisti k-teoria" id="ydin"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Teoria</span><h2>Voimalaitos muuntaa energiaa</h2></header><div class="cols c46"><div class="stack"><p>Voimalaitos <b>ei tuota energiaa tyhjästä</b>, vaan muuttaa luonnonvaran energian sähköksi.</p><p class="f">Useimmissa turbiini pyörittää <b>generaattoria</b>. Aurinkopaneeli tuottaa sähköä suoraan.</p><p class="f">Osa energiasta päätyy aina lämpönä ympäristöön.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 406" role="img" aria-label="Kaavakuva: viisi tapaa tuottaa sähköä. Putoava vesi pyörittää vesiturbiinia, tuuli roottoria, ja kummankin akseli pyörittää generaattoria G. Auringonsäteily osuu aurinkopaneeliin, joka tuottaa sähköä suoraan ilman generaattoria. Uraanin ydinenergia lämmittää reaktorissa höyryn ja polttoaineen kemiallinen energia kattilassa höyryn, ja höyry pyörittää turbiinia ja generaattoria. Harmaat nuolet ovat luonnonvaran energiaa, tummat nuolet sähköä, ja jokaisesta laitoksesta lähtee alaspäin oranssi nuoli: osa energiasta päätyy lämpönä ympäristöön. Kuva on kaavamainen, nuolten pituus ei kuvaa tehoa." style="max-width:100%;font-size:24px">
+  <rect x="496" y="14" width="88" height="348" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="500" y="173.5" width="80" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{sähkö}$</div></foreignObject>
+  <rect x="16" y="14" width="132" height="44" rx="10" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="20" y="21.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{vesi}$</div></foreignObject>
+  <path d="M150,42 L160,42 L160,48 L174,36 L160,24 L160,30 L150,30 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <rect x="176" y="14" width="236" height="44" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="180" y="21.5" width="228" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{vesiturbiini}$</div></foreignObject>
+  <path d="M386,59 L386,67 L381,67 L390,77 L399,67 L394,67 L394,59 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="414" y1="36" x2="427" y2="36" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M438,36 L426,41.5 L426,30.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="456" cy="36" r="16" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="443" y="21.5" width="26" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$G$</div></foreignObject>
+  <line x1="474" y1="36" x2="483" y2="36" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M494,36 L482,41.5 L482,30.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="16" y="90" width="132" height="44" rx="10" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="20" y="97.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{tuuli}$</div></foreignObject>
+  <path d="M150,118 L160,118 L160,124 L174,112 L160,100 L160,106 L150,106 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <rect x="176" y="90" width="236" height="44" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="180" y="97.5" width="228" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{roottori}$</div></foreignObject>
+  <path d="M386,135 L386,143 L381,143 L390,153 L399,143 L394,143 L394,135 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="414" y1="112" x2="427" y2="112" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M438,112 L426,117.5 L426,106.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="456" cy="112" r="16" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="443" y="97.5" width="26" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$G$</div></foreignObject>
+  <line x1="474" y1="112" x2="483" y2="112" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M494,112 L482,117.5 L482,106.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="16" y="166" width="132" height="44" rx="10" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="20" y="173.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{säteily}$</div></foreignObject>
+  <path d="M150,194 L160,194 L160,200 L174,188 L160,176 L160,182 L150,182 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <rect x="176" y="166" width="236" height="44" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="180" y="173.5" width="228" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{aurinkopaneeli}$</div></foreignObject>
+  <path d="M386,211 L386,219 L381,219 L390,229 L399,219 L394,219 L394,211 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="414" y1="188" x2="483" y2="188" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M494,188 L482,193.5 L482,182.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="16" y="242" width="132" height="44" rx="10" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="20" y="249.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{uraani}$</div></foreignObject>
+  <path d="M150,270 L160,270 L160,276 L174,264 L160,252 L160,258 L150,258 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <rect x="176" y="242" width="236" height="44" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="180" y="249.5" width="228" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{reaktori, turbiini}$</div></foreignObject>
+  <path d="M386,287 L386,295 L381,295 L390,305 L399,295 L394,295 L394,287 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="414" y1="264" x2="427" y2="264" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M438,264 L426,269.5 L426,258.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="456" cy="264" r="16" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="443" y="249.5" width="26" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$G$</div></foreignObject>
+  <line x1="474" y1="264" x2="483" y2="264" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M494,264 L482,269.5 L482,258.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="16" y="318" width="132" height="44" rx="10" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="20" y="325.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{polttoaine}$</div></foreignObject>
+  <path d="M150,346 L160,346 L160,352 L174,340 L160,328 L160,334 L150,334 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <rect x="176" y="318" width="236" height="44" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="180" y="325.5" width="228" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{kattila, turbiini}$</div></foreignObject>
+  <path d="M386,363 L386,371 L381,371 L390,381 L399,371 L394,371 L394,363 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="414" y1="340" x2="427" y2="340" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M438,340 L426,345.5 L426,334.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="456" cy="340" r="16" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="443" y="325.5" width="26" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$G$</div></foreignObject>
+  <line x1="474" y1="340" x2="483" y2="340" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M494,340 L482,345.5 L482,334.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="16" y="375.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$G\text{: generaattori}$</div></foreignObject>
+  <foreignObject x="300" y="375.5" width="80" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{lämpö}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-muisti haspen" id="uusiutuva"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Uusiutuva vai uusiutumaton?</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p><b>Uusiutuvia:</b> vesi, tuuli, auringonsäteily ja puu, kun uusi metsä kasvaa tilalle.</p><p class="f"><b>Uusiutumattomia:</b> kivihiili, öljy, maakaasu ja uraani.</p><p class="f">Turve uusiutuu niin hitaasti, että se rinnastetaan päästölaskennassa fossiilisiin.</p><p class="f">Uusiutuva ei tarkoita aina saatavilla olevaa.</p></div><div class="stack side"><figure class="fig photo credited"><img src="../pics/fy2/summa-wind-turbines.webp" alt="Tuulivoimaloita meren rannalla."><figcaption>Kuva: IA (Wikimedia Commons), CC0 1.0</figcaption></figure></div></div></div></section>
+<section class="slide k-muisti k-teoria" id="ominaisuudet"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Teoria</span><h2>Miten voimala toimii verkossa?</h2></header><div class="cols c46"><div class="stack"><p>Sähkön tuotannon on vastattava kulutusta <b>joka hetki</b>.</p><p class="f"><b>Sääriippuvainen</b> (tuuli, aurinko): teho vaihtelee sään mukaan.</p><p class="f"><b>Säädettävä</b> (vesi, polttoaine): tehoa voidaan säätää.</p><p class="f"><b>Perusvoima</b> (ydinvoima): teho lähes vakio, mutta sitä voi tarvittaessa laskea.</p><p class="f">Ryhmät eivät sulje toisiaan pois: vesivoimakin riippuu sateista.</p></div><div class="stack side"><figure class="fig photo credited"><img src="../pics/fy2/olkiluoto.webp" alt="Olkiluodon ydinvoimalaitos."><figcaption>Kuva: Hannu Huovila / TVO, CC BY 3.0</figcaption></figure></div></div></div></section>
+<section class="slide k-ennusta" id="ennuste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Ennusta</span><h2>Mikä tuotti Suomessa eniten sähköä vuonna 2024?</h2></header><div class="cols c46"><div class="stack"><p><b>A:</b> tuulivoima</p><p><b>B:</b> ydinvoima</p><p><b>C:</b> vesivoima</p><p><b>D:</b> fossiiliset polttoaineet</p><p class="f"><b>Oikea on B:</b> ydinvoima, noin <span class="nw">$31\,\text{TWh}$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 640" role="img" aria-label="Kuvakkeet: tuulivoima, ydinvoima, vesivoima ja fossiiliset polttoaineet." style="max-width:100%;font-size:40px">
+  <line x1="150" y1="110" x2="150" y2="281" stroke="#1f2933" stroke-width="9" stroke-linecap="butt"/>
+  <line x1="150" y1="110" x2="150" y2="20" stroke="#1f2933" stroke-width="10.8" stroke-linecap="round"/>
+  <line x1="150" y1="110" x2="228" y2="155" stroke="#1f2933" stroke-width="10.8" stroke-linecap="round"/>
+  <line x1="150" y1="110" x2="72" y2="155" stroke="#1f2933" stroke-width="10.8" stroke-linecap="round"/>
+  <circle cx="150" cy="110" r="12.6" fill="#ffc078" stroke="#1f2933" stroke-width="3"/>
+  <path d="M390,260 V170 A60,80 0 0 1 510,170 V260 Z" fill="#ced4da" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M60,370 L120,370 L190,530 H60 Z" fill="#adb5bd" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M63,390 H128 M63,390" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="160" y="500" width="100" height="30" fill="#1971c2" stroke="#1f2933" stroke-width="3"/>
+  <rect x="15" y="385" width="45" height="145" fill="#1971c2" stroke="#1f2933" stroke-width="3"/>
+  <rect x="380" y="440" width="130" height="90" fill="#ced4da" stroke="#1f2933" stroke-width="5"/>
+  <rect x="470" y="400" width="30" height="40" fill="#ced4da" stroke="#1f2933" stroke-width="5"/>
+  <circle cx="472" cy="385" r="10.2" fill="#adb5bd"/>
+  <circle cx="483.5" cy="376.5" r="13.2" fill="#adb5bd"/>
+  <circle cx="499" cy="373" r="15.6" fill="#adb5bd"/>
+  <circle cx="514" cy="379" r="12" fill="#adb5bd"/>
+  <foreignObject x="5" y="296" width="290" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{A: tuuli}$</div></foreignObject>
+  <foreignObject x="305" y="296" width="290" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{B: ydin}$</div></foreignObject>
+  <foreignObject x="5" y="566" width="290" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{C: vesi}$</div></foreignObject>
+  <foreignObject x="305" y="566" width="290" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{D: fossiiliset}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-tilanne" id="suomi"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Tilanne</span><h2>Suomen sähköntuotanto 2024</h2></header><div class="cols c64"><div class="stack"><figure class="fig"><svg class="sfig" viewBox="0 0 600 330" role="img" aria-label="Vaakapylväskaavio Suomen sähköntuotannosta vuonna 2024 energialähteittäin teravattitunteina (Tilastokeskus), mittakaavassa: ydinvoima 31, tuulivoima 20,2, vesivoima 14,1, bioperäiset polttoaineet 9,5, fossiiliset polttoaineet ja turve 3,4 ja aurinkosähkö 0,9. Ydinvoiman pylväs on noin kaksi viidesosaa kokonaistuotannosta 79,9." style="max-width:100%;font-size:24px">
+  <foreignObject x="168" y="5.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E\ (\text{TWh})$</div></foreignObject>
+  <line x1="275" y1="42" x2="275" y2="262" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="380" y1="42" x2="380" y2="262" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="485" y1="42" x2="485" y2="262" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <rect x="170" y="46" width="325.5" height="26" rx="3" fill="#ffc078" stroke="#e8590c" stroke-width="1.5"/>
+  <foreignObject x="10" y="44.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{ydinvoima}$</div></foreignObject>
+  <foreignObject x="503.5" y="44.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$31$</div></foreignObject>
+  <rect x="170" y="82" width="212" height="26" rx="3" fill="#ffc078" stroke="#e8590c" stroke-width="1.5"/>
+  <foreignObject x="10" y="80.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{tuulivoima}$</div></foreignObject>
+  <foreignObject x="390" y="80.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$20{,}2$</div></foreignObject>
+  <rect x="170" y="118" width="148" height="26" rx="3" fill="#ffc078" stroke="#e8590c" stroke-width="1.5"/>
+  <foreignObject x="10" y="116.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{vesivoima}$</div></foreignObject>
+  <foreignObject x="326" y="116.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$14{,}1$</div></foreignObject>
+  <rect x="170" y="154" width="100" height="26" rx="3" fill="#ffc078" stroke="#e8590c" stroke-width="1.5"/>
+  <foreignObject x="10" y="152.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{bioperäiset}$</div></foreignObject>
+  <foreignObject x="278" y="152.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$9{,}5$</div></foreignObject>
+  <rect x="170" y="190" width="35.5" height="26" rx="3" fill="#ffc078" stroke="#e8590c" stroke-width="1.5"/>
+  <foreignObject x="10" y="188.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{fossiiliset}$</div></foreignObject>
+  <foreignObject x="213.5" y="188.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$3{,}4$</div></foreignObject>
+  <rect x="170" y="226" width="9.5" height="26" rx="3" fill="#ffc078" stroke="#e8590c" stroke-width="1.5"/>
+  <foreignObject x="10" y="224.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{aurinko}$</div></foreignObject>
+  <foreignObject x="187.5" y="224.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$0{,}9$</div></foreignObject>
+  <line x1="170" y1="262" x2="533" y2="262" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M545,262 L532,268 L532,256 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="170" y1="40" x2="170" y2="264" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="275" y1="262" x2="275" y2="269" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="258.5" y="273.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$10$</div></foreignObject>
+  <line x1="380" y1="262" x2="380" y2="269" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="363.5" y="273.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$20$</div></foreignObject>
+  <line x1="485" y1="262" x2="485" y2="269" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="468.5" y="273.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$30$</div></foreignObject>
+  <foreignObject x="140" y="273.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$0$</div></foreignObject>
+</svg></figure></div><div class="stack side"><p>Yhteensä noin $80\,\text{TWh}$ (Tilastokeskus).</p><p class="f">Tuulivoima tuotti noin neljänneksen.</p><p class="f">Fossiilisten polttoaineiden ja turpeen osuus oli vain muutama prosentti.</p></div></div></div></section>
+<section class="slide k-muisti haspen" id="energia"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Voimalan energia</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><p>Kun teho on vakio, tuotettu energia on teho kertaa aika.</p><div class="math key f">$$E = Pt$$</div><dl class="sym f"><div><dt>$E$</dt><dd>energia</dd></div><div><dt>$P$</dt><dd>teho</dd></div><div><dt>$t$</dt><dd>aika</dd></div></dl><p class="f">Kilowatit ja tunnit antavat kilowattitunnit.</p><p class="f">Tavallisessa vuodessa <span class="nw">$t = 8760\,\text{h}$.</span></p><p class="f">$1\,\text{GWh} = 10^{6}\,\text{kWh}$</p><p class="f">$1\,\text{TWh} = 10^{9}\,\text{kWh}$</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 560" role="img" aria-label="Kuvaaja: tasainen teho P ajan t funktiona; pinta-ala on energia E = Pt." style="max-width:100%;font-size:46px">
+  <rect x="120" y="160" width="380" height="280" fill="#ffc078" stroke="#1f2933" stroke-width="4"/>
+  <line x1="120" y1="440" x2="553" y2="440" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M570,440 L552,448 L552,432 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="120" y1="440" x2="120" y2="77" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M120,60 L128,78 L112,78 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="35" y="129" width="60" height="62" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:52px">$P$</div></foreignObject>
+  <foreignObject x="150" y="264" width="320" height="72" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:60px">$E = Pt$</div></foreignObject>
+  <foreignObject x="400" y="467.5" width="200" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$8760\,\text{h}$</div></foreignObject>
+  <foreignObject x="160" y="22.5" width="60" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:46px">$P$</div></foreignObject>
+  <foreignObject x="550" y="377.5" width="40" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$t$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-muisti haspen" id="keskiteho"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Nimellisteho ja keskiteho</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><p><b>Nimellisteho</b> $P_\text{nim}$ on suurin teho, jolla voimala voi toimia.</p><p class="f"><b>Keskiteho</b> on vuoden energia jaettuna vuoden tunneilla.</p><div class="math key f">$$P_\text{ka} = \frac{E}{t}$$</div><p class="f">Osuus $P_\text{ka} : P_\text{nim}$ kertoo, kuinka suuri osa nimellistehosta on keskimäärin käytössä.</p><p class="f">Tuulivoimalan teho vaihtelee tuulen mukaan.</p><p class="f">Siksi nimellisteho ei kerro, kuinka paljon sähköä voimala tuottaa.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 560" role="img" aria-label="Kuvaaja: voimalan teho vaihtelee nimellistehon alla; katkoviiva on keskiteho." style="max-width:100%;font-size:42px">
+  <line x1="90" y1="110" x2="560" y2="110" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M90,400 C130,200 170,180 210,300 S280,460 320,330 S390,130 430,220 S510,440 550,300" fill="none" stroke="#b8622d" stroke-width="7" stroke-linejoin="round"/>
+  <line x1="90" y1="300" x2="560" y2="300" stroke="#c92a2a" stroke-width="5" stroke-linecap="butt" stroke-dasharray="16 10"/>
+  <line x1="90" y1="460" x2="558" y2="460" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M575,460 L557,468 L557,452 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="90" y1="460" x2="90" y2="57" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M90,40 L98,58 L82,58 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="230" y="45" width="200" height="60" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:50px">$P_\text{nim}$</div></foreignObject>
+  <foreignObject x="120" y="485" width="420" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px;color:#c92a2a">$P_\text{ka}\text{ (katkoviiva)}$</div></foreignObject>
+  <foreignObject x="20" y="32.5" width="50" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$P$</div></foreignObject>
+  <foreignObject x="550" y="477.5" width="40" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$t$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-tilanne" id="suuruus"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Tilanne</span><h2>Yksittäisten voimaloiden nimellistehot</h2></header><div class="cols c64"><div class="stack"><figure class="fig"><svg class="sfig" viewBox="0 0 600 368" role="img" aria-label="Yksittäisten voimalaitosten tehot yhdellä vaakasuoralla logaritmisella akselilla, jossa jokainen väli on kymmenkertainen edelliseen: omakotitalon aurinkopaneelit noin 5 kW, tuulivoimala noin 5 MW, suuri vesivoimalaitos noin 100 MW ja Olkiluoto 3 noin 1600 MW. Jokaisen laitoksen nimi on viiteviivan päässä oman pisteensä yläpuolella. Pisteen paikka kertoo tehon kymmenen potenssin, joten Olkiluoto 3 on noin 320 kertaa tuulivoimalaa suurempi, vaikka sen piste on vain kaksi ja puoli väliä oikeammalla." style="max-width:100%;font-size:24px">
+  <line x1="44" y1="24" x2="44" y2="292" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="122" y1="24" x2="122" y2="292" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="200" y1="24" x2="200" y2="292" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="278" y1="24" x2="278" y2="292" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="356" y1="24" x2="356" y2="292" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="434" y1="24" x2="434" y2="292" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="512" y1="24" x2="512" y2="292" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="528" y1="292" x2="528" y2="62" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt"/>
+  <path d="M505.92135864716215,58 V42 Q517.9213586471622,22 529.9213586471622,42 V58 Z" fill="#ffffff" stroke="#1f2933" stroke-width="1.75" stroke-linejoin="round"/>
+  <rect x="530" y="44" width="20" height="14" fill="#c4ccd4" stroke="#1f2933" stroke-width="1.75"/>
+  <foreignObject x="196" y="20.5" width="300" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{Olkiluoto 3}$</div></foreignObject>
+  <foreignObject x="376" y="50.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#e8590c">$1600\,\text{MW}$</div></foreignObject>
+  <circle cx="528" cy="292" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+  <line x1="98.5" y1="292" x2="98.5" y2="122" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt"/>
+  <path d="M78.51966033820946,106 L88.51966033820946,88 H118.51966033820946 L108.51966033820946,106 Z" fill="#2f74b5" stroke="#1f2933" stroke-width="1.75" stroke-linejoin="round"/>
+  <line x1="88.5" y1="106" x2="98.5" y2="88" stroke="#ffffff" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="98.5" y1="106" x2="108.5" y2="88" stroke="#ffffff" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="83.5" y1="97" x2="113.5" y2="97" stroke="#ffffff" stroke-width="1.2" stroke-linecap="butt"/>
+  <foreignObject x="126.5" y="80.5" width="300" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{omakotitalon aurinkopaneelit}$</div></foreignObject>
+  <foreignObject x="126.5" y="110.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c">$5\,\text{kW}$</div></foreignObject>
+  <circle cx="98.5" cy="292" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+  <line x1="434" y1="292" x2="434" y2="182" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt"/>
+  <rect x="410" y="156" width="18" height="20" fill="#a9d1f0"/>
+  <path d="M410.0,156 H428.0" fill="none" stroke="#2f74b5" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M428.0,150 H436.0 L446.0,176 H428.0 Z" fill="#c4ccd4" stroke="#1f2933" stroke-width="1.75" stroke-linejoin="round"/>
+  <path d="M446.0,173 q6,3 12,0" fill="none" stroke="#2f74b5" stroke-width="2" stroke-linejoin="round"/>
+  <foreignObject x="102" y="140.5" width="300" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{suuri vesivoimalaitos}$</div></foreignObject>
+  <foreignObject x="282" y="170.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#e8590c">$100\,\text{MW}$</div></foreignObject>
+  <circle cx="434" cy="292" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+  <line x1="332.5" y1="292" x2="332.5" y2="242" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt"/>
+  <path d="M329.51966033820946,238 L331.51966033820946,216 H333.51966033820946 L335.51966033820946,238 Z" fill="#ffffff" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <line x1="332.5" y1="216" x2="332.5" y2="201" stroke="#1f2933" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="332.5" y1="216" x2="319.5" y2="223.5" stroke="#1f2933" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="332.5" y1="216" x2="345.5" y2="223.5" stroke="#1f2933" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="332.5" cy="216" r="2.4" fill="#1f2933"/>
+  <foreignObject x="9.5" y="200.5" width="300" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{tuulivoimala}$</div></foreignObject>
+  <foreignObject x="189.5" y="230.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#e8590c">$5\,\text{MW}$</div></foreignObject>
+  <circle cx="332.5" cy="292" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+  <line x1="44" y1="292" x2="546" y2="292" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M558,292 L545,298 L545,286 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="44" y1="292" x2="44" y2="299" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="14" y="303.5" width="60" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$10^{3}$</div></foreignObject>
+  <line x1="122" y1="292" x2="122" y2="299" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="92" y="303.5" width="60" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$10^{4}$</div></foreignObject>
+  <line x1="200" y1="292" x2="200" y2="299" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="170" y="303.5" width="60" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$10^{5}$</div></foreignObject>
+  <line x1="278" y1="292" x2="278" y2="299" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="248" y="303.5" width="60" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$10^{6}$</div></foreignObject>
+  <line x1="356" y1="292" x2="356" y2="299" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="326" y="303.5" width="60" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$10^{7}$</div></foreignObject>
+  <line x1="434" y1="292" x2="434" y2="299" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="404" y="303.5" width="60" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$10^{8}$</div></foreignObject>
+  <line x1="512" y1="292" x2="512" y2="299" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="482" y="303.5" width="60" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$10^{9}$</div></foreignObject>
+  <foreignObject x="478" y="335.5" width="80" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$P\ (\text{W})$</div></foreignObject>
+  <foreignObject x="44" y="335.5" width="330" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{jokainen väli on 10-kertainen}$</div></foreignObject>
+</svg></figure></div><div class="stack side"><p>Akselin jokainen väli on <b>kymmenkertainen</b>.</p><p class="f">Olkiluoto 3 on noin $320$ kertaa <span class="nw">$5\,\text{MW}$:n</span> tuulivoimala.</p><p class="f">Arvot ovat suuntaa antavia.</p></div></div></div></section>
+<section class="slide k-tilanne" id="viikko"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Tilanne</span><h2>Esimerkkiviikko tammikuussa</h2></header><div class="cols c64"><div class="stack"><figure class="fig"><svg class="sfig" viewBox="0 0 600 545" role="img" aria-label="Esimerkkiviikko: ydinvoima 4,3 GW joka päivä, tuulivoima vaihtelee 6,4 GW:sta 0,4 GW:iin, muut lähteet täydentävät kulutuksen." style="max-width:100%;font-size:30px">
+  <rect x="80" y="288" width="50" height="112" fill="#ffc078" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="80" y="122" width="50" height="166.5" fill="#2f74b5" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="80" y="106" width="50" height="15.5" fill="#d9d2c3" stroke="#1f2933" stroke-width="1.5"/>
+  <foreignObject x="75" y="421" width="60" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$\text{ma}$</div></foreignObject>
+  <rect x="154" y="288" width="50" height="112" fill="#ffc078" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="154" y="155.5" width="50" height="132.5" fill="#2f74b5" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="154" y="90.5" width="50" height="65" fill="#d9d2c3" stroke="#1f2933" stroke-width="1.5"/>
+  <foreignObject x="149" y="421" width="60" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$\text{ti}$</div></foreignObject>
+  <rect x="228" y="288" width="50" height="112" fill="#ffc078" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="228" y="231" width="50" height="57" fill="#2f74b5" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="228" y="72.5" width="50" height="158.5" fill="#d9d2c3" stroke="#1f2933" stroke-width="1.5"/>
+  <foreignObject x="223" y="421" width="60" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$\text{ke}$</div></foreignObject>
+  <rect x="302" y="288" width="50" height="112" fill="#ffc078" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="302" y="278" width="50" height="10.5" fill="#2f74b5" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="302" y="59.5" width="50" height="218.5" fill="#d9d2c3" stroke="#1f2933" stroke-width="1.5"/>
+  <foreignObject x="297" y="421" width="60" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$\text{to}$</div></foreignObject>
+  <rect x="376" y="288" width="50" height="112" fill="#ffc078" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="376" y="259.5" width="50" height="28.5" fill="#2f74b5" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="376" y="70" width="50" height="190" fill="#d9d2c3" stroke="#1f2933" stroke-width="1.5"/>
+  <foreignObject x="371" y="421" width="60" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$\text{pe}$</div></foreignObject>
+  <rect x="450" y="288" width="50" height="112" fill="#ffc078" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="450" y="194.5" width="50" height="93.5" fill="#2f74b5" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="450" y="103.5" width="50" height="91" fill="#d9d2c3" stroke="#1f2933" stroke-width="1.5"/>
+  <foreignObject x="445" y="421" width="60" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$\text{la}$</div></foreignObject>
+  <rect x="524" y="288" width="50" height="112" fill="#ffc078" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="524" y="137.5" width="50" height="151" fill="#2f74b5" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="524" y="119" width="50" height="18" fill="#d9d2c3" stroke="#1f2933" stroke-width="1.5"/>
+  <foreignObject x="519" y="421" width="60" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$\text{su}$</div></foreignObject>
+  <line x1="70" y1="400" x2="590" y2="400" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="0" y="12" width="160" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px">$P\,(\text{GW})$</div></foreignObject>
+  <line x1="70" y1="400" x2="80" y2="400" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="12" y="392" width="50" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px;color:#6b7480">$0$</div></foreignObject>
+  <line x1="70" y1="270" x2="80" y2="270" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="12" y="262" width="50" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px;color:#6b7480">$5$</div></foreignObject>
+  <line x1="70" y1="140" x2="80" y2="140" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="12" y="132" width="50" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px;color:#6b7480">$10$</div></foreignObject>
+  <rect x="20" y="482" width="30" height="30" fill="#ffc078" stroke="#1f2933" stroke-width="1.5"/>
+  <foreignObject x="62" y="490" width="130" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$\text{ydin}$</div></foreignObject>
+  <rect x="200" y="482" width="30" height="30" fill="#2f74b5" stroke="#1f2933" stroke-width="1.5"/>
+  <foreignObject x="242" y="490" width="130" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$\text{tuuli}$</div></foreignObject>
+  <rect x="390" y="482" width="30" height="30" fill="#d9d2c3" stroke="#1f2933" stroke-width="1.5"/>
+  <foreignObject x="432" y="490" width="130" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$\text{muut}$</div></foreignObject>
+</svg></figure></div><div class="stack side"><p>Pylvään korkeus on kulutus.</p><p class="f">Arvot ovat vuorokauden keskitehoja.</p><p class="f">Ydinvoima pysyy samana, tuulivoima vaihtelee.</p><p class="f">Torstaina tuulee vähän: muista lähteistä tarvitaan <span class="nw">$8{,}4\,\text{GW}$.</span></p><p class="f">Arvot ovat keksittyjä ja pyöristettyjä.</p></div></div></div></section>
+<section class="slide k-esim" id="esim1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Esimerkki 1</span><h2>Tuulivoimalan keskiteho</h2></header><div class="cols c64"><div class="stack"><p>Esimerkkinä olevan tuulivoimalan nimellisteho on <span class="nw">$5{,}0\,\text{MW}$,</span> ja se tuottaa vuodessa <span class="nw">$14\,\text{GWh}$.</span></p><p class="f">Mikä on keskiteho, ja kuinka suuri osa nimellistehosta se on?</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 420" role="img" aria-label="Kaavakuva: tuulivoimalan nimellisteho on 5,0 MW ja vuosituotanto 14 GWh." style="max-width:100%;font-size:34px">
+  <path d="M135,400 L148,160 L160,160 L173,400 Z" fill="#ffffff" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="154" y1="160" x2="154" y2="40" stroke="#1f2933" stroke-width="12" stroke-linecap="butt"/>
+  <line x1="154" y1="160" x2="50" y2="220" stroke="#1f2933" stroke-width="12" stroke-linecap="butt"/>
+  <line x1="154" y1="160" x2="258" y2="220" stroke="#1f2933" stroke-width="12" stroke-linecap="butt"/>
+  <circle cx="154" cy="160" r="16" fill="#b8622d" stroke="#1f2933" stroke-width="3"/>
+  <line x1="60" y1="400" x2="250" y2="400" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="300" y="89.5" width="300" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$P_\text{nim} = 5{,}0\,\text{MW}$</div></foreignObject>
+  <foreignObject x="300" y="169.5" width="300" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$E = 14\,\text{GWh}$</div></foreignObject>
+  <foreignObject x="300" y="249.5" width="300" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$t = 8760\,\text{h}$</div></foreignObject>
+  <foreignObject x="300" y="337" width="300" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:38px;color:#c92a2a">$P_\text{ka} = ?$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ratk haspen" id="ratk1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Ratkaisu 1</span><h2>Ratkaisu: tuulivoimalan keskiteho</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><p><span class="nw">$E = 14\,\text{GWh} = 14 \cdot 10^{6}\,\text{kWh}$,</span> $\ t = 8760\,\text{h}$</p><p>$P_\text{nim} = 5{,}0\,\text{MW} = 5000\,\text{kW}$</p><p class="f"><b>Periaate:</b> energia on <b>keskiteho</b> kertaa aika.</p><div class="math key f">$$E = P_\text{ka}t$$</div><div class="math f">$$P_\text{ka} = \frac{E}{t} = \frac{14 \cdot 10^{6}\,\text{kWh}}{8760\,\text{h}} = 1598\,\text{kW}$$</div><div class="math f">$$\frac{P_\text{ka}}{P_\text{nim}} = \frac{1598\,\text{kW}}{5000\,\text{kW}} = 0{,}32$$</div><div class="ans f" data-f="v"><span class="ans-l">Vastaus</span> <span class="ul2"><span class="nw">$P_\text{ka} \approx 1{,}6\,\text{MW}$,</span> osuus $32\,\%$</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 420" role="img" aria-label="Kaavakuva: tuulivoimalan nimellisteho on 5,0 MW ja vuosituotanto 14 GWh." style="max-width:100%;font-size:34px">
+  <path d="M135,400 L148,160 L160,160 L173,400 Z" fill="#ffffff" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="154" y1="160" x2="154" y2="40" stroke="#1f2933" stroke-width="12" stroke-linecap="butt"/>
+  <line x1="154" y1="160" x2="50" y2="220" stroke="#1f2933" stroke-width="12" stroke-linecap="butt"/>
+  <line x1="154" y1="160" x2="258" y2="220" stroke="#1f2933" stroke-width="12" stroke-linecap="butt"/>
+  <circle cx="154" cy="160" r="16" fill="#b8622d" stroke="#1f2933" stroke-width="3"/>
+  <line x1="60" y1="400" x2="250" y2="400" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="300" y="89.5" width="300" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$P_\text{nim} = 5{,}0\,\text{MW}$</div></foreignObject>
+  <foreignObject x="300" y="169.5" width="300" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$E = 14\,\text{GWh}$</div></foreignObject>
+  <foreignObject x="300" y="249.5" width="300" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$t = 8760\,\text{h}$</div></foreignObject>
+  <g class="f" data-f="v">
+  <foreignObject x="300" y="337" width="300" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:38px;color:#c92a2a">$P_\text{ka} = 1{,}6\,\text{MW}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div><aside class="notes"><p>Järkevyys: osuus on alle yksi, koska tuuli ei puhalla aina.</p></aside></section>
+<section class="slide k-esim" id="esim2"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Esimerkki 2</span><h2>Aurinkopuisto</h2></header><div class="cols c64"><div class="stack"><p>Esimerkkinä olevan aurinkopuiston nimellisteho on <span class="nw">$2{,}0\,\text{MW}$,</span> ja se tuottaa vuodessa <span class="nw">$1{,}9\,\text{GWh}$.</span></p><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">Mikä on keskiteho, ja kuinka suuri osa nimellistehosta se on?</p></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f">Kuinka monen $18\,\text{MWh}$ vuodessa kuluttavan omakotitalon vuosikulutusta tuotanto vastaa?</p></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 420" role="img" aria-label="Kaavakuva: aurinkopuiston nimellisteho on 2,0 MW ja vuosituotanto 1,9 GWh." style="max-width:100%;font-size:34px">
+  <circle cx="70" cy="80" r="42" fill="#ffc078" stroke="#c92a2a" stroke-width="3"/>
+  <path d="M40,230 h90 l-22,70 h-90 Z" fill="#2f74b5" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M140,230 h90 l-22,70 h-90 Z" fill="#2f74b5" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M90,330 h90 l-22,70 h-90 Z" fill="#2f74b5" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="300" y="89.5" width="300" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$P_\text{nim} = 2{,}0\,\text{MW}$</div></foreignObject>
+  <foreignObject x="300" y="169.5" width="300" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$E = 1{,}9\,\text{GWh}$</div></foreignObject>
+  <foreignObject x="300" y="249.5" width="300" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$t = 8760\,\text{h}$</div></foreignObject>
+  <foreignObject x="300" y="337" width="300" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:38px;color:#c92a2a">$P_\text{ka} = ?$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ratk" id="ratk2"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Ratkaisu 2</span><h2>Ratkaisu: aurinkopuisto</h2></header><div class="cols c64"><div class="stack"><p><span class="nw">$E = 1{,}9\,\text{GWh}$,</span> $\ P_\text{nim} = 2{,}0\,\text{MW}$</p><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">Keskiteho</p><div class="math key f" data-f="a">$$P_\text{ka} = \frac{E}{t} = \frac{1{,}9 \cdot 10^{3}\,\text{MWh}}{8760\,\text{h}} = 0{,}217\,\text{MW}$$</div><div class="math f">$$\frac{P_\text{ka}}{P_\text{nim}} = \frac{0{,}217\,\text{MW}}{2{,}0\,\text{MW}} = 0{,}11$$</div></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f">Talojen määrä</p><div class="math f">$$N = \frac{E}{E_\text{talo}} = \frac{1{,}9 \cdot 10^{3}\,\text{MWh}}{18\,\text{MWh}} \approx 110$$</div></div><div class="ans f"><span class="ans-l">Vastaus</span> <span class="ul2">a) <span class="nw">$0{,}22\,\text{MW}$,</span> $11\,\%$ b) noin $110$ talon kulutus</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 420" role="img" aria-label="Kaavakuva: aurinkopuiston nimellisteho on 2,0 MW ja vuosituotanto 1,9 GWh." style="max-width:100%;font-size:34px">
+  <circle cx="70" cy="80" r="42" fill="#ffc078" stroke="#c92a2a" stroke-width="3"/>
+  <path d="M40,230 h90 l-22,70 h-90 Z" fill="#2f74b5" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M140,230 h90 l-22,70 h-90 Z" fill="#2f74b5" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M90,330 h90 l-22,70 h-90 Z" fill="#2f74b5" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="300" y="89.5" width="300" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$P_\text{nim} = 2{,}0\,\text{MW}$</div></foreignObject>
+  <foreignObject x="300" y="169.5" width="300" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$E = 1{,}9\,\text{GWh}$</div></foreignObject>
+  <foreignObject x="300" y="249.5" width="300" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$t = 8760\,\text{h}$</div></foreignObject>
+  <g class="f" data-f="a">
+  <foreignObject x="300" y="337" width="300" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:38px;color:#c92a2a">$P_\text{ka} = 0{,}22\,\text{MW}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div><aside class="notes"><p>Vastaavuus koskee vuosienergiaa: talvella aurinkosähköä saadaan juuri silloin vähän, kun sitä kuluu paljon.</p></aside></section>
+<section class="slide k-ennusta" id="lopuksi"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Miksi nimellistehoista ei voi päätellä tuotantoa?</h2></header><div class="cols "><div class="stack"><p>Tuulivoimaa oli Suomessa vuoden 2024 lopussa noin <span class="nw">$8\,\text{GW}$.</span></p><p class="f">Keskiteho vuonna 2024 oli vain noin <span class="nw">$2{,}30\,\text{GW}$,</span> koska tuuli vaihtelee eivätkä voimalat toimi koko ajan nimellisteholla.</p><p class="f">Seuraavaksi: energiantuotanto, ympäristö ja ilmasto.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: suomalainen maisema, jossa on ydinvoimala meren rannalla, vesivoimala joen padolla, tuulivoimaloita ja savupiipullinen polttoainevoimala. Kaikista lähtevät voimalinjat samaan verkkoon, joka vie sähkön kaupunkiin." class="fig-hero" style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy26h-sky-k14" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a5d8ff"/><stop offset="1" stop-color="#eef5f9"/></linearGradient><linearGradient id="fy26h-land-k14" gradientUnits="userSpaceOnUse" x1="0" y1="336" x2="0" y2="600"><stop offset="0" stop-color="#b2f2bb"/><stop offset="1" stop-color="#f1dfb5"/></linearGradient><linearGradient id="fy26h-sea-k14" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy26h-turb-k14" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a96a3"/><stop offset="0.3" stop-color="#ffffff"/><stop offset="0.65" stop-color="#c4ccd4"/><stop offset="1" stop-color="#8a96a3"/></linearGradient><linearGradient id="fy26h-dome-k14" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c4ccd4"/></linearGradient><linearGradient id="fy26h-res-k14" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy26h-dam-k14" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3dccb"/><stop offset="1" stop-color="#c9c2b2"/></linearGradient><linearGradient id="fy26h-riv-k14" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy26h-chp-k14" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1dfb5"/><stop offset="1" stop-color="#e9c98a"/></linearGradient></defs>
+  <rect x="0" y="0" width="1200" height="360" fill="url(#fy26h-sky-k14)"/>
+  <path d="M237,84 Q235.5,60 263.5,63 Q275,38 303,46 Q328,32 342,59 Q367,61.5 364.5,84 Z" fill="#ffffff" stroke-linejoin="round"/>
+  <path d="M706,62 Q705,41.5 729,44 Q738.5,22.5 762.5,29.5 Q784,17.5 796,40.5 Q817.5,43 815,62 Z" fill="#ffffff" stroke-linejoin="round"/>
+  <path d="M0,250 Q100,203.5 200,253 Q300,208.5 400,252 Q500,235 600,247 Q700,235.5 800,247 Q900,208.5 1000,252 Q1100,233.5 1200,247 Q1300,227.5 1400,248.5 V600 H0 Z" fill="#c4ccd4" stroke-linejoin="round"/>
+  <path d="M0,280.5 Q100,242 200,278 Q300,238.5 400,278 Q500,243.5 600,283.5 Q700,237 800,281 Q900,250.5 1000,282.5 Q1100,238.5 1200,280 Q1300,256 1400,282.5 V600 H0 Z" fill="#8a96a3" stroke-linejoin="round"/>
+  <path d="M0,320 L9.5,299.5 L18.5,320 L27.5,299.5 L37,320 L52,282 L66.5,320 L79,290 L91.5,320 L105.5,284.5 L119.5,320 L130.5,293.5 L142,320 L155.5,285.5 L169.5,320 L178,300.5 L187,320 L201.5,283.5 L216,320 L231,281.5 L246,320 L255.5,299 L265,320 L280,282 L295,320 L304,300 L313,320 L325.5,290.5 L337.5,320 L352.5,282 L367.5,320 L380,289.5 L392.5,320 L406,286.5 L419.5,320 L433.5,284 L448,320 L461.5,286 L475,320 L490.5,280.5 L506,320 L516,297 L526,320 L539.5,287 L552.5,320 L562,298.5 L572,320 L580.5,300.5 L589.5,320 L602.5,288 L615.5,320 L629.5,285.5 L643,320 L657.5,284.5 L671.5,320 L681,298 L691,320 L701.5,295 L712,320 L722.5,296 L733,320 L741.5,301.5 L750,320 L760.5,296.5 L770.5,320 L782.5,290.5 L794.5,320 L806,292.5 L817.5,320 L829.5,291 L841.5,320 L855,286 L869,320 L879.5,296 L889.5,320 L905,281.5 L920,320 L929,300 L938,320 L950,291.5 L961.5,320 L973,293.5 L984,320 L996,291 L1008,320 L1021,287.5 L1034.5,320 L1043.5,300 L1052.5,320 L1063,295.5 L1073.5,320 L1083,299 L1092.5,320 L1101,301.5 L1109.5,320 L1118,301.5 L1126.5,320 L1139,289.5 L1151.5,320 L1163,293 L1174.5,320 L1188.5,284.5 L1202.5,320 V340 H0 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <rect x="0" y="336" width="1200" height="264" fill="url(#fy26h-land-k14)"/>
+  <path d="M0,380 Q140,372 300,392 Q250,480 260,600 H0 Z" fill="url(#fy26h-sea-k14)" stroke-linejoin="round"/>
+  <path d="M40,420 q20,-6 40,0 t40,0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.7"/>
+  <path d="M120,470 q20,-6 40,0 t40,0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.7"/>
+  <path d="M60,530 q20,-6 40,0 t40,0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.7"/>
+  <rect x="30" y="300" width="130" height="80" fill="url(#fy26h-turb-k14)" stroke="#1f2933" stroke-width="3"/>
+  <rect x="42" y="316" width="18" height="20" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="72" y="316" width="18" height="20" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="102" y="316" width="18" height="20" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="132" y="316" width="18" height="20" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <path d="M150,380 V290 Q190,228 230,290 V380 Z" fill="url(#fy26h-dome-k14)" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="80" y="262" width="16" height="40" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <path d="M330,346 Q420,330 520,346 L500,372 H350 Z" fill="url(#fy26h-res-k14)" stroke="#2f74b5" stroke-width="2"/>
+  <path d="M340,372 H510 L520,410 H330 Z" fill="url(#fy26h-dam-k14)" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="380" y="410" width="90" height="44" fill="#f1dfb5" stroke="#1f2933" stroke-width="3"/>
+  <path d="M374,410 H476 L462,396 H388 Z" fill="#6c757d" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="390" y="420" width="16" height="22" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="416" y="420" width="16" height="22" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="442" y="420" width="16" height="22" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <path d="M400,454 Q370,520 330,600 H470 Q450,520 460,454 Z" fill="url(#fy26h-riv-k14)" stroke-linejoin="round"/>
+  <path d="M603.5,380 L607,150 H613 L616.5,380 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M614.5,152 Q637,115 665.5,18.5 L605.5,148 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M606,153 Q626.5,191 696,264 L614,147 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M609.5,145.5 Q566,144 468.5,167.5 L610.5,154.5 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="610" cy="150" r="6.65" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <path d="M693.5,380 L697,190 H703 L706.5,380 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M699.5,194.5 Q733.5,206 817,205 L700.5,185.5 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M696,187 Q669.5,211 628.5,283.5 L704,193 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M704.5,188 Q697,153 654.5,81 L695.5,192 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="700" cy="190" r="6.65" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <path d="M783.5,380 L787,166 H793 L796.5,380 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M785.5,166.5 Q784.5,207 808.5,297.5 L794.5,165.5 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M792,161.5 Q757.5,140.5 667,116.5 L788,170.5 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M793,169.5 Q828.5,150.5 894.5,84 L787,162.5 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="790" cy="166" r="6.65" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <rect x="850" y="300" width="140" height="90" fill="url(#fy26h-chp-k14)" stroke="#1f2933" stroke-width="3"/>
+  <rect x="866" y="324" width="26" height="34" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="906" y="324" width="26" height="34" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="946" y="324" width="26" height="34" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="960" y="150" width="30" height="150" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <rect x="960" y="166" width="30" height="12" fill="#f2a69c" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="960" y="210" width="30" height="12" fill="#f2a69c" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="960" y="254" width="30" height="12" fill="#f2a69c" stroke="#1f2933" stroke-width="1.5"/>
+  <circle cx="976" cy="132" r="17.5" fill="#c9c2b2" fill-opacity="0.8"/>
+  <circle cx="997" cy="105" r="24" fill="#c9c2b2" fill-opacity="0.8"/>
+  <circle cx="1025.5" cy="76" r="30.5" fill="#c9c2b2" fill-opacity="0.8"/>
+  <circle cx="1062.5" cy="52" r="37" fill="#c9c2b2" fill-opacity="0.8"/>
+  <rect x="1030" y="250" width="54" height="140" fill="#d0e6fb" stroke="#1f2933" stroke-width="3"/>
+  <rect x="1037" y="262" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1055" y="262" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1037" y="294" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1055" y="294" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1037" y="326" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1055" y="326" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1037" y="358" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1055" y="358" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1086" y="210" width="44" height="180" fill="#f1dfb5" stroke="#1f2933" stroke-width="3"/>
+  <rect x="1093" y="222" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1093" y="254" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1093" y="286" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1093" y="318" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1093" y="350" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1132" y="280" width="64" height="110" fill="#f2a69c" stroke="#1f2933" stroke-width="3"/>
+  <rect x="1139" y="292" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1157" y="292" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1175" y="292" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1139" y="324" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1157" y="324" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1175" y="324" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1139" y="356" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1157" y="356" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <rect x="1175" y="356" width="11" height="14" fill="#eef5f9" stroke="#1f2933" stroke-width="1"/>
+  <path d="M224.5,540 L245.5,420 H254.5 L275.5,540" fill="none" stroke="#6c757d" stroke-width="2.25" stroke-linejoin="round"/>
+  <line x1="224.5" y1="540" x2="271.5" y2="516" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="275.5" y1="540" x2="228.5" y2="516" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="228.5" y1="516" x2="267" y2="492" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="271.5" y1="516" x2="233" y2="492" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="233" y1="492" x2="263" y2="468" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="267" y1="492" x2="237" y2="468" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="237" y1="468" x2="258.5" y2="444" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="263" y1="468" x2="241.5" y2="444" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="211" y1="444" x2="289" y2="444" stroke="#6c757d" stroke-width="2.25" stroke-linecap="butt"/>
+  <line x1="211" y1="444" x2="211" y2="454.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="289" y1="444" x2="289" y2="454.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="224.5" y1="420" x2="275.5" y2="420" stroke="#6c757d" stroke-width="2.25" stroke-linecap="butt"/>
+  <line x1="224.5" y1="420" x2="224.5" y2="430.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="275.5" y1="420" x2="275.5" y2="430.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M534.5,530 L555.5,410 H564.5 L585.5,530" fill="none" stroke="#6c757d" stroke-width="2.25" stroke-linejoin="round"/>
+  <line x1="534.5" y1="530" x2="581.5" y2="506" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="585.5" y1="530" x2="538.5" y2="506" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="538.5" y1="506" x2="577" y2="482" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="581.5" y1="506" x2="543" y2="482" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="543" y1="482" x2="573" y2="458" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="577" y1="482" x2="547" y2="458" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="547" y1="458" x2="568.5" y2="434" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="573" y1="458" x2="551.5" y2="434" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="521" y1="434" x2="599" y2="434" stroke="#6c757d" stroke-width="2.25" stroke-linecap="butt"/>
+  <line x1="521" y1="434" x2="521" y2="444.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="599" y1="434" x2="599" y2="444.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="534.5" y1="410" x2="585.5" y2="410" stroke="#6c757d" stroke-width="2.25" stroke-linecap="butt"/>
+  <line x1="534.5" y1="410" x2="534.5" y2="420.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="585.5" y1="410" x2="585.5" y2="420.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M814.5,540 L835.5,420 H844.5 L865.5,540" fill="none" stroke="#6c757d" stroke-width="2.25" stroke-linejoin="round"/>
+  <line x1="814.5" y1="540" x2="861.5" y2="516" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="865.5" y1="540" x2="818.5" y2="516" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="818.5" y1="516" x2="857" y2="492" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="861.5" y1="516" x2="823" y2="492" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="823" y1="492" x2="853" y2="468" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="857" y1="492" x2="827" y2="468" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="827" y1="468" x2="848.5" y2="444" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="853" y1="468" x2="831.5" y2="444" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="801" y1="444" x2="879" y2="444" stroke="#6c757d" stroke-width="2.25" stroke-linecap="butt"/>
+  <line x1="801" y1="444" x2="801" y2="454.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="879" y1="444" x2="879" y2="454.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="814.5" y1="420" x2="865.5" y2="420" stroke="#6c757d" stroke-width="2.25" stroke-linecap="butt"/>
+  <line x1="814.5" y1="420" x2="814.5" y2="430.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="865.5" y1="420" x2="865.5" y2="430.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M1034.5,530 L1055.5,410 H1064.5 L1085.5,530" fill="none" stroke="#6c757d" stroke-width="2.25" stroke-linejoin="round"/>
+  <line x1="1034.5" y1="530" x2="1081.5" y2="506" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="1085.5" y1="530" x2="1038.5" y2="506" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="1038.5" y1="506" x2="1077" y2="482" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="1081.5" y1="506" x2="1043" y2="482" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="1043" y1="482" x2="1073" y2="458" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="1077" y1="482" x2="1047" y2="458" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="1047" y1="458" x2="1068.5" y2="434" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="1073" y1="458" x2="1051.5" y2="434" stroke="#6c757d" stroke-width="1.125" stroke-linecap="butt"/>
+  <line x1="1021" y1="434" x2="1099" y2="434" stroke="#6c757d" stroke-width="2.25" stroke-linecap="butt"/>
+  <line x1="1021" y1="434" x2="1021" y2="444.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="1099" y1="434" x2="1099" y2="444.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="1034.5" y1="410" x2="1085.5" y2="410" stroke="#6c757d" stroke-width="2.25" stroke-linecap="butt"/>
+  <line x1="1034.5" y1="410" x2="1034.5" y2="420.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="1085.5" y1="410" x2="1085.5" y2="420.5" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M211,454.5 Q366,463.5 521,444.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M289,454.5 Q444,463.5 599,444.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M224.5,430.5 Q379.5,439.5 534.5,420.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M275.5,430.5 Q430.5,439.5 585.5,420.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M521,444.5 Q661,463.5 801,454.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M599,444.5 Q739,463.5 879,454.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M534.5,420.5 Q674.5,439.5 814.5,430.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M585.5,420.5 Q725.5,439.5 865.5,430.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M801,454.5 Q911,463.5 1021,444.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M879,454.5 Q989,463.5 1099,444.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M814.5,430.5 Q924.5,439.5 1034.5,420.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M865.5,430.5 Q975.5,439.5 1085.5,420.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M224.5,430.5 Q212,386 200,330" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M534.5,420.5 Q505,431 476,430" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M585.5,420.5 Q643,411 700,390" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M865.5,430.5 Q893,416 920,390" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M1085.5,420.5 Q1088,411 1090,390" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+</svg></figure></div></div></div></section>
+</main></div></div>
+<noscript><p>Simulaatiot ja kaavat vaativat JavaScriptin.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+</body></html>

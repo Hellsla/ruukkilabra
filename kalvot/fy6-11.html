@@ -1,0 +1,968 @@
+<!doctype html>
+<html lang="fi" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | Homogeeninen sähkökenttä (oppituntikalvot)</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+<section class="slide dark k-title" id="otsikko"><div class="title-grid"><div><p class="eyebrow">FY6 · luku 11</p><h1>Homogeeninen sähkökenttä</h1><ul class="keys"><li>Sähkökentän voimakkuus $E$</li><li><b>Kenttäviivat</b></li><li><b>Homogeeninen</b> kenttä, $E = \dfrac{U}{d}$</li></ul><p class="penline"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg><span>= kirjoita vihkoon</span></p></div><figure class="fig"><svg style="--ar:1.6471" class="sfig" viewBox="30 50 560 340" role="img" aria-label="Kaksi yhdensuuntaista levyä, ylempi positiivinen ja alempi negatiivinen, niiden välissä vihreät kenttäviivat ja positiivinen pallo, johon kohdistuu voima alaspäin." style="max-width:100%;font-size:34px">
+  <line x1="130" y1="121" x2="130" y2="307" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M130,319 L124,306 L136,306 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="190" y1="121" x2="190" y2="307" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M190,319 L184,306 L196,306 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="250" y1="121" x2="250" y2="307" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M250,319 L244,306 L256,306 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="310" y1="121" x2="310" y2="307" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M310,319 L304,306 L316,306 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="370" y1="121" x2="370" y2="307" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M370,319 L364,306 L376,306 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="430" y1="121" x2="430" y2="307" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M430,319 L424,306 L436,306 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="490" y1="121" x2="490" y2="307" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M490,319 L484,306 L496,306 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <rect x="90" y="99" width="420" height="16" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="105.5" y1="107" x2="112.5" y2="107" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="109" y1="103.5" x2="109" y2="110.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="144" y1="107" x2="151" y2="107" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="147.5" y1="103.5" x2="147.5" y2="110.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="182" y1="107" x2="189" y2="107" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="185.5" y1="103.5" x2="185.5" y2="110.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="220" y1="107" x2="227" y2="107" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="223.5" y1="103.5" x2="223.5" y2="110.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="258.5" y1="107" x2="265.5" y2="107" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="262" y1="103.5" x2="262" y2="110.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="296.5" y1="107" x2="303.5" y2="107" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="300" y1="103.5" x2="300" y2="110.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="334.5" y1="107" x2="341.5" y2="107" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="338" y1="103.5" x2="338" y2="110.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="373" y1="107" x2="380" y2="107" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="376.5" y1="103.5" x2="376.5" y2="110.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="411" y1="107" x2="418" y2="107" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="414.5" y1="103.5" x2="414.5" y2="110.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="449" y1="107" x2="456" y2="107" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="452.5" y1="103.5" x2="452.5" y2="110.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="487.5" y1="107" x2="494.5" y2="107" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="491" y1="103.5" x2="491" y2="110.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="90" y="325" width="420" height="16" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="105.5" y1="333" x2="112.5" y2="333" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="144" y1="333" x2="151" y2="333" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="182" y1="333" x2="189" y2="333" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="220" y1="333" x2="227" y2="333" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="258.5" y1="333" x2="265.5" y2="333" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="296.5" y1="333" x2="303.5" y2="333" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="334.5" y1="333" x2="341.5" y2="333" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="373" y1="333" x2="380" y2="333" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="411" y1="333" x2="418" y2="333" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="449" y1="333" x2="456" y2="333" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="487.5" y1="333" x2="494.5" y2="333" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="300" cy="195" r="20" fill="#f2a69c" stroke="#1f2933" stroke-width="2"/>
+  <line x1="290" y1="195" x2="310" y2="195" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="300" y1="185" x2="300" y2="205" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="300" y1="213" x2="300" y2="271" stroke="#c92a2a" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M300,296 L288.5,270 L311.5,270 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="318" y="237.5" width="50" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:46px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{F}$</span></div></foreignObject>
+  <foreignObject x="523" y="192.5" width="50" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px;color:#2b8a3e">$\overline{E}$</div></foreignObject>
+</svg></figure></div><aside class="notes"><p>Kertaa lyhyesti Coulombin laki: varaukset vaikuttavat toisiinsa koskettamatta.</p></aside></section>
+<section class="slide k-ennusta" id="herata"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Miksi pöly päätyy levyjen pintaan?</h2></header><div class="cols c46"><div class="stack"><p>Ilmanpuhdistimessa pöly saa ensin sähkövarauksen. Sitten ilma virtaa kahden levyn välistä.</p><p>Levyjen välillä on usean kilovoltin jännite. Pöly jää levyjen pintaan, vaikka ilma virtaa ohi.</p><p>Riippuuko voima siitä, missä kohtaa levyjen väliä hiukkanen on?</p></div><div class="stack side"><figure class="fig photo"><img src="../pics/fy6/fy6-11-hero.webp" alt="Ilmanpuhdistin aurinkoisessa olohuoneessa."></figure></div></div></div><aside class="notes"><p>Kerää arvaukset, älä vastaa vielä. Vastaus palaa kalvolla Ilmanpuhdistin.</p></aside></section>
+<section class="slide k-ennusta" id="ennuste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Ennusta</span><h2>Positiivinen pallo siirretään alalevyltä ylälevylle. Miten sähköinen voima muuttuu?</h2></header><div class="stack one"><p>Laajat levyt ovat vaakasuorassa, ylempi on positiivinen. Pallo pysyy kaukana levyjen päistä.</p><ol class="opts"><li><span class="opt-k">A</span><svg class="sfig" viewBox="10 8 290 246" role="img" aria-label="Kuvaaja: sähköisen voiman suuruus F pystyakselilla nollasta alkaen ja pallon korkeus vaaka-akselilla. Vaaka-akselin päissä on paksuina pystyviivoina alempi, negatiivinen levy vasemmalla ja ylempi, positiivinen levy oikealla. Punainen käyrä on U:n muotoinen: korkealla levyjen lähellä ja matalalla keskellä." style="max-width:100%;font-size:24px">
+  <line x1="37" y1="210" x2="274" y2="210" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M286,210 L273,216 L273,204 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="38" y1="211" x2="38" y2="38" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M38,26 L44,39 L32,39 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="48" y="7.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$F$</div></foreignObject>
+  <line x1="72" y1="60" x2="72" y2="218" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <line x1="238" y1="60" x2="238" y2="218" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <foreignObject x="57" y="223.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-$</div></foreignObject>
+  <foreignObject x="223" y="223.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+$</div></foreignObject>
+  <foreignObject x="100" y="223.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{korkeus}$</div></foreignObject>
+  <foreignObject x="6" y="209.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <polyline points="72,81 75,88.5 77.5,95.5 80.5,102.5 83,109 86,115.5 88.5,121.5 91.5,127.5 94,133 97,138.5 99.5,143.5 102.5,148.5 105,153 108,157 110.5,161.5 113.5,165 116.5,169 119,172 122,175.5 124.5,178 127.5,181 130,183 133,185 135.5,187 138.5,188.5 141,190 144,191 146.5,192 149.5,192.5 152,193 155,193 158,193 160.5,192.5 163.5,192 166,191 169,190 171.5,188.5 174.5,187 177,185 180,183 182.5,181 185.5,178 188,175.5 191,172 193.5,169 196.5,165 199.5,161.5 202,157 205,153 207.5,148.5 210.5,143.5 213,138.5 216,133 218.5,127.5 221.5,121.5 224,115.5 227,109 229.5,102.5 232.5,95.5 235,88.5 238,81" fill="none" stroke="#c92a2a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg></li><li data-right="1"><span class="opt-k">B</span><svg class="sfig" viewBox="10 8 290 246" role="img" aria-label="Kuvaaja: sähköisen voiman suuruus F pystyakselilla nollasta alkaen ja pallon korkeus vaaka-akselilla. Vaaka-akselin päissä on paksuina pystyviivoina alempi, negatiivinen levy vasemmalla ja ylempi, positiivinen levy oikealla. Punainen käyrä on vaakasuora viiva koko levyjen välillä." style="max-width:100%;font-size:24px">
+  <line x1="37" y1="210" x2="274" y2="210" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M286,210 L273,216 L273,204 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="38" y1="211" x2="38" y2="38" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M38,26 L44,39 L32,39 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="48" y="7.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$F$</div></foreignObject>
+  <line x1="72" y1="60" x2="72" y2="218" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <line x1="238" y1="60" x2="238" y2="218" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <foreignObject x="57" y="223.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-$</div></foreignObject>
+  <foreignObject x="223" y="223.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+$</div></foreignObject>
+  <foreignObject x="100" y="223.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{korkeus}$</div></foreignObject>
+  <foreignObject x="6" y="209.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <polyline points="72,140 75,140 77.5,140 80.5,140 83,140 86,140 88.5,140 91.5,140 94,140 97,140 99.5,140 102.5,140 105,140 108,140 110.5,140 113.5,140 116.5,140 119,140 122,140 124.5,140 127.5,140 130,140 133,140 135.5,140 138.5,140 141,140 144,140 146.5,140 149.5,140 152,140 155,140 158,140 160.5,140 163.5,140 166,140 169,140 171.5,140 174.5,140 177,140 180,140 182.5,140 185.5,140 188,140 191,140 193.5,140 196.5,140 199.5,140 202,140 205,140 207.5,140 210.5,140 213,140 216,140 218.5,140 221.5,140 224,140 227,140 229.5,140 232.5,140 235,140 238,140" fill="none" stroke="#c92a2a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg></li><li><span class="opt-k">C</span><svg class="sfig" viewBox="10 8 290 246" role="img" aria-label="Kuvaaja: sähköisen voiman suuruus F pystyakselilla nollasta alkaen ja pallon korkeus vaaka-akselilla. Vaaka-akselin päissä on paksuina pystyviivoina alempi, negatiivinen levy vasemmalla ja ylempi, positiivinen levy oikealla. Punainen käyrä on kaari: matalalla levyjen lähellä ja korkeimmillaan keskellä." style="max-width:100%;font-size:24px">
+  <line x1="37" y1="210" x2="274" y2="210" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M286,210 L273,216 L273,204 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="38" y1="211" x2="38" y2="38" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M38,26 L44,39 L32,39 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="48" y="7.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$F$</div></foreignObject>
+  <line x1="72" y1="60" x2="72" y2="218" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <line x1="238" y1="60" x2="238" y2="218" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <foreignObject x="57" y="223.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-$</div></foreignObject>
+  <foreignObject x="223" y="223.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+$</div></foreignObject>
+  <foreignObject x="100" y="223.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{korkeus}$</div></foreignObject>
+  <foreignObject x="6" y="209.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <polyline points="72,193 75,186 77.5,179 80.5,172 83,165.5 86,159 88.5,153 91.5,147 94,141.5 97,136 99.5,131 102.5,126 105,121.5 108,117 110.5,113 113.5,109 116.5,105.5 119,102 122,99 124.5,96.5 127.5,93.5 130,91.5 133,89 135.5,87.5 138.5,85.5 141,84.5 144,83 146.5,82.5 149.5,81.5 152,81.5 155,81 158,81.5 160.5,81.5 163.5,82.5 166,83 169,84.5 171.5,85.5 174.5,87.5 177,89 180,91.5 182.5,93.5 185.5,96.5 188,99 191,102 193.5,105.5 196.5,109 199.5,113 202,117 205,121.5 207.5,126 210.5,131 213,136 216,141.5 218.5,147 221.5,153 224,159 227,165.5 229.5,172 232.5,179 235,186 238,193" fill="none" stroke="#c92a2a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg></li><li><span class="opt-k">D</span><svg class="sfig" viewBox="10 8 290 246" role="img" aria-label="Kuvaaja: sähköisen voiman suuruus F pystyakselilla nollasta alkaen ja pallon korkeus vaaka-akselilla. Vaaka-akselin päissä on paksuina pystyviivoina alempi, negatiivinen levy vasemmalla ja ylempi, positiivinen levy oikealla. Punainen käyrä on nouseva suora, joka on matalimmillaan negatiivisen levyn luona ja korkeimmillaan positiivisen levyn luona." style="max-width:100%;font-size:24px">
+  <line x1="37" y1="210" x2="274" y2="210" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M286,210 L273,216 L273,204 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="38" y1="211" x2="38" y2="38" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M38,26 L44,39 L32,39 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="48" y="7.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$F$</div></foreignObject>
+  <line x1="72" y1="60" x2="72" y2="218" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <line x1="238" y1="60" x2="238" y2="218" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <foreignObject x="57" y="223.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-$</div></foreignObject>
+  <foreignObject x="223" y="223.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+$</div></foreignObject>
+  <foreignObject x="100" y="223.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{korkeus}$</div></foreignObject>
+  <foreignObject x="6" y="209.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <polyline points="72,193 75,191.5 77.5,189.5 80.5,187.5 83,185.5 86,184 88.5,182 91.5,180 94,178.5 97,176.5 99.5,174.5 102.5,172.5 105,171 108,169 110.5,167 113.5,165 116.5,163.5 119,161.5 122,159.5 124.5,157.5 127.5,156 130,154 133,152 135.5,150.5 138.5,148.5 141,146.5 144,144.5 146.5,143 149.5,141 152,139 155,137 158,135.5 160.5,133.5 163.5,131.5 166,129.5 169,128 171.5,126 174.5,124 177,122.5 180,120.5 182.5,118.5 185.5,116.5 188,115 191,113 193.5,111 196.5,109 199.5,107.5 202,105.5 205,103.5 207.5,101.5 210.5,100 213,98 216,96 218.5,94.5 221.5,92.5 224,90.5 227,88.5 229.5,87 232.5,85 235,83 238,81" fill="none" stroke="#c92a2a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg></li></ol><p class="f"><b>B:</b> voima on sama kaikilla korkeuksilla.</p></div></div><aside class="notes"><p>Jokainen valitsee ja perustelee ennen paljastusta. Testataan seuraavaksi simulaatiolla. Perustelu: laajan levyn lähellä useimpien varausten sivuttaiset osat kumoavat toisensa.</p></aside></section>
+<section class="slide k-kokeile" id="simu"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Kokeile</span><h2>Mittaa voima eri kohdissa</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="0 0 600 340" role="img" aria-label="Kaavakuva: kaksi vaakasuoraa yhdensuuntaista metallilevyä. Ylemmässä levyssä on positiivista ja alemmassa negatiivista varausta. Vihreät kenttäviivat kulkevat ylemmästä levystä alempaan. Levyjen välissä viivat ovat suoria, yhdensuuntaisia ja tasavälein, joten kenttä on homogeeninen. Levyjen päissä viivat kaartuvat ulospäin ja harvenevat. Levyjen välissä on kaksi samanlaista positiivista palloa eri kohdissa, ja kumpaankin kohdistuu yhtä suuri punainen voimanuoli F alaspäin, kentän suuntaan." style="max-width:100%;font-size:24px">
+  <path d="M102.00,112.00 L93.76,116.64 L87.98,120.91 L82.79,125.91 L78.25,131.48 L74.36,137.54 L71.16,143.98 L68.65,150.73 L66.85,157.70 L65.76,164.81 L65.40,172.00 L65.76,179.19 L66.85,186.30 L68.65,193.27 L71.16,200.02 L74.36,206.46 L78.25,212.52 L82.79,218.09 L87.98,223.09 L93.76,227.36 L102.00,232.00" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M65.5,177.5 L60.5,166.5 L70.5,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.66,112.35 L118.66,112.35 L118.66,112.35 L118.66,112.35 L118.66,112.35 L118.66,112.35 L118.67,112.35 L118.67,112.35 L118.68,112.35 L118.68,112.35 L118.69,112.35 L118.70,112.35 L118.71,112.35 L118.73,112.35 L118.75,112.35 L118.77,112.35 L118.80,112.35 L118.84,112.35 L118.90,112.35 L118.97,112.35 L119.06,112.35 L119.19,112.36 L119.39,112.36 L119.69,112.37 L120.23,112.40 L120.49,114.81 L119.99,122.00 L119.04,129.13 L117.87,136.24 L116.70,143.34 L115.66,150.46 L114.87,157.62 L114.37,164.80 L114.20,172.00 L114.37,179.20 L114.87,186.38 L115.66,193.54 L116.70,200.66 L117.87,207.76 L119.04,214.87 L119.99,222.00 L120.49,229.19 L120.23,231.60 L119.69,231.63 L119.39,231.64 L119.19,231.64 L119.06,231.65 L118.97,231.65 L118.90,231.65 L118.84,231.65 L118.80,231.65 L118.77,231.65 L118.75,231.65 L118.73,231.65 L118.71,231.65 L118.70,231.65 L118.69,231.65 L118.68,231.65 L118.68,231.65 L118.67,231.65 L118.67,231.65 L118.66,231.65 L118.66,231.65 L118.66,231.65 L118.66,231.65 L118.66,231.65 L118.66,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M114,177.5 L109,166.5 L119,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M151.23,112.00 L151.05,121.61 L150.91,128.81 L150.72,136.01 L150.51,143.21 L150.31,150.40 L150.15,157.60 L150.04,164.80 L150.00,172.00 L150.04,179.20 L150.15,186.40 L150.31,193.60 L150.51,200.79 L150.72,207.99 L150.91,215.19 L151.05,222.39 L151.23,232.00" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M150,177.5 L145,166.5 L155,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M183.82,112.00 L183.78,121.60 L183.76,128.80 L183.73,136.00 L183.69,143.20 L183.66,150.40 L183.63,157.60 L183.61,164.80 L183.60,172.00 L183.61,179.20 L183.63,186.40 L183.66,193.60 L183.69,200.80 L183.73,208.00 L183.76,215.20 L183.78,222.40 L183.82,232.00" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M183.5,177.5 L178.5,166.5 L188.5,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M216.84,112.00 L216.83,121.60 L216.83,128.80 L216.82,136.00 L216.82,143.20 L216.81,150.40 L216.80,157.60 L216.80,164.80 L216.80,172.00 L216.80,179.20 L216.80,186.40 L216.81,193.60 L216.82,200.80 L216.82,208.00 L216.83,215.20 L216.83,222.40 L216.84,232.00" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M217,177.5 L212,166.5 L221.5,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M250.01,112.00 L250.01,121.60 L250.00,128.80 L250.00,136.00 L250.00,143.20 L250.00,150.40 L250.00,157.60 L250.00,164.80 L250.00,172.00 L250.00,179.20 L250.00,186.40 L250.00,193.60 L250.00,200.80 L250.00,208.00 L250.00,215.20 L250.01,222.40 L250.01,232.00" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M250,177.5 L245,166.5 L255,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M283.20,112.00 L283.20,121.60 L283.20,128.80 L283.20,136.00 L283.20,143.20 L283.20,150.40 L283.20,157.60 L283.20,164.80 L283.20,172.00 L283.20,179.20 L283.20,186.40 L283.20,193.60 L283.20,200.80 L283.20,208.00 L283.20,215.20 L283.20,222.40 L283.20,232.00" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M283,177.5 L278,166.5 L288,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M316.80,112.00 L316.80,121.60 L316.80,128.80 L316.80,136.00 L316.80,143.20 L316.80,150.40 L316.80,157.60 L316.80,164.80 L316.80,172.00 L316.80,179.20 L316.80,186.40 L316.80,193.60 L316.80,200.80 L316.80,208.00 L316.80,215.20 L316.80,222.40 L316.80,232.00" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M317,177.5 L312,166.5 L322,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M349.99,112.00 L349.99,121.60 L350.00,128.80 L350.00,136.00 L350.00,143.20 L350.00,150.40 L350.00,157.60 L350.00,164.80 L350.00,172.00 L350.00,179.20 L350.00,186.40 L350.00,193.60 L350.00,200.80 L350.00,208.00 L350.00,215.20 L349.99,222.40 L349.99,232.00" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M350,177.5 L345,166.5 L355,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M383.16,112.00 L383.17,121.60 L383.17,128.80 L383.18,136.00 L383.18,143.20 L383.19,150.40 L383.20,157.60 L383.20,164.80 L383.20,172.00 L383.20,179.20 L383.20,186.40 L383.19,193.60 L383.18,200.80 L383.18,208.00 L383.17,215.20 L383.17,222.40 L383.16,232.00" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M383,177.5 L378.5,166.5 L388,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M416.18,112.00 L416.22,121.60 L416.24,128.80 L416.27,136.00 L416.31,143.20 L416.34,150.40 L416.37,157.60 L416.39,164.80 L416.40,172.00 L416.39,179.20 L416.37,186.40 L416.34,193.60 L416.31,200.80 L416.27,208.00 L416.24,215.20 L416.22,222.40 L416.18,232.00" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M416.5,177.5 L411.5,166.5 L421.5,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M448.77,112.00 L448.95,121.61 L449.09,128.81 L449.28,136.01 L449.49,143.21 L449.69,150.40 L449.85,157.60 L449.96,164.80 L450.00,172.00 L449.96,179.20 L449.85,186.40 L449.69,193.60 L449.49,200.79 L449.28,207.99 L449.09,215.19 L448.95,222.39 L448.77,232.00" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M450,177.5 L445,166.5 L455,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.34,112.35 L481.34,112.35 L481.34,112.35 L481.34,112.35 L481.34,112.35 L481.34,112.35 L481.33,112.35 L481.33,112.35 L481.32,112.35 L481.32,112.35 L481.31,112.35 L481.30,112.35 L481.29,112.35 L481.27,112.35 L481.25,112.35 L481.23,112.35 L481.20,112.35 L481.16,112.35 L481.10,112.35 L481.03,112.35 L480.94,112.35 L480.81,112.36 L480.61,112.36 L480.31,112.37 L479.77,112.40 L479.51,114.81 L480.01,122.00 L480.96,129.13 L482.13,136.24 L483.30,143.34 L484.34,150.46 L485.13,157.62 L485.63,164.80 L485.80,172.00 L485.63,179.20 L485.13,186.38 L484.34,193.54 L483.30,200.66 L482.13,207.76 L480.96,214.87 L480.01,222.00 L479.51,229.19 L479.77,231.60 L480.31,231.63 L480.61,231.64 L480.81,231.64 L480.94,231.65 L481.03,231.65 L481.10,231.65 L481.16,231.65 L481.20,231.65 L481.23,231.65 L481.25,231.65 L481.27,231.65 L481.29,231.65 L481.30,231.65 L481.31,231.65 L481.32,231.65 L481.32,231.65 L481.33,231.65 L481.33,231.65 L481.34,231.65 L481.34,231.65 L481.34,231.65 L481.34,231.65 L481.34,231.65 L481.34,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M486,177.5 L481,166.5 L491,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M498.00,112.00 L506.24,116.64 L512.02,120.91 L517.21,125.91 L521.75,131.48 L525.64,137.54 L528.84,143.98 L531.35,150.73 L533.15,157.70 L534.24,164.81 L534.60,172.00 L534.24,179.19 L533.15,186.30 L531.35,193.27 L528.84,200.02 L525.64,206.46 L521.75,212.52 L517.21,218.09 L512.02,223.09 L506.24,227.36 L498.00,232.00" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M534.5,177.5 L529.5,166.5 L539.5,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <rect x="100" y="100" width="400" height="12" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="113" y1="106" x2="120" y2="106" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="116.5" y1="102.5" x2="116.5" y2="109.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="146.5" y1="106" x2="153.5" y2="106" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="150" y1="102.5" x2="150" y2="109.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="180" y1="106" x2="187" y2="106" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="183.5" y1="102.5" x2="183.5" y2="109.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="213" y1="106" x2="220" y2="106" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="216.5" y1="102.5" x2="216.5" y2="109.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="246.5" y1="106" x2="253.5" y2="106" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="250" y1="102.5" x2="250" y2="109.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="280" y1="106" x2="287" y2="106" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="283.5" y1="102.5" x2="283.5" y2="109.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="313" y1="106" x2="320" y2="106" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="316.5" y1="102.5" x2="316.5" y2="109.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="346.5" y1="106" x2="353.5" y2="106" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="350" y1="102.5" x2="350" y2="109.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="380" y1="106" x2="387" y2="106" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="383.5" y1="102.5" x2="383.5" y2="109.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="413" y1="106" x2="420" y2="106" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="416.5" y1="102.5" x2="416.5" y2="109.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="446.5" y1="106" x2="453.5" y2="106" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="450" y1="102.5" x2="450" y2="109.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="480" y1="106" x2="487" y2="106" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="483.5" y1="102.5" x2="483.5" y2="109.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="100" y="232" width="400" height="12" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="113" y1="238" x2="120" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="146.5" y1="238" x2="153.5" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="180" y1="238" x2="187" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="213" y1="238" x2="220" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="246.5" y1="238" x2="253.5" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="280" y1="238" x2="287" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="313" y1="238" x2="320" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="346.5" y1="238" x2="353.5" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="380" y1="238" x2="387" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="413" y1="238" x2="420" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="446.5" y1="238" x2="453.5" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="480" y1="238" x2="487" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="62" y="91.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$+$</div></foreignObject>
+  <foreignObject x="62" y="223.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$-$</div></foreignObject>
+  <circle cx="212" cy="138" r="12" fill="#f2a69c" stroke="#1f2933" stroke-width="2"/>
+  <line x1="206" y1="138" x2="218" y2="138" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="212" y1="132" x2="212" y2="144" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="212" y1="148" x2="212" y2="175" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M212,189 L205,174 L219,174 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="224" y="161.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{F}$</span></div></foreignObject>
+  <circle cx="408" cy="178" r="12" fill="#f2a69c" stroke="#1f2933" stroke-width="2"/>
+  <line x1="402" y1="178" x2="414" y2="178" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="408" y1="172" x2="408" y2="184" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="408" y1="188" x2="408" y2="215" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M408,229 L401,214 L415,214 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="420" y="201.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{F}$</span></div></foreignObject>
+  <foreignObject x="556" y="157.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{E}$</div></foreignObject>
+</svg></figure><iframe data-src="fy6-11-sim.html" title="Mittaa voima eri kohdissa"></iframe></div><aside class="notes"><p>Muuta vain korkeutta $h$ (<span class="nw">$U = 2{,}0\,\text{kV}$,</span> <span class="nw">$d = 4{,}0\,\text{cm}$,</span> <span class="nw">$q = +2{,}0\,\text{nC}$,</span> $x = 0$). Muuta sitten varausta <span class="nw">$q$,</span> myös negatiiviseksi.</p></aside></section>
+<section class="slide k-muisti haspen" id="voimakkuus"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Sähkökentän voimakkuus</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><p><b>Testivaraus</b> $q$ on pieni positiivinen varaus. Kentän voimakkuus on siihen kohdistuva voima varausta kohti.</p><div class="math key f" data-f="e">$$\overline{E} = \frac{\overline{F}}{q}$$</div><dl class="sym long f" data-f="e"><div><dt>$\overline{E}$</dt><dd>sähkökentän voimakkuus ($\text{N/C}$)</dd></div><div><dt>$\overline{F}$</dt><dd>sähköinen voima ($\text{N}$)</dd></div><div><dt>$q$</dt><dd>testivaraus ($\text{C}$)</dd></div></dl><p class="f">Voima varaukseen: <span class="nw">$\overline{F} = q\overline{E}$.</span> Jos <span class="nw">$q &lt; 0$,</span> voima osoittaa kenttää vastaan.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="10 0 580 310" role="img" aria-label="Kaksi kaavakuvaa vierekkäin, ei mittakaavassa. Kummassakin vasemmalla on suuri positiivinen varaus Q ja sen oikealla puolella kohta P, johon on tuotu pieni testivaraus. Kohdan P sähkökentän vihreä nuoli E osoittaa kummassakin kuvassa oikealle, poispäin varauksesta Q. Vasemmassa kuvassa testivaraus on positiivinen, ja siihen kohdistuvan voiman punainen nuoli F osoittaa samaan suuntaan kuin kenttä. Oikeassa kuvassa testivaraus on negatiivinen, ja voiman nuoli osoittaa vastakkaiseen suuntaan, kohti varausta Q." style="max-width:100%;font-size:24px">
+  <line x1="300" y1="20" x2="300" y2="310" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <foreignObject x="20" y="19.5" width="260" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{positiivinen } q$</div></foreignObject>
+  <circle cx="62" cy="170" r="26" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="51" y1="170" x2="73" y2="170" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="62" y1="159" x2="62" y2="181" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <foreignObject x="47" y="207.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$Q$</div></foreignObject>
+  <circle cx="180" cy="170" r="12" fill="#f2a69c" stroke="#1f2933" stroke-width="2"/>
+  <line x1="174" y1="170" x2="186" y2="170" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="180" y1="164" x2="180" y2="176" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <foreignObject x="165" y="191.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$P$</div></foreignObject>
+  <line x1="180" y1="112" x2="251" y2="112" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M266,112 L250,119 L250,105 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="210" y="69.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e">$\overline{E}$</div></foreignObject>
+  <line x1="192" y1="170" x2="261" y2="170" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M276,170 L260,177 L260,163 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="224" y="127.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <foreignObject x="65" y="265.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\overline{F} = q\overline{E}$</div></foreignObject>
+  <foreignObject x="320" y="19.5" width="260" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{negatiivinen } q$</div></foreignObject>
+  <circle cx="362" cy="170" r="26" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="351" y1="170" x2="373" y2="170" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="362" y1="159" x2="362" y2="181" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <foreignObject x="347" y="207.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$Q$</div></foreignObject>
+  <circle cx="480" cy="170" r="12" fill="#d0e6fb" stroke="#1f2933" stroke-width="2"/>
+  <line x1="474" y1="170" x2="486" y2="170" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <foreignObject x="465" y="191.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$P$</div></foreignObject>
+  <line x1="480" y1="112" x2="551" y2="112" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M566,112 L550,119 L550,105 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="510" y="69.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e">$\overline{E}$</div></foreignObject>
+  <line x1="468" y1="170" x2="403" y2="170" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M388,170 L404,163 L404,177 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="400" y="127.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <foreignObject x="365" y="265.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\overline{F} = q\overline{E}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ennusta" id="testivaraus"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Testivaraus kaksinkertaistetaan. Muuttuuko kentän voimakkuus?</h2></header><div class="cols c46"><div class="stack"><p>Varaukseen $2{,}0\,\text{nC}$ kohdistuu voima <span class="nw">$100\,\mu\text{N}$.</span> Samaan kohtaan tuodaan varaus <span class="nw">$4{,}0\,\text{nC}$.</span></p><p class="f" data-f="a"><b>Ei muutu.</b> Voima kaksinkertaistuu, mutta osamäärä pysyy samana.</p><div class="math f">$$E = \frac{100\,\mu\text{N}}{2{,}0\,\text{nC}} = \frac{200\,\mu\text{N}}{4{,}0\,\text{nC}}$$</div><div class="ans f"><span class="ans-l">Vastaus</span> <span class="ul2">$E = 5{,}0 \cdot 10^{4}\,\text{N/C}$</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="10 30 580 320" role="img" aria-label="Sama kohta levyjen välissä kahdesti: vasemmalla testivaraus q ja voima F, oikealla testivaraus 2q ja kaksi kertaa niin pitkä voima 2F." style="max-width:100%;font-size:34px">
+  <line x1="77" y1="86" x2="77" y2="282" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M77,294 L71,281 L83,281 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="132" y1="86" x2="132" y2="282" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M132,294 L126,281 L138,281 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="187" y1="86" x2="187" y2="282" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M187,294 L181,281 L193,281 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="242" y1="86" x2="242" y2="282" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M242,294 L236,281 L248,281 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <rect x="40" y="64" width="220" height="16" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="55" y1="72" x2="62" y2="72" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="58.5" y1="68.5" x2="58.5" y2="75.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="91.5" y1="72" x2="98.5" y2="72" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="95" y1="68.5" x2="95" y2="75.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="128" y1="72" x2="135" y2="72" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="131.5" y1="68.5" x2="131.5" y2="75.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="165" y1="72" x2="172" y2="72" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="168.5" y1="68.5" x2="168.5" y2="75.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="201.5" y1="72" x2="208.5" y2="72" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="205" y1="68.5" x2="205" y2="75.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="238" y1="72" x2="245" y2="72" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="241.5" y1="68.5" x2="241.5" y2="75.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="40" y="300" width="220" height="16" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="55" y1="308" x2="62" y2="308" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="91.5" y1="308" x2="98.5" y2="308" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="128" y1="308" x2="135" y2="308" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="165" y1="308" x2="172" y2="308" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="201.5" y1="308" x2="208.5" y2="308" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="238" y1="308" x2="245" y2="308" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="122" cy="130" r="18" fill="#f2a69c" stroke="#1f2933" stroke-width="2"/>
+  <line x1="113" y1="130" x2="131" y2="130" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="122" y1="121" x2="122" y2="139" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <foreignObject x="50" y="108.5" width="48" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$q$</span></div></foreignObject>
+  <line x1="122" y1="146" x2="122" y2="183" stroke="#c92a2a" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M122,206 L111,182 L133,182 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="136" y="156" width="56" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{F}$</span></div></foreignObject>
+  <line x1="377" y1="86" x2="377" y2="282" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M377,294 L371,281 L383,281 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="432" y1="86" x2="432" y2="282" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M432,294 L426,281 L438,281 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="487" y1="86" x2="487" y2="282" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M487,294 L481,281 L493,281 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="542" y1="86" x2="542" y2="282" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M542,294 L536,281 L548,281 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <rect x="340" y="64" width="220" height="16" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="355" y1="72" x2="362" y2="72" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="358.5" y1="68.5" x2="358.5" y2="75.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="391.5" y1="72" x2="398.5" y2="72" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="395" y1="68.5" x2="395" y2="75.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="428" y1="72" x2="435" y2="72" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="431.5" y1="68.5" x2="431.5" y2="75.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="465" y1="72" x2="472" y2="72" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="468.5" y1="68.5" x2="468.5" y2="75.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="501.5" y1="72" x2="508.5" y2="72" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="505" y1="68.5" x2="505" y2="75.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="538" y1="72" x2="545" y2="72" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="541.5" y1="68.5" x2="541.5" y2="75.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="340" y="300" width="220" height="16" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="355" y1="308" x2="362" y2="308" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="391.5" y1="308" x2="398.5" y2="308" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="428" y1="308" x2="435" y2="308" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="465" y1="308" x2="472" y2="308" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="501.5" y1="308" x2="508.5" y2="308" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="538" y1="308" x2="545" y2="308" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="422" cy="130" r="18" fill="#f2a69c" stroke="#1f2933" stroke-width="2"/>
+  <line x1="413" y1="130" x2="431" y2="130" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="422" y1="121" x2="422" y2="139" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <foreignObject x="350" y="108.5" width="48" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$2q$</span></div></foreignObject>
+  <g class="f" data-f="a">
+  <line x1="422" y1="146" x2="422" y2="243" stroke="#c92a2a" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M422,266 L411,242 L433,242 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="436" y="186" width="56" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$2\overline{F}$</span></div></foreignObject>
+  </g>
+</svg></figure></div></div></div><aside class="notes"><p>Kysy ensin voima uudella varauksella. Suure $E$ kuvaa kohtaa, ei testivarausta.</p></aside></section>
+<section class="slide k-tilanne" id="viivat"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Tilanne</span><h2>Kenttäviivat</h2></header><div class="cols c46"><div class="stack"><ul><li class="f">Suunta on positiiviseen varaukseen kohdistuvan voiman suunta.</li><li class="f">Viivat lähtevät <b>positiivisista</b> varauksista ja päättyvät <b>negatiivisiin</b>.</li><li class="f">Tiheässä kohdassa kenttä on voimakas.</li><li class="f">Viivat eivät leikkaa toisiaan.</li></ul><p class="f">Kenttäviiva <b>ei</b> ole varauksen rata.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="10 0 590 340" role="img" aria-label="Kaksi kenttäviivakuvaa vierekkäin, kaavakuva. Vasemmalla positiivinen pistevaraus, josta lähtee tasaisesti joka suuntaan kaksitoista vihreää suoraa kenttäviivaa nuolet ulospäin. Oikealla positiivinen ja yhtä suuri negatiivinen varaus vierekkäin. Positiivisesta varauksesta lähtee kaksitoista kenttäviivaa ja negatiiviseen päättyy kaksitoista; kuva on peilisymmetrinen. Viivat eivät leikkaa toisiaan." style="max-width:100%;font-size:24px">
+  <line x1="240" y1="20" x2="240" y2="320" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <polyline points="156,173.5 197.5,184.5 229.5,193" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M203,186 L191,188 L193.5,178 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="147.5,187.5 178,218 201.5,241.5" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M182,222 L170.5,217.5 L177.5,210.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="133.5,196 144.5,237.5 153,269.5" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M146,243 L138,233.5 L148,231 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="116.5,196 105.5,237.5 97,269.5" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M104,243 L102,231 L112,233.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="102.5,187.5 72,218 48.5,241.5" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M68,222 L72.5,210.5 L79.5,217.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="94,173.5 52.5,184.5 20.5,193" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M47,186 L56.5,178 L59,188 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="94,156.5 52.5,145.5 20.5,137" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M47,144 L59,142 L56.5,152 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="102.5,142.5 72,112 48.5,88.5" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M68,108 L79.5,112.5 L72.5,119.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="116.5,134 105.5,92.5 97,60.5" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M104,87 L112,96.5 L102,99 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="133.5,134 144.5,92.5 153,60.5" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M146,87 L148,99 L138,96.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="147.5,142.5 178,112 201.5,88.5" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M182,108 L177.5,119.5 L170.5,112.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="156,156.5 197.5,145.5 229.5,137" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M203,144 L193.5,152 L191,142 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <circle cx="125" cy="165" r="22" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="114" y1="165" x2="136" y2="165" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="125" y1="154" x2="125" y2="176" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <foreignObject x="95" y="301.5" width="60" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+Q$</div></foreignObject>
+  <polyline points="378,171 384,172.5 390,174 395.5,175 401.5,176 407.5,177 413.5,177.5 419.5,177.5 420,177.5 420.5,177.5 426.5,177.5 432.5,177 438.5,176 444.5,175 450,174 456,172.5 462,171" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M425.5,177.5 L414.5,182.5 L414.5,172.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="372,182 376.5,186 381,190 385.5,193.5 390.5,197 396,200 401.5,202.5 407,204.5 413,205.5 419,206.5 420,206.5 421,206.5 427,205.5 433,204.5 438.5,202.5 444,200 449.5,197 454.5,193.5 459,190 463.5,186 468,182" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M425.5,206.5 L414.5,211.5 L414.5,201.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="361,188 363,194 365,199.5 367.5,205 370,210.5 372.5,216 375.5,221 379,226 383,230.5 387.5,234.5 392,238.5 397,242 402.5,244.5 408,246.5 413.5,248 419.5,248.5 420,248.5 420.5,248.5 426.5,248 432,246.5 437.5,244.5 443,242 448,238.5 452.5,234.5 457,230.5 461,226 464.5,221 467.5,216 470,210.5 472.5,205 475,199.5 477,194 479,188" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M425.5,248.5 L414.5,253.5 L414.5,243.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="349,188 347.5,194 346,200 345,206 344.5,211.5 343.5,217.5 343,223.5 342.5,229.5 342.5,235.5 343,241.5 343,247.5 344,253.5 345,259.5 346,265.5 347.5,271 349.5,277 351.5,282.5 354,288 356.5,293.5" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M343,247 L337.5,236.5 L347.5,236 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="483.5,293.5 486,288 488.5,282.5 490.5,277 492.5,271 494,265.5 495,259.5 496,253.5 497,247.5 497,241.5 497.5,235.5 497.5,229.5 497,223.5 496.5,217.5 495.5,211.5 495,206 494,200 492.5,194 491,188" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M497.5,236 L502,247.5 L492,247 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="338,182 334,186.5 330,190.5 325.5,195 322,199.5 318,204 314,209 310,213.5 306.5,218 303,223 299.5,228 296,233 292.5,237.5 289.5,243 286,248 283,253 280,258 277.5,263.5 274.5,269 272,274 269.5,279.5 267,285 264.5,290.5 263,293.5" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M289.5,242.5 L291.5,230.5 L300,236 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="577,293.5 575.5,290.5 573,285 570.5,279.5 568,274 565.5,269 562.5,263.5 560,258 557,253 554,248 550.5,243 547.5,237.5 544,233 540.5,228 537,223 533.5,218 530,213.5 526,209 522,204 518,199.5 514.5,195 510,190.5 506,186.5 502,182" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M541,228 L551,234.5 L543,240 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="332,171 326,173 320.5,174.5 314.5,176 308.5,177.5 303,179.5 297,181 291.5,183 285.5,184.5 280,186.5 274.5,188.5 268.5,190 263,192 257,194 251.5,196 250,196.5" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M280.5,186.5 L289.5,178.5 L292.5,187.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="590,196.5 588.5,196 583,194 577,192 571.5,190 565.5,188.5 560,186.5 554.5,184.5 548.5,183 543,181 537,179.5 531.5,177.5 525.5,176 519.5,174.5 514,173 508,171" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M543.5,181.5 L555,179.5 L552.5,189 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="332,159 326,157 320.5,155.5 314.5,154 308.5,152.5 303,150.5 297,149 291.5,147 285.5,145.5 280,143.5 274.5,141.5 268.5,140 263,138 257,136 251.5,134 250,133.5" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M280.5,143.5 L292.5,142.5 L289.5,151.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="590,133.5 588.5,134 583,136 577,138 571.5,140 565.5,141.5 560,143.5 554.5,145.5 548.5,147 543,149 537,150.5 531.5,152.5 525.5,154 519.5,155.5 514,157 508,159" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M543.5,148.5 L552.5,141 L555,150.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="338,148 334,143.5 330,139.5 325.5,135 322,130.5 318,126 314,121 310,116.5 306.5,112 303,107 299.5,102 296,97 292.5,92.5 289.5,87 286,82 283,77 280,72 277.5,66.5 274.5,61 272,56 269.5,50.5 267,45 264.5,39.5 263,36.5" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M289.5,87.5 L300,94 L291.5,99.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="577,36.5 575.5,39.5 573,45 570.5,50.5 568,56 565.5,61 562.5,66.5 560,72 557,77 554,82 550.5,87 547.5,92.5 544,97 540.5,102 537,107 533.5,112 530,116.5 526,121 522,126 518,130.5 514.5,135 510,139.5 506,143.5 502,148" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M541,102 L543,90 L551,95.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="349,142 347.5,136 346,130 345,124 344.5,118.5 343.5,112.5 343,106.5 342.5,100.5 342.5,94.5 343,88.5 343,82.5 344,76.5 345,70.5 346,64.5 347.5,59 349.5,53 351.5,47.5 354,42 356.5,36.5" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M343,83 L347.5,94 L337.5,93.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="483.5,36.5 486,42 488.5,47.5 490.5,53 492.5,59 494,64.5 495,70.5 496,76.5 497,82.5 497,88.5 497.5,94.5 497.5,100.5 497,106.5 496.5,112.5 495.5,118.5 495,124 494,130 492.5,136 491,142" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M497.5,94 L492,83 L502,82.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="361,142 363,136 365,130.5 367.5,125 370,119.5 372.5,114 375.5,109 379,104 383,99.5 387.5,95.5 392,91.5 397,88 402.5,85.5 408,83.5 413.5,82 419.5,81.5 420,81.5 420.5,81.5 426.5,82 432,83.5 437.5,85.5 443,88 448,91.5 452.5,95.5 457,99.5 461,104 464.5,109 467.5,114 470,119.5 472.5,125 475,130.5 477,136 479,142" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M425.5,81.5 L414.5,86.5 L414.5,76.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="372,148 376.5,144 381,140 385.5,136.5 390.5,133 396,130 401.5,127.5 407,125.5 413,124.5 419,123.5 420,123.5 421,123.5 427,124.5 433,125.5 438.5,127.5 444,130 449.5,133 454.5,136.5 459,140 463.5,144 468,148" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M425.5,123.5 L414.5,128.5 L414.5,118.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <polyline points="378,159 384,157.5 390,156 395.5,155 401.5,154 407.5,153 413.5,152.5 419.5,152.5 420,152.5 420.5,152.5 426.5,152.5 432.5,153 438.5,154 444.5,155 450,156 456,157.5 462,159" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M425.5,152.5 L414.5,157.5 L414.5,147.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <circle cx="355" cy="165" r="22" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="344" y1="165" x2="366" y2="165" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="355" y1="154" x2="355" y2="176" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <circle cx="485" cy="165" r="22" fill="#d0e6fb" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="474" y1="165" x2="496" y2="165" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <foreignObject x="335" y="301.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+Q \text{ ja } -Q$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Kysy: miksi kaksi viivaa ei voi leikata? Leikkauskohdassa kentällä olisi kaksi suuntaa. Kenttää on myös viivojen välissä.</p></aside></section>
+<section class="slide k-muisti haspen" id="homogeeninen"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Homogeeninen kenttä</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p>Levyt ovat laajat, yhdensuuntaiset ja kytketty jännitelähteeseen.</p><p class="f">Levyjen välissä kentän <b>voimakkuus ja suunta ovat samat kaikkialla</b>: kenttä on <b>homogeeninen</b>.</p><p class="f">Varaukseen kohdistuva voima ei riipu siitä, kuinka lähellä levyä se on.</p><p class="f">Levyjen päissä kenttäviivat kaartuvat ja harvenevat.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="55 30 530 290" role="img" aria-label="Kaavakuva: kaksi vaakasuoraa yhdensuuntaista metallilevyä. Ylemmässä levyssä on positiivista ja alemmassa negatiivista varausta. Vihreät kenttäviivat kulkevat ylemmästä levystä alempaan. Levyjen välissä viivat ovat suoria, yhdensuuntaisia ja tasavälein, joten kenttä on homogeeninen. Levyjen päissä viivat kaartuvat ulospäin ja harvenevat. Levyjen välissä on kaksi samanlaista positiivista palloa eri kohdissa, ja kumpaankin kohdistuu yhtä suuri punainen voimanuoli F alaspäin, kentän suuntaan." style="max-width:100%;font-size:24px">
+  <path d="M102.00,112.00 L93.76,116.64 L87.98,120.91 L82.79,125.91 L78.25,131.48 L74.36,137.54 L71.16,143.98 L68.65,150.73 L66.85,157.70 L65.76,164.81 L65.40,172.00 L65.76,179.19 L66.85,186.30 L68.65,193.27 L71.16,200.02 L74.36,206.46 L78.25,212.52 L82.79,218.09 L87.98,223.09 L93.76,227.36 L102.00,232.00" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M65.5,177.5 L60.5,166.5 L70.5,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.65,112.35 L118.66,112.35 L118.66,112.35 L118.66,112.35 L118.66,112.35 L118.66,112.35 L118.66,112.35 L118.67,112.35 L118.67,112.35 L118.68,112.35 L118.68,112.35 L118.69,112.35 L118.70,112.35 L118.71,112.35 L118.73,112.35 L118.75,112.35 L118.77,112.35 L118.80,112.35 L118.84,112.35 L118.90,112.35 L118.97,112.35 L119.06,112.35 L119.19,112.36 L119.39,112.36 L119.69,112.37 L120.23,112.40 L120.49,114.81 L119.99,122.00 L119.04,129.13 L117.87,136.24 L116.70,143.34 L115.66,150.46 L114.87,157.62 L114.37,164.80 L114.20,172.00 L114.37,179.20 L114.87,186.38 L115.66,193.54 L116.70,200.66 L117.87,207.76 L119.04,214.87 L119.99,222.00 L120.49,229.19 L120.23,231.60 L119.69,231.63 L119.39,231.64 L119.19,231.64 L119.06,231.65 L118.97,231.65 L118.90,231.65 L118.84,231.65 L118.80,231.65 L118.77,231.65 L118.75,231.65 L118.73,231.65 L118.71,231.65 L118.70,231.65 L118.69,231.65 L118.68,231.65 L118.68,231.65 L118.67,231.65 L118.67,231.65 L118.66,231.65 L118.66,231.65 L118.66,231.65 L118.66,231.65 L118.66,231.65 L118.66,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65 L118.65,231.65" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M114,177.5 L109,166.5 L119,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M151.23,112.00 L151.05,121.61 L150.91,128.81 L150.72,136.01 L150.51,143.21 L150.31,150.40 L150.15,157.60 L150.04,164.80 L150.00,172.00 L150.04,179.20 L150.15,186.40 L150.31,193.60 L150.51,200.79 L150.72,207.99 L150.91,215.19 L151.05,222.39 L151.23,232.00" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M150,177.5 L145,166.5 L155,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M183.82,112.00 L183.78,121.60 L183.76,128.80 L183.73,136.00 L183.69,143.20 L183.66,150.40 L183.63,157.60 L183.61,164.80 L183.60,172.00 L183.61,179.20 L183.63,186.40 L183.66,193.60 L183.69,200.80 L183.73,208.00 L183.76,215.20 L183.78,222.40 L183.82,232.00" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M183.5,177.5 L178.5,166.5 L188.5,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M216.84,112.00 L216.83,121.60 L216.83,128.80 L216.82,136.00 L216.82,143.20 L216.81,150.40 L216.80,157.60 L216.80,164.80 L216.80,172.00 L216.80,179.20 L216.80,186.40 L216.81,193.60 L216.82,200.80 L216.82,208.00 L216.83,215.20 L216.83,222.40 L216.84,232.00" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M217,177.5 L212,166.5 L221.5,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M250.01,112.00 L250.01,121.60 L250.00,128.80 L250.00,136.00 L250.00,143.20 L250.00,150.40 L250.00,157.60 L250.00,164.80 L250.00,172.00 L250.00,179.20 L250.00,186.40 L250.00,193.60 L250.00,200.80 L250.00,208.00 L250.00,215.20 L250.01,222.40 L250.01,232.00" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M250,177.5 L245,166.5 L255,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M283.20,112.00 L283.20,121.60 L283.20,128.80 L283.20,136.00 L283.20,143.20 L283.20,150.40 L283.20,157.60 L283.20,164.80 L283.20,172.00 L283.20,179.20 L283.20,186.40 L283.20,193.60 L283.20,200.80 L283.20,208.00 L283.20,215.20 L283.20,222.40 L283.20,232.00" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M283,177.5 L278,166.5 L288,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M316.80,112.00 L316.80,121.60 L316.80,128.80 L316.80,136.00 L316.80,143.20 L316.80,150.40 L316.80,157.60 L316.80,164.80 L316.80,172.00 L316.80,179.20 L316.80,186.40 L316.80,193.60 L316.80,200.80 L316.80,208.00 L316.80,215.20 L316.80,222.40 L316.80,232.00" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M317,177.5 L312,166.5 L322,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M349.99,112.00 L349.99,121.60 L350.00,128.80 L350.00,136.00 L350.00,143.20 L350.00,150.40 L350.00,157.60 L350.00,164.80 L350.00,172.00 L350.00,179.20 L350.00,186.40 L350.00,193.60 L350.00,200.80 L350.00,208.00 L350.00,215.20 L349.99,222.40 L349.99,232.00" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M350,177.5 L345,166.5 L355,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M383.16,112.00 L383.17,121.60 L383.17,128.80 L383.18,136.00 L383.18,143.20 L383.19,150.40 L383.20,157.60 L383.20,164.80 L383.20,172.00 L383.20,179.20 L383.20,186.40 L383.19,193.60 L383.18,200.80 L383.18,208.00 L383.17,215.20 L383.17,222.40 L383.16,232.00" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M383,177.5 L378.5,166.5 L388,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M416.18,112.00 L416.22,121.60 L416.24,128.80 L416.27,136.00 L416.31,143.20 L416.34,150.40 L416.37,157.60 L416.39,164.80 L416.40,172.00 L416.39,179.20 L416.37,186.40 L416.34,193.60 L416.31,200.80 L416.27,208.00 L416.24,215.20 L416.22,222.40 L416.18,232.00" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M416.5,177.5 L411.5,166.5 L421.5,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M448.77,112.00 L448.95,121.61 L449.09,128.81 L449.28,136.01 L449.49,143.21 L449.69,150.40 L449.85,157.60 L449.96,164.80 L450.00,172.00 L449.96,179.20 L449.85,186.40 L449.69,193.60 L449.49,200.79 L449.28,207.99 L449.09,215.19 L448.95,222.39 L448.77,232.00" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M450,177.5 L445,166.5 L455,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.35,112.35 L481.34,112.35 L481.34,112.35 L481.34,112.35 L481.34,112.35 L481.34,112.35 L481.34,112.35 L481.33,112.35 L481.33,112.35 L481.32,112.35 L481.32,112.35 L481.31,112.35 L481.30,112.35 L481.29,112.35 L481.27,112.35 L481.25,112.35 L481.23,112.35 L481.20,112.35 L481.16,112.35 L481.10,112.35 L481.03,112.35 L480.94,112.35 L480.81,112.36 L480.61,112.36 L480.31,112.37 L479.77,112.40 L479.51,114.81 L480.01,122.00 L480.96,129.13 L482.13,136.24 L483.30,143.34 L484.34,150.46 L485.13,157.62 L485.63,164.80 L485.80,172.00 L485.63,179.20 L485.13,186.38 L484.34,193.54 L483.30,200.66 L482.13,207.76 L480.96,214.87 L480.01,222.00 L479.51,229.19 L479.77,231.60 L480.31,231.63 L480.61,231.64 L480.81,231.64 L480.94,231.65 L481.03,231.65 L481.10,231.65 L481.16,231.65 L481.20,231.65 L481.23,231.65 L481.25,231.65 L481.27,231.65 L481.29,231.65 L481.30,231.65 L481.31,231.65 L481.32,231.65 L481.32,231.65 L481.33,231.65 L481.33,231.65 L481.34,231.65 L481.34,231.65 L481.34,231.65 L481.34,231.65 L481.34,231.65 L481.34,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65 L481.35,231.65" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M486,177.5 L481,166.5 L491,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M498.00,112.00 L506.24,116.64 L512.02,120.91 L517.21,125.91 L521.75,131.48 L525.64,137.54 L528.84,143.98 L531.35,150.73 L533.15,157.70 L534.24,164.81 L534.60,172.00 L534.24,179.19 L533.15,186.30 L531.35,193.27 L528.84,200.02 L525.64,206.46 L521.75,212.52 L517.21,218.09 L512.02,223.09 L506.24,227.36 L498.00,232.00" fill="none" stroke="#2b8a3e" stroke-width="2" stroke-linejoin="round" stroke-linejoin="round"/>
+  <path d="M534.5,177.5 L529.5,166.5 L539.5,166.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <rect x="100" y="100" width="400" height="12" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="113" y1="106" x2="120" y2="106" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="116.5" y1="102.5" x2="116.5" y2="109.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="146.5" y1="106" x2="153.5" y2="106" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="150" y1="102.5" x2="150" y2="109.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="180" y1="106" x2="187" y2="106" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="183.5" y1="102.5" x2="183.5" y2="109.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="213" y1="106" x2="220" y2="106" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="216.5" y1="102.5" x2="216.5" y2="109.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="246.5" y1="106" x2="253.5" y2="106" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="250" y1="102.5" x2="250" y2="109.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="280" y1="106" x2="287" y2="106" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="283.5" y1="102.5" x2="283.5" y2="109.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="313" y1="106" x2="320" y2="106" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="316.5" y1="102.5" x2="316.5" y2="109.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="346.5" y1="106" x2="353.5" y2="106" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="350" y1="102.5" x2="350" y2="109.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="380" y1="106" x2="387" y2="106" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="383.5" y1="102.5" x2="383.5" y2="109.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="413" y1="106" x2="420" y2="106" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="416.5" y1="102.5" x2="416.5" y2="109.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="446.5" y1="106" x2="453.5" y2="106" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="450" y1="102.5" x2="450" y2="109.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="480" y1="106" x2="487" y2="106" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="483.5" y1="102.5" x2="483.5" y2="109.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="100" y="232" width="400" height="12" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="113" y1="238" x2="120" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="146.5" y1="238" x2="153.5" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="180" y1="238" x2="187" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="213" y1="238" x2="220" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="246.5" y1="238" x2="253.5" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="280" y1="238" x2="287" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="313" y1="238" x2="320" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="346.5" y1="238" x2="353.5" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="380" y1="238" x2="387" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="413" y1="238" x2="420" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="446.5" y1="238" x2="453.5" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="480" y1="238" x2="487" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="62" y="91.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$+$</div></foreignObject>
+  <foreignObject x="62" y="223.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$-$</div></foreignObject>
+  <circle cx="212" cy="138" r="12" fill="#f2a69c" stroke="#1f2933" stroke-width="2"/>
+  <line x1="206" y1="138" x2="218" y2="138" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="212" y1="132" x2="212" y2="144" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="212" y1="148" x2="212" y2="175" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M212,189 L205,174 L219,174 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="224" y="161.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{F}$</span></div></foreignObject>
+  <circle cx="408" cy="178" r="12" fill="#f2a69c" stroke="#1f2933" stroke-width="2"/>
+  <line x1="402" y1="178" x2="414" y2="178" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="408" y1="172" x2="408" y2="184" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="408" y1="188" x2="408" y2="215" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M408,229 L401,214 L415,214 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="420" y="201.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{F}$</span></div></foreignObject>
+  <foreignObject x="556" y="157.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{E}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ennusta" id="profiili"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Kuinka kauas levyjen keskeltä kenttä on homogeeninen?</h2></header><div class="cols c46"><div class="stack"><p>Kuvaaja on levyjen puolivälin korkeudelta: <span class="nw">$U = 2{,}0\,\text{kV}$,</span> $d = 4{,}0\,\text{cm}$ ja levyn pää kohdassa <span class="nw">$x = 10\,\text{cm}$.</span></p><p class="f">Keskeltä noin <span class="nw">$7\,\text{cm}$:iin</span> kenttä on vakio, <span class="nw">$50\,\text{kV/m}$.</span></p><p class="f">Lähellä päätä ja levyjen ulkopuolella se heikkenee.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 340" role="img" aria-label="Kuvaaja mittakaavassa, laskettu simulaation levymallilla: sähkökentän voimakkuus E kilovoltteina metriä kohti levyjen puolivälin korkeudella kohdan x funktiona, kun jännite on 2,0 kV ja levyjen etäisyys 4,0 cm. Levyjen keskikohta on x = 0 ja levyn pää x = 10 cm. Välillä 0–7 cm kentän voimakkuus on vakio 50 kV/m, joka on U jaettuna d:llä. Lähellä levyn päätä se alkaa pienetä, levyn päässä se on noin 38 kV/m ja levyjen ulkopuolella 14 cm:n kohdalla enää noin 9 kV/m." style="max-width:100%;font-size:24px">
+  <line x1="151.5" y1="280" x2="151.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="207" y1="280" x2="207" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="262.5" y1="280" x2="262.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="317.5" y1="280" x2="317.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="373" y1="280" x2="373" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="428.5" y1="280" x2="428.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="484" y1="280" x2="484" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="243.5" x2="484" y2="243.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="206.5" x2="484" y2="206.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="170" x2="484" y2="170" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="133.5" x2="484" y2="133.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="96.5" x2="484" y2="96.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="60" x2="484" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="95" y1="280" x2="498" y2="280" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M510,280 L497,286 L497,274 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="96" y1="281" x2="96" y2="46" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M96,34 L102,47 L90,47 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="151.5" y1="280" x2="151.5" y2="287" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="141.5" y="289.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2$</div></foreignObject>
+  <line x1="207" y1="280" x2="207" y2="287" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="197" y="289.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$4$</div></foreignObject>
+  <line x1="262.5" y1="280" x2="262.5" y2="287" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="252.5" y="289.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$6$</div></foreignObject>
+  <line x1="317.5" y1="280" x2="317.5" y2="287" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="307.5" y="289.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$8$</div></foreignObject>
+  <line x1="373" y1="280" x2="373" y2="287" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="356.5" y="289.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$10$</div></foreignObject>
+  <line x1="428.5" y1="280" x2="428.5" y2="287" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="412" y="289.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$12$</div></foreignObject>
+  <line x1="484" y1="280" x2="484" y2="287" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="467.5" y="289.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$14$</div></foreignObject>
+  <line x1="89" y1="243.5" x2="96" y2="243.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="51" y="229" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$10$</div></foreignObject>
+  <line x1="89" y1="206.5" x2="96" y2="206.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="51" y="192" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$20$</div></foreignObject>
+  <line x1="89" y1="170" x2="96" y2="170" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="51" y="155.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$30$</div></foreignObject>
+  <line x1="89" y1="133.5" x2="96" y2="133.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="51" y="119" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$40$</div></foreignObject>
+  <line x1="89" y1="96.5" x2="96" y2="96.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="51" y="82" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$50$</div></foreignObject>
+  <line x1="89" y1="60" x2="96" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="51" y="45.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$60$</div></foreignObject>
+  <foreignObject x="66" y="285.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <foreignObject x="516" y="265.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$x\ (\text{cm})$</div></foreignObject>
+  <foreignObject x="86" y="3.5" width="99" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E\ (\text{kV/m})$</div></foreignObject>
+  <line x1="373" y1="60" x2="373" y2="280" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <foreignObject x="381" y="60" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{levyn pää}$</span></div></foreignObject>
+  <line x1="96" y1="96.5" x2="290" y2="96.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <polyline points="96,96.5 123.5,96.5 151.5,96.5 179,96.5 207,96.5 234.5,96.5 262.5,97 290,97.5 304,98 317.5,100 331.5,103.5 345.5,110.5 359.5,123 373,141 387,162.5 401,183.5 414.5,201.5 428.5,215.5 456.5,235 484,247" fill="none" stroke="#2b8a3e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="106.5" y="60" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$E = \tfrac{U}{d}$</span></div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Kuvaaja on laskettu simulaation levymallilla. Voit näyttää saman kokeessa siirtämällä palloa kohdasta $x = 0$ kohtaan <span class="nw">$x = 12\,\text{cm}$.</span></p></aside></section>
+<section class="slide k-muisti haspen" id="jannite"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Kenttä levyjen jännitteestä</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><p>Positiivinen varaus $q$ siirtyy positiiviselta levyltä negatiiviselle. Kenttä tekee työn:</p><div class="math f" data-f="w">$$W = Fd = qEd \qquad W = qU$$</div><p class="f">Kun työt merkitään yhtä suuriksi, $q$ supistuu:</p><div class="math key f" data-f="ud">$$E = \frac{U}{d}$$</div><p class="f" data-f="ud"><span class="nw">$U$:</span> levyjen välinen jännite ($\text{V}$)</p><p class="f" data-f="ud"><span class="nw">$d$:</span> levyjen etäisyys ($\text{m}$)</p><p class="f">Yksikkö: <span class="nw">$1\,\text{V/m} = 1\,\text{N/C}$.</span> Pätee vain homogeenisessa kentässä.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="12 60 590 270" role="img" aria-label="Kaavakuva, ei mittakaavassa: jännitelähde U on kytketty johtimilla kahteen vaakasuoraan levyyn, plusnapa ylempään ja miinusnapa alempaan. Levyjen etäisyys on d. Levyjen välissä vihreät kenttäviivat osoittavat alas. Positiivinen varaus q lähtee ylemmän levyn luota ja kulkee katkoviivaa pitkin alemmalle levylle. Siihen kohdistuu koko matkan sama punainen voima F, joka on q kertaa E ja osoittaa alas. Kun varaus kulkee matkan d, kenttä tekee työn F kertaa d, joka on yhtä suuri kuin q kertaa U." style="max-width:100%;font-size:24px">
+  <line x1="232" y1="96" x2="232" y2="234" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M232,244 L227,233 L237,233 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="280" y1="96" x2="280" y2="234" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M280,244 L275,233 L285,233 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="328" y1="96" x2="328" y2="234" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M328,244 L323,233 L333,233 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="376" y1="96" x2="376" y2="234" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M376,244 L371,233 L381,233 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="424" y1="96" x2="424" y2="234" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M424,244 L419,233 L429,233 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="472" y1="96" x2="472" y2="234" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M472,244 L467,233 L477,233 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <rect x="200" y="78" width="320" height="12" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="212.5" y1="84" x2="219.5" y2="84" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="216" y1="80.5" x2="216" y2="87.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="244.5" y1="84" x2="251.5" y2="84" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="248" y1="80.5" x2="248" y2="87.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="276.5" y1="84" x2="283.5" y2="84" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="280" y1="80.5" x2="280" y2="87.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="308.5" y1="84" x2="315.5" y2="84" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="312" y1="80.5" x2="312" y2="87.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="340.5" y1="84" x2="347.5" y2="84" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="344" y1="80.5" x2="344" y2="87.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="372.5" y1="84" x2="379.5" y2="84" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="376" y1="80.5" x2="376" y2="87.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="404.5" y1="84" x2="411.5" y2="84" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="408" y1="80.5" x2="408" y2="87.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="436.5" y1="84" x2="443.5" y2="84" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="440" y1="80.5" x2="440" y2="87.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="468.5" y1="84" x2="475.5" y2="84" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="472" y1="80.5" x2="472" y2="87.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="500.5" y1="84" x2="507.5" y2="84" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="504" y1="80.5" x2="504" y2="87.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="200" y="250" width="320" height="12" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="212.5" y1="256" x2="219.5" y2="256" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="244.5" y1="256" x2="251.5" y2="256" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="276.5" y1="256" x2="283.5" y2="256" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="308.5" y1="256" x2="315.5" y2="256" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="340.5" y1="256" x2="347.5" y2="256" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="372.5" y1="256" x2="379.5" y2="256" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="404.5" y1="256" x2="411.5" y2="256" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="436.5" y1="256" x2="443.5" y2="256" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="468.5" y1="256" x2="475.5" y2="256" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="500.5" y1="256" x2="507.5" y2="256" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <polyline points="200,84 92,84 92,163" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <polyline points="200,256 92,256 92,177" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="68" y1="163" x2="116" y2="163" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="80" y1="177" x2="104" y2="177" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <foreignObject x="28" y="155.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$U$</div></foreignObject>
+  <foreignObject x="122" y="135.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$+$</div></foreignObject>
+  <foreignObject x="122" y="175.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$-$</div></foreignObject>
+  <line x1="330" y1="112" x2="330" y2="240" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="330" cy="120" r="12" fill="#f2a69c" stroke="#1f2933" stroke-width="2"/>
+  <line x1="324" y1="120" x2="336" y2="120" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="330" y1="114" x2="330" y2="126" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <foreignObject x="284" y="105.5" width="26" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$q$</span></div></foreignObject>
+  <line x1="330" y1="132" x2="330" y2="180" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M330,194 L323,179 L337,179 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="342" y="157.5" width="130" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{F} = q\overline{E}$</span></div></foreignObject>
+  <line x1="552" y1="90" x2="552" y2="250" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="544" y1="90" x2="560" y2="90" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="544" y1="250" x2="560" y2="250" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="566" y="155.5" width="26" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$d$</div></foreignObject>
+  <foreignObject x="210" y="285.5" width="300" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$W = Fd = qEd = qU$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ennusta" id="laske"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Kuinka voimakas kenttä on levyjen välissä?</h2></header><div class="cols c46"><div class="stack"><p>Jännite on $600\,\text{V}$ ja levyjen etäisyys <span class="nw">$3{,}0\,\text{cm}$.</span> Laske itse.</p><div class="math f">$$E = \frac{U}{d} = \frac{600\,\text{V}}{0{,}030\,\text{m}}$$</div><div class="ans f"><span class="ans-l">Vastaus</span> <span class="ul2">$E = 2{,}0 \cdot 10^{4}\,\text{V/m}$</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="50 10 580 300" role="img" aria-label="Kaksi vaakasuoraa levyä, joiden välinen jännite on 600 volttia ja etäisyys 3,0 senttimetriä; vihreät kenttäviivat osoittavat alas." style="max-width:100%;font-size:34px">
+  <line x1="120" y1="96" x2="120" y2="252" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M120,264 L114,251 L126,251 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="180" y1="96" x2="180" y2="252" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M180,264 L174,251 L186,251 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="240" y1="96" x2="240" y2="252" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M240,264 L234,251 L246,251 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="300" y1="96" x2="300" y2="252" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M300,264 L294,251 L306,251 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="360" y1="96" x2="360" y2="252" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M360,264 L354,251 L366,251 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="420" y1="96" x2="420" y2="252" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M420,264 L414,251 L426,251 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <rect x="80" y="74" width="360" height="16" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="93" y1="82" x2="100" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="96.5" y1="78.5" x2="96.5" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="125.5" y1="82" x2="132.5" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="129" y1="78.5" x2="129" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="158.5" y1="82" x2="165.5" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="162" y1="78.5" x2="162" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="191" y1="82" x2="198" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="194.5" y1="78.5" x2="194.5" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="224" y1="82" x2="231" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="227.5" y1="78.5" x2="227.5" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="256.5" y1="82" x2="263.5" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="260" y1="78.5" x2="260" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="289" y1="82" x2="296" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="292.5" y1="78.5" x2="292.5" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="322" y1="82" x2="329" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="325.5" y1="78.5" x2="325.5" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="354.5" y1="82" x2="361.5" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="358" y1="78.5" x2="358" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="387.5" y1="82" x2="394.5" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="391" y1="78.5" x2="391" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="420" y1="82" x2="427" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="423.5" y1="78.5" x2="423.5" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="80" y="270" width="360" height="16" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="93" y1="278" x2="100" y2="278" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="125.5" y1="278" x2="132.5" y2="278" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="158.5" y1="278" x2="165.5" y2="278" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="191" y1="278" x2="198" y2="278" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="224" y1="278" x2="231" y2="278" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="256.5" y1="278" x2="263.5" y2="278" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="289" y1="278" x2="296" y2="278" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="322" y1="278" x2="329" y2="278" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="354.5" y1="278" x2="361.5" y2="278" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="387.5" y1="278" x2="394.5" y2="278" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="420" y1="278" x2="427" y2="278" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="470" y1="90" x2="470" y2="270" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="458" y1="90" x2="482" y2="90" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="458" y1="270" x2="482" y2="270" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="488" y="159.5" width="130" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$3{,}0\,\text{cm}$</div></foreignObject>
+  <foreignObject x="140" y="19.5" width="240" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$U = 600\,\text{V}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Tyypillinen virhe: etäisyyttä ei muunneta metreiksi.</p></aside></section>
+<section class="slide k-ennusta" id="etaisyys"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Ennusta</span><h2>Sama jännite, kaksinkertainen etäisyys. Miten voima muuttuu?</h2></header><div class="cols c46"><div class="stack"><p>Pallon varaus pysyy samana. Pallo on levyjen välissä, kaukana levyjen päistä.</p><ul><li>A: voima puolittuu</li><li>B: voima pysyy samana</li><li>C: voima kaksinkertaistuu</li></ul><p class="f"><b>A.</b> $E = U : d$ puolittuu, joten myös $F = qE$ puolittuu.</p><p class="f">Simulaatiossa <span class="nw">$2{,}0\,\text{cm}$:</span> $200\,\mu\text{N}$ ja <span class="nw">$4{,}0\,\text{cm}$:</span> <span class="nw">$100\,\mu\text{N}$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="20 15 610 340" role="img" aria-label="Kaksi levyparia samalla jännitteellä U: vasemman levyjen etäisyys on d ja oikean 2d. Kummassakin on sama positiivinen pallo." style="max-width:100%;font-size:34px">
+  <rect x="40" y="134" width="190" height="16" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="52.5" y1="142" x2="59.5" y2="142" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="56" y1="138.5" x2="56" y2="145.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="84" y1="142" x2="91" y2="142" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="87.5" y1="138.5" x2="87.5" y2="145.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="115.5" y1="142" x2="122.5" y2="142" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="119" y1="138.5" x2="119" y2="145.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="147.5" y1="142" x2="154.5" y2="142" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="151" y1="138.5" x2="151" y2="145.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="179" y1="142" x2="186" y2="142" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="182.5" y1="138.5" x2="182.5" y2="145.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="210.5" y1="142" x2="217.5" y2="142" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="214" y1="138.5" x2="214" y2="145.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="40" y="270" width="190" height="16" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="52.5" y1="278" x2="59.5" y2="278" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="84" y1="278" x2="91" y2="278" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="115.5" y1="278" x2="122.5" y2="278" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="147.5" y1="278" x2="154.5" y2="278" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="179" y1="278" x2="186" y2="278" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="210.5" y1="278" x2="217.5" y2="278" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="132" cy="210" r="18" fill="#f2a69c" stroke="#1f2933" stroke-width="2"/>
+  <line x1="123" y1="210" x2="141" y2="210" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="132" y1="201" x2="132" y2="219" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="252" y1="150" x2="252" y2="270" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="242" y1="150" x2="262" y2="150" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="242" y1="270" x2="262" y2="270" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="262" y="188.5" width="46" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$d$</div></foreignObject>
+  <foreignObject x="115" y="23.5" width="40" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$U$</div></foreignObject>
+  <rect x="340" y="74" width="190" height="16" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="352.5" y1="82" x2="359.5" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="356" y1="78.5" x2="356" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="384" y1="82" x2="391" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="387.5" y1="78.5" x2="387.5" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="415.5" y1="82" x2="422.5" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="419" y1="78.5" x2="419" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="447.5" y1="82" x2="454.5" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="451" y1="78.5" x2="451" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="479" y1="82" x2="486" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="482.5" y1="78.5" x2="482.5" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="510.5" y1="82" x2="517.5" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="514" y1="78.5" x2="514" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="340" y="330" width="190" height="16" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="352.5" y1="338" x2="359.5" y2="338" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="384" y1="338" x2="391" y2="338" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="415.5" y1="338" x2="422.5" y2="338" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="447.5" y1="338" x2="454.5" y2="338" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="479" y1="338" x2="486" y2="338" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="510.5" y1="338" x2="517.5" y2="338" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="432" cy="210" r="18" fill="#f2a69c" stroke="#1f2933" stroke-width="2"/>
+  <line x1="423" y1="210" x2="441" y2="210" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="432" y1="201" x2="432" y2="219" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="552" y1="90" x2="552" y2="330" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="90" x2="562" y2="90" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="330" x2="562" y2="330" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="562" y="188.5" width="46" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$2d$</div></foreignObject>
+  <foreignObject x="415" y="23.5" width="40" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$U$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Simulaatiossa <span class="nw">$U = 2{,}0\,\text{kV}$,</span> <span class="nw">$q = +2{,}0\,\text{nC}$,</span> <span class="nw">$h = 1{,}0\,\text{cm}$.</span> Levyt eivät ole pistevarauksia, joten neliötä ei tule.</p></aside></section>
+<section class="slide k-ennusta" id="elektroni"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Ennusta</span><h2>Elektroni tulee tyhjiössä levyjen väliin. Kumpaan suuntaan rata kaartuu?</h2></header><div class="cols "><div class="stack"><figure class="fig"><svg class="sfig" viewBox="20 50 580 250" role="img" aria-label="Elektroni tulee vasemmalta vaakasuorassa kahden levyn väliin; ylempi levy on positiivinen, alempi negatiivinen." style="max-width:100%;font-size:24px">
+  <line x1="176" y1="102" x2="176" y2="240" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M176,250 L171,239 L181,239 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="232" y1="102" x2="232" y2="240" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M232,250 L227,239 L237,239 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="288" y1="102" x2="288" y2="240" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M288,250 L283,239 L293,239 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="344" y1="102" x2="344" y2="240" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M344,250 L339,239 L349,239 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="400" y1="102" x2="400" y2="240" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M400,250 L395,239 L405,239 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="456" y1="102" x2="456" y2="240" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M456,250 L451,239 L461,239 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="512" y1="102" x2="512" y2="240" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M512,250 L507,239 L517,239 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <rect x="150" y="84" width="380" height="12" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="162.5" y1="90" x2="169.5" y2="90" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="166" y1="86.5" x2="166" y2="93.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="194" y1="90" x2="201" y2="90" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="197.5" y1="86.5" x2="197.5" y2="93.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="225.5" y1="90" x2="232.5" y2="90" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="229" y1="86.5" x2="229" y2="93.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="257.5" y1="90" x2="264.5" y2="90" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="261" y1="86.5" x2="261" y2="93.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="289" y1="90" x2="296" y2="90" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="292.5" y1="86.5" x2="292.5" y2="93.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="320.5" y1="90" x2="327.5" y2="90" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="324" y1="86.5" x2="324" y2="93.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="352.5" y1="90" x2="359.5" y2="90" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="356" y1="86.5" x2="356" y2="93.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="384" y1="90" x2="391" y2="90" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="387.5" y1="86.5" x2="387.5" y2="93.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="415.5" y1="90" x2="422.5" y2="90" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="419" y1="86.5" x2="419" y2="93.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="447.5" y1="90" x2="454.5" y2="90" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="451" y1="86.5" x2="451" y2="93.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="479" y1="90" x2="486" y2="90" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="482.5" y1="86.5" x2="482.5" y2="93.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="510.5" y1="90" x2="517.5" y2="90" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="514" y1="86.5" x2="514" y2="93.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="150" y="256" width="380" height="12" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="162.5" y1="262" x2="169.5" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="194" y1="262" x2="201" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="225.5" y1="262" x2="232.5" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="257.5" y1="262" x2="264.5" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="289" y1="262" x2="296" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="320.5" y1="262" x2="327.5" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="352.5" y1="262" x2="359.5" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="384" y1="262" x2="391" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="415.5" y1="262" x2="422.5" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="447.5" y1="262" x2="454.5" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="479" y1="262" x2="486" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="510.5" y1="262" x2="517.5" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="556" y="121.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{E}$</div></foreignObject>
+  <circle cx="60" cy="196" r="12" fill="#d0e6fb" stroke="#1f2933" stroke-width="2"/>
+  <line x1="54" y1="196" x2="66" y2="196" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="76" y1="196" x2="126" y2="196" stroke="#1971c2" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M140,196 L125,203 L125,189 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="90" y="209.5" width="36" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <foreignObject x="40" y="217.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-e$</div></foreignObject>
+  <foreignObject x="325" y="166" width="30" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$?$</span></div></foreignObject>
+</svg></figure><p class="f">Vertaa: <span class="nw">$F = 8{,}0 \cdot 10^{-15}\,\text{N}$,</span> paino vain <span class="nw">$8{,}9 \cdot 10^{-30}\,\text{N}$,</span> kun <span class="nw">$E = 5{,}0 \cdot 10^{4}\,\text{V/m}$.</span></p></div><div class="stack side"><figure class="fig f" data-f="r"><svg class="sfig" viewBox="20 70 580 220" role="img" aria-label="Kaavakuva, ei mittakaavassa: kaksi vaakasuoraa levyä, ylempi positiivinen ja alempi negatiivinen; vihreät kenttäviivat osoittavat alas. Elektroni tulee vasemmalta levyjen väliin vaakasuorassa, ja sen sininen nopeusnuoli v osoittaa oikealle. Levyjen välissä elektronin rata kaartuu tasaisesti ylöspäin kohti positiivista levyä. Radan kohdassa on punainen voimanuoli F ja oranssi kiihtyvyysnuoli a, jotka molemmat osoittavat ylös, kenttää vastaan." style="max-width:100%;font-size:24px">
+  <line x1="176" y1="102" x2="176" y2="240" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M176,250 L171,239 L181,239 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="232" y1="102" x2="232" y2="240" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M232,250 L227,239 L237,239 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="288" y1="102" x2="288" y2="240" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M288,250 L283,239 L293,239 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="344" y1="102" x2="344" y2="240" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M344,250 L339,239 L349,239 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="400" y1="102" x2="400" y2="240" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M400,250 L395,239 L405,239 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="456" y1="102" x2="456" y2="240" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M456,250 L451,239 L461,239 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="512" y1="102" x2="512" y2="240" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M512,250 L507,239 L517,239 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <rect x="150" y="84" width="380" height="12" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="162.5" y1="90" x2="169.5" y2="90" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="166" y1="86.5" x2="166" y2="93.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="194" y1="90" x2="201" y2="90" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="197.5" y1="86.5" x2="197.5" y2="93.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="225.5" y1="90" x2="232.5" y2="90" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="229" y1="86.5" x2="229" y2="93.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="257.5" y1="90" x2="264.5" y2="90" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="261" y1="86.5" x2="261" y2="93.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="289" y1="90" x2="296" y2="90" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="292.5" y1="86.5" x2="292.5" y2="93.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="320.5" y1="90" x2="327.5" y2="90" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="324" y1="86.5" x2="324" y2="93.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="352.5" y1="90" x2="359.5" y2="90" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="356" y1="86.5" x2="356" y2="93.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="384" y1="90" x2="391" y2="90" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="387.5" y1="86.5" x2="387.5" y2="93.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="415.5" y1="90" x2="422.5" y2="90" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="419" y1="86.5" x2="419" y2="93.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="447.5" y1="90" x2="454.5" y2="90" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="451" y1="86.5" x2="451" y2="93.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="479" y1="90" x2="486" y2="90" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="482.5" y1="86.5" x2="482.5" y2="93.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="510.5" y1="90" x2="517.5" y2="90" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="514" y1="86.5" x2="514" y2="93.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="150" y="256" width="380" height="12" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="162.5" y1="262" x2="169.5" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="194" y1="262" x2="201" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="225.5" y1="262" x2="232.5" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="257.5" y1="262" x2="264.5" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="289" y1="262" x2="296" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="320.5" y1="262" x2="327.5" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="352.5" y1="262" x2="359.5" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="384" y1="262" x2="391" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="415.5" y1="262" x2="422.5" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="447.5" y1="262" x2="454.5" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="479" y1="262" x2="486" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="510.5" y1="262" x2="517.5" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="556" y="121.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{E}$</div></foreignObject>
+  <polyline points="40,196 150,196 169,196 188,195.5 207,194.5 226,193 245,191.5 264,189.5 283,187.5 302,185 321,182 340,178.5 359,175 378,171 397,166.5 416,161.5 435,156.5 454,151 473,145.5 492,139.5 511,133 530,126 580,107.5" fill="none" stroke="#6b7480" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <circle cx="60" cy="196" r="12" fill="#d0e6fb" stroke="#1f2933" stroke-width="2"/>
+  <line x1="54" y1="196" x2="66" y2="196" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="76" y1="196" x2="126" y2="196" stroke="#1971c2" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M140,196 L125,203 L125,189 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="90" y="207.5" width="36" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <circle cx="320" cy="182" r="12" fill="#d0e6fb" stroke="#1f2933" stroke-width="2"/>
+  <line x1="314" y1="182" x2="326" y2="182" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="312" y1="174" x2="312" y2="136" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M312,122 L319,137 L305,137 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="270" y="121.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{F}$</span></div></foreignObject>
+  <line x1="330" y1="176" x2="330" y2="146" stroke="#e8590c" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M330,132 L337,147 L323,147 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="340" y="127.5" width="36" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{a}$</span></div></foreignObject>
+  <foreignObject x="40" y="215.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-e$</div></foreignObject>
+</svg></figure><p class="f" data-f="r"><b>Ylöspäin</b>, kenttää vastaan. Kun muut voimat ovat pieniä, kiihtyvyys $a = qE : m$ on tyhjiössä vakio.</p></div></div></div><aside class="notes"><p>Vertaa vaakasuoraan heitettyyn palloon. Elektronin painovoima voidaan jättää huomiotta.</p></aside></section>
+<section class="slide k-tilanne" id="puhdistin"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Tilanne</span><h2>Ilmanpuhdistin</h2></header><div class="cols c46"><div class="stack"><p>Homogeeninen kenttä työntää varattua hiukkasta kohti levyä <b>samalla voimalla koko matkan</b>.</p><p class="f">Hiukkanen ajautuu levyn pintaan, vaikka ilma jatkaa matkaansa.</p><div class="math f">$$E = \frac{U}{d} = \frac{5000\,\text{V}}{0{,}010\,\text{m}} = 5{,}0 \cdot 10^{5}\,\text{V/m}$$</div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="10 55 560 320" role="img" aria-label="Ilmanpuhdistimen levyt sivulta: ylempi levy positiivinen, alempi negatiivinen. Ilma virtaa vasemmalta oikealle, ja positiivisesti varattu pölyhiukkanen ajautuu alalevylle." style="max-width:100%;font-size:34px">
+  <line x1="155" y1="96" x2="155" y2="272" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M155,284 L149,271 L161,271 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="225" y1="96" x2="225" y2="272" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M225,284 L219,271 L231,271 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="295" y1="96" x2="295" y2="272" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M295,284 L289,271 L301,271 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="365" y1="96" x2="365" y2="272" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M365,284 L359,271 L371,271 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="435" y1="96" x2="435" y2="272" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M435,284 L429,271 L441,271 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="505" y1="96" x2="505" y2="272" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M505,284 L499,271 L511,271 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <rect x="110" y="74" width="420" height="16" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="125.5" y1="82" x2="132.5" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="129" y1="78.5" x2="129" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="164" y1="82" x2="171" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="167.5" y1="78.5" x2="167.5" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="202" y1="82" x2="209" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="205.5" y1="78.5" x2="205.5" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="240" y1="82" x2="247" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="243.5" y1="78.5" x2="243.5" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="278.5" y1="82" x2="285.5" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="282" y1="78.5" x2="282" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="316.5" y1="82" x2="323.5" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="320" y1="78.5" x2="320" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="354.5" y1="82" x2="361.5" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="358" y1="78.5" x2="358" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="393" y1="82" x2="400" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="396.5" y1="78.5" x2="396.5" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="431" y1="82" x2="438" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="434.5" y1="78.5" x2="434.5" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="469" y1="82" x2="476" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="472.5" y1="78.5" x2="472.5" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="507.5" y1="82" x2="514.5" y2="82" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="511" y1="78.5" x2="511" y2="85.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="110" y="290" width="420" height="16" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="125.5" y1="298" x2="132.5" y2="298" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="164" y1="298" x2="171" y2="298" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="202" y1="298" x2="209" y2="298" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="240" y1="298" x2="247" y2="298" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="278.5" y1="298" x2="285.5" y2="298" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="316.5" y1="298" x2="323.5" y2="298" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="354.5" y1="298" x2="361.5" y2="298" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="393" y1="298" x2="400" y2="298" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="431" y1="298" x2="438" y2="298" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="469" y1="298" x2="476" y2="298" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="507.5" y1="298" x2="514.5" y2="298" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="20" y1="140" x2="77" y2="140" stroke="#1971c2" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M96,140 L76,149 L76,131 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="20" y="89" width="90" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px;color:#1971c2">$\text{ilma}$</div></foreignObject>
+  <polyline points="40,190 110,190 150,191 190,194.5 230,200 270,208 310,218 350,230 390,244.5 430,261 470,280" fill="none" stroke="#6b7480" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 7"/>
+  <circle cx="270" cy="208" r="16" fill="#f2a69c" stroke="#1f2933" stroke-width="2"/>
+  <line x1="262" y1="208" x2="278" y2="208" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="270" y1="200" x2="270" y2="216" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="270" y1="222" x2="270" y2="257" stroke="#c92a2a" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M270,276 L261,256 L279,256 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="284" y="231" width="46" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:38px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{F}$</span></div></foreignObject>
+  <circle cx="451" cy="281" r="9" fill="#a97a35" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="471" cy="281" r="9" fill="#a97a35" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="489" cy="281" r="9" fill="#a97a35" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="160" y="321.5" width="320" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$5{,}0\,\text{kV},\ \ 1{,}0\,\text{cm}$</div></foreignObject>
+</svg></figure><p>Kuvassa hiukkanen on positiivinen.</p></div></div></div><aside class="notes"><p>Palaa alun kysymykseen. Sama periaate on voimalaitosten sähkösuodattimissa.</p></aside></section>
+<section class="slide k-esim" id="esim"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Esimerkki</span><h2>Leijuva öljypisara</h2></header><div class="cols "><div class="stack"><p>Öljypisara, jonka massa on <span class="nw">$4{,}9 \cdot 10^{-15}\,\text{kg}$,</span> leijuu paikallaan kahden vaakasuoran levyn välissä.</p><p>Levyjen etäisyys on $6{,}0\,\text{mm}$ ja jännite <span class="nw">$600\,\text{V}$.</span> Positiivinen levy on ylempänä.</p><p><b>a)</b> Kuinka suuri on pisaran varaus?</p><p><b>b)</b> Kuinka monta alkeisvarausta se on?</p><div class="math">$$e = 1{,}602 \cdot 10^{-19}\,\text{C}$$</div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="40 12 570 395" role="img" aria-label="Öljypisara leijuu paikallaan kahden vaakasuoran levyn välissä; ylempi levy on positiivinen. Levyjen etäisyys on 6,0 millimetriä ja jännite 600 volttia." style="max-width:100%;font-size:34px">
+  <line x1="115" y1="106" x2="115" y2="302" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M115,314 L109,301 L121,301 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="185" y1="106" x2="185" y2="302" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M185,314 L179,301 L191,301 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="255" y1="106" x2="255" y2="302" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M255,314 L249,301 L261,301 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="325" y1="106" x2="325" y2="302" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M325,314 L319,301 L331,301 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="395" y1="106" x2="395" y2="302" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M395,314 L389,301 L401,301 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <rect x="70" y="84" width="360" height="16" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="84.5" y1="92" x2="91.5" y2="92" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="88" y1="88.5" x2="88" y2="95.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="120.5" y1="92" x2="127.5" y2="92" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="124" y1="88.5" x2="124" y2="95.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="156.5" y1="92" x2="163.5" y2="92" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="160" y1="88.5" x2="160" y2="95.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="192.5" y1="92" x2="199.5" y2="92" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="196" y1="88.5" x2="196" y2="95.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="228.5" y1="92" x2="235.5" y2="92" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="232" y1="88.5" x2="232" y2="95.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="264.5" y1="92" x2="271.5" y2="92" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="268" y1="88.5" x2="268" y2="95.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="300.5" y1="92" x2="307.5" y2="92" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="304" y1="88.5" x2="304" y2="95.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="336.5" y1="92" x2="343.5" y2="92" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="340" y1="88.5" x2="340" y2="95.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="372.5" y1="92" x2="379.5" y2="92" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="376" y1="88.5" x2="376" y2="95.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="408.5" y1="92" x2="415.5" y2="92" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="412" y1="88.5" x2="412" y2="95.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="70" y="320" width="360" height="16" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="84.5" y1="328" x2="91.5" y2="328" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="120.5" y1="328" x2="127.5" y2="328" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="156.5" y1="328" x2="163.5" y2="328" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="192.5" y1="328" x2="199.5" y2="328" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="228.5" y1="328" x2="235.5" y2="328" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="264.5" y1="328" x2="271.5" y2="328" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="300.5" y1="328" x2="307.5" y2="328" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="336.5" y1="328" x2="343.5" y2="328" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="372.5" y1="328" x2="379.5" y2="328" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="408.5" y1="328" x2="415.5" y2="328" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="260" cy="210" r="17" fill="#d8a843" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="460" y1="100" x2="460" y2="320" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="448" y1="100" x2="472" y2="100" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="448" y1="320" x2="472" y2="320" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="478" y="189.5" width="130" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$6{,}0\,\text{mm}$</div></foreignObject>
+  <foreignObject x="160" y="24.5" width="180" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$600\,\text{V}$</div></foreignObject>
+  <foreignObject x="80" y="354.5" width="340" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$m = 4{,}9 \cdot 10^{-15}\,\text{kg}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Anna ensin aikaa: mitkä voimat vaikuttavat, ja mihin suuntaan?</p></aside></section>
+<section class="slide k-ratk haspen" id="ratk"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Ratkaisu</span><h2>Ratkaisu: leijuva öljypisara</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><p>Pisara on levossa: paino ja sähköinen voima kumoutuvat. Kenttä on homogeeninen.</p><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">Voimien tasapaino</p><div class="math key f">$$qE = mg,\ \ E = \frac{U}{d} \;\Rightarrow\; q = \frac{mgd}{U}$$</div><div class="math f">$$q = \frac{4{,}9 \cdot 10^{-15}\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \cdot 0{,}0060\,\text{m}}{600\,\text{V}}$$</div><div class="math f">$$q = 4{,}8 \cdot 10^{-19}\,\text{C}$$</div></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f">Alkeisvarausten lukumäärä</p><div class="math f">$$n = \frac{q}{e} = 3{,}0$$</div></div><div class="ans f"><span class="ans-l">Vastaus</span> <span class="ul2">Varaus on <span class="nw">$-4{,}8 \cdot 10^{-19}\,\text{C}$:</span> kolme ylimääräistä elektronia.</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="190 35 340 345" role="img" aria-label="Voimakuvio: leijuvaan pisaraan vaikuttavat paino G alaspäin ja yhtä suuri sähköinen voima ylöspäin." style="max-width:100%;font-size:34px">
+  <rect x="230" y="160" width="140" height="90" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="300" y1="205" x2="300" y2="328" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M300,345 L292,327 L308,327 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="304.5" y="320.5" width="43" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="300" y1="205" x2="300" y2="82" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M300,65 L308,83 L292,83 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="297.5" y="48.5" width="61" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{F}_\text{s}$</div></foreignObject>
+  <circle cx="300" cy="205" r="6" fill="#1f2933"/>
+  <foreignObject x="380" y="187" width="140" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#6b7480">$\text{öljypisara}$</div></foreignObject>
+</svg></figure><p class="f">Voima ylöspäin, kenttä alaspäin: pisara on <b>negatiivinen</b>.</p></div></div></div><aside class="notes"><p>Järkevyys: $3e$ kentässä $1{,}0 \cdot 10^{5}\,\text{V/m}$ antaa voiman <span class="nw">$4{,}8 \cdot 10^{-14}\,\text{N}$,</span> joka on pisaran paino. Lukumäärä on kokonaisluku.</p></aside></section>
+</main></div></div>
+<noscript><p>Simulaatiot ja kaavat vaativat JavaScriptin.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+</body></html>

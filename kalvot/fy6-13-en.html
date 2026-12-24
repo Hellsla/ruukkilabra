@@ -1,0 +1,675 @@
+<!doctype html>
+<html lang="en" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | The capacitor and its energy (lesson slides)</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+<section class="slide dark k-title" id="otsikko"><div class="title-grid"><div><p class="eyebrow">FY6 · chapter 13</p><h1>The capacitor and its energy</h1><ul class="keys"><li><b>Capacitance</b> $C$</li><li><b>Energy</b> of a capacitor $W$</li><li><b>Dielectric strength</b> $E_\text{max}$</li></ul><p class="penline"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg><span>= write it down</span></p></div><figure class="fig"><svg style="--ar:0.9195" class="sfig" viewBox="100 0 400 435" role="img" aria-label="Parallel plate capacitor: positive charges on the left plate and negative on the right, a uniform electric field between them." style="max-width:100%;font-size:38px">
+  <rect x="161" y="80" width="18" height="260" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="421" y="80" width="18" height="260" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="195" cy="106" r="15" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="187" y1="106" x2="203" y2="106" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="195" y1="98" x2="195" y2="114" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="405" cy="106" r="15" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="397" y1="106" x2="413" y2="106" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="195" cy="158" r="15" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="187" y1="158" x2="203" y2="158" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="195" y1="150" x2="195" y2="166" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="405" cy="158" r="15" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="397" y1="158" x2="413" y2="158" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="195" cy="210" r="15" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="187" y1="210" x2="203" y2="210" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="195" y1="202" x2="195" y2="218" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="405" cy="210" r="15" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="397" y1="210" x2="413" y2="210" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="195" cy="262" r="15" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="187" y1="262" x2="203" y2="262" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="195" y1="254" x2="195" y2="270" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="405" cy="262" r="15" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="397" y1="262" x2="413" y2="262" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="195" cy="314" r="15" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="187" y1="314" x2="203" y2="314" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="195" y1="306" x2="195" y2="322" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="405" cy="314" r="15" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="397" y1="314" x2="413" y2="314" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <foreignObject x="105" y="11" width="130" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:48px;color:#c92a2a">$+Q$</div></foreignObject>
+  <foreignObject x="365" y="11" width="130" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:48px;color:#1971c2">$-Q$</div></foreignObject>
+  <g class="f" data-f="E">
+  <line x1="214" y1="132" x2="369" y2="132" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M386,132 L368,140 L368,124 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="214" y1="184" x2="369" y2="184" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M386,184 L368,192 L368,176 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="214" y1="236" x2="369" y2="236" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M386,236 L368,244 L368,228 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="214" y1="288" x2="369" y2="288" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M386,288 L368,296 L368,280 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="260" y="11" width="80" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:48px;color:#2b8a3e">$\overline{E}$</div></foreignObject>
+  </g>
+  <g class="f" data-f="d">
+  <line x1="170" y1="372" x2="430" y2="372" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="170" y1="360" x2="170" y2="384" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="430" y1="360" x2="430" y2="384" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="260" y="374.5" width="80" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$d$</div></foreignObject>
+  </g>
+</svg></figure></div><aside class="notes"><p>Reveal the field first, then the distance of the plates <span class="nw">$d$.</span> Review: the strength of a uniform field is <span class="nw">$E = \tfrac{U}{d}$.</span></p></aside></section>
+<section class="slide k-tilanne" id="herata"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Situation</span><h2>Why does a flash charge for seconds?</h2></header><div class="cols c64"><div class="stack"><figure class="fig photo"><img src="../pics/fy6/fy6-13-hero.webp" alt="A camera on a tripod, its flash going off; two batteries beside it."></figure></div><div class="stack side"><p>The flash of a camera needs a few seconds of charging time.</p><p>The flash itself lasts only about a <b>millisecond</b>.</p><p class="f"><b>Where is the energy collected, and why does collecting it take so much longer?</b></p></div></div></div><aside class="notes"><p>Collect guesses on the board. Return to them in the example: the batteries can deliver only a small power.</p></aside></section>
+<section class="slide k-tilanne" id="rakenne"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Situation</span><h2>Two conducting plates with an insulator between</h2></header><div class="cols c64"><div class="stack"><figure class="fig"><svg class="sfig" viewBox="30 25 560 325" role="img" aria-label="Diagram, not to scale: a parallel-plate capacitor connected to a voltage source. On the left is a voltage source with voltage U and the positive terminal at the top. A wire runs from the positive terminal to the left metal plate and from the negative terminal to the right one. The plates stand upright facing each other, and the distance between them is d. On the inner surface of the left plate there are five red positive charges, +Q in total, and on the inner surface of the right plate five blue negative charges, −Q in total. Between the plates there is an insulator, here air, and in it evenly spaced horizontal green field lines whose arrows point from the positive plate to the negative one: a uniform electric field E." style="max-width:100%;font-size:24px">
+  <polyline points="92,169 92,52 262,52 262,104" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="92,185 92,324 382,324 382,264" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="64" y="166" width="56" height="22" fill="#ffffff"/>
+  <line x1="66" y1="169" x2="118" y2="169" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="79" y1="185" x2="105" y2="185" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <foreignObject x="26" y="162.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$U$</div></foreignObject>
+  <foreignObject x="128" y="149.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$+$</div></foreignObject>
+  <rect x="256" y="104" width="12" height="160" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="376" y="104" width="12" height="160" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="278" cy="120" r="8" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="273.5" y1="120" x2="282.5" y2="120" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="278" y1="115.5" x2="278" y2="124.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="366" cy="120" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="361.5" y1="120" x2="370.5" y2="120" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="278" cy="152" r="8" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="273.5" y1="152" x2="282.5" y2="152" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="278" y1="147.5" x2="278" y2="156.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="366" cy="152" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="361.5" y1="152" x2="370.5" y2="152" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="278" cy="184" r="8" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="273.5" y1="184" x2="282.5" y2="184" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="278" y1="179.5" x2="278" y2="188.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="366" cy="184" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="361.5" y1="184" x2="370.5" y2="184" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="278" cy="216" r="8" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="273.5" y1="216" x2="282.5" y2="216" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="278" y1="211.5" x2="278" y2="220.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="366" cy="216" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="361.5" y1="216" x2="370.5" y2="216" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="278" cy="248" r="8" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="273.5" y1="248" x2="282.5" y2="248" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="278" y1="243.5" x2="278" y2="252.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="366" cy="248" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="361.5" y1="248" x2="370.5" y2="248" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="284" y1="136" x2="348" y2="136" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M360,136 L347,142 L347,130 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="284" y1="168" x2="348" y2="168" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M360,168 L347,174 L347,162 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="284" y1="200" x2="348" y2="200" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M360,200 L347,206 L347,194 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="284" y1="232" x2="348" y2="232" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M360,232 L347,238 L347,226 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="302" y="69.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e">$\overline{E}$</div></foreignObject>
+  <foreignObject x="180" y="169.5" width="60" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$+Q$</div></foreignObject>
+  <foreignObject x="404" y="169.5" width="60" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$-Q$</div></foreignObject>
+  <line x1="322" y1="284" x2="277" y2="284" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M268,284 L278,279.5 L278,288.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="322" y1="284" x2="367" y2="284" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M376,284 L366,288.5 L366,279.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="268" y1="275" x2="268" y2="293" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="376" y1="275" x2="376" y2="293" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="302" y="293.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$d$</div></foreignObject>
+  <foreignObject x="452" y="97.5" width="136" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{metal plate}$</div></foreignObject>
+  <line x1="447" y1="112" x2="391" y2="118" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="452" y="43.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{dielectric}$</div></foreignObject>
+  <line x1="447" y1="58" x2="346" y2="110" stroke="#6b7480" stroke-width="1.5"/>
+</svg></figure></div><div class="stack side"><p class="f">The source moves electrons along the wires from one plate to the other.</p><p class="f">The charges of the plates are $+Q$ and <span class="nw">$-Q$.</span></p><p class="f">The charges <b>do not pass through the insulator</b>.</p><p class="f">Between the plates there is a uniform field, <span class="nw">$E = \dfrac{U}{d}$.</span></p></div></div></div><aside class="notes"><p>Electrons leave the plate connected to the positive terminal, and the same number of extra electrons arrives at the plate connected to the negative terminal.</p></aside></section>
+<section class="slide k-muisti haspen" id="kapasitanssi"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Capacitor and capacitance</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><p>A <b>capacitor</b> is two conducting bodies with an <b>insulator</b> between them.</p><p class="f">The charge is directly proportional to the voltage.</p><div class="math key f" data-f="k">$$C = \frac{Q}{U}$$</div><dl class="sym f" data-f="k"><div><dt>$C$</dt><dd>capacitance ($\text{F}$)</dd></div><div><dt>$Q$</dt><dd>charge ($\text{C}$)</dd></div><div><dt>$U$</dt><dd>voltage ($\text{V}$)</dd></div></dl><p class="f"><span class="nw">$1\,\text{F} = 1\,\tfrac{\text{C}}{\text{V}}$.</span> $C$ does not depend on the voltage or on the charge.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="30 -10 540 540" role="img" aria-label="The same capacitor at two voltages: when the voltage doubles, the charge on the plates and the field strength double." style="max-width:100%;font-size:42px">
+  <rect x="191" y="20" width="18" height="210" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="391" y="20" width="18" height="210" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="225" cy="55" r="13" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="218" y1="55" x2="232" y2="55" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="225" y1="48" x2="225" y2="62" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="375" cy="55" r="13" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="368" y1="55" x2="382" y2="55" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="225" cy="125" r="13" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="218" y1="125" x2="232" y2="125" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="225" y1="118" x2="225" y2="132" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="375" cy="125" r="13" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="368" y1="125" x2="382" y2="125" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="225" cy="195" r="13" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="218" y1="195" x2="232" y2="195" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="225" y1="188" x2="225" y2="202" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="375" cy="195" r="13" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="368" y1="195" x2="382" y2="195" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="244" y1="55" x2="339" y2="55" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M356,55 L338,63 L338,47 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="244" y1="125" x2="339" y2="125" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M356,125 L338,133 L338,117 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="244" y1="195" x2="339" y2="195" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M356,195 L338,203 L338,187 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="30" y="94" width="130" height="62" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:52px">$U$</div></foreignObject>
+  <foreignObject x="440" y="94" width="130" height="62" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:52px">$Q$</div></foreignObject>
+  <g class="f" data-f="two">
+  <rect x="191" y="290" width="18" height="210" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="391" y="290" width="18" height="210" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="225" cy="307.5" r="13" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="218" y1="307.5" x2="232" y2="307.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="225" y1="300.5" x2="225" y2="314.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="375" cy="307.5" r="13" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="368" y1="307.5" x2="382" y2="307.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="225" cy="342.5" r="13" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="218" y1="342.5" x2="232" y2="342.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="225" y1="335.5" x2="225" y2="349.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="375" cy="342.5" r="13" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="368" y1="342.5" x2="382" y2="342.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="225" cy="377.5" r="13" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="218" y1="377.5" x2="232" y2="377.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="225" y1="370.5" x2="225" y2="384.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="375" cy="377.5" r="13" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="368" y1="377.5" x2="382" y2="377.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="225" cy="412.5" r="13" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="218" y1="412.5" x2="232" y2="412.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="225" y1="405.5" x2="225" y2="419.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="375" cy="412.5" r="13" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="368" y1="412.5" x2="382" y2="412.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="225" cy="447.5" r="13" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="218" y1="447.5" x2="232" y2="447.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="225" y1="440.5" x2="225" y2="454.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="375" cy="447.5" r="13" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="368" y1="447.5" x2="382" y2="447.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="225" cy="482.5" r="13" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="218" y1="482.5" x2="232" y2="482.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="225" y1="475.5" x2="225" y2="489.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="375" cy="482.5" r="13" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="368" y1="482.5" x2="382" y2="482.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="244" y1="307.5" x2="339" y2="307.5" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M356,307.5 L338,315.5 L338,299.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="244" y1="342.5" x2="339" y2="342.5" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M356,342.5 L338,350.5 L338,334.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="244" y1="377.5" x2="339" y2="377.5" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M356,377.5 L338,385.5 L338,369.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="244" y1="412.5" x2="339" y2="412.5" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M356,412.5 L338,420.5 L338,404.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="244" y1="447.5" x2="339" y2="447.5" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M356,447.5 L338,455.5 L338,439.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="244" y1="482.5" x2="339" y2="482.5" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M356,482.5 L338,490.5 L338,474.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="30" y="364" width="130" height="62" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:52px">$2U$</div></foreignObject>
+  <foreignObject x="440" y="364" width="130" height="62" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:52px">$2Q$</div></foreignObject>
+  </g>
+  <line x1="60" y1="260" x2="540" y2="260" stroke="#c9c2b2" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="10 10"/>
+</svg></figure></div></div></div><aside class="notes"><p>$Q$ is the magnitude of the charge of one plate. The total charge of a capacitor is zero. Ordinary capacitances are micro-, nano- or picofarads: <span class="nw">$470\,\mu\text{F} = 470 \cdot 10^{-6}\,\text{F}$.</span></p></aside></section>
+<section class="slide k-tilanne" id="lataus"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Situation</span><h2>Charging and discharging through a resistor</h2></header><div class="cols c64"><div class="stack"><figure class="fig"><svg class="sfig" viewBox="30 6 530 408" role="img" aria-label="Diagram, not to scale: two graphs on a common time axis. Upper: the voltage U_C of the capacitor as a function of time t. In charging the voltage first rises steeply and then ever more gently towards the voltage U_0 of the source, which is marked with a dashed line. In discharging the voltage first drops steeply and then ever more gently towards zero. Lower: the current I. At the start of charging the current is at its greatest and decreases gradually to zero. At the start of discharging the current is again at its greatest but in the opposite direction, that is, negative, and its magnitude decreases gradually to zero. A vertical dashed line separates charging and discharging." style="max-width:100%;font-size:24px">
+  <line x1="92" y1="94" x2="470" y2="94" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="91" y1="182" x2="484" y2="182" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M496,182 L483,188 L483,176 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="92" y1="183" x2="92" y2="58" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M92,46 L98,59 L86,59 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="85" y1="94" x2="92" y2="94" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="502" y="167.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t$</div></foreignObject>
+  <foreignObject x="82" y="15.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$U_C$</div></foreignObject>
+  <line x1="92" y1="404" x2="92" y2="340" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="91" y1="340" x2="484" y2="340" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M496,340 L483,346 L483,334 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="92" y1="341" x2="92" y2="262" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M92,250 L98,263 L86,263 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="502" y="325.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t$</div></foreignObject>
+  <foreignObject x="82" y="219.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$I$</div></foreignObject>
+  <line x1="92" y1="94" x2="470" y2="94" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <foreignObject x="40" y="79.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$U_0$</div></foreignObject>
+  <polyline points="92,182 94,178 95.5,174 97.5,170 99.5,166.5 101,163 103,160 105,156.5 106.5,153.5 108.5,151 110.5,148 112,145.5 114,143 116,141 117.5,138.5 119.5,136.5 121.5,134.5 123,132.5 125,131 127,129 128.5,127.5 130.5,126 132.5,124.5 134,123 136,121.5 138,120 139.5,119 141.5,118 143.5,116.5 145,115.5 147,114.5 149,113.5 150.5,112.5 152.5,112 154.5,111 156,110 158,109.5 160,108.5 161.5,108 163.5,107.5 165.5,106.5 167,106 169,105.5 171,105 172.5,104.5 174.5,104 176.5,103.5 178,103 180,102.5 182,102 183.5,102 185.5,101.5 187.5,101 189,100.5 191,100.5 193,100 194.5,100 196.5,99.5 198.5,99.5 200,99 202,99 204,98.5 205.5,98.5 207.5,98 209.5,98 211,98 213,97.5 215,97.5 216.5,97.5 218.5,97 220.5,97 222,97 224,96.5 226,96.5 227.5,96.5 229.5,96.5 231.5,96 233,96 235,96 237,96 238.5,96 240.5,95.5 242.5,95.5 244,95.5 246,95.5 248,95.5 249.5,95.5 251.5,95.5 253.5,95 255,95 257,95 259,95 260.5,95 262.5,95 264.5,95 266,95 268,95 270,95 271.5,95 273.5,94.5 275.5,94.5 277,94.5 279,94.5 281,94.5 282.5,98.5 284.5,102.5 286.5,106 288,109.5 290,113 292,116.5 293.5,119.5 295.5,122.5 297.5,125.5 299,128 301,130.5 303,133 304.5,135.5 306.5,137.5 308.5,139.5 310,141.5 312,143.5 314,145.5 315.5,147 317.5,148.5 319.5,150.5 321,152 323,153 325,154.5 326.5,156 328.5,157 330.5,158.5 332,159.5 334,160.5 336,161.5 337.5,162.5 339.5,163.5 341.5,164.5 343,165 345,166 347,166.5 348.5,167.5 350.5,168 352.5,169 354,169.5 356,170 358,170.5 359.5,171 361.5,171.5 363.5,172 365,172.5 367,173 369,173.5 370.5,174 372.5,174 374.5,174.5 376,175 378,175.5 380,175.5 381.5,176 383.5,176 385.5,176.5 387,176.5 389,177 391,177 392.5,177.5 394.5,177.5 396.5,178 398,178 400,178 402,178.5 403.5,178.5 405.5,179 407.5,179 409,179 411,179 413,179.5 414.5,179.5 416.5,179.5 418.5,179.5 420,180 422,180 424,180 425.5,180 427.5,180 429.5,180.5 431,180.5 433,180.5 435,180.5 436.5,180.5 438.5,180.5 440.5,180.5 442,181 444,181 446,181 447.5,181 449.5,181 451.5,181 453,181 455,181 457,181 458.5,181" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="92,287 94,289.5 96,292 97.5,294.5 99.5,296.5 101.5,299 103.5,301 105,302.5 107,304.5 109,306.5 111,308 113,309.5 114.5,311 116.5,312.5 118.5,313.5 120.5,315 122,316 124,317.5 126,318.5 128,319.5 130,320.5 131.5,321.5 133.5,322.5 135.5,323.5 137.5,324 139,325 141,325.5 143,326.5 145,327 147,327.5 148.5,328 150.5,329 152.5,329.5 154.5,330 156.5,330.5 158,331 160,331.5 162,331.5 164,332 165.5,332.5 167.5,333 169.5,333 171.5,333.5 173.5,334 175,334 177,334.5 179,334.5 181,335 182.5,335 184.5,335.5 186.5,335.5 188.5,336 190.5,336 192,336.5 194,336.5 196,336.5 198,337 199.5,337 201.5,337 203.5,337 205.5,337.5 207.5,337.5 209,337.5 211,337.5 213,338 215,338 216.5,338 218.5,338 220.5,338 222.5,338.5 224.5,338.5 226,338.5 228,338.5 230,338.5 232,338.5 234,339 235.5,339 237.5,339 239.5,339 241.5,339 243,339 245,339 247,339 249,339 251,339 252.5,339 254.5,339.5 256.5,339.5 258.5,339.5 260,339.5 262,339.5 264,339.5 266,339.5 268,339.5 269.5,339.5 271.5,339.5 273.5,339.5 275.5,339.5 277,339.5 279,339.5 281,339.5" fill="none" stroke="#c92a2a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="281,392.5 283,390 284.5,388 286.5,385.5 288,383.5 290,381.5 291.5,379.5 293.5,378 295,376 297,374.5 299,373 300.5,371.5 302.5,370 304,368.5 306,367 307.5,366 309.5,365 311,363.5 313,362.5 315,361.5 316.5,360.5 318.5,359.5 320,358.5 322,358 323.5,357 325.5,356 327,355.5 329,355 330.5,354 332.5,353.5 334.5,353 336,352 338,351.5 339.5,351 341.5,350.5 343,350 345,349.5 346.5,349 348.5,349 350.5,348.5 352,348 354,347.5 355.5,347.5 357.5,347 359,346.5 361,346.5 362.5,346 364.5,346 366.5,345.5 368,345 370,345 371.5,345 373.5,344.5 375,344.5 377,344 378.5,344 380.5,344 382.5,343.5 384,343.5 386,343.5 387.5,343 389.5,343 391,343 393,342.5 394.5,342.5 396.5,342.5 398.5,342.5 400,342.5 402,342 403.5,342 405.5,342 407,342 409,342 410.5,341.5 412.5,341.5 414,341.5 416,341.5 418,341.5 419.5,341.5 421.5,341.5 423,341 425,341 426.5,341 428.5,341 430,341 432,341 434,341 435.5,341 437.5,341 439,341 441,341 442.5,340.5 444.5,340.5 446,340.5 448,340.5 450,340.5 451.5,340.5 453.5,340.5 455,340.5 457,340.5 458.5,340.5" fill="none" stroke="#c92a2a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="281,339.5 281,392.5" fill="none" stroke="#c92a2a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="281" y1="72" x2="281" y2="404" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <foreignObject x="136.5" y="205.5" width="100" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{charging}$</div></foreignObject>
+  <foreignObject x="285.5" y="205.5" width="180" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{discharging}$</div></foreignObject>
+</svg></figure></div><div class="stack side"><p class="f"><b>Charging:</b> at the start the current is greatest, and it decreases to zero.</p><p class="f">The voltage $U_C$ of the capacitor grows towards the voltage $U_0$ of the source.</p><p class="f"><b>Discharging:</b> the current is greatest at the start and passes in the <b>opposite direction</b>.</p><p class="f">Greater resistance: slower charging and discharging.</p></div></div></div><aside class="notes"><p>Ask before revealing: what is $U_C$ right at the start of charging? (Zero, the whole voltage of the source is across the resistor.) Current passes only in the wires, not through the insulator.</p></aside></section>
+<section class="slide k-muisti haspen" id="levy"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>The parallel-plate capacitor</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><div class="math key">$$C = \frac{\varepsilon_0 \varepsilon_\text{r} A}{d}$$</div><dl class="sym long f"><div><dt>$A$</dt><dd>area of a plate ($\text{m}^2$)</dd></div><div><dt>$d$</dt><dd>distance of the plates ($\text{m}$)</dd></div><div><dt>$\varepsilon_0$</dt><dd>electric constant $8.854 \cdot 10^{-12}\,\text{F/m}$</dd></div><div><dt>$\varepsilon_\text{r}$</dt><dd>relative permittivity of the dielectric</dd></div></dl><p class="f">Large plates, a small distance and a dielectric <b>increase</b> the capacitance.</p><p class="f">Holds when $d$ is small compared with the size of the plates and the dielectric fills the space between them.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="95 20 395 440" role="img" aria-label="Dimensions of a parallel plate capacitor: plate area A and distance d between the plates." style="max-width:100%;font-size:40px">
+  <path d="M130,110 L240,50 L240,290 L130,350 Z" fill="#c4ccd4" stroke="#1f2933" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M340,110 L450,50 L450,290 L340,350 Z" fill="#c4ccd4" stroke="#1f2933" stroke-width="3.5" stroke-linejoin="round"/>
+  <foreignObject x="140" y="161.5" width="90" height="77" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:64px">$A$</div></foreignObject>
+  <line x1="195" y1="385" x2="405" y2="385" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="195" y1="370" x2="195" y2="400" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="405" y1="370" x2="405" y2="400" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="130" y1="350" x2="195" y2="385" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="8 6"/>
+  <line x1="340" y1="350" x2="405" y2="385" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="8 6"/>
+  <foreignObject x="260" y="391" width="80" height="62" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:52px">$d$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Justify: larger plates have room for more charge at the same field. When the plates are closer, the same voltage produces a stronger field, which requires more charge.</p></aside></section>
+<section class="slide k-ennusta" id="ennuste-u"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Predict</span><h2>The source is disconnected and the space between the plates is filled with glass. How does the voltage change?</h2></header><div class="stack one"><p>A capacitor with air between the plates is charged to a voltage of <span class="nw">$1.0\,\text{kV}$.</span></p><ol class="opts"><li><span class="opt-k">A</span><svg class="sfig" viewBox="0 0 310 330" role="img" aria-label="The voltage increases." style="max-width:100%;font-size:46px">
+  <rect x="60" y="140" width="65" height="95" fill="#6b7480" stroke="#1f2933" stroke-width="3"/>
+  <rect x="185" y="64" width="65" height="171" fill="#e8590c" stroke="#1f2933" stroke-width="3"/>
+  <line x1="30" y1="235" x2="280" y2="235" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="0" y="268.5" width="300" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\text{increases}$</div></foreignObject>
+</svg></li><li data-right="1"><span class="opt-k">B</span><svg class="sfig" viewBox="0 0 310 330" role="img" aria-label="The voltage decreases." style="max-width:100%;font-size:46px">
+  <rect x="60" y="140" width="65" height="95" fill="#6b7480" stroke="#1f2933" stroke-width="3"/>
+  <rect x="185" y="218" width="65" height="17" fill="#e8590c" stroke="#1f2933" stroke-width="3"/>
+  <line x1="30" y1="235" x2="280" y2="235" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="0" y="268.5" width="300" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\text{decreases}$</div></foreignObject>
+</svg></li><li><span class="opt-k">C</span><svg class="sfig" viewBox="0 0 310 330" role="img" aria-label="The voltage stays the same." style="max-width:100%;font-size:46px">
+  <rect x="60" y="140" width="65" height="95" fill="#6b7480" stroke="#1f2933" stroke-width="3"/>
+  <rect x="185" y="140" width="65" height="95" fill="#e8590c" stroke="#1f2933" stroke-width="3"/>
+  <line x1="30" y1="235" x2="280" y2="235" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="0" y="268.5" width="300" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\text{same}$</div></foreignObject>
+</svg></li><li><span class="opt-k">D</span><svg class="sfig" viewBox="0 0 310 330" role="img" aria-label="The voltage vanishes." style="max-width:100%;font-size:46px">
+  <rect x="60" y="140" width="65" height="95" fill="#6b7480" stroke="#1f2933" stroke-width="3"/>
+  <line x1="185" y1="232" x2="250" y2="232" stroke="#e8590c" stroke-width="6" stroke-linecap="butt"/>
+  <line x1="30" y1="235" x2="280" y2="235" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="0" y="268.5" width="300" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\text{vanishes}$</div></foreignObject>
+</svg></li></ol><p class="f"><b>B:</b> the charge stays the same and the capacitance becomes 5.6 times as large, so $U = \tfrac{Q}{C}$ decreases to about <span class="nw">$0.18\,\text{kV}$.</span></p></div></div><aside class="notes"><p>Everyone chooses and justifies before the reveal. The next slide explains the reason, and after that the prediction is checked with the simulation.</p></aside></section>
+<section class="slide k-tilanne" id="eriste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Situation</span><h2>The dielectric becomes polarised</h2></header><div class="cols c64"><div class="stack"><figure class="fig"><svg class="sfig" viewBox="30 5 545 345" role="img" aria-label="Diagram, not to scale: two similar parallel-plate capacitors with the same charge Q: on the left plate five positive charges and on the right plate five negative charges. Between the plates of the left capacitor there is air and four field lines. Between the plates of the right one there is a dielectric whose nine molecules in three rows have become polarised: the negative side of each molecule has turned towards the positive plate and the positive side towards the negative plate. In the dielectric there are only two field lines, so the field is weaker. The voltage U of the capacitor with air is greater, and that of the capacitor with a dielectric is smaller." style="max-width:100%;font-size:24px">
+  <rect x="46" y="76" width="12" height="180" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="226" y="76" width="12" height="180" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="68" cy="92" r="8" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="63.5" y1="92" x2="72.5" y2="92" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="68" y1="87.5" x2="68" y2="96.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="216" cy="92" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="211.5" y1="92" x2="220.5" y2="92" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="68" cy="129" r="8" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="63.5" y1="129" x2="72.5" y2="129" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="68" y1="124.5" x2="68" y2="133.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="216" cy="129" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="211.5" y1="129" x2="220.5" y2="129" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="68" cy="166" r="8" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="63.5" y1="166" x2="72.5" y2="166" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="68" y1="161.5" x2="68" y2="170.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="216" cy="166" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="211.5" y1="166" x2="220.5" y2="166" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="68" cy="203" r="8" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="63.5" y1="203" x2="72.5" y2="203" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="68" y1="198.5" x2="68" y2="207.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="216" cy="203" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="211.5" y1="203" x2="220.5" y2="203" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="68" cy="240" r="8" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="63.5" y1="240" x2="72.5" y2="240" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="68" y1="235.5" x2="68" y2="244.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="216" cy="240" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="211.5" y1="240" x2="220.5" y2="240" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="74" y1="110.5" x2="198" y2="110.5" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M210,110.5 L197,116.5 L197,104.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="74" y1="147.5" x2="198" y2="147.5" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M210,147.5 L197,153.5 L197,141.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="74" y1="184.5" x2="198" y2="184.5" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M210,184.5 L197,190.5 L197,178.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="74" y1="221.5" x2="198" y2="221.5" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M210,221.5 L197,227.5 L197,215.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="87" y="21.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{air}$</div></foreignObject>
+  <foreignObject x="77" y="275.5" width="130" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{same } Q$</div></foreignObject>
+  <foreignObject x="42" y="309.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{greater } U$</div></foreignObject>
+  <line x1="300" y1="20" x2="300" y2="336" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <rect x="358" y="76" width="168" height="180" fill="#eef5f9"/>
+  <rect x="346" y="76" width="12" height="180" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="526" y="76" width="12" height="180" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="368" cy="92" r="8" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="363.5" y1="92" x2="372.5" y2="92" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="368" y1="87.5" x2="368" y2="96.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="516" cy="92" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="511.5" y1="92" x2="520.5" y2="92" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="368" cy="129" r="8" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="363.5" y1="129" x2="372.5" y2="129" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="368" y1="124.5" x2="368" y2="133.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="516" cy="129" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="511.5" y1="129" x2="520.5" y2="129" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="368" cy="166" r="8" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="363.5" y1="166" x2="372.5" y2="166" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="368" y1="161.5" x2="368" y2="170.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="516" cy="166" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="511.5" y1="166" x2="520.5" y2="166" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="368" cy="203" r="8" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="363.5" y1="203" x2="372.5" y2="203" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="368" y1="198.5" x2="368" y2="207.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="516" cy="203" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="511.5" y1="203" x2="520.5" y2="203" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="368" cy="240" r="8" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="363.5" y1="240" x2="372.5" y2="240" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="368" y1="235.5" x2="368" y2="244.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="516" cy="240" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="511.5" y1="240" x2="520.5" y2="240" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <path d="M399,102.5 A15,7.5 0 0 0 399,117.5 Z" fill="#d0e6fb" stroke="#1971c2" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M399,102.5 A15,7.5 0 0 1 399,117.5 Z" fill="#f2a69c" stroke="#c92a2a" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M442,102.5 A15,7.5 0 0 0 442,117.5 Z" fill="#d0e6fb" stroke="#1971c2" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M442,102.5 A15,7.5 0 0 1 442,117.5 Z" fill="#f2a69c" stroke="#c92a2a" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M485,102.5 A15,7.5 0 0 0 485,117.5 Z" fill="#d0e6fb" stroke="#1971c2" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M485,102.5 A15,7.5 0 0 1 485,117.5 Z" fill="#f2a69c" stroke="#c92a2a" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M399,158.5 A15,7.5 0 0 0 399,173.5 Z" fill="#d0e6fb" stroke="#1971c2" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M399,158.5 A15,7.5 0 0 1 399,173.5 Z" fill="#f2a69c" stroke="#c92a2a" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M442,158.5 A15,7.5 0 0 0 442,173.5 Z" fill="#d0e6fb" stroke="#1971c2" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M442,158.5 A15,7.5 0 0 1 442,173.5 Z" fill="#f2a69c" stroke="#c92a2a" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M485,158.5 A15,7.5 0 0 0 485,173.5 Z" fill="#d0e6fb" stroke="#1971c2" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M485,158.5 A15,7.5 0 0 1 485,173.5 Z" fill="#f2a69c" stroke="#c92a2a" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M399,214.5 A15,7.5 0 0 0 399,229.5 Z" fill="#d0e6fb" stroke="#1971c2" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M399,214.5 A15,7.5 0 0 1 399,229.5 Z" fill="#f2a69c" stroke="#c92a2a" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M442,214.5 A15,7.5 0 0 0 442,229.5 Z" fill="#d0e6fb" stroke="#1971c2" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M442,214.5 A15,7.5 0 0 1 442,229.5 Z" fill="#f2a69c" stroke="#c92a2a" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M485,214.5 A15,7.5 0 0 0 485,229.5 Z" fill="#d0e6fb" stroke="#1971c2" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M485,214.5 A15,7.5 0 0 1 485,229.5 Z" fill="#f2a69c" stroke="#c92a2a" stroke-width="1.5" stroke-linejoin="round"/>
+  <line x1="380" y1="138" x2="492" y2="138" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M504,138 L491,144 L491,132 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="380" y1="194" x2="492" y2="194" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M504,194 L491,200 L491,188 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="387" y="21.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{dielectric}$</div></foreignObject>
+  <foreignObject x="377" y="275.5" width="130" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{same } Q$</div></foreignObject>
+  <foreignObject x="342" y="309.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{smaller } U$</div></foreignObject>
+</svg></figure></div><div class="stack side"><p class="f">The electrons of the molecules shift slightly towards the positive plate.</p><p class="f">The surface charges weaken the field.</p><p class="f">With the same charge the voltage is smaller, so $C$ is <b>greater</b>.</p><p class="f"><span class="nw">$\varepsilon_\text{r}$:</span> air <span class="nw">$1.0$,</span> Teflon <span class="nw">$2.1$,</span> paper <span class="nw">$3.7$,</span> glass <span class="nw">$5.6$.</span></p></div></div></div><aside class="notes"><p>The values in the table are approximate. $\varepsilon_\text{r}$ tells how many times the dielectric multiplies the capacitance compared with vacuum.</p></aside></section>
+<section class="slide k-kokeile" id="simu"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Try it</span><h2>Test: distance, area and dielectric</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="0 0 600 350" role="img" aria-label="Diagram, not to scale: two similar parallel-plate capacitors with the same charge Q: on the left plate five positive charges and on the right plate five negative charges. Between the plates of the left capacitor there is air and four field lines. Between the plates of the right one there is a dielectric whose nine molecules in three rows have become polarised: the negative side of each molecule has turned towards the positive plate and the positive side towards the negative plate. In the dielectric there are only two field lines, so the field is weaker. The voltage U of the capacitor with air is greater, and that of the capacitor with a dielectric is smaller." style="max-width:100%;font-size:24px">
+  <rect x="46" y="76" width="12" height="180" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="226" y="76" width="12" height="180" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="68" cy="92" r="8" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="63.5" y1="92" x2="72.5" y2="92" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="68" y1="87.5" x2="68" y2="96.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="216" cy="92" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="211.5" y1="92" x2="220.5" y2="92" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="68" cy="129" r="8" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="63.5" y1="129" x2="72.5" y2="129" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="68" y1="124.5" x2="68" y2="133.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="216" cy="129" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="211.5" y1="129" x2="220.5" y2="129" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="68" cy="166" r="8" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="63.5" y1="166" x2="72.5" y2="166" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="68" y1="161.5" x2="68" y2="170.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="216" cy="166" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="211.5" y1="166" x2="220.5" y2="166" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="68" cy="203" r="8" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="63.5" y1="203" x2="72.5" y2="203" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="68" y1="198.5" x2="68" y2="207.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="216" cy="203" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="211.5" y1="203" x2="220.5" y2="203" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="68" cy="240" r="8" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="63.5" y1="240" x2="72.5" y2="240" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="68" y1="235.5" x2="68" y2="244.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="216" cy="240" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="211.5" y1="240" x2="220.5" y2="240" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="74" y1="110.5" x2="198" y2="110.5" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M210,110.5 L197,116.5 L197,104.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="74" y1="147.5" x2="198" y2="147.5" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M210,147.5 L197,153.5 L197,141.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="74" y1="184.5" x2="198" y2="184.5" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M210,184.5 L197,190.5 L197,178.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="74" y1="221.5" x2="198" y2="221.5" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M210,221.5 L197,227.5 L197,215.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="87" y="21.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{air}$</div></foreignObject>
+  <foreignObject x="77" y="275.5" width="130" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{same } Q$</div></foreignObject>
+  <foreignObject x="42" y="309.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{greater } U$</div></foreignObject>
+  <line x1="300" y1="20" x2="300" y2="336" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <rect x="358" y="76" width="168" height="180" fill="#eef5f9"/>
+  <rect x="346" y="76" width="12" height="180" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="526" y="76" width="12" height="180" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="368" cy="92" r="8" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="363.5" y1="92" x2="372.5" y2="92" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="368" y1="87.5" x2="368" y2="96.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="516" cy="92" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="511.5" y1="92" x2="520.5" y2="92" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="368" cy="129" r="8" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="363.5" y1="129" x2="372.5" y2="129" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="368" y1="124.5" x2="368" y2="133.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="516" cy="129" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="511.5" y1="129" x2="520.5" y2="129" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="368" cy="166" r="8" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="363.5" y1="166" x2="372.5" y2="166" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="368" y1="161.5" x2="368" y2="170.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="516" cy="166" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="511.5" y1="166" x2="520.5" y2="166" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="368" cy="203" r="8" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="363.5" y1="203" x2="372.5" y2="203" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="368" y1="198.5" x2="368" y2="207.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="516" cy="203" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="511.5" y1="203" x2="520.5" y2="203" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="368" cy="240" r="8" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="363.5" y1="240" x2="372.5" y2="240" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="368" y1="235.5" x2="368" y2="244.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="516" cy="240" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="511.5" y1="240" x2="520.5" y2="240" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <path d="M399,102.5 A15,7.5 0 0 0 399,117.5 Z" fill="#d0e6fb" stroke="#1971c2" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M399,102.5 A15,7.5 0 0 1 399,117.5 Z" fill="#f2a69c" stroke="#c92a2a" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M442,102.5 A15,7.5 0 0 0 442,117.5 Z" fill="#d0e6fb" stroke="#1971c2" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M442,102.5 A15,7.5 0 0 1 442,117.5 Z" fill="#f2a69c" stroke="#c92a2a" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M485,102.5 A15,7.5 0 0 0 485,117.5 Z" fill="#d0e6fb" stroke="#1971c2" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M485,102.5 A15,7.5 0 0 1 485,117.5 Z" fill="#f2a69c" stroke="#c92a2a" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M399,158.5 A15,7.5 0 0 0 399,173.5 Z" fill="#d0e6fb" stroke="#1971c2" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M399,158.5 A15,7.5 0 0 1 399,173.5 Z" fill="#f2a69c" stroke="#c92a2a" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M442,158.5 A15,7.5 0 0 0 442,173.5 Z" fill="#d0e6fb" stroke="#1971c2" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M442,158.5 A15,7.5 0 0 1 442,173.5 Z" fill="#f2a69c" stroke="#c92a2a" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M485,158.5 A15,7.5 0 0 0 485,173.5 Z" fill="#d0e6fb" stroke="#1971c2" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M485,158.5 A15,7.5 0 0 1 485,173.5 Z" fill="#f2a69c" stroke="#c92a2a" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M399,214.5 A15,7.5 0 0 0 399,229.5 Z" fill="#d0e6fb" stroke="#1971c2" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M399,214.5 A15,7.5 0 0 1 399,229.5 Z" fill="#f2a69c" stroke="#c92a2a" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M442,214.5 A15,7.5 0 0 0 442,229.5 Z" fill="#d0e6fb" stroke="#1971c2" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M442,214.5 A15,7.5 0 0 1 442,229.5 Z" fill="#f2a69c" stroke="#c92a2a" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M485,214.5 A15,7.5 0 0 0 485,229.5 Z" fill="#d0e6fb" stroke="#1971c2" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M485,214.5 A15,7.5 0 0 1 485,229.5 Z" fill="#f2a69c" stroke="#c92a2a" stroke-width="1.5" stroke-linejoin="round"/>
+  <line x1="380" y1="138" x2="492" y2="138" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M504,138 L491,144 L491,132 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="380" y1="194" x2="492" y2="194" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M504,194 L491,200 L491,188 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="387" y="21.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{dielectric}$</div></foreignObject>
+  <foreignObject x="377" y="275.5" width="130" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{same } Q$</div></foreignObject>
+  <foreignObject x="342" y="309.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{smaller } U$</div></foreignObject>
+</svg></figure><iframe data-src="fy6-13-en-sim.html" title="Test: distance, area and dielectric"></iframe></div><aside class="notes"><p>First with the source connected: change only the distance <span class="nw">$d$,</span> then the area <span class="nw">$A$.</span> Then test the prediction: <span class="nw">$U_0 = 1.0\,\text{kV}$,</span> air, disconnect the source and change the dielectric to glass: $Q$ stays, $U$ decreases. When connected, $U$ stays and $Q$ increases.</p></aside></section>
+<section class="slide k-tilanne" id="kytketty"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Situation</span><h2>Source connected or disconnected?</h2></header><div class="cols c64"><div class="stack"><figure class="fig"><svg class="sfig" viewBox="0 -10 600 480" role="img" aria-label="Two circuits with an insulator between the plates: on the left the source is connected with the switch closed, on the right the source is disconnected with the switch open." style="max-width:100%;font-size:36px">
+  <rect x="160" y="120" width="70" height="190" fill="#eef5f9"/>
+  <polyline points="50,207 50,60 75,60" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="125,60 150,60 150,120" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="50,223 50,370 240,370 240,310" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="75" cy="60" r="7" fill="#1f2933"/>
+  <circle cx="125" cy="60" r="7" fill="#1f2933"/>
+  <line x1="75" y1="60" x2="125" y2="60" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <rect x="22" y="204" width="56" height="22" fill="#ffffff"/>
+  <line x1="24" y1="207" x2="76" y2="207" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="37" y1="223" x2="63" y2="223" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <rect x="141" y="120" width="18" height="190" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="231" y="120" width="18" height="190" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="169" cy="144" r="10" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="163.5" y1="144" x2="174.5" y2="144" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="169" y1="138" x2="169" y2="149" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="221" cy="144" r="10" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="215.5" y1="144" x2="226.5" y2="144" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="169" cy="191" r="10" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="163.5" y1="191" x2="174.5" y2="191" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="169" y1="186" x2="169" y2="197" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="221" cy="191" r="10" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="215.5" y1="191" x2="226.5" y2="191" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="169" cy="239" r="10" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="163.5" y1="239" x2="174.5" y2="239" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="169" y1="233" x2="169" y2="244" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="221" cy="239" r="10" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="215.5" y1="239" x2="226.5" y2="239" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="169" cy="286" r="10" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="163.5" y1="286" x2="174.5" y2="286" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="169" y1="281" x2="169" y2="292" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="221" cy="286" r="10" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="215.5" y1="286" x2="226.5" y2="286" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <rect x="470" y="120" width="70" height="190" fill="#eef5f9"/>
+  <polyline points="360,207 360,60 385,60" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="435,60 460,60 460,120" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="360,223 360,370 550,370 550,310" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="385" cy="60" r="7" fill="#1f2933"/>
+  <circle cx="435" cy="60" r="7" fill="#1f2933"/>
+  <line x1="385" y1="60" x2="435" y2="20" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <rect x="332" y="204" width="56" height="22" fill="#ffffff"/>
+  <line x1="334" y1="207" x2="386" y2="207" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="347" y1="223" x2="373" y2="223" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <rect x="451" y="120" width="18" height="190" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="541" y="120" width="18" height="190" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="479" cy="151.5" r="10" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="473.5" y1="151.5" x2="484.5" y2="151.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="479" y1="146" x2="479" y2="157" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="531" cy="151.5" r="10" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="525.5" y1="151.5" x2="536.5" y2="151.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="479" cy="215" r="10" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="473.5" y1="215" x2="484.5" y2="215" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="479" y1="209.5" x2="479" y2="220.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="531" cy="215" r="10" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="525.5" y1="215" x2="536.5" y2="215" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="479" cy="278.5" r="10" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="473.5" y1="278.5" x2="484.5" y2="278.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="479" y1="273" x2="479" y2="284" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="531" cy="278.5" r="10" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="525.5" y1="278.5" x2="536.5" y2="278.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="300" y1="10" x2="300" y2="430" stroke="#c9c2b2" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="10 10"/>
+  <foreignObject x="25" y="407.5" width="250" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$\text{connected}$</div></foreignObject>
+  <foreignObject x="325" y="407.5" width="250" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$\text{disconnected}$</div></foreignObject>
+</svg></figure></div><div class="stack side"><p>A dielectric plate fills the space between the plates, and $C$ becomes $\varepsilon_\text{r}$ times as large.</p><p class="f"><b>Connected:</b> $U$ the same, $Q$ increases, $W$ increases.</p><p class="f"><b>Disconnected:</b> $Q$ the same, $U$ decreases, $W$ decreases.</p></div></div></div><aside class="notes"><p>The charge of a disconnected capacitor cannot change. The field pulls the dielectric plate between the plates and does work.</p></aside></section>
+<section class="slide k-ennusta" id="ennuste-w"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Predict</span><h2>The voltage is doubled. How does the energy change?</h2></header><div class="stack one"><p>The voltage of the source of a connected capacitor is raised from $0.50\,\text{kV}$ to <span class="nw">$1.0\,\text{kV}$.</span></p><ol class="opts"><li><span class="opt-k">A</span><svg class="sfig" viewBox="0 0 310 330" role="img" aria-label="Bar chart: energy before and after, 2 times." style="max-width:100%;font-size:46px">
+  <rect x="60" y="183" width="65" height="52" fill="#6b7480" stroke="#1f2933" stroke-width="3"/>
+  <rect x="185" y="131" width="65" height="104" fill="#e8590c" stroke="#1f2933" stroke-width="3"/>
+  <line x1="30" y1="235" x2="280" y2="235" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="0" y="268.5" width="300" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\text{2 times}$</div></foreignObject>
+</svg></li><li><span class="opt-k">B</span><svg class="sfig" viewBox="0 0 310 330" role="img" aria-label="Bar chart: energy before and after, the same." style="max-width:100%;font-size:46px">
+  <rect x="60" y="183" width="65" height="52" fill="#6b7480" stroke="#1f2933" stroke-width="3"/>
+  <rect x="185" y="183" width="65" height="52" fill="#e8590c" stroke="#1f2933" stroke-width="3"/>
+  <line x1="30" y1="235" x2="280" y2="235" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="0" y="268.5" width="300" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\text{same}$</div></foreignObject>
+</svg></li><li data-right="1"><span class="opt-k">C</span><svg class="sfig" viewBox="0 0 310 330" role="img" aria-label="Bar chart: energy before and after, 4 times." style="max-width:100%;font-size:46px">
+  <rect x="60" y="183" width="65" height="52" fill="#6b7480" stroke="#1f2933" stroke-width="3"/>
+  <rect x="185" y="27" width="65" height="208" fill="#e8590c" stroke="#1f2933" stroke-width="3"/>
+  <line x1="30" y1="235" x2="280" y2="235" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="0" y="268.5" width="300" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\text{4 times}$</div></foreignObject>
+</svg></li><li><span class="opt-k">D</span><svg class="sfig" viewBox="0 0 310 330" role="img" aria-label="Bar chart: energy before and after, half." style="max-width:100%;font-size:46px">
+  <rect x="60" y="183" width="65" height="52" fill="#6b7480" stroke="#1f2933" stroke-width="3"/>
+  <rect x="185" y="209" width="65" height="26" fill="#e8590c" stroke="#1f2933" stroke-width="3"/>
+  <line x1="30" y1="235" x2="280" y2="235" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="0" y="268.5" width="300" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\text{half}$</div></foreignObject>
+</svg></li></ol><p class="f"><b>C:</b> both $Q$ and $U$ double: the energy <span class="nw">$11\,\mu\text{J} \to 44\,\mu\text{J}$.</span></p></div></div><aside class="notes"><p>Everyone chooses and gives a reason. The justification appears on the next slide.</p></aside></section>
+<section class="slide k-muisti haspen" id="energia"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>The energy of a capacitor</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><div class="math key">$$W = \tfrac{1}{2} Q U = \tfrac{1}{2} C U^2$$</div><p class="f">$W$ is the energy ($\text{J}$). It is in the <b>electric field</b> between the plates.</p><p class="f">The average voltage in charging is <span class="nw">$\tfrac{U}{2}$:</span> the area of the triangle.</p><p class="f">When an empty capacitor is charged from a constant-voltage source through a resistor, the source delivers the energy <span class="nw">$QU$,</span> and <b>half</b> of it is stored in the capacitor.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="50 -10 545 346" role="img" aria-label="Diagram: the voltage U of a capacitor as a function of the charge Q during charging. The graph is a straight line through the origin, because the voltage grows in the same proportion as the charge. Narrow bars are drawn under the line: each represents a small charge that is moved across the voltage at that moment, and the area of the bar is the energy it gains. The bars are low at the start and tall at the end. The triangle between the line and the Q axis is shaded orange; its area is the energy of the capacitor W = ½QU. A horizontal dashed line runs at the average voltage U/2, and the rectangle under it is equal in area to the triangle." style="max-width:100%;font-size:24px">
+  <line x1="395" y1="290" x2="395" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="198.5" x2="440" y2="198.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="106.5" x2="440" y2="106.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="95" y1="290" x2="454" y2="290" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M466,290 L453,296 L453,284 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="96" y1="291" x2="96" y2="56" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M96,44 L102,57 L90,57 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="395" y1="290" x2="395" y2="297" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="385" y="299.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$Q$</div></foreignObject>
+  <line x1="89" y1="198.5" x2="96" y2="198.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="64" y="184" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\tfrac{U}{2}$</div></foreignObject>
+  <line x1="89" y1="106.5" x2="96" y2="106.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="64" y="92" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$U$</div></foreignObject>
+  <foreignObject x="472" y="275.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{charge}$</div></foreignObject>
+  <foreignObject x="86" y="-2.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{voltage}$</div></foreignObject>
+  <polygon points="96,290 395,106.5 395,290" fill="#ffc078" fill-opacity="0.55"/>
+  <rect x="97" y="290" width="35.5" height="0" fill="#ffc078" stroke="#e8590c" stroke-width="1.5"/>
+  <rect x="134.5" y="267" width="35.5" height="23" fill="#ffc078" stroke="#e8590c" stroke-width="1.5"/>
+  <rect x="172" y="244" width="35.5" height="46" fill="#ffc078" stroke="#e8590c" stroke-width="1.5"/>
+  <rect x="209" y="221" width="35.5" height="69" fill="#ffc078" stroke="#e8590c" stroke-width="1.5"/>
+  <rect x="246.5" y="198.5" width="35.5" height="91.5" fill="#ffc078" stroke="#e8590c" stroke-width="1.5"/>
+  <rect x="284" y="175.5" width="35.5" height="114.5" fill="#ffc078" stroke="#e8590c" stroke-width="1.5"/>
+  <rect x="321.5" y="152.5" width="35.5" height="137.5" fill="#ffc078" stroke="#e8590c" stroke-width="1.5"/>
+  <rect x="358.5" y="129.5" width="35.5" height="160.5" fill="#ffc078" stroke="#e8590c" stroke-width="1.5"/>
+  <polyline points="96,290 395,106.5" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="96,198.5 395,198.5" fill="none" stroke="#6b7480" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <polyline points="395,290 395,106.5" fill="none" stroke="#6b7480" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <circle cx="395" cy="106.5" r="6" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="208.5" y="239" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$W = \tfrac{1}{2} Q U$</span></div></foreignObject>
+  <foreignObject x="233.5" y="81" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$U = \tfrac{Q}{C}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>The other half becomes internal energy of the wires and resistors, which is transferred to the surroundings as heat. The half is the result of this charging model, not a general law. Substitute <span class="nw">$Q = CU$.</span></p></aside></section>
+<section class="slide k-tilanne" id="lapilyonti"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Situation</span><h2>Dielectric strength</h2></header><div class="cols c46"><div class="stack"><figure class="fig"><svg class="sfig" viewBox="130 30 340 390" role="img" aria-label="Breakdown: when the field exceeds the dielectric strength of the insulator, a spark discharges between the plates." style="max-width:100%;font-size:40px">
+  <rect x="199" y="70" width="202" height="270" fill="#eef5f9"/>
+  <rect x="181" y="70" width="18" height="270" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="401" y="70" width="18" height="270" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="215" cy="97" r="14" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="207.5" y1="97" x2="222.5" y2="97" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="215" y1="89.5" x2="215" y2="104.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="385" cy="97" r="14" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="377.5" y1="97" x2="392.5" y2="97" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="215" cy="151" r="14" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="207.5" y1="151" x2="222.5" y2="151" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="215" y1="143.5" x2="215" y2="158.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="385" cy="151" r="14" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="377.5" y1="151" x2="392.5" y2="151" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="215" cy="205" r="14" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="207.5" y1="205" x2="222.5" y2="205" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="215" y1="197.5" x2="215" y2="212.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="385" cy="205" r="14" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="377.5" y1="205" x2="392.5" y2="205" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="215" cy="259" r="14" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="207.5" y1="259" x2="222.5" y2="259" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="215" y1="251.5" x2="215" y2="266.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="385" cy="259" r="14" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="377.5" y1="259" x2="392.5" y2="259" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="215" cy="313" r="14" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="207.5" y1="313" x2="222.5" y2="313" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="215" y1="305.5" x2="215" y2="320.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="385" cy="313" r="14" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="377.5" y1="313" x2="392.5" y2="313" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <g class="f" data-f="s">
+  <path d="M228,215 L262,188 L282,222 L318,182 L336,216 L372,198" fill="none" stroke="#e8590c" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M228,215 L262,188 L282,222 L318,182 L336,216 L372,198" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <foreignObject x="140" y="361" width="320" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$E > E_\text{max}$</div></foreignObject>
+</svg></figure></div><div class="stack side"><p class="f">Too strong a field: the insulator starts to conduct and a spark discharges.</p><div class="math key f">$$U_\text{max} = E_\text{max} d$$</div><p class="f"><span class="nw">$E_\text{max}$:</span> air <span class="nw">$3\,\text{MV/m}$,</span> paper <span class="nw">$16\,\text{MV/m}$.</span></p><p class="f"><b>A large capacitor can be dangerous even in a disconnected device.</b></p></div></div></div><aside class="notes"><p>Example: a layer of paper $0.010\,\text{mm}$ thick withstands about <span class="nw">$160\,\text{V}$.</span> An opened device is not touched until the capacitors have been discharged.</p></aside></section>
+<section class="slide k-esim" id="esim"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Example</span><h2>A camera flash unit</h2></header><div class="cols c64"><div class="stack"><p>The capacitance of the capacitor of a flash unit is <span class="nw">$150\,\mu\text{F}$,</span> and it is charged to a voltage of <span class="nw">$300\,\text{V}$.</span> The flash lasts <span class="nw">$1.0\,\text{ms}$.</span></p><p><b>a)</b> How much energy is stored in the capacitor?</p><p><b>b)</b> How large is the average power during the flash?</p></div><div class="stack side"><figure class="fig photo"><img src="../pics/fy6/fy6-13-hero.webp" alt="A camera flash going off."></figure></div></div></div></section>
+<section class="slide k-ratk haspen" id="ratk"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Solution</span><h2>Solution: a camera flash unit</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><p><span class="nw">$C = 150 \cdot 10^{-6}\,\text{F}$,</span> <span class="nw">$U = 300\,\text{V}$,</span> $t = 1.0 \cdot 10^{-3}\,\text{s}$</p><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">Energy from capacitance and voltage</p><div class="math key f">$$W = \tfrac{1}{2} C U^2$$</div><div class="math f">$$W = \tfrac{1}{2} \cdot 150 \cdot 10^{-6}\,\text{F} \cdot (300\,\text{V})^2 = 6.75\,\text{J}$$</div></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f">The same energy is released in time $t$</p><div class="math f">$$P = \frac{W}{t} = \frac{6.75\,\text{J}}{1.0 \cdot 10^{-3}\,\text{s}} = 6750\,\text{W}$$</div></div><div class="ans f"><span class="ans-l">Answer</span> <span class="ul2">$W \approx 6.75\,\text{J}$ and $P \approx 6.8\,\text{kW}$</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="50 -10 545 346" role="img" aria-label="Diagram: the voltage U of a capacitor as a function of the charge Q during charging. The graph is a straight line through the origin, because the voltage grows in the same proportion as the charge. Narrow bars are drawn under the line: each represents a small charge that is moved across the voltage at that moment, and the area of the bar is the energy it gains. The bars are low at the start and tall at the end. The triangle between the line and the Q axis is shaded orange; its area is the energy of the capacitor W = ½QU. A horizontal dashed line runs at the average voltage U/2, and the rectangle under it is equal in area to the triangle." style="max-width:100%;font-size:24px">
+  <line x1="395" y1="290" x2="395" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="198.5" x2="440" y2="198.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="106.5" x2="440" y2="106.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="95" y1="290" x2="454" y2="290" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M466,290 L453,296 L453,284 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="96" y1="291" x2="96" y2="56" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M96,44 L102,57 L90,57 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="395" y1="290" x2="395" y2="297" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="385" y="299.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$Q$</div></foreignObject>
+  <line x1="89" y1="198.5" x2="96" y2="198.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="64" y="184" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\tfrac{U}{2}$</div></foreignObject>
+  <line x1="89" y1="106.5" x2="96" y2="106.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="64" y="92" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$U$</div></foreignObject>
+  <foreignObject x="472" y="275.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{charge}$</div></foreignObject>
+  <foreignObject x="86" y="-2.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{voltage}$</div></foreignObject>
+  <polygon points="96,290 395,106.5 395,290" fill="#ffc078" fill-opacity="0.55"/>
+  <rect x="97" y="290" width="35.5" height="0" fill="#ffc078" stroke="#e8590c" stroke-width="1.5"/>
+  <rect x="134.5" y="267" width="35.5" height="23" fill="#ffc078" stroke="#e8590c" stroke-width="1.5"/>
+  <rect x="172" y="244" width="35.5" height="46" fill="#ffc078" stroke="#e8590c" stroke-width="1.5"/>
+  <rect x="209" y="221" width="35.5" height="69" fill="#ffc078" stroke="#e8590c" stroke-width="1.5"/>
+  <rect x="246.5" y="198.5" width="35.5" height="91.5" fill="#ffc078" stroke="#e8590c" stroke-width="1.5"/>
+  <rect x="284" y="175.5" width="35.5" height="114.5" fill="#ffc078" stroke="#e8590c" stroke-width="1.5"/>
+  <rect x="321.5" y="152.5" width="35.5" height="137.5" fill="#ffc078" stroke="#e8590c" stroke-width="1.5"/>
+  <rect x="358.5" y="129.5" width="35.5" height="160.5" fill="#ffc078" stroke="#e8590c" stroke-width="1.5"/>
+  <polyline points="96,290 395,106.5" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="96,198.5 395,198.5" fill="none" stroke="#6b7480" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <polyline points="395,290 395,106.5" fill="none" stroke="#6b7480" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <circle cx="395" cy="106.5" r="6" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="208.5" y="239" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$W = \tfrac{1}{2} Q U$</span></div></foreignObject>
+  <foreignObject x="233.5" y="81" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$U = \tfrac{Q}{C}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Reasonableness: $Q = CU = 0.045\,\text{C}$ and $\tfrac{1}{2} Q U$ gives the same. If the power in charging is about <span class="nw">$2\,\text{W}$,</span> charging takes at least <span class="nw">$3.4\,\text{s}$:</span> the answer to the opening question.</p></aside></section>
+<section class="slide k-ennusta" id="varattu"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>Is a charged capacitor electrically charged? Who is right?</h2></header><div class="cols c64"><div class="stack"><p><b>Aino:</b> yes, it is full of charge.</p><p><b>Bea:</b> the total charge is zero, but there is energy in it.</p><p><b>Cem:</b> current passes through it, so no charge stays in it.</p><p class="f" data-f="a"><b>Bea.</b> The source only moves charge from one plate to the other: $+Q$ and <span class="nw">$-Q$.</span> Charge does not pass through the insulator.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="110 0 380 385" role="img" aria-label="A charged parallel plate capacitor: charge plus Q on one plate and minus Q on the other." style="max-width:100%;font-size:40px">
+  <rect x="181" y="90" width="18" height="260" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="401" y="90" width="18" height="260" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="215" cy="116" r="15" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="207" y1="116" x2="223" y2="116" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="215" y1="108" x2="215" y2="124" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="385" cy="116" r="15" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="377" y1="116" x2="393" y2="116" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="215" cy="168" r="15" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="207" y1="168" x2="223" y2="168" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="215" y1="160" x2="215" y2="176" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="385" cy="168" r="15" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="377" y1="168" x2="393" y2="168" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="215" cy="220" r="15" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="207" y1="220" x2="223" y2="220" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="215" y1="212" x2="215" y2="228" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="385" cy="220" r="15" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="377" y1="220" x2="393" y2="220" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="215" cy="272" r="15" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="207" y1="272" x2="223" y2="272" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="215" y1="264" x2="215" y2="280" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="385" cy="272" r="15" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="377" y1="272" x2="393" y2="272" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="215" cy="324" r="15" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="207" y1="324" x2="223" y2="324" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="215" y1="316" x2="215" y2="332" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="385" cy="324" r="15" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="377" y1="324" x2="393" y2="324" stroke="#ffffff" stroke-width="2.2" stroke-linecap="butt"/>
+  <line x1="234" y1="142" x2="349" y2="142" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M366,142 L348,150 L348,134 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="234" y1="194" x2="349" y2="194" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M366,194 L348,202 L348,186 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="234" y1="246" x2="349" y2="246" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M366,246 L348,254 L348,238 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="234" y1="298" x2="349" y2="298" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M366,298 L348,306 L348,290 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="115" y="15" width="140" height="62" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:52px;color:#c92a2a">$+Q$</div></foreignObject>
+  <foreignObject x="345" y="15" width="140" height="62" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:52px;color:#1971c2">$-Q$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Everyone chooses and gives a reason before the reveal. Also ask: does $C$ grow when the voltage grows? (No.)</p></aside></section>
+</main></div></div>
+<noscript><p>The simulations and formulas need JavaScript.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+</body></html>

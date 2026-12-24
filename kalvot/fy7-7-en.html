@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="en" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | The generator and alternating current (lesson slides)</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+<section class="slide dark k-title" id="otsikko"><div class="title-grid"><div><p class="eyebrow">FY7 · chapter 7</p><h1>The generator and alternating current</h1><ul class="keys"><li><b>Generator</b>: a coil rotates in a magnetic field</li><li>A sinusoidal <b>alternating voltage</b> arises</li><li><b>Rms value</b></li></ul><p class="penline"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg><span>= write it down</span></p></div><figure class="fig"><svg style="--ar:1.1538" class="sfig" viewBox="0 0 600 520" role="img" aria-label="A coil rotates between N and S poles, and its voltage varies sinusoidally." style="max-width:100%;font-size:36px">
+  <rect x="20" y="30" width="90" height="270" rx="8" fill="#f2a69c" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="50.5" y="141" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{N}$</div></foreignObject>
+  <rect x="490" y="30" width="90" height="270" rx="8" fill="#d0e6fb" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="520.5" y="141" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{S}$</div></foreignObject>
+  <line x1="130" y1="60" x2="453" y2="60" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M470,60 L452,68 L452,52 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="130" y1="120" x2="453" y2="120" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M470,120 L452,128 L452,112 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="130" y1="210" x2="453" y2="210" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M470,210 L452,218 L452,202 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="130" y1="270" x2="453" y2="270" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M470,270 L452,278 L452,262 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="235.5" y1="88.5" x2="364.5" y2="241.5" stroke="#b8622d" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="235.5" cy="88.5" r="16.8" fill="#1f2933"/>
+  <circle cx="364.5" cy="241.5" r="16.8" fill="#1f2933"/>
+  <circle cx="300" cy="165" r="9.6" fill="#1f2933"/>
+  <path d="M392,120 A105,105 0 0 0 340,65" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M332,62 L350,58 L346,78 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="50" y1="420" x2="565" y2="420" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="60" y1="340" x2="60" y2="500" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M60,420 L65,411.5 L69.5,403 L74.5,395 L79,387 L84,380 L89,373.5 L93.5,367.5 L98.5,362.5 L103,358.5 L108,355.5 L113,353 L117.5,352 L122.5,352 L127,353 L132,355.5 L137,358.5 L141.5,362.5 L146.5,367.5 L151,373.5 L156,380 L161,387 L165.5,395 L170.5,403 L175,411.5 L180,420 L185,428.5 L189.5,437 L194.5,445 L199,453 L204,460 L209,466.5 L213.5,472.5 L218.5,477.5 L223,481.5 L228,484.5 L233,487 L237.5,488 L242.5,488 L247,487 L252,484.5 L257,481.5 L261.5,477.5 L266.5,472.5 L271,466.5 L276,460 L281,453 L285.5,445 L290.5,437 L295,428.5 L300,420 L305,411.5 L309.5,403 L314.5,395 L319,387 L324,380 L329,373.5 L333.5,367.5 L338.5,362.5 L343,358.5 L348,355.5 L353,353 L357.5,352 L362.5,352 L367,353 L372,355.5 L377,358.5 L381.5,362.5 L386.5,367.5 L391,373.5 L396,380 L401,387 L405.5,395 L410.5,403 L415,411.5 L420,420 L425,428.5 L429.5,437 L434.5,445 L439,453 L444,460 L449,466.5 L453.5,472.5 L458.5,477.5 L463,481.5 L468,484.5 L473,487 L477.5,488 L482.5,488 L487,487 L492,484.5 L497,481.5 L501.5,477.5 L506.5,472.5 L511,466.5 L516,460 L521,453 L525.5,445 L530.5,437 L535,428.5 L540,420" fill="none" stroke="#7048e8" stroke-width="7" stroke-linejoin="round"/>
+  <foreignObject x="84" y="314" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px;color:#7048e8">$e$</div></foreignObject>
+  <foreignObject x="533" y="428" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:40px">$t$</div></foreignObject>
+</svg></figure></div><aside class="notes"><p>Ask: how does the rotation of a wind turbine become electricity? Return to the question on the last slide.</p></aside></section>
+<section class="slide k-ennusta" id="ennuste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Predict</span><h2>In which position is the coil's voltage greatest?</h2></header><div class="stack one"><p>The coil is seen along its axis of rotation, and it rotates steadily.</p><ol class="opts"><li><span class="opt-k">A</span><svg class="sfig" viewBox="0 45 360 335" role="img" aria-label="A coil seen along its axis of rotation in a uniform magnetic field that points to the right." style="max-width:100%;font-size:40px">
+  <line x1="20" y1="70" x2="321" y2="70" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M340,70 L320,79 L320,61 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="160" x2="321" y2="160" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M340,160 L320,169 L320,151 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="260" x2="321" y2="260" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M340,260 L320,269 L320,251 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="350" x2="321" y2="350" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M340,350 L320,359 L320,341 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="98.5" y1="128.5" x2="261.5" y2="291.5" stroke="#b8622d" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="98.5" cy="128.5" r="19.6" fill="#1f2933"/>
+  <circle cx="261.5" cy="291.5" r="19.6" fill="#1f2933"/>
+  <circle cx="180" cy="210" r="11.2" fill="#1f2933"/>
+</svg></li><li><span class="opt-k">B</span><svg class="sfig" viewBox="0 45 360 335" role="img" aria-label="A coil seen along its axis of rotation in a uniform magnetic field that points to the right." style="max-width:100%;font-size:40px">
+  <line x1="20" y1="70" x2="321" y2="70" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M340,70 L320,79 L320,61 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="160" x2="321" y2="160" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M340,160 L320,169 L320,151 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="260" x2="321" y2="260" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M340,260 L320,269 L320,251 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="350" x2="321" y2="350" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M340,350 L320,359 L320,341 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="180" y1="95" x2="180" y2="325" stroke="#b8622d" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="180" cy="95" r="19.6" fill="#1f2933"/>
+  <circle cx="180" cy="325" r="19.6" fill="#1f2933"/>
+  <circle cx="180" cy="210" r="11.2" fill="#1f2933"/>
+</svg></li><li data-right="1"><span class="opt-k">C</span><svg class="sfig" viewBox="0 45 360 335" role="img" aria-label="A coil seen along its axis of rotation in a uniform magnetic field that points to the right." style="max-width:100%;font-size:40px">
+  <line x1="20" y1="70" x2="321" y2="70" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M340,70 L320,79 L320,61 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="160" x2="321" y2="160" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M340,160 L320,169 L320,151 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="260" x2="321" y2="260" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M340,260 L320,269 L320,251 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="350" x2="321" y2="350" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M340,350 L320,359 L320,341 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="65" y1="210" x2="295" y2="210" stroke="#b8622d" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="65" cy="210" r="19.6" fill="#1f2933"/>
+  <circle cx="295" cy="210" r="19.6" fill="#1f2933"/>
+  <circle cx="180" cy="210" r="11.2" fill="#1f2933"/>
+</svg></li><li><span class="opt-k">D</span><svg class="sfig" viewBox="0 45 360 335" role="img" aria-label="A coil seen along its axis of rotation in a uniform magnetic field that points to the right." style="max-width:100%;font-size:40px">
+  <line x1="20" y1="70" x2="321" y2="70" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M340,70 L320,79 L320,61 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="160" x2="321" y2="160" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M340,160 L320,169 L320,151 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="260" x2="321" y2="260" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M340,260 L320,269 L320,251 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="350" x2="321" y2="350" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M340,350 L320,359 L320,341 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="98.5" y1="291.5" x2="261.5" y2="128.5" stroke="#b8622d" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="98.5" cy="291.5" r="19.6" fill="#1f2933"/>
+  <circle cx="261.5" cy="128.5" r="19.6" fill="#1f2933"/>
+  <circle cx="180" cy="210" r="11.2" fill="#1f2933"/>
+</svg></li></ol><p class="f"><b>C:</b> the plane of the coil is parallel to the field. The flux is zero, but it changes fastest.</p></div></div><aside class="notes"><p>Everyone chooses and gives a reason before the reveal.</p></aside></section>
+<section class="slide k-kokeile" id="pyorita"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Try it</span><h2>A coil rotates in a field. Follow the voltage.</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="0 0 600 360" role="img" aria-label="Schematic picture of an alternating-current generator, not to scale. At the top is the N pole of a magnet and at the bottom the S pole, so the magnetic field points downwards. Between the poles is a copper coil that is rotated about a horizontal axis. The ends of the wire of the coil are connected to two slip rings on the axis. Carbon brushes touch the rings, and wires run from the brushes to a lamp." style="max-width:100%;font-size:24px">
+  <rect x="60" y="26" width="300" height="50" rx="4" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="200" y="36.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{N}$</div></foreignObject>
+  <rect x="60" y="294" width="300" height="50" rx="4" fill="#d0e6fb" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="200" y="304.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{S}$</div></foreignObject>
+  <line x1="82" y1="84" x2="82" y2="274" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M82,286 L76,273 L88,273 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="338" y1="84" x2="338" y2="274" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M338,286 L332,273 L344,273 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="348" y="135.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}$</div></foreignObject>
+  <path d="M130,116 L306,116 L290,254 L114,254 Z" fill="none" stroke="#b8622d" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M137,123 L299,123 L283,247 L121,247 Z" fill="none" stroke="#b8622d" stroke-width="4" stroke-linejoin="round"/>
+  <foreignObject x="165" y="171.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{coil}$</div></foreignObject>
+  <line x1="54" y1="185" x2="118" y2="185" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M64,154 A12,32 0 1 0 74,214" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M74,222 L68,208 L80,209 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="300" y1="185" x2="456" y2="185" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="298" y1="179" x2="404" y2="179" stroke="#b8622d" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="298" y1="191" x2="434" y2="191" stroke="#b8622d" stroke-width="2.5" stroke-linecap="butt"/>
+  <ellipse cx="410" cy="185" rx="9" ry="26" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <ellipse cx="440" cy="185" rx="9" ry="26" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <rect x="402" y="211" width="16" height="20" rx="2" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <rect x="432" y="139" width="16" height="20" rx="2" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <path d="M440,139 V122 H497 V172" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M410,231 V248 H497 V198" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="488" y="172" width="20" height="26" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <line x1="553" y1="157.5" x2="564.5" y2="143.5" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+  <line x1="564" y1="172.5" x2="580.5" y2="166.5" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+  <line x1="565.5" y1="191.5" x2="583" y2="194.5" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+  <line x1="557.5" y1="208" x2="571.5" y2="219.5" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="530" cy="185" r="24" fill="#ffc078" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M518,185 q6,-10 12,0 t12,0" fill="none" stroke="#e8590c" stroke-width="2" stroke-linejoin="round"/>
+  <foreignObject x="365" y="81.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{brushes}$</div></foreignObject>
+  <line x1="440" y1="112" x2="440" y2="136" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="372" y="267.5" width="160" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{slip rings}$</div></foreignObject>
+  <line x1="425" y1="266" x2="425" y2="215" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+</svg></figure><iframe data-src="fy7-7-en-sim.html" title="A coil rotates in a field. Follow the voltage."></iframe></div><aside class="notes"><p>Choose the slow speed. Pause when e is at its peak: in which position is the coil? Compare with your prediction. When does e change sign?</p></aside></section>
+<section class="slide k-muisti haspen" id="generaattori"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Generator</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p>A <b>generator</b> produces a voltage: a coil and a magnet rotate relative to each other.</p><p class="f">The <b>magnetic flux</b> through the coil <b>changes</b>, so a voltage is induced in the coil.</p><p class="f">The voltage is led out through <b>slip rings</b> and carbon brushes.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="30 60 560 250" role="img" aria-label="Schematic picture of an alternating-current generator, not to scale. At the top is the N pole of a magnet and at the bottom the S pole, so the magnetic field points downwards. Between the poles is a copper coil that is rotated about a horizontal axis. The ends of the wire of the coil are connected to two slip rings on the axis. Carbon brushes touch the rings, and wires run from the brushes to a lamp." style="max-width:100%;font-size:24px">
+  <rect x="60" y="26" width="300" height="50" rx="4" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="200" y="36.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{N}$</div></foreignObject>
+  <rect x="60" y="294" width="300" height="50" rx="4" fill="#d0e6fb" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="200" y="304.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{S}$</div></foreignObject>
+  <line x1="82" y1="84" x2="82" y2="274" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M82,286 L76,273 L88,273 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="338" y1="84" x2="338" y2="274" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M338,286 L332,273 L344,273 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="348" y="135.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}$</div></foreignObject>
+  <path d="M130,116 L306,116 L290,254 L114,254 Z" fill="none" stroke="#b8622d" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M137,123 L299,123 L283,247 L121,247 Z" fill="none" stroke="#b8622d" stroke-width="4" stroke-linejoin="round"/>
+  <foreignObject x="165" y="171.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{coil}$</div></foreignObject>
+  <line x1="54" y1="185" x2="118" y2="185" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M64,154 A12,32 0 1 0 74,214" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M74,222 L68,208 L80,209 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="300" y1="185" x2="456" y2="185" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="298" y1="179" x2="404" y2="179" stroke="#b8622d" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="298" y1="191" x2="434" y2="191" stroke="#b8622d" stroke-width="2.5" stroke-linecap="butt"/>
+  <ellipse cx="410" cy="185" rx="9" ry="26" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <ellipse cx="440" cy="185" rx="9" ry="26" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <rect x="402" y="211" width="16" height="20" rx="2" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <rect x="432" y="139" width="16" height="20" rx="2" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <path d="M440,139 V122 H497 V172" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M410,231 V248 H497 V198" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="488" y="172" width="20" height="26" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <line x1="553" y1="157.5" x2="564.5" y2="143.5" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+  <line x1="564" y1="172.5" x2="580.5" y2="166.5" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+  <line x1="565.5" y1="191.5" x2="583" y2="194.5" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+  <line x1="557.5" y1="208" x2="571.5" y2="219.5" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="530" cy="185" r="24" fill="#ffc078" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M518,185 q6,-10 12,0 t12,0" fill="none" stroke="#e8590c" stroke-width="2" stroke-linejoin="round"/>
+  <foreignObject x="365" y="81.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{brushes}$</div></foreignObject>
+  <line x1="440" y1="112" x2="440" y2="136" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="372" y="267.5" width="160" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{slip rings}$</div></foreignObject>
+  <line x1="425" y1="266" x2="425" y2="215" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+</svg></figure></div></div></div></section>
+<section class="slide k-muisti k-teoria" id="vuo"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Theory</span><h2>Flux in a rotating coil</h2></header><div class="cols c46"><div class="stack"><p>Seen along the field, the coil looks narrower:</p><div class="math key f">$$\Phi = BA\cos\varphi$$</div><p class="f">$\varphi$ is the angle from the position where the plane of the coil is perpendicular to the field. If that is the position at <span class="nw">$t = 0$,</span> in uniform rotation <span class="nw">$\varphi = 2\pi f t$:</span></p><div class="math f">$$\Phi = BA\cos(2\pi f t)$$</div><p class="f">The flux varies between $BA$ and <span class="nw">$-BA$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 560 460" role="img" aria-label="The coil has turned through an angle phi from the position in which its plane was perpendicular to the field. Seen from the direction of the field, only A times cosine phi of the area is visible." style="max-width:100%;font-size:34px">
+  <line x1="20" y1="170" x2="383" y2="170" stroke="#2b8a3e" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M400,170 L382,178 L382,162 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="240" x2="383" y2="240" stroke="#2b8a3e" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M400,240 L382,248 L382,232 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="310" x2="383" y2="310" stroke="#2b8a3e" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M400,310 L382,318 L382,302 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="70" x2="383" y2="70" stroke="#2b8a3e" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M400,70 L382,78 L382,62 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="410" x2="383" y2="410" stroke="#2b8a3e" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M400,410 L382,418 L382,402 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="21" y="12" width="50" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px;color:#2b8a3e">$\overline{B}$</div></foreignObject>
+  <line x1="210" y1="70" x2="210" y2="410" stroke="#6b7480" stroke-width="3" stroke-linecap="butt" stroke-dasharray="10 8"/>
+  <line x1="104" y1="134" x2="316" y2="346" stroke="#b8622d" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="104" cy="134" r="15.4" fill="#1f2933"/>
+  <circle cx="316" cy="346" r="15.4" fill="#1f2933"/>
+  <circle cx="210" cy="240" r="8.8" fill="#1f2933"/>
+  <path d="M210,340 A100,100 0 0 0 280.5,310.5" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="229.5" y="349" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\varphi$</div></foreignObject>
+  <line x1="118" y1="134" x2="452" y2="134" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <line x1="330" y1="346" x2="452" y2="346" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <line x1="440" y1="134" x2="440" y2="346" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="450" y="185" width="104" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$A\cos\varphi$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-muisti haspen" id="sini"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>The voltage comes from the rate of change of flux</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p>Flux greatest → momentarily unchanging → <b>voltage zero</b>.</p><p class="f">Flux zero → changes fastest → <b>voltage greatest</b>.</p><div class="math key f">$$e = e_0 \sin(2\pi f t)$$</div><p>At $t = 0$ the plane of the coil is perpendicular to the field.</p><p class="f">The sign reverses every half revolution: <b>alternating voltage</b>.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="36 0 540 440" role="img" aria-label="Two graphs on the same time axis for one period T. In the upper graph the green magnetic flux Phi starts from its greatest value BA, falls to zero at a quarter period, is at its smallest, minus BA, at half a period and returns to BA. In the lower graph the purple voltage e starts from zero, is greatest, e0, at a quarter period, zero at half a period and smallest, minus e0, at three quarters of a period. A dashed line at a quarter period shows that the voltage is greatest when the flux is zero. At the bottom are small pictures of the coil seen end-on: the field points to the right, and the plane of the coil is perpendicular to the field at time zero, parallel to the field at a quarter period, and so on." style="max-width:100%;font-size:24px">
+  <line x1="208" y1="170" x2="208" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="296" y1="170" x2="296" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="384" y1="170" x2="384" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="472" y1="170" x2="472" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="159" x2="500" y2="159" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="115" x2="500" y2="115" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="71" x2="500" y2="71" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="119" y1="170" x2="514" y2="170" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,170 L513,176 L513,164 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="120" y1="171" x2="120" y2="46" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M120,34 L126,47 L114,47 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="208" y1="170" x2="208" y2="177" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="166.5" y="179.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.25\,T$</div></foreignObject>
+  <line x1="296" y1="170" x2="296" y2="177" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="261" y="179.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.5\,T$</div></foreignObject>
+  <line x1="384" y1="170" x2="384" y2="177" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="342.5" y="179.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.75\,T$</div></foreignObject>
+  <line x1="472" y1="170" x2="472" y2="177" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="462" y="179.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$T$</div></foreignObject>
+  <line x1="113" y1="159" x2="120" y2="159" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="63" y="144.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$-BA$</div></foreignObject>
+  <line x1="113" y1="115" x2="120" y2="115" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="88" y="100.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <line x1="113" y1="71" x2="120" y2="71" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="75" y="56.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$BA$</div></foreignObject>
+  <foreignObject x="532" y="155.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t$</div></foreignObject>
+  <foreignObject x="110" y="3.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\Phi$</div></foreignObject>
+  <polyline points="120,71 123,71 126,71 129,71.5 131.5,72 134.5,72.5 137.5,73 140.5,74 143.5,75 146.5,76 149.5,77 152.5,78 155,79.5 158,81 161,82.5 164,84 167,85.5 170,87.5 173,89 175.5,91 178.5,93 181.5,95 184.5,97 187.5,99 190.5,101.5 193.5,103.5 196,106 199,108 202,110.5 205,112.5 208,115 211,117.5 214,119.5 217,122 219.5,124 222.5,126.5 225.5,128.5 228.5,131 231.5,133 234.5,135 237.5,137 240,139 243,141 246,142.5 249,144.5 252,146 255,147.5 258,149 260.5,150.5 263.5,152 266.5,153 269.5,154 272.5,155 275.5,156 278.5,157 281.5,157.5 284,158 287,158.5 290,159 293,159 296,159 299,159 302,159 304.5,158.5 307.5,158 310.5,157.5 313.5,157 316.5,156 319.5,155 322.5,154 325,153 328,152 331,150.5 334,149 337,147.5 340,146 343,144.5 346,142.5 348.5,141 351.5,139 354.5,137 357.5,135 360.5,133 363.5,131 366.5,128.5 369,126.5 372,124 375,122 378,119.5 381,117.5 384,115 387,112.5 390,110.5 392.5,108 395.5,106 398.5,103.5 401.5,101.5 404.5,99 407.5,97 410.5,95 413,93 416,91 419,89 422,87.5 425,85.5 428,84 431,82.5 433.5,81 436.5,79.5 439.5,78 442.5,77 445.5,76 448.5,75 451.5,74 454.5,73 457,72.5 460,72 463,71.5 466,71 469,71 472,71" fill="none" stroke="#2b8a3e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="482" y="56.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\Phi$</div></foreignObject>
+  <line x1="208" y1="330" x2="208" y2="230" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="296" y1="330" x2="296" y2="230" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="384" y1="330" x2="384" y2="230" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="472" y1="330" x2="472" y2="230" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="320" x2="500" y2="320" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="280" x2="500" y2="280" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="240" x2="500" y2="240" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="119" y1="330" x2="514" y2="330" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,330 L513,336 L513,324 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="120" y1="331" x2="120" y2="216" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M120,204 L126,217 L114,217 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="208" y1="330" x2="208" y2="337" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="166.5" y="339.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.25\,T$</div></foreignObject>
+  <line x1="296" y1="330" x2="296" y2="337" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="261" y="339.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.5\,T$</div></foreignObject>
+  <line x1="384" y1="330" x2="384" y2="337" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="342.5" y="339.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.75\,T$</div></foreignObject>
+  <line x1="472" y1="330" x2="472" y2="337" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="462" y="339.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$T$</div></foreignObject>
+  <line x1="113" y1="320" x2="120" y2="320" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="63" y="305.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$-e_0$</div></foreignObject>
+  <line x1="113" y1="280" x2="120" y2="280" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="88" y="265.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <line x1="113" y1="240" x2="120" y2="240" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="75" y="225.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$e_0$</div></foreignObject>
+  <foreignObject x="532" y="315.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t$</div></foreignObject>
+  <foreignObject x="110" y="173.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$e$</div></foreignObject>
+  <polyline points="120,280 123,278 126,276 129,273.5 131.5,271.5 134.5,269.5 137.5,267.5 140.5,265.5 143.5,263.5 146.5,262 149.5,260 152.5,258 155,256.5 158,255 161,253 164,251.5 167,250.5 170,249 173,247.5 175.5,246.5 178.5,245.5 181.5,244.5 184.5,243.5 187.5,242.5 190.5,242 193.5,241.5 196,241 199,240.5 202,240 205,240 208,240 211,240 214,240 217,240.5 219.5,241 222.5,241.5 225.5,242 228.5,242.5 231.5,243.5 234.5,244.5 237.5,245.5 240,246.5 243,247.5 246,249 249,250.5 252,251.5 255,253 258,255 260.5,256.5 263.5,258 266.5,260 269.5,262 272.5,263.5 275.5,265.5 278.5,267.5 281.5,269.5 284,271.5 287,273.5 290,276 293,278 296,280 299,282 302,284 304.5,286.5 307.5,288.5 310.5,290.5 313.5,292.5 316.5,294.5 319.5,296.5 322.5,298 325,300 328,302 331,303.5 334,305 337,307 340,308.5 343,309.5 346,311 348.5,312.5 351.5,313.5 354.5,314.5 357.5,315.5 360.5,316.5 363.5,317.5 366.5,318 369,318.5 372,319 375,319.5 378,320 381,320 384,320 387,320 390,320 392.5,319.5 395.5,319 398.5,318.5 401.5,318 404.5,317.5 407.5,316.5 410.5,315.5 413,314.5 416,313.5 419,312.5 422,311 425,309.5 428,308.5 431,307 433.5,305 436.5,303.5 439.5,302 442.5,300 445.5,298 448.5,296.5 451.5,294.5 454.5,292.5 457,290.5 460,288.5 463,286.5 466,284 469,282 472,280" fill="none" stroke="#7048e8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="482" y="247.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$e$</div></foreignObject>
+  <line x1="208" y1="60" x2="208" y2="170" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="208" y1="230" x2="208" y2="330" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <foreignObject x="49.5" y="399.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}$</div></foreignObject>
+  <line x1="94" y1="418" x2="138" y2="418" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M146,418 L137,422 L137,414 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="120" y1="375" x2="120" y2="409" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="120" cy="375" r="4" fill="#1f2933"/>
+  <circle cx="120" cy="409" r="4" fill="#1f2933"/>
+  <line x1="182" y1="418" x2="226" y2="418" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M234,418 L225,422 L225,414 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="191" y1="392" x2="225" y2="392" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="191" cy="392" r="4" fill="#1f2933"/>
+  <circle cx="225" cy="392" r="4" fill="#1f2933"/>
+  <line x1="270" y1="418" x2="314" y2="418" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M322,418 L313,422 L313,414 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="296" y1="409" x2="296" y2="375" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="296" cy="409" r="4" fill="#1f2933"/>
+  <circle cx="296" cy="375" r="4" fill="#1f2933"/>
+  <line x1="358" y1="418" x2="402" y2="418" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M410,418 L401,422 L401,414 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="401" y1="392" x2="367" y2="392" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="401" cy="392" r="4" fill="#1f2933"/>
+  <circle cx="367" cy="392" r="4" fill="#1f2933"/>
+  <line x1="446" y1="418" x2="490" y2="418" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M498,418 L489,422 L489,414 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="472" y1="375" x2="472" y2="409" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="472" cy="375" r="4" fill="#1f2933"/>
+  <circle cx="472" cy="409" r="4" fill="#1f2933"/>
+</svg></figure></div></div></div></section>
+<section class="slide k-muisti haspen" id="huippu"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Where does the peak value come from?</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p>Two sides of length <span class="nw">$l$,</span> width <span class="nw">$b$,</span> $N$ turns:</p><div class="math f" data-f="a">$$e = N \cdot 2\,Blv\sin\theta$$</div><div class="math f" data-f="b">$$v = \pi f b, \quad lb = A$$</div><div class="math f" data-f="c">$$e = NBA \cdot 2\pi f \sin\theta$$</div><p class="f" data-f="d">Greatest when <span class="nw">$\theta = 90^\circ$:</span></p><div class="math key f" data-f="d">$$e_0 = NBA \cdot 2\pi f$$</div><p class="f" data-f="e">$N$ turns, $B$ flux density, $A$ area, $f$ rotation frequency. The frequency of the voltage is $f$ and <span class="nw">$T = \tfrac{1}{f}$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="28 20 540 325" role="img" aria-label="Schematic picture, not to scale: the coil is seen along the axis. Horizontal green field lines point to the right. The plane of the coil is tilted, and its two sides, of length l, perpendicular to the paper, are shown as circles: the current in the lower right side goes into the paper and in the upper left side out of the paper. The velocities of the sides, blue arrows, are perpendicular to the plane of the coil and in opposite directions. The angle between the velocity of the right-hand side and the field is theta, and the component v sin theta of the velocity perpendicular to the field is drawn with a dashed line. The width of the coil is b." style="max-width:100%;font-size:24px">
+  <line x1="24" y1="40" x2="576" y2="40" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M548,40 l-14,-7 v14 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="24" y1="110" x2="576" y2="110" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M548,110 l-14,-7 v14 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="24" y1="180" x2="576" y2="180" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M548,180 l-14,-7 v14 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="24" y1="250" x2="576" y2="250" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M548,250 l-14,-7 v14 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="24" y1="320" x2="576" y2="320" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M548,320 l-14,-7 v14 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="527" y="3.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#2b8a3e"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{B}$</span></div></foreignObject>
+  <line x1="153.5" y1="115.5" x2="306.5" y2="244.5" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="230" cy="180" r="6" fill="#1f2933"/>
+  <foreignObject x="180" y="173.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$b$</span></div></foreignObject>
+  <line x1="317" y1="232" x2="385.5" y2="150" stroke="#1971c2" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M394,140 L390,155 L380,147 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="143" y1="128" x2="74.5" y2="210" stroke="#1971c2" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M66,220 L70,205 L80,213 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="404" y="119.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{v}$</span></div></foreignObject>
+  <foreignObject x="23" y="209.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{v}$</span></div></foreignObject>
+  <line x1="317" y1="232" x2="467" y2="232" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <path d="M387,232 A70,70 0 0 0 362,178.5" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <foreignObject x="350.5" y="197" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\theta$</div></foreignObject>
+  <line x1="394" y1="232" x2="394" y2="150" stroke="#1971c2" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <path d="M394,140 L388,152 L400,152 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="406" y="185.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$v\sin\theta$</span></div></foreignObject>
+  <circle cx="306.5" cy="244.5" r="14" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <line x1="299" y1="236.5" x2="314.5" y2="252" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="314.5" y1="236.5" x2="299" y2="252" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="153.5" cy="115.5" r="14" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="153.5" cy="115.5" r="4.48" fill="#7048e8"/>
+  <foreignObject x="264.5" y="250" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#7048e8"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$I$</span></div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-tilanne" id="dynamo"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Situation</span><h2>A bicycle dynamo</h2></header><div class="cols "><div class="stack"><figure class="fig photo credited"><img src="../pics/fy7/bicycle-dynamo.webp" alt="A bottle dynamo pressed against the front wheel of a bicycle."><figcaption>Photo: Santeri Viinamäki, CC BY-SA 4.0</figcaption></figure></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 560 372" role="img" aria-label="Schematic figure: a permanent magnet rotates inside a stationary coil. The coil is drawn in section, its axis is horizontal, and it is connected to a lamp." style="max-width:100%;font-size:34px">
+  <circle cx="134" cy="48" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="156" cy="48" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="178" cy="48" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="200" cy="48" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="222" cy="48" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="244" cy="48" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="266" cy="48" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="134" cy="70" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="156" cy="70" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="178" cy="70" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="200" cy="70" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="222" cy="70" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="244" cy="70" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="266" cy="70" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="134" cy="270" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="156" cy="270" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="178" cy="270" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="200" cy="270" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="222" cy="270" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="244" cy="270" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="266" cy="270" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="134" cy="292" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="156" cy="292" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="178" cy="292" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="200" cy="292" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="222" cy="292" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="244" cy="292" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="266" cy="292" r="10" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <line x1="70" y1="170" x2="330" y2="170" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="12 8"/>
+  <rect x="120" y="140" width="80" height="60" rx="6" fill="#f2a69c" stroke="#1f2933" stroke-width="3"/>
+  <rect x="200" y="140" width="80" height="60" rx="6" fill="#d0e6fb" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="147" y="149.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{N}$</div></foreignObject>
+  <foreignObject x="227" y="149.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{S}$</div></foreignObject>
+  <circle cx="200" cy="170" r="8" fill="#1f2933"/>
+  <path d="M250,115 A75,75 0 0 0 160,105" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M148,113 L157,93 L170,112 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <path d="M278,59 H470 V145" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M278,281 H470 V195" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="470" cy="170" r="26" fill="#ffc078" stroke="#1f2933" stroke-width="3"/>
+  <line x1="452" y1="152" x2="488" y2="188" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="488" y1="152" x2="452" y2="188" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="40" y="325.5" width="320" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{fixed coil}$</div></foreignObject>
+</svg></figure><p class="f">The tyre turns a <b>permanent magnet</b> inside a coil: the flux changes, and an alternating voltage arises.</p></div></div></div><aside class="notes"><p>Ask: what happens to the lamp when you stop at traffic lights? Why?</p></aside></section>
+<section class="slide k-muisti haspen" id="tehollinen"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Rms value</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p>The <b>rms value</b> is the direct voltage or current that would give a resistor the same average power.</p><p class="f" data-f="s">For a sinusoidal alternating voltage and a resistor:</p><div class="math f" data-f="s">$$P = \tfrac{1}{2}P_0, \quad P_0 = U_0 I_0$$</div><div class="math f" data-f="s">$$P = \frac{U_0}{\sqrt{2}} \cdot \frac{I_0}{\sqrt{2}}$$</div><div class="math key f">$$U = \frac{U_0}{\sqrt{2}}, \quad I = \frac{I_0}{\sqrt{2}}$$</div><p class="f">For a resistor <span class="nw">$P = UI$.</span> Wall socket: <span class="nw">$U = 230\,\text{V}$,</span> <span class="nw">$U_0 \approx 325\,\text{V}$,</span> <span class="nw">$50\,\text{Hz}$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="50 10 530 300" role="img" aria-label="Graph: the power p of a resistor as a function of time t over one period T, when a sinusoidal alternating voltage is connected to the resistor. The orange curve varies between zero and the peak value P0 and is zero at times 0, half a period and T, and at its peak at a quarter and three quarters of a period. The dashed line at half of P0 is the average of the power: the peaks of the curve above it are as large as the troughs below it." style="max-width:100%;font-size:24px">
+  <line x1="202.5" y1="262" x2="202.5" y2="52" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="285" y1="262" x2="285" y2="52" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="367" y1="262" x2="367" y2="52" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="449.5" y1="262" x2="449.5" y2="52" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="168" x2="476" y2="168" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="74.5" x2="476" y2="74.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="119" y1="262" x2="490" y2="262" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M502,262 L489,268 L489,256 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="120" y1="263" x2="120" y2="38" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M120,26 L126,39 L114,39 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="202.5" y1="262" x2="202.5" y2="269" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="161" y="271.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.25\,T$</div></foreignObject>
+  <line x1="285" y1="262" x2="285" y2="269" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="250" y="271.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.5\,T$</div></foreignObject>
+  <line x1="367" y1="262" x2="367" y2="269" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="325.5" y="271.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.75\,T$</div></foreignObject>
+  <line x1="449.5" y1="262" x2="449.5" y2="269" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="439.5" y="271.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$T$</div></foreignObject>
+  <line x1="113" y1="168" x2="120" y2="168" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="63" y="154" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\tfrac{1}{2}P_0$</div></foreignObject>
+  <line x1="113" y1="74.5" x2="120" y2="74.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="75" y="60" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$P_0$</div></foreignObject>
+  <foreignObject x="90" y="267.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <foreignObject x="508" y="247.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t$</div></foreignObject>
+  <foreignObject x="134" y="17.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$p$</span></div></foreignObject>
+  <polygon points="120,168 120,262 122.5,261.5 125.5,260 128,257.5 131,254 133.5,249.5 136.5,244 139,238 142,231 144.5,223.5 147.5,215 150,206.5 153,197 155.5,187.5 158.5,178 161,168.5 164,158.5 166.5,149 169.5,139.5 172,130 175,121.5 177.5,113 180.5,105.5 183,98.5 186,92.5 188.5,87 191.5,82.5 194,79 197,76.5 199.5,75 202.5,74.5 205,75 208,76.5 210.5,79 213.5,82.5 216,87 219,92.5 221.5,98.5 224.5,105.5 227,113 230,121.5 232.5,130 235.5,139.5 238,149 241,158.5 243.5,168 246.5,178 249,187.5 252,197 254.5,206.5 257.5,215 260,223.5 263,231 265.5,238 268.5,244 271,249.5 274,254 276.5,257.5 279.5,260 282,261.5 285,262 287.5,261.5 290.5,260 293,257.5 296,254 298.5,249.5 301.5,244 304,238 307,231 309.5,223.5 312.5,215 315,206.5 318,197 320.5,187.5 323.5,178 326,168.5 329,158.5 331.5,149 334.5,139.5 337,130 340,121.5 342.5,113 345,105.5 348,98.5 350.5,92.5 353.5,87 356,82.5 359,79 361.5,76.5 364.5,75 367,74.5 370,75 372.5,76.5 375.5,79 378,82.5 381,87 383.5,92.5 386.5,98.5 389,105.5 392,113 394.5,121.5 397.5,130 400,139.5 403,149 405.5,158.5 408.5,168 411,178 414,187.5 416.5,197 419.5,206.5 422,215 425,223.5 427.5,231 430.5,238 433,244 436,249.5 438.5,254 441.5,257.5 444,260 447,261.5 449.5,262 449.5,168" fill="#ffc078" fill-opacity="0.3"/>
+  <polyline points="120,262 122.5,261.5 125.5,260 128,257.5 131,254 133.5,249.5 136.5,244 139,238 142,231 144.5,223.5 147.5,215 150,206.5 153,197 155.5,187.5 158.5,178 161,168.5 164,158.5 166.5,149 169.5,139.5 172,130 175,121.5 177.5,113 180.5,105.5 183,98.5 186,92.5 188.5,87 191.5,82.5 194,79 197,76.5 199.5,75 202.5,74.5 205,75 208,76.5 210.5,79 213.5,82.5 216,87 219,92.5 221.5,98.5 224.5,105.5 227,113 230,121.5 232.5,130 235.5,139.5 238,149 241,158.5 243.5,168 246.5,178 249,187.5 252,197 254.5,206.5 257.5,215 260,223.5 263,231 265.5,238 268.5,244 271,249.5 274,254 276.5,257.5 279.5,260 282,261.5 285,262 287.5,261.5 290.5,260 293,257.5 296,254 298.5,249.5 301.5,244 304,238 307,231 309.5,223.5 312.5,215 315,206.5 318,197 320.5,187.5 323.5,178 326,168.5 329,158.5 331.5,149 334.5,139.5 337,130 340,121.5 342.5,113 345,105.5 348,98.5 350.5,92.5 353.5,87 356,82.5 359,79 361.5,76.5 364.5,75 367,74.5 370,75 372.5,76.5 375.5,79 378,82.5 381,87 383.5,92.5 386.5,98.5 389,105.5 392,113 394.5,121.5 397.5,130 400,139.5 403,149 405.5,158.5 408.5,168 411,178 414,187.5 416.5,197 419.5,206.5 422,215 425,223.5 427.5,231 430.5,238 433,244 436,249.5 438.5,254 441.5,257.5 444,260 447,261.5 449.5,262" fill="none" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="120" y1="168" x2="449.5" y2="168" stroke="#1f2933" stroke-width="2" stroke-linecap="butt" stroke-dasharray="8 6"/>
+  <foreignObject x="459.5" y="154" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{mean}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>The average of the voltage over a period is zero, but the power is positive for both directions of the current.</p></aside></section>
+<section class="slide k-esim" id="esim1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Example 1</span><h2>A teaching generator</h2></header><div class="cols "><div class="stack"><p>A coil has $250$ turns, and its sides are $4.0\,\text{cm}$ and <span class="nw">$5.0\,\text{cm}$.</span> It rotates in a field of $0.18\,\text{T}$ and makes $12$ revolutions per second.</p><p><b>a)</b> How large is the peak value of the voltage?</p><p><b>b)</b> How large is the rms value of the voltage?</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 630 520" role="img" aria-label="A rectangular coil, sides 4.0 cm and 5.0 cm, rotates between N and S poles." style="max-width:100%;font-size:36px">
+  <rect x="60" y="10" width="520" height="66" rx="8" fill="#f2a69c" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="305.5" y="19" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{N}$</div></foreignObject>
+  <rect x="60" y="444" width="520" height="66" rx="8" fill="#d0e6fb" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="305.5" y="453" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{S}$</div></foreignObject>
+  <line x1="90" y1="92" x2="90" y2="409" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M90,428 L81,408 L99,408 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="560" y1="92" x2="560" y2="409" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M560,428 L551,408 L569,408 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="575" y="126" width="50" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px;color:#2b8a3e">$\overline{B}$</div></foreignObject>
+  <line x1="24" y1="260" x2="160" y2="260" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <line x1="360" y1="260" x2="430" y2="260" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <rect x="160" y="180" width="200" height="160" fill="none" stroke="#b8622d" stroke-width="9"/>
+  <path d="M52,226 A18,36 0 1 0 62,292" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M66,300 L48,290 L66,280 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="160" y1="130" x2="360" y2="130" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="160" y1="118" x2="160" y2="142" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="360" y1="118" x2="360" y2="142" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="180" y="83.5" width="160" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$5.0\,\text{cm}$</div></foreignObject>
+  <line x1="392" y1="180" x2="392" y2="340" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="380" y1="180" x2="404" y2="180" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="380" y1="340" x2="404" y2="340" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="416" y="287.5" width="140" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$4.0\,\text{cm}$</div></foreignObject>
+  <foreignObject x="140" y="359.5" width="240" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$250\ \text{turns}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ratk haspen" id="ratk1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Solution 1</span><h2>Solution: a teaching generator</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><p><span class="nw">$A = 0.040\,\text{m} \cdot 0.050\,\text{m} = 0.0020\,\text{m}^2$,</span> $f = 12\,\text{Hz}$</p><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">Peak voltage of a rotating coil</p><div class="math f">$$e_0 = NBA \cdot 2\pi f$$</div><div class="math f">$$e_0 = 250 \cdot 0.18\,\text{T} \cdot 0.0020\,\text{m}^2 \cdot 2\pi \cdot 12\,\tfrac{1}{\text{s}}$$</div><div class="math f">$$e_0 = 6.79\,\text{V}$$</div></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f">Rms value of a sinusoidal voltage</p><div class="math f">$$U = \frac{e_0}{\sqrt{2}} = \frac{6.786\,\text{V}}{\sqrt{2}} = 4.80\,\text{V}$$</div></div><div class="ans f"><span class="ans-l">Answer</span> <span class="ul2">$e_0 \approx 6.8\,\text{V}$ and $U \approx 4.8\,\text{V}$</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 630 520" role="img" aria-label="A rectangular coil, sides 4.0 cm and 5.0 cm, rotates between N and S poles." style="max-width:100%;font-size:36px">
+  <rect x="60" y="10" width="520" height="66" rx="8" fill="#f2a69c" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="305.5" y="19" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{N}$</div></foreignObject>
+  <rect x="60" y="444" width="520" height="66" rx="8" fill="#d0e6fb" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="305.5" y="453" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{S}$</div></foreignObject>
+  <line x1="90" y1="92" x2="90" y2="409" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M90,428 L81,408 L99,408 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="560" y1="92" x2="560" y2="409" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M560,428 L551,408 L569,408 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="575" y="126" width="50" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px;color:#2b8a3e">$\overline{B}$</div></foreignObject>
+  <line x1="24" y1="260" x2="160" y2="260" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <line x1="360" y1="260" x2="430" y2="260" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <rect x="160" y="180" width="200" height="160" fill="none" stroke="#b8622d" stroke-width="9"/>
+  <path d="M52,226 A18,36 0 1 0 62,292" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M66,300 L48,290 L66,280 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="160" y1="130" x2="360" y2="130" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="160" y1="118" x2="160" y2="142" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="360" y1="118" x2="360" y2="142" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="180" y="83.5" width="160" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$5.0\,\text{cm}$</div></foreignObject>
+  <line x1="392" y1="180" x2="392" y2="340" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="380" y1="180" x2="404" y2="180" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="380" y1="340" x2="404" y2="340" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="416" y="287.5" width="140" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$4.0\,\text{cm}$</div></foreignObject>
+  <foreignObject x="140" y="359.5" width="240" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$250\ \text{turns}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Reasonableness: the rms value is smaller than the peak value. A few volts is of the same order as the voltage of a bicycle dynamo.</p></aside></section>
+<section class="slide k-esim" id="esim2"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Example 2</span><h2>Generator and resistor</h2></header><div class="cols "><div class="stack"><p>The peak value of a generator's sinusoidal voltage is <span class="nw">$18\,\text{V}$.</span> A $12\,\Omega$ resistor is connected to it. The generator's own resistance is ignored.</p><p><b>a)</b> How large is the rms value of the voltage?</p><p><b>b)</b> How large is the average power of the resistor?</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 520 400" role="img" aria-label="Circuit: a generator with a peak voltage of 18 V and a resistor of 12 ohms." style="max-width:100%;font-size:40px">
+  <path d="M110,160 V70 H410 V140" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M110,240 V330 H410 V260" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="110" cy="200" r="50" fill="#ffffff" stroke="#1f2933" stroke-width="5"/>
+  <path d="M82,200 q14,-30 28,0 t28,0" fill="none" stroke="#7048e8" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="382" y="140" width="56" height="120" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="5"/>
+  <foreignObject x="180" y="176" width="195" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px">$e_0 = 18\,\text{V}$</div></foreignObject>
+  <foreignObject x="300" y="348" width="220" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$R = 12\,\Omega$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ratk" id="ratk2"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Solution 2</span><h2>Solution: generator and resistor</h2></header><div class="cols c64"><div class="stack"><p><span class="nw">$U_0 = e_0 = 18\,\text{V}$,</span> $R = 12\,\Omega$</p><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">Rms value from the peak value</p><div class="math f">$$U = \frac{U_0}{\sqrt{2}} = \frac{18\,\text{V}}{\sqrt{2}} = 12.7\,\text{V}$$</div></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f">Power of the resistor from rms values</p><div class="math f">$$P = UI, \quad I = \frac{U}{R} \;\Rightarrow\; P = \frac{U^2}{R}$$</div><div class="math f">$$P = \frac{(12.73\,\text{V})^2}{12\,\Omega} = 13.5\,\text{W}$$</div></div><div class="ans f"><span class="ans-l">Answer</span> <span class="ul2">$U \approx 13\,\text{V}$ and $P \approx 14\,\text{W}$</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 520 400" role="img" aria-label="Circuit: a generator with a peak voltage of 18 V and a resistor of 12 ohms." style="max-width:100%;font-size:40px">
+  <path d="M110,160 V70 H410 V140" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M110,240 V330 H410 V260" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="110" cy="200" r="50" fill="#ffffff" stroke="#1f2933" stroke-width="5"/>
+  <path d="M82,200 q14,-30 28,0 t28,0" fill="none" stroke="#7048e8" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="382" y="140" width="56" height="120" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="5"/>
+  <foreignObject x="180" y="176" width="195" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px">$e_0 = 18\,\text{V}$</div></foreignObject>
+  <foreignObject x="300" y="348" width="220" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$R = 12\,\Omega$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Check: from the peak values P = ½·U0·I0 = ½ · 18 V · 1.5 A = 13.5 W.</p></aside></section>
+<section class="slide k-kokeile" id="taajuus"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Try it</span><h2><span class="nw">$f = 2.0 \to 4.0\,\text{Hz}$.</span> What happens to the voltage?</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="Two graphs on the same time axis for one period T. In the upper graph the green magnetic flux Phi starts from its greatest value BA, falls to zero at a quarter period, is at its smallest, minus BA, at half a period and returns to BA. In the lower graph the purple voltage e starts from zero, is greatest, e0, at a quarter period, zero at half a period and smallest, minus e0, at three quarters of a period. A dashed line at a quarter period shows that the voltage is greatest when the flux is zero. At the bottom are small pictures of the coil seen end-on: the field points to the right, and the plane of the coil is perpendicular to the field at time zero, parallel to the field at a quarter period, and so on." style="max-width:100%;font-size:24px">
+  <line x1="208" y1="170" x2="208" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="296" y1="170" x2="296" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="384" y1="170" x2="384" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="472" y1="170" x2="472" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="159" x2="500" y2="159" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="115" x2="500" y2="115" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="71" x2="500" y2="71" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="119" y1="170" x2="514" y2="170" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,170 L513,176 L513,164 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="120" y1="171" x2="120" y2="46" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M120,34 L126,47 L114,47 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="208" y1="170" x2="208" y2="177" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="166.5" y="179.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.25\,T$</div></foreignObject>
+  <line x1="296" y1="170" x2="296" y2="177" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="261" y="179.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.5\,T$</div></foreignObject>
+  <line x1="384" y1="170" x2="384" y2="177" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="342.5" y="179.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.75\,T$</div></foreignObject>
+  <line x1="472" y1="170" x2="472" y2="177" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="462" y="179.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$T$</div></foreignObject>
+  <line x1="113" y1="159" x2="120" y2="159" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="63" y="144.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$-BA$</div></foreignObject>
+  <line x1="113" y1="115" x2="120" y2="115" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="88" y="100.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <line x1="113" y1="71" x2="120" y2="71" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="75" y="56.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$BA$</div></foreignObject>
+  <foreignObject x="532" y="155.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t$</div></foreignObject>
+  <foreignObject x="110" y="3.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\Phi$</div></foreignObject>
+  <polyline points="120,71 123,71 126,71 129,71.5 131.5,72 134.5,72.5 137.5,73 140.5,74 143.5,75 146.5,76 149.5,77 152.5,78 155,79.5 158,81 161,82.5 164,84 167,85.5 170,87.5 173,89 175.5,91 178.5,93 181.5,95 184.5,97 187.5,99 190.5,101.5 193.5,103.5 196,106 199,108 202,110.5 205,112.5 208,115 211,117.5 214,119.5 217,122 219.5,124 222.5,126.5 225.5,128.5 228.5,131 231.5,133 234.5,135 237.5,137 240,139 243,141 246,142.5 249,144.5 252,146 255,147.5 258,149 260.5,150.5 263.5,152 266.5,153 269.5,154 272.5,155 275.5,156 278.5,157 281.5,157.5 284,158 287,158.5 290,159 293,159 296,159 299,159 302,159 304.5,158.5 307.5,158 310.5,157.5 313.5,157 316.5,156 319.5,155 322.5,154 325,153 328,152 331,150.5 334,149 337,147.5 340,146 343,144.5 346,142.5 348.5,141 351.5,139 354.5,137 357.5,135 360.5,133 363.5,131 366.5,128.5 369,126.5 372,124 375,122 378,119.5 381,117.5 384,115 387,112.5 390,110.5 392.5,108 395.5,106 398.5,103.5 401.5,101.5 404.5,99 407.5,97 410.5,95 413,93 416,91 419,89 422,87.5 425,85.5 428,84 431,82.5 433.5,81 436.5,79.5 439.5,78 442.5,77 445.5,76 448.5,75 451.5,74 454.5,73 457,72.5 460,72 463,71.5 466,71 469,71 472,71" fill="none" stroke="#2b8a3e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="482" y="56.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\Phi$</div></foreignObject>
+  <line x1="208" y1="330" x2="208" y2="230" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="296" y1="330" x2="296" y2="230" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="384" y1="330" x2="384" y2="230" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="472" y1="330" x2="472" y2="230" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="320" x2="500" y2="320" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="280" x2="500" y2="280" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="240" x2="500" y2="240" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="119" y1="330" x2="514" y2="330" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,330 L513,336 L513,324 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="120" y1="331" x2="120" y2="216" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M120,204 L126,217 L114,217 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="208" y1="330" x2="208" y2="337" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="166.5" y="339.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.25\,T$</div></foreignObject>
+  <line x1="296" y1="330" x2="296" y2="337" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="261" y="339.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.5\,T$</div></foreignObject>
+  <line x1="384" y1="330" x2="384" y2="337" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="342.5" y="339.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.75\,T$</div></foreignObject>
+  <line x1="472" y1="330" x2="472" y2="337" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="462" y="339.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$T$</div></foreignObject>
+  <line x1="113" y1="320" x2="120" y2="320" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="63" y="305.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$-e_0$</div></foreignObject>
+  <line x1="113" y1="280" x2="120" y2="280" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="88" y="265.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <line x1="113" y1="240" x2="120" y2="240" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="75" y="225.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$e_0$</div></foreignObject>
+  <foreignObject x="532" y="315.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t$</div></foreignObject>
+  <foreignObject x="110" y="173.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$e$</div></foreignObject>
+  <polyline points="120,280 123,278 126,276 129,273.5 131.5,271.5 134.5,269.5 137.5,267.5 140.5,265.5 143.5,263.5 146.5,262 149.5,260 152.5,258 155,256.5 158,255 161,253 164,251.5 167,250.5 170,249 173,247.5 175.5,246.5 178.5,245.5 181.5,244.5 184.5,243.5 187.5,242.5 190.5,242 193.5,241.5 196,241 199,240.5 202,240 205,240 208,240 211,240 214,240 217,240.5 219.5,241 222.5,241.5 225.5,242 228.5,242.5 231.5,243.5 234.5,244.5 237.5,245.5 240,246.5 243,247.5 246,249 249,250.5 252,251.5 255,253 258,255 260.5,256.5 263.5,258 266.5,260 269.5,262 272.5,263.5 275.5,265.5 278.5,267.5 281.5,269.5 284,271.5 287,273.5 290,276 293,278 296,280 299,282 302,284 304.5,286.5 307.5,288.5 310.5,290.5 313.5,292.5 316.5,294.5 319.5,296.5 322.5,298 325,300 328,302 331,303.5 334,305 337,307 340,308.5 343,309.5 346,311 348.5,312.5 351.5,313.5 354.5,314.5 357.5,315.5 360.5,316.5 363.5,317.5 366.5,318 369,318.5 372,319 375,319.5 378,320 381,320 384,320 387,320 390,320 392.5,319.5 395.5,319 398.5,318.5 401.5,318 404.5,317.5 407.5,316.5 410.5,315.5 413,314.5 416,313.5 419,312.5 422,311 425,309.5 428,308.5 431,307 433.5,305 436.5,303.5 439.5,302 442.5,300 445.5,298 448.5,296.5 451.5,294.5 454.5,292.5 457,290.5 460,288.5 463,286.5 466,284 469,282 472,280" fill="none" stroke="#7048e8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="482" y="247.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$e$</div></foreignObject>
+  <line x1="208" y1="60" x2="208" y2="170" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="208" y1="230" x2="208" y2="330" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <foreignObject x="49.5" y="399.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}$</div></foreignObject>
+  <line x1="94" y1="418" x2="138" y2="418" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M146,418 L137,422 L137,414 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="120" y1="375" x2="120" y2="409" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="120" cy="375" r="4" fill="#1f2933"/>
+  <circle cx="120" cy="409" r="4" fill="#1f2933"/>
+  <line x1="182" y1="418" x2="226" y2="418" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M234,418 L225,422 L225,414 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="191" y1="392" x2="225" y2="392" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="191" cy="392" r="4" fill="#1f2933"/>
+  <circle cx="225" cy="392" r="4" fill="#1f2933"/>
+  <line x1="270" y1="418" x2="314" y2="418" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M322,418 L313,422 L313,414 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="296" y1="409" x2="296" y2="375" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="296" cy="409" r="4" fill="#1f2933"/>
+  <circle cx="296" cy="375" r="4" fill="#1f2933"/>
+  <line x1="358" y1="418" x2="402" y2="418" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M410,418 L401,422 L401,414 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="401" y1="392" x2="367" y2="392" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="401" cy="392" r="4" fill="#1f2933"/>
+  <circle cx="367" cy="392" r="4" fill="#1f2933"/>
+  <line x1="446" y1="418" x2="490" y2="418" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M498,418 L489,422 L489,414 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="472" y1="375" x2="472" y2="409" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="472" cy="375" r="4" fill="#1f2933"/>
+  <circle cx="472" cy="409" r="4" fill="#1f2933"/>
+</svg></figure><iframe data-src="fy7-7-en-sim.html" title="$f = 2.0 \to 4.0\,\text{Hz}$. What happens to the voltage?"></iframe></div><aside class="notes"><p>Ask for a prediction before adjusting. Choose N = 1000 and keep B = 0.20 T, move f: 2.0 Hz → 4.0 Hz. The peak value grows 5.0 V → 10 V, and the frequency doubles.</p></aside></section>
+<section class="slide k-tilanne" id="voimalaitos"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Situation</span><h2>In a power plant the magnet rotates</h2></header><div class="cols "><div class="stack"><figure class="fig photo credited"><img src="../pics/fy7/generator-rotor.webp" alt="The rotor of a large generator in a maintenance hall."><figcaption>Photo: Olivier Cleynen, CC BY 4.0</figcaption></figure></div><div class="stack side"><figure class="fig photo credited"><img src="../pics/fy7/generator-stator.webp" alt="The stator of a generator with coils around its ring."><figcaption>Photo: Atomicdragon136, CC BY 3.0</figcaption></figure><p class="f">The <b>rotor</b> has electromagnets, the coils of the <b>stator</b> stay still. The load current needs no sliding contacts.</p></div></div></div><aside class="notes"><p>Rotor on the left, on the right the stator with its rotor lifted out.</p></aside></section>
+<section class="slide k-ennusta" id="miksi"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>Why does wind turbine electricity reverse direction a hundred times a second?</h2></header><div class="cols c46"><div class="stack"><p>The grid frequency is <span class="nw">$50\,\text{Hz}$,</span> but the rotor turns only about $10$–$15$ revolutions per minute.</p><p class="f">A rotating generator produces an <b>alternating voltage</b>.</p><p class="f">A <b>frequency converter</b> changes it to the grid frequency, <span class="nw">$50\,\text{Hz}$.</span></p><p class="f">The direction changes twice in one period: $100$ times a second.</p></div><div class="stack side"><figure class="fig photo"><img src="../pics/fy7/fy7-7-hero.webp" alt="Illustration of a wind farm and a power line."></figure></div></div></div></section>
+</main></div></div>
+<noscript><p>The simulations and formulas need JavaScript.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+</body></html>

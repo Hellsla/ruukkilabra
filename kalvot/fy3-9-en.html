@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | Changes of state of a gas and Boyle&#x27;s law (lesson slides)</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+<section class="slide dark k-title" id="otsikko"><div class="title-grid"><div><p class="eyebrow">FY3 · chapter 9</p><h1>Changes of state of a gas and Boyle's law</h1><ul class="keys"><li>Why does a bag of crisps <b>swell up</b>?</li><li>Boyle's law: $pV$ is constant</li><li>Why must temperature be in <b>kelvins</b>?</li></ul><p class="penline"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg><span>= write it down</span></p></div><figure class="fig"><svg style="--ar:1.1111" class="sfig" viewBox="0 0 600 540" role="img" aria-label="The same sealed bag of crisps twice: slack at the airport and swollen on the aeroplane." style="max-width:100%;font-size:40px">
+  <path d="M92,155 Q58,280 92,405 Q160,421 228,405 Q262,280 228,155 Q160,139 92,155 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="86" y="135" width="148" height="20" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="86" y="405" width="148" height="20" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="160" cy="280" r="30.6" fill="#e9c98a" stroke="#d9b26a" stroke-width="4"/>
+  <path d="M351.5,155 Q307.5,280 351.5,405 Q440,421 528.5,405 Q572.5,280 528.5,155 Q440,139 351.5,155 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="345.5" y="135" width="189" height="20" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="345.5" y="405" width="189" height="20" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="440" cy="280" r="39.78" fill="#e9c98a" stroke="#d9b26a" stroke-width="4"/>
+  <line x1="250" y1="80" x2="311" y2="80" stroke="#1f2933" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M340,80 L310,93.5 L310,66.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="40" y="452.5" width="240" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$\text{on ground}$</div></foreignObject>
+  <foreignObject x="320" y="452.5" width="240" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$\text{in flight}$</div></foreignObject>
+</svg></figure></div></section>
+<section class="slide k-ennusta" id="pussi"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>Why does a bag of crisps swell up on an aeroplane?</h2></header><div class="cols c64"><div class="stack"><figure class="fig photo"><img src="../pics/fy3/fy3-9-hero.webp" alt="On an aeroplane tray table there are a swollen bag of crisps and a mug of water."></figure></div><div class="stack side"><p>The bag has not been opened, and the cabin is no warmer than the departure gate.</p><p>What changes that affects the air in the bag?</p><p class="f">The cabin <b>pressure drops</b>, and the air in the bag expands.</p></div></div></div><aside class="notes"><p>Collect suggestions before revealing. On the ground the bag is slack, and you can press its sides in.</p></aside></section>
+<section class="slide k-ennusta" id="ennuste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Predict</span><h2>The plunger is pushed in slowly. What is the pressure?</h2></header><div class="stack one"><p>No air can escape, and the temperature stays the same: <span class="nw">$50\,\text{ml} \to 25\,\text{ml}$,</span> initially <span class="nw">$100\,\text{kPa}$.</span></p><ol class="opts"><li><span class="opt-k">A</span><svg class="sfig" viewBox="0 0 300 270" role="img" aria-label="Option: the pressure gauge reads 100 kPa." style="max-width:100%;font-size:44px">
+  <circle cx="150" cy="100" r="90" fill="#ffffff" stroke="#1f2933" stroke-width="4"/>
+  <line x1="77.5" y1="142" x2="87.5" y2="136" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="67.5" y1="85.5" x2="79" y2="87.5" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="96" y1="35.5" x2="103.5" y2="45" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="150" y1="16" x2="150" y2="28" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="204" y1="35.5" x2="196.5" y2="45" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="232.5" y1="85.5" x2="221" y2="87.5" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="222.5" y1="142" x2="212.5" y2="136" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="150" y1="100" x2="99" y2="70.5" stroke="#c92a2a" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M84,62 L104,64 L95.5,78 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="150" cy="100" r="7" fill="#1f2933"/>
+  <foreignObject x="20" y="204.5" width="260" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$100\,\text{kPa}$</div></foreignObject>
+</svg></li><li><span class="opt-k">B</span><svg class="sfig" viewBox="0 0 300 270" role="img" aria-label="Option: the pressure gauge reads 150 kPa." style="max-width:100%;font-size:44px">
+  <circle cx="150" cy="100" r="90" fill="#ffffff" stroke="#1f2933" stroke-width="4"/>
+  <line x1="77.5" y1="142" x2="87.5" y2="136" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="67.5" y1="85.5" x2="79" y2="87.5" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="96" y1="35.5" x2="103.5" y2="45" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="150" y1="16" x2="150" y2="28" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="204" y1="35.5" x2="196.5" y2="45" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="232.5" y1="85.5" x2="221" y2="87.5" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="222.5" y1="142" x2="212.5" y2="136" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="150" y1="100" x2="120.5" y2="49" stroke="#c92a2a" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M112,34 L128,45.5 L114,54 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="150" cy="100" r="7" fill="#1f2933"/>
+  <foreignObject x="20" y="204.5" width="260" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$150\,\text{kPa}$</div></foreignObject>
+</svg></li><li data-right="1"><span class="opt-k">C</span><svg class="sfig" viewBox="0 0 300 270" role="img" aria-label="Option: the pressure gauge reads 200 kPa." style="max-width:100%;font-size:44px">
+  <circle cx="150" cy="100" r="90" fill="#ffffff" stroke="#1f2933" stroke-width="4"/>
+  <line x1="77.5" y1="142" x2="87.5" y2="136" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="67.5" y1="85.5" x2="79" y2="87.5" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="96" y1="35.5" x2="103.5" y2="45" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="150" y1="16" x2="150" y2="28" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="204" y1="35.5" x2="196.5" y2="45" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="232.5" y1="85.5" x2="221" y2="87.5" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="222.5" y1="142" x2="212.5" y2="136" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="150" y1="100" x2="150" y2="41" stroke="#c92a2a" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M150,24 L158,42 L142,42 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="150" cy="100" r="7" fill="#1f2933"/>
+  <foreignObject x="20" y="204.5" width="260" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$200\,\text{kPa}$</div></foreignObject>
+</svg></li><li><span class="opt-k">D</span><svg class="sfig" viewBox="0 0 300 270" role="img" aria-label="Option: the pressure gauge reads 400 kPa." style="max-width:100%;font-size:44px">
+  <circle cx="150" cy="100" r="90" fill="#ffffff" stroke="#1f2933" stroke-width="4"/>
+  <line x1="77.5" y1="142" x2="87.5" y2="136" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="67.5" y1="85.5" x2="79" y2="87.5" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="96" y1="35.5" x2="103.5" y2="45" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="150" y1="16" x2="150" y2="28" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="204" y1="35.5" x2="196.5" y2="45" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="232.5" y1="85.5" x2="221" y2="87.5" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="222.5" y1="142" x2="212.5" y2="136" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="150" y1="100" x2="201" y2="129.5" stroke="#c92a2a" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M216,138 L196,136 L204.5,122 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="150" cy="100" r="7" fill="#1f2933"/>
+  <foreignObject x="20" y="204.5" width="260" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$400\,\text{kPa}$</div></foreignObject>
+</svg></li></ol><p class="f"><b>C:</b> the pressure <b>doubles</b>.</p></div></div><aside class="notes"><p>Everyone chooses and justifies before the reveal. B: the pressure does not increase by the same percentage as the volume decreases. D: the particles do not hit any harder.</p></aside></section>
+<section class="slide k-tilanne" id="mikromalli"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Micro model</span><h2>Why does the pressure double?</h2></header><div class="cols c46"><div class="stack"><p>Pressure comes from particles <b>colliding</b> with the walls.</p><p class="f" data-f="r">Same temperature: the particles move <b>just as fast</b>.</p><p class="f" data-f="r">Half the space: the particles hit the walls <b>twice as often</b> per unit area.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 500" role="img" aria-label="Micro model, schematic: the same eight particles in volume V and in a volume half as large. The velocity arrows are equally long, and in the smaller space there are twice as many hit marks on the piston." style="max-width:100%;font-size:42px">
+  <rect x="40" y="100" width="220" height="300" fill="#eef5f9"/>
+  <path d="M40,50 V400 H260 V50" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="43" y="82" width="214" height="18" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <line x1="150" y1="30" x2="150" y2="82" stroke="#1f2933" stroke-width="6" stroke-linecap="butt"/>
+  <line x1="110" y1="30" x2="190" y2="30" stroke="#1f2933" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="92.5" cy="154" r="10" fill="#1971c2"/>
+  <line x1="101.5" y1="158.5" x2="113" y2="164.5" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M123,169.5 L109.5,169 L114.5,159 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="158" cy="144" r="10" fill="#1971c2"/>
+  <line x1="154.5" y1="153.5" x2="149.5" y2="165.5" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M145.5,175.5 L145,162.5 L155,166.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="207.5" cy="179.5" r="10" fill="#1971c2"/>
+  <line x1="198" y1="176.5" x2="185.5" y2="173" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M175,169.5 L188,168 L185,178.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="118" cy="230" r="10" fill="#1971c2"/>
+  <line x1="108.5" y1="233.5" x2="96.5" y2="238.5" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M86.5,242.5 L95.5,233 L99.5,243 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="179" cy="245" r="10" fill="#1971c2"/>
+  <line x1="184" y1="236.5" x2="190.5" y2="225" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M196.5,216 L194.5,229 L185.5,223.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="92.5" cy="305.5" r="10" fill="#1971c2"/>
+  <line x1="97" y1="296.5" x2="102.5" y2="285" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M107.5,275 L107,288 L97.5,283.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="143.5" cy="335.5" r="10" fill="#1971c2"/>
+  <line x1="153.5" y1="337.5" x2="166" y2="340" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M177,342.5 L164,345.5 L166,334.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="204.5" cy="315.5" r="10" fill="#1971c2"/>
+  <line x1="198" y1="308" x2="189.5" y2="298" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M182,290 L194,295.5 L186,302.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <path d="M106,94 L111,104 L121,109 L111,114 L106,124 L101,114 L91,109 L101,104 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <path d="M194,94 L199,104 L209,109 L199,114 L194,124 L189,114 L179,109 L189,104 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="340" y="250" width="220" height="150" fill="#eef5f9"/>
+  <path d="M340,50 V400 H560 V50" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="343" y="232" width="214" height="18" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <line x1="450" y1="30" x2="450" y2="232" stroke="#1f2933" stroke-width="6" stroke-linecap="butt"/>
+  <line x1="410" y1="30" x2="490" y2="30" stroke="#1f2933" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="392.5" cy="286" r="10" fill="#1971c2"/>
+  <line x1="401.5" y1="290.5" x2="413" y2="296.5" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M423,301.5 L409.5,301 L414.5,291 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="458" cy="282" r="10" fill="#1971c2"/>
+  <line x1="454.5" y1="291.5" x2="449.5" y2="303.5" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M445.5,313.5 L445,300.5 L455,304.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="507.5" cy="296.5" r="10" fill="#1971c2"/>
+  <line x1="498" y1="293.5" x2="485.5" y2="290" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M475,286.5 L488,285 L485,295.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="418" cy="317" r="10" fill="#1971c2"/>
+  <line x1="408.5" y1="320.5" x2="396.5" y2="325.5" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M386.5,329.5 L395.5,320 L399.5,330 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="479" cy="323" r="10" fill="#1971c2"/>
+  <line x1="484" y1="314.5" x2="490.5" y2="303" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M496.5,294 L494.5,307 L485.5,301.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="392.5" cy="347.5" r="10" fill="#1971c2"/>
+  <line x1="397" y1="338.5" x2="402.5" y2="327" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M407.5,317 L407,330 L397.5,325.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="443.5" cy="359.5" r="10" fill="#1971c2"/>
+  <line x1="453.5" y1="361.5" x2="466" y2="364" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M477,366.5 L464,369.5 L466,358.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="504.5" cy="351.5" r="10" fill="#1971c2"/>
+  <line x1="498" y1="344" x2="489.5" y2="334" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M482,326 L494,331.5 L486,338.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <g class="f" data-f="r">
+  <path d="M373,244 L378,254 L388,259 L378,264 L373,274 L368,264 L358,259 L368,254 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <path d="M423.5,244 L428.5,254 L438.5,259 L428.5,264 L423.5,274 L418.5,264 L408.5,259 L418.5,254 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <path d="M476.5,244 L481.5,254 L491.5,259 L481.5,264 L476.5,274 L471.5,264 L461.5,259 L471.5,254 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <path d="M527,244 L532,254 L542,259 L532,264 L527,274 L522,264 L512,259 L522,254 Z" fill="#1f2933" stroke-linejoin="round"/>
+  </g>
+  <foreignObject x="40" y="422.5" width="220" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$V,\; p$</div></foreignObject>
+  <g class="f" data-f="r">
+  <foreignObject x="330" y="422.5" width="240" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px;color:#c92a2a">$\tfrac{V}{2},\; 2p$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div><aside class="notes"><p>The pressure of a gas in a small closed container does not come from the weight of the gas: it is equal everywhere in the container.</p></aside></section>
+<section class="slide k-muisti haspen" id="tilanmuutos"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Changes of state of a gas</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p>The state of a fixed amount of gas is described by its <b>pressure</b> <span class="nw">$p$,</span> <b>volume</b> $V$ and <b>temperature</b> <span class="nw">$T$.</span></p><p class="f">In a <b>change of state</b> these change.</p><p class="f">We study them by keeping <b>one of them constant</b>.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 560" role="img" aria-label="Three changes of state: in the isothermal one the temperature, in the isobaric one the pressure and in the isochoric one the volume stays constant." style="max-width:100%;font-size:42px">
+  <rect x="62" y="20" width="26" height="120" rx="13" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="75" cy="145" r="26" fill="#c92a2a" stroke="#1f2933" stroke-width="3"/>
+  <rect x="68" y="85" width="14" height="55" fill="#c92a2a"/>
+  <foreignObject x="180" y="33.5" width="380" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:46px">$\text{isothermal}$</div></foreignObject>
+  <foreignObject x="180" y="101.5" width="300" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:46px;color:#c92a2a">$T\ \text{constant}$</div></foreignObject>
+  <path d="M30,240 V350 H130 V240" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="33" y="285" width="94" height="63" fill="#d0e6fb"/>
+  <rect x="33" y="271" width="94" height="14" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="52" y="218" width="56" height="53" rx="4" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="180" y="218.5" width="380" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:46px">$\text{isobaric}$</div></foreignObject>
+  <foreignObject x="180" y="286.5" width="300" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:46px;color:#c92a2a">$p\ \text{constant}$</div></foreignObject>
+  <rect x="32" y="425" width="96" height="108" fill="#d0e6fb" stroke="#1f2933" stroke-width="4"/>
+  <rect x="20" y="405" width="120" height="20" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="180" y="403.5" width="380" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:46px">$\text{isochoric}$</div></foreignObject>
+  <foreignObject x="180" y="471.5" width="300" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:46px;color:#c92a2a">$V\ \text{constant}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-muisti haspen" id="boyle"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Boyle's law</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><div class="math key">$$p_1 V_1 = p_2 V_2$$</div><p class="f">The pressure is <b>inversely proportional</b> to the volume: $pV$ is constant.</p><p class="f">Conditions: the <b>temperature</b> and the <b>amount of gas</b> stay the same; ordinary pressures and temperatures.</p><p class="f">$p$ is the <b>total pressure</b>, not the gauge pressure.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 -18 600 538" role="img" aria-label="Pressure as a function of volume is a falling curve. The rectangles p times V drawn at two points of the curve are equal." style="max-width:100%;font-size:42px">
+  <line x1="99" y1="420" x2="494" y2="420" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M506,420 L493,426 L493,414 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="100" y1="421" x2="100" y2="56" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M100,44 L106,57 L94,57 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="60" y="415" width="30" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:42px">$0$</div></foreignObject>
+  <foreignObject x="512" y="395" width="30" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:42px">$V$</div></foreignObject>
+  <foreignObject x="70" y="-13.5" width="60" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$p$</div></foreignObject>
+  <rect x="100" y="201" width="114" height="219" fill="#1971c2" stroke="#1971c2" stroke-width="4" fill-opacity="0.14"/>
+  <foreignObject x="174" y="434.5" width="80" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px;color:#1971c2">$V_1$</div></foreignObject>
+  <foreignObject x="16" y="174" width="70" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:46px;color:#1971c2">$p_1$</div></foreignObject>
+  <rect x="100" y="332.5" width="285" height="87.5" fill="#c92a2a" stroke="#c92a2a" stroke-width="4" fill-opacity="0.14"/>
+  <foreignObject x="345" y="434.5" width="80" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px;color:#c92a2a">$V_2$</div></foreignObject>
+  <foreignObject x="16" y="305" width="70" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:46px;color:#c92a2a">$p_2$</div></foreignObject>
+  <polyline points="176,92 178.5,102.5 181,112.5 183.5,121.5 186,130.5 188.5,139 191,146.5 193.5,154 196.5,161 199,167.5 201.5,174 204,180 206.5,185.5 209,191 211.5,196.5 214,201.5 216.5,206 219,210.5 221.5,215 224,219 226.5,223 229,227 231.5,230.5 234.5,234.5 237,237.5 239.5,241 242,244 244.5,247.5 247,250.5 249.5,253 252,256 254.5,258.5 257,261 259.5,264 262,266 264.5,268.5 267,271 269.5,273 272.5,275 275,277.5 277.5,279.5 280,281.5 282.5,283.5 285,285 287.5,287 290,289 292.5,290.5 295,292 297.5,294 300,295.5 302.5,297 305,298.5 307.5,300 310.5,301.5 313,303 315.5,304 318,305.5 320.5,307 323,308 325.5,309.5 328,310.5 330.5,312 333,313 335.5,314 338,315.5 340.5,316.5 343,317.5 345.5,318.5 348.5,319.5 351,320.5 353.5,321.5 356,322.5 358.5,323.5 361,324.5 363.5,325.5 366,326 368.5,327 371,328 373.5,329 376,329.5 378.5,330.5 381,331.5 383.5,332 386.5,333 389,333.5 391.5,334.5 394,335 396.5,336 399,336.5 401.5,337.5 404,338 406.5,338.5 409,339.5 411.5,340 414,340.5 416.5,341 419,342 421.5,342.5 424.5,343 427,343.5 429.5,344.5 432,345 434.5,345.5 437,346 439.5,346.5 442,347 444.5,347.5 447,348 449.5,348.5 452,349 454.5,349.5 457,350 459.5,350.5 462.5,351 465,351.5 467.5,352 470,352.5 472.5,353 475,353.5 477.5,354 480,354.5" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="214" cy="201" r="10" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="385" cy="332.5" r="10" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+</svg></figure></div></div></div><aside class="notes"><p>The area of each rectangle is pV, and it is the same for both.</p></aside></section>
+<section class="slide k-tilanne" id="todennus"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Investigate</span><h2>How is the law verified?</h2></header><div class="cols "><div class="stack"><p>The plunger of a syringe is moved slowly, and $p$ and $V$ are read.</p><figure class="fig"><svg class="sfig" viewBox="0 0 600 420" role="img" aria-label="In (V, p) coordinates the measurement points lie on a falling curve." style="max-width:100%;font-size:44px">
+  <line x1="79" y1="350" x2="464" y2="350" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M476,350 L463,356 L463,344 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="80" y1="351" x2="80" y2="66" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M80,54 L86,67 L74,67 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="39" y="343.5" width="31" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:44px">$0$</div></foreignObject>
+  <foreignObject x="482" y="323.5" width="31" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:44px">$V$</div></foreignObject>
+  <foreignObject x="50" y="-3.5" width="60" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$p$</div></foreignObject>
+  <circle cx="191" cy="119" r="11" fill="#2f74b5" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="220.5" cy="168" r="11" fill="#2f74b5" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="265" cy="211.5" r="11" fill="#2f74b5" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="339" cy="251" r="11" fill="#2f74b5" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="431.5" cy="277" r="11" fill="#2f74b5" stroke="#ffffff" stroke-width="2"/>
+</svg></figure><p>A curve. Is it exactly inverse proportionality?</p></div><div class="stack side"><p class="f" data-f="r">Plot $p$ as a function of <span class="nw">$1/V$.</span></p><figure class="fig f" data-f="r"><svg class="sfig" viewBox="0 0 600 420" role="img" aria-label="In (1/V, p) coordinates the same measurements lie on a straight line through the origin." style="max-width:100%;font-size:44px">
+  <line x1="79" y1="350" x2="464" y2="350" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M476,350 L463,356 L463,344 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="80" y1="351" x2="80" y2="66" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M80,54 L86,67 L74,67 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="39" y="343.5" width="31" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:44px">$0$</div></foreignObject>
+  <foreignObject x="482" y="323.5" width="77" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:44px">$1/V$</div></foreignObject>
+  <foreignObject x="50" y="-3.5" width="60" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$p$</div></foreignObject>
+  <polyline points="80,350 450,93.5" fill="none" stroke="#6b7480" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 8"/>
+  <circle cx="413" cy="119" r="11" fill="#2f74b5" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="343" cy="168" r="11" fill="#2f74b5" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="280" cy="211.5" r="11" fill="#2f74b5" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="222.5" cy="251" r="11" fill="#2f74b5" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="185" cy="277" r="11" fill="#2f74b5" stroke="#ffffff" stroke-width="2"/>
+</svg></figure><p class="f" data-f="r">A straight line through the origin within the measurement uncertainty, with slope <span class="nw">$pV$.</span></p></div></div></div><aside class="notes"><p>Why slowly? The temperature of the air has time to return to room temperature.</p></aside></section>
+<section class="slide k-kokeile" id="simulaatio"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Try it</span><h2>Try the simulation</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="0 0 600 540" role="img" aria-label="The same sealed bag of crisps twice: slack at the airport and swollen on the aeroplane." style="max-width:100%;font-size:40px">
+  <path d="M92,155 Q58,280 92,405 Q160,421 228,405 Q262,280 228,155 Q160,139 92,155 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="86" y="135" width="148" height="20" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="86" y="405" width="148" height="20" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="160" cy="280" r="30.6" fill="#e9c98a" stroke="#d9b26a" stroke-width="4"/>
+  <path d="M351.5,155 Q307.5,280 351.5,405 Q440,421 528.5,405 Q572.5,280 528.5,155 Q440,139 351.5,155 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="345.5" y="135" width="189" height="20" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="345.5" y="405" width="189" height="20" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="440" cy="280" r="39.78" fill="#e9c98a" stroke="#d9b26a" stroke-width="4"/>
+  <line x1="250" y1="80" x2="311" y2="80" stroke="#1f2933" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M340,80 L310,93.5 L310,66.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="40" y="452.5" width="240" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$\text{on ground}$</div></foreignObject>
+  <foreignObject x="320" y="452.5" width="240" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$\text{in flight}$</div></foreignObject>
+</svg></figure><iframe data-src="fy3-9-en-sim.html" title="Try the simulation"></iframe></div><aside class="notes"><p>Keep the change of state isothermal. The isochoric setting fits only after slide 13.</p></aside></section>
+<section class="slide k-esim" id="esim1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Example</span><h2>A bag of crisps in flight</h2></header><div class="cols c46"><div class="stack"><p>The bag contains $0.80\,\textsf{l}$ of air at a pressure of <span class="nw">$101\,\text{kPa}$.</span></p><p>During the flight the cabin pressure is <span class="nw">$78\,\text{kPa}$.</span> The temperature does not change, and the bag can expand freely.</p><p>What is the volume of the air during the flight?</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 540" role="img" aria-label="A bag of crisps at the airport, 0.80 litres of air at a pressure of 101 kilopascals, and the same bag in flight at a pressure of 78 kilopascals." style="max-width:100%;font-size:40px">
+  <foreignObject x="5" y="9" width="290" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$\text{at the airport}$</div></foreignObject>
+  <path d="M86,105 Q54,230 86,355 Q150,371 214,355 Q246,230 214,105 Q150,89 86,105 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="80" y="85" width="140" height="20" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="80" y="355" width="140" height="20" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="150" cy="230" r="28.8" fill="#e9c98a" stroke="#d9b26a" stroke-width="4"/>
+  <foreignObject x="5" y="405" width="290" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$V_1 = 0.80\,\textsf{l}$</div></foreignObject>
+  <foreignObject x="5" y="471" width="290" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$p_1 = 101\,\text{kPa}$</div></foreignObject>
+  <foreignObject x="305" y="9" width="290" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px;color:#c92a2a">$\text{in flight}$</div></foreignObject>
+  <path d="M367,105 Q325,230 367,355 Q450,371 533,355 Q575,230 533,105 Q450,89 367,105 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="361" y="85" width="178.5" height="20" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="361" y="355" width="178.5" height="20" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="450" cy="230" r="37.44" fill="#e9c98a" stroke="#d9b26a" stroke-width="4"/>
+  <foreignObject x="305" y="405" width="290" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px;color:#c92a2a">$V_2 = ?$</div></foreignObject>
+  <foreignObject x="305" y="471" width="290" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$p_2 = 78\,\text{kPa}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ratk haspen" id="ratk1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Solution</span><h2>Solution: the bag of crisps</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols "><div class="stack"><p class="f">The amount and the temperature do not change, so Boyle's law holds.</p><div class="math f">$$p_1 V_1 = p_2 V_2 \quad\Rightarrow\quad V_2 = \frac{p_1 V_1}{p_2}$$</div><div class="math f">$$V_2 = \frac{101\,\text{kPa} \cdot 0.80\,\textsf{l}}{78\,\text{kPa}} = 1.036\,\textsf{l}$$</div><div class="ans f"><span class="ans-l">Answer</span> <span class="ul2">$V_2 \approx 1.0\,\textsf{l}$</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 500" role="img" aria-label="The expanded bag of crisps in flight: the pressure inside and around the bag is the same." style="max-width:100%;font-size:42px">
+  <path d="M200,110 Q150,250 200,390 Q300,406 400,390 Q450,250 400,110 Q300,94 200,110 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="194" y="90" width="212" height="20" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="194" y="390" width="212" height="20" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="300" cy="250" r="45" fill="#e9c98a" stroke="#d9b26a" stroke-width="4"/>
+  <foreignObject x="90" y="12.5" width="420" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$p_\text{in} = p_\text{out}$</div></foreignObject>
+  <foreignObject x="150" y="437.5" width="300" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$T\ \text{constant}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>No unit conversions are needed: the pressures cancel. Reasonableness: the pressure decreases, so the volume must increase (by about 30 %). The product pV is about 81 kPa·l at the start and at the end.</p></aside></section>
+<section class="slide k-tilanne" id="lammitys"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Consider</span><h2>What if the gas is heated?</h2></header><div class="cols c46"><div class="stack"><p>What happens to the particles and the piston?</p><p class="f" data-f="r">The particles move <b>faster</b>.</p><p class="f" data-f="r">The free piston rises: the gas <b>expands</b>, and the pressure stays the same.</p><p class="f" data-f="r">If the volume cannot increase, the <b>pressure increases</b>.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 500" role="img" aria-label="Schematic: the gas warms and the particles speed up. Under a free piston the volume increases and the pressure stays the same." style="max-width:100%;font-size:42px">
+  <rect x="60" y="280" width="170" height="120" fill="#d0e6fb"/>
+  <path d="M60,130 V400 H230 V130" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="101" cy="313.5" r="9" fill="#1971c2"/>
+  <line x1="109" y1="317" x2="116.5" y2="320" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M126,323.5 L114,324 L117.5,315 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="186.5" cy="322.5" r="9" fill="#1971c2"/>
+  <line x1="178.5" y1="327" x2="172" y2="331" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M163,336.5 L170,326.5 L175,335 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="138" cy="344.5" r="9" fill="#1971c2"/>
+  <line x1="142" y1="336.5" x2="145.5" y2="329" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M150,320.5 L149.5,332.5 L141,328 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="183.5" cy="368" r="9" fill="#1971c2"/>
+  <line x1="175.5" y1="364" x2="168.5" y2="360.5" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M159.5,356 L171.5,356.5 L167,365.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="103.5" cy="366.5" r="9" fill="#1971c2"/>
+  <line x1="112" y1="364" x2="120" y2="361.5" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M129.5,358.5 L120.5,366.5 L117.5,357 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <rect x="63" y="264" width="164" height="16" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="85" y="224" width="120" height="40" rx="4" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="35" y="428.5" width="220" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px;color:#1971c2">$\text{cold}$</div></foreignObject>
+  <g class="f" data-f="r">
+  <rect x="370" y="220" width="170" height="180" fill="#f2a69c"/>
+  <path d="M370,130 V400 H540 V130" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="411" cy="265.5" r="9" fill="#c92a2a"/>
+  <line x1="419" y1="269" x2="441.5" y2="278" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M451,281.5 L438.5,282 L442.5,273 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="496.5" cy="280.5" r="9" fill="#c92a2a"/>
+  <line x1="488.5" y1="285" x2="468" y2="297.5" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M459.5,302.5 L466.5,292.5 L471.5,301 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="448" cy="317.5" r="9" fill="#c92a2a"/>
+  <line x1="452" y1="309.5" x2="463" y2="288" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M467.5,279 L467,291 L458,286.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="493.5" cy="357.5" r="9" fill="#c92a2a"/>
+  <line x1="485.5" y1="353.5" x2="464" y2="342.5" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M455,338 L467,338.5 L463,347.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="413.5" cy="354.5" r="9" fill="#c92a2a"/>
+  <line x1="422" y1="352" x2="445" y2="345" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M455,342 L445.5,350 L443,340.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <rect x="373" y="204" width="164" height="16" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="395" y="164" width="120" height="40" rx="4" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <path d="M260,351 L310,351 L310,362 L340,340 L310,318 L310,329 L260,329 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="345" y="428.5" width="220" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px;color:#c92a2a">$\text{warm}$</div></foreignObject>
+  <foreignObject x="180" y="42.5" width="240" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$p\ \text{constant}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div><aside class="notes"><p>The weight of the piston and the load and the pressure of the outside air stay the same, so the pressure of the gas is constant.</p></aside></section>
+<section class="slide k-muisti haspen" id="kelvin"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Always calculate in kelvins</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p>Isobaric ($p$ constant):</p><div class="math">$$\frac{V_1}{T_1} = \frac{V_2}{T_2}$$</div><p class="f">Isochoric ($V$ constant):</p><div class="math f" data-f="g1">$$\frac{p_1}{T_1} = \frac{p_2}{T_2}$$</div><p class="f">Conditions: a <b>dilute</b> gas, <b>the same amount</b>.</p><p class="f"><span class="nw">$T = (\theta + 273.15)\,\text{K}$,</span> where $\theta$ is the Celsius temperature as a number.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 540" role="img" aria-label="Isobaric: a free piston rises and the volume increases. Isochoric: a locked lid, and the pressure shown by the gauge increases." style="max-width:100%;font-size:42px">
+  <foreignObject x="30" y="8.5" width="240" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$p\ \text{constant}$</div></foreignObject>
+  <foreignObject x="330" y="8.5" width="240" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$V\ \text{constant}$</div></foreignObject>
+  <line x1="300" y1="20" x2="300" y2="520" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="8 6"/>
+  <rect x="75" y="250" width="150" height="180" fill="#f2a69c"/>
+  <path d="M75,160 V430 H225 V160" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="112" cy="295.5" r="9" fill="#c92a2a"/>
+  <line x1="120.5" y1="299" x2="139" y2="306.5" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M148.5,310 L136.5,310.5 L140,301.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="185.5" cy="310.5" r="9" fill="#c92a2a"/>
+  <line x1="177.5" y1="315" x2="160.5" y2="325.5" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M152,330.5 L159,320.5 L164,329 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="144" cy="347.5" r="9" fill="#c92a2a"/>
+  <line x1="148" y1="339.5" x2="157" y2="321.5" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M161.5,312.5 L161,324.5 L152,320 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="183" cy="387.5" r="9" fill="#c92a2a"/>
+  <line x1="175" y1="383.5" x2="157" y2="374.5" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M148,370 L160,370.5 L156,379.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="114.5" cy="384.5" r="9" fill="#c92a2a"/>
+  <line x1="123" y1="382" x2="142.5" y2="376" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M152,373 L143,381 L140,371.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <rect x="78" y="234" width="144" height="16" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="100" y="194" width="100" height="40" rx="4" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <rect x="375" y="290" width="150" height="140" fill="#f2a69c"/>
+  <path d="M375,290 V430 H525 V290" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="412" cy="327.5" r="9" fill="#c92a2a"/>
+  <line x1="420.5" y1="331" x2="439" y2="338.5" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M448.5,342 L436.5,342.5 L440,333.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="485.5" cy="338.5" r="9" fill="#c92a2a"/>
+  <line x1="477.5" y1="343" x2="460.5" y2="353.5" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M452,358.5 L459,348.5 L464,357 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="444" cy="365.5" r="9" fill="#c92a2a"/>
+  <line x1="448" y1="357.5" x2="457" y2="339.5" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M461.5,330.5 L461,342.5 L452,338 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="483" cy="394.5" r="9" fill="#c92a2a"/>
+  <line x1="475" y1="390.5" x2="457" y2="381.5" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M448,377 L460,377.5 L456,386.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="414.5" cy="392.5" r="9" fill="#c92a2a"/>
+  <line x1="423" y1="390" x2="442.5" y2="384" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M452,381 L443,389 L440,379.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <rect x="369" y="272" width="162" height="18" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <line x1="450" y1="272" x2="450" y2="250" stroke="#1f2933" stroke-width="6" stroke-linecap="butt"/>
+  <circle cx="450" cy="190" r="60" fill="#ffffff" stroke="#1f2933" stroke-width="4"/>
+  <line x1="403" y1="217" x2="413.5" y2="211" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="397" y1="180.5" x2="408.5" y2="182.5" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="415.5" y1="148.5" x2="423" y2="158" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="450" y1="136" x2="450" y2="148" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="484.5" y1="148.5" x2="477" y2="158" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="503" y1="180.5" x2="491.5" y2="182.5" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="497" y1="217" x2="486.5" y2="211" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="450" y1="190" x2="468.5" y2="168" stroke="#c92a2a" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M479.5,155 L474,174 L462,163.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="450" cy="190" r="7" fill="#1f2933"/>
+  <line x1="44" y1="300" x2="44" y2="209" stroke="#c92a2a" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M44,180 L57.5,210 L30.5,210 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="10" y="462.5" width="280" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px;color:#c92a2a">$V\ \text{increases}$</div></foreignObject>
+  <foreignObject x="310" y="462.5" width="280" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px;color:#c92a2a">$p\ \text{increases}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>In calculations 273 K is enough.</p></aside></section>
+<section class="slide k-ennusta" id="kaksinkert"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>Does the pressure double?</h2></header><div class="cols c46"><div class="stack"><p>A gas in a rigid, closed container warms up <span class="nw">$20\,{}^\circ\text{C} \to 40\,{}^\circ\text{C}$.</span></p><p class="f" data-f="r"><b>No.</b> In kelvins <span class="nw">$293\,\text{K} \to 313\,\text{K}$.</span></p><div class="math f" data-f="r">$$\frac{p_2}{p_1} = \frac{T_2}{T_1} \approx 1.07$$</div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 500" role="img" aria-label="A rigid sealed container with a pressure gauge at 20 and at 40 degrees Celsius." style="max-width:100%;font-size:42px">
+  <rect x="50" y="260" width="180" height="150" fill="#d0e6fb"/>
+  <path d="M50,260 V410 H230 V260" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="92.5" cy="299.5" r="9" fill="#1971c2"/>
+  <line x1="101" y1="303" x2="112" y2="307.5" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M121.5,311 L109.5,311.5 L113,302.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="184.5" cy="311.5" r="9" fill="#1971c2"/>
+  <line x1="176.5" y1="316" x2="166.5" y2="322" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M158,327.5 L164.5,317.5 L170,326 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="132.5" cy="341" r="9" fill="#1971c2"/>
+  <line x1="136.5" y1="333" x2="142" y2="322" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M146.5,313 L146,325 L137,321 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="181.5" cy="373" r="9" fill="#1971c2"/>
+  <line x1="173.5" y1="368.5" x2="162.5" y2="363.5" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M153.5,359 L166,359.5 L161.5,368 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="95.5" cy="370.5" r="9" fill="#1971c2"/>
+  <line x1="104" y1="368" x2="115.5" y2="364.5" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M125.5,361.5 L116,369.5 L113.5,360 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <rect x="44" y="242" width="192" height="18" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <line x1="140" y1="242" x2="140" y2="210" stroke="#1f2933" stroke-width="6" stroke-linecap="butt"/>
+  <circle cx="140" cy="140" r="70" fill="#ffffff" stroke="#1f2933" stroke-width="4"/>
+  <line x1="84.5" y1="172" x2="95" y2="166" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="77" y1="129" x2="89" y2="131" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="99" y1="91" x2="106.5" y2="100" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="140" y1="76" x2="140" y2="88" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="181" y1="91" x2="173.5" y2="100" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="203" y1="129" x2="191" y2="131" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="195.5" y1="172" x2="185" y2="166" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="140" y1="140" x2="120.5" y2="106" stroke="#c92a2a" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M112,91.5 L128,103 L114,111 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="140" cy="140" r="7" fill="#1f2933"/>
+  <foreignObject x="30" y="432.5" width="220" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px;color:#1971c2">$20\,{}^\circ\text{C}$</div></foreignObject>
+  <rect x="370" y="260" width="180" height="150" fill="#f2a69c"/>
+  <path d="M370,260 V410 H550 V260" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="412.5" cy="299.5" r="9" fill="#c92a2a"/>
+  <line x1="421" y1="303" x2="439.5" y2="310.5" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M449,314 L437,314.5 L440.5,305.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="504.5" cy="311.5" r="9" fill="#c92a2a"/>
+  <line x1="496.5" y1="316" x2="479.5" y2="326.5" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M471,331.5 L478,321.5 L483,330 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="452.5" cy="341" r="9" fill="#c92a2a"/>
+  <line x1="456.5" y1="333" x2="465.5" y2="315" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M470,306 L469.5,318 L460.5,313.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="501.5" cy="373" r="9" fill="#c92a2a"/>
+  <line x1="493.5" y1="368.5" x2="475.5" y2="360" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M466.5,355.5 L478.5,356 L474,364.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <circle cx="415.5" cy="370.5" r="9" fill="#c92a2a"/>
+  <line x1="424" y1="368" x2="443.5" y2="362" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M453,359 L444,367 L441,357.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <rect x="364" y="242" width="192" height="18" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <line x1="460" y1="242" x2="460" y2="210" stroke="#1f2933" stroke-width="6" stroke-linecap="butt"/>
+  <circle cx="460" cy="140" r="70" fill="#ffffff" stroke="#1f2933" stroke-width="4"/>
+  <line x1="404.5" y1="172" x2="415" y2="166" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="397" y1="129" x2="409" y2="131" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="419" y1="91" x2="426.5" y2="100" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="460" y1="76" x2="460" y2="88" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="501" y1="91" x2="493.5" y2="100" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="523" y1="129" x2="511" y2="131" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="515.5" y1="172" x2="505" y2="166" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="460" cy="140" r="7" fill="#1f2933"/>
+  <g class="f" data-f="r">
+  <line x1="460" y1="140" x2="444" y2="104.5" stroke="#c92a2a" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M437,89 L452,102 L437,108.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="460" cy="140" r="7" fill="#1f2933"/>
+  </g>
+  <foreignObject x="350" y="432.5" width="220" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px;color:#c92a2a">$40\,{}^\circ\text{C}$</div></foreignObject>
+  <path d="M268,351 L304,351 L304,362 L332,340 L304,318 L304,329 L268,329 Z" fill="#e8590c" stroke-linejoin="round"/>
+</svg></figure></div></div></div><aside class="notes"><p>The zero of the Celsius scale is just the freezing point of water, so a ratio of Celsius values tells nothing.</p></aside></section>
+<section class="slide k-tilanne" id="nollapiste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Consider</span><h2>Where does the line point?</h2></header><div class="cols c46"><div class="stack"><p>Dilute gas, constant volume and amount: the measurements lie approximately on a straight line.</p><p class="f" data-f="r">Its extension passes through the origin, that is, <b>absolute zero</b>.</p><p class="f" data-f="r">This is a <b>prediction of the model</b>: a real gas condenses into a liquid before that.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 500" role="img" aria-label="Pressure as a function of the kelvin temperature at constant volume. The measurement points are on a straight line whose dashed extension passes through the origin, that is, absolute zero." style="max-width:100%;font-size:42px">
+  <line x1="79" y1="390" x2="494" y2="390" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M506,390 L493,396 L493,384 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="80" y1="391" x2="80" y2="66" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M80,54 L86,67 L74,67 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="40" y="385" width="30" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:42px">$0$</div></foreignObject>
+  <foreignObject x="512" y="365" width="30" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:42px">$T$</div></foreignObject>
+  <foreignObject x="50" y="-1.5" width="60" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$p$</div></foreignObject>
+  <polyline points="330,196 460,95.5" fill="none" stroke="#2f74b5" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="340" cy="188.5" r="11" fill="#2f74b5" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="375" cy="161.5" r="11" fill="#2f74b5" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="410" cy="134" r="11" fill="#2f74b5" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="445" cy="107" r="11" fill="#2f74b5" stroke="#ffffff" stroke-width="2"/>
+  <g class="f" data-f="r">
+  <polyline points="80,390 330,196" fill="none" stroke="#6b7480" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 9"/>
+  <foreignObject x="190" y="310" width="160" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px;color:#6b7480">$\text{extension}$</div></foreignObject>
+  <foreignObject x="80" y="423.5" width="420" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:44px;color:#c92a2a">$0\,\text{K} \approx -273\,{}^\circ\text{C}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div></section>
+<section class="slide k-tilanne" id="pallo"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Application</span><h2>Why is the balloon only partly filled?</h2></header><div class="cols c46"><div class="stack"><p>Helium is put only into the top of a research balloon.</p><p class="f">As the balloon rises, the outside <b>pressure decreases</b>.</p><p class="f">The gas <b>expands</b> and fills the balloon.</p></div><div class="stack side"><figure class="fig photo credited"><img src="../pics/fy3/barrel-balloon.webp" alt="Researchers fill a large transparent gas balloon on a snowy plain."><figcaption>Photo: NASA/Goddard/BARREL/Nicky Knox, public domain</figcaption></figure></div></div></div><aside class="notes"><p>Filling a NASA BARREL research balloon in Antarctica. High up the temperature changes too, so Boyle's law alone is not enough for the calculation.</p></aside></section>
+<section class="slide k-tilanne" id="kooste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Summary</span><h2>Three things to take with you</h2></header><div class="cols c46"><div class="stack"><p>A closed amount of gas:</p><ul><li class="f">$T$ constant: <span class="nw">$p_1 V_1 = p_2 V_2$.</span></li><li class="f">$p$ or $V$ constant: proportionality to the <b>temperature in kelvins</b>.</li><li class="f">$T$ constant: you get a straight line when $p$ is plotted as a function of <span class="nw">$1/V$.</span></li></ul><p class="f">Why is the bag slack again after landing?</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 500" role="img" aria-label="The bag of crisps swollen in flight and slack again after landing." style="max-width:100%;font-size:42px">
+  <path d="M71.5,110 Q27.5,240 71.5,370 Q160,386 248.5,370 Q292.5,240 248.5,110 Q160,94 71.5,110 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="65.5" y="90" width="189" height="20" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="65.5" y="370" width="189" height="20" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="160" cy="240" r="39.78" fill="#e9c98a" stroke="#d9b26a" stroke-width="4"/>
+  <path d="M384,110 Q351,240 384,370 Q450,386 516,370 Q549,240 516,110 Q450,94 384,110 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="378" y="90" width="144" height="20" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="378" y="370" width="144" height="20" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="450" cy="240" r="29.7" fill="#e9c98a" stroke="#d9b26a" stroke-width="4"/>
+  <line x1="280" y1="60" x2="323" y2="60" stroke="#1f2933" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M350,60 L322,72.5 L322,47.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="35" y="417.5" width="250" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$\text{in flight}$</div></foreignObject>
+  <foreignObject x="325" y="417.5" width="250" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$\text{on ground}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Answer: the cabin pressure rises back, so the air in the bag is compressed to its original volume.</p></aside></section>
+</main></div></div>
+<noscript><p>The simulations and formulas need JavaScript.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+</body></html>

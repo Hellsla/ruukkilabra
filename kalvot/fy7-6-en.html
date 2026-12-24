@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | Lenz&#x27;s law and eddy currents (lesson slides)</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+<section class="slide dark k-title" id="otsikko"><div class="title-grid"><div><p class="eyebrow">FY7 · chapter 6</p><h1>Lenz's law and eddy currents</h1><ul class="keys"><li><b>Lenz's law</b>: the induced current opposes the change</li><li><b>Eddy currents</b> in a piece of metal</li><li>Energy and power $P = Fv$</li></ul><p class="penline"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg><span>= write it down</span></p></div><figure class="fig"><svg style="--ar:1.5278" class="sfig" viewBox="5 40 550 360" role="img" aria-label="The north pole of a magnet approaches a copper ring with velocity v." style="max-width:100%;font-size:40px">
+  <rect x="70" y="175" width="100" height="90" rx="3" fill="#d0e6fb" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="170" y="175" width="100" height="90" rx="3" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="105.5" y="178" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{S}$</div></foreignObject>
+  <foreignObject x="205.5" y="178" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{N}$</div></foreignObject>
+  <ellipse cx="450" cy="220" rx="30" ry="140" fill="none" stroke="#b8622d" stroke-width="9"/>
+  <g class="f" data-f="v">
+  <line x1="100" y1="145" x2="219" y2="145" stroke="#1971c2" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M240,145 L218,155 L218,135 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="265" y="108.5" width="54" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:44px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  </g>
+</svg></figure></div><aside class="notes"><p>Reveal the velocity. Ask: what happens in the ring as the magnet approaches? Do not give the answer yet.</p></aside></section>
+<section class="slide k-ennusta" id="ennuste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Predict</span><h2>Which gets through the copper tube first?</h2></header><div class="cols "><div class="stack"><p>A magnet and a <b>non-magnetised steel object</b> of the same size and weight are dropped at the same time.</p><p><b>A</b> the magnet first</p><p><b>B</b> both at the same time</p><p><b>C</b> the steel object first</p><p><b>D</b> the magnet sticks to the copper and does not fall</p><p class="f"><b>Correct: C.</b> Only the moving magnet changes the flux through the tube, so only it is braked.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="25 10 540 470" role="img" aria-label="Two identical vertical copper pipes: a magnet is dropped into one and an unmagnetised piece of steel into the other." style="max-width:100%;font-size:36px">
+  <rect x="102" y="150" width="96" height="270" fill="#e9c7a4" fill-opacity="0.45"/>
+  <rect x="88" y="150" width="14" height="270" rx="2" fill="#b8622d" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="198" y="150" width="14" height="270" rx="2" fill="#b8622d" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="382" y="150" width="96" height="270" fill="#e9c7a4" fill-opacity="0.45"/>
+  <rect x="368" y="150" width="14" height="270" rx="2" fill="#b8622d" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="478" y="150" width="14" height="270" rx="2" fill="#b8622d" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="119" y="25" width="62" height="50" rx="3" fill="#d0e6fb" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="119" y="75" width="62" height="50" rx="3" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="137" y="29.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{S}$</div></foreignObject>
+  <foreignObject x="137" y="79.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{N}$</div></foreignObject>
+  <rect x="399" y="25" width="62" height="100" rx="4" fill="#8a96a3" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="25" y="433.5" width="250" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{magnet}$</div></foreignObject>
+  <foreignObject x="295" y="433.5" width="270" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{steel piece}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Everyone chooses and gives a reason before the reveal. Copper is not a ferromagnetic material.</p></aside></section>
+<section class="slide k-kokeile" id="pudotus"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Try it</span><h2>A magnet and a steel object in a copper tube</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="25 10 540 470" role="img" aria-label="Two identical vertical copper pipes: a magnet is dropped into one and an unmagnetised piece of steel into the other." style="max-width:100%;font-size:36px">
+  <rect x="102" y="150" width="96" height="270" fill="#e9c7a4" fill-opacity="0.45"/>
+  <rect x="88" y="150" width="14" height="270" rx="2" fill="#b8622d" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="198" y="150" width="14" height="270" rx="2" fill="#b8622d" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="382" y="150" width="96" height="270" fill="#e9c7a4" fill-opacity="0.45"/>
+  <rect x="368" y="150" width="14" height="270" rx="2" fill="#b8622d" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="478" y="150" width="14" height="270" rx="2" fill="#b8622d" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="119" y="25" width="62" height="50" rx="3" fill="#d0e6fb" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="119" y="75" width="62" height="50" rx="3" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="137" y="29.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{S}$</div></foreignObject>
+  <foreignObject x="137" y="79.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{N}$</div></foreignObject>
+  <rect x="399" y="25" width="62" height="100" rx="4" fill="#8a96a3" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="25" y="433.5" width="250" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{magnet}$</div></foreignObject>
+  <foreignObject x="295" y="433.5" width="270" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{steel piece}$</div></foreignObject>
+</svg></figure><iframe data-src="fy7-6-en-sim.html" title="A magnet and a steel object in a copper tube"></iframe></div><aside class="notes"><p>First drop the magnet, then choose Object: non-magnetised steel object. Look at the energy bars.</p></aside></section>
+<section class="slide k-muisti haspen" id="lenz"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Lenz's law</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p>The direction of the <b>induced current</b> is such that its own magnetic field <b>opposes the change</b> that induces the current.</p><p class="f" data-f="i">N pole approaches: the flux through the ring <b>increases</b>.</p><p class="f" data-f="i">The side of the ring facing the magnet is an <b>N pole</b>.</p><p class="f" data-f="F">The ring <b>repels</b> the magnet.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="5 40 550 360" role="img" aria-label="Approaching magnet: the side of the ring facing the magnet is an N pole, and the ring repels the magnet." style="max-width:100%;font-size:40px">
+  <rect x="70" y="175" width="100" height="90" rx="3" fill="#d0e6fb" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="170" y="175" width="100" height="90" rx="3" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="105.5" y="178" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{S}$</div></foreignObject>
+  <foreignObject x="205.5" y="178" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{N}$</div></foreignObject>
+  <ellipse cx="450" cy="220" rx="30" ry="140" fill="none" stroke="#b8622d" stroke-width="9"/>
+  <line x1="100" y1="145" x2="219" y2="145" stroke="#1971c2" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M240,145 L218,155 L218,135 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="265" y="108.5" width="54" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:44px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <g class="f" data-f="i">
+  <circle cx="450" cy="80" r="22" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <line x1="438" y1="68" x2="462" y2="92" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="462" y1="68" x2="438" y2="92" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="450" cy="360" r="22" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="450" cy="360" r="7.04" fill="#7048e8"/>
+  <foreignObject x="490" y="50" width="30" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:42px;color:#7048e8">$I$</div></foreignObject>
+  <line x1="500" y1="220" x2="359" y2="220" stroke="#2b8a3e" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M340,220 L360,211 L360,229 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="315" y="245" width="120" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px;color:#2b8a3e">$\overline{B}_\text{ind}$</div></foreignObject>
+  <foreignObject x="359.5" y="133.5" width="31" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\text{N}$</div></foreignObject>
+  </g>
+  <g class="f" data-f="F">
+  <line x1="170" y1="243" x2="51" y2="243" stroke="#c92a2a" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M30,243 L52,233 L52,253 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="170" cy="243" r="7" fill="#c92a2a"/>
+  <foreignObject x="30" y="273.5" width="54" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:44px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div></section>
+<section class="slide k-tilanne" id="loittonee"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Situation</span><h2>The magnet is pulled away</h2></header><div class="cols "><div class="stack"><figure class="fig"><svg class="sfig" viewBox="5 40 550 360" role="img" aria-label="Receding magnet: the side of the ring facing the magnet is an S pole, and the ring pulls the magnet back." style="max-width:100%;font-size:40px">
+  <rect x="70" y="175" width="100" height="90" rx="3" fill="#d0e6fb" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="170" y="175" width="100" height="90" rx="3" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="105.5" y="178" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{S}$</div></foreignObject>
+  <foreignObject x="205.5" y="178" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{N}$</div></foreignObject>
+  <ellipse cx="450" cy="220" rx="30" ry="140" fill="none" stroke="#b8622d" stroke-width="9"/>
+  <line x1="240" y1="145" x2="121" y2="145" stroke="#1971c2" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M100,145 L122,135 L122,155 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="275" y="108.5" width="54" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:44px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <g class="f" data-f="i">
+  <circle cx="450" cy="80" r="22" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="450" cy="80" r="7.04" fill="#7048e8"/>
+  <circle cx="450" cy="360" r="22" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <line x1="438" y1="348" x2="462" y2="372" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="462" y1="348" x2="438" y2="372" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <foreignObject x="490" y="50" width="30" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:42px;color:#7048e8">$I$</div></foreignObject>
+  <line x1="340" y1="220" x2="481" y2="220" stroke="#2b8a3e" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M500,220 L480,229 L480,211 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="315" y="245" width="120" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px;color:#2b8a3e">$\overline{B}_\text{ind}$</div></foreignObject>
+  <foreignObject x="359.5" y="133.5" width="31" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\text{S}$</div></foreignObject>
+  </g>
+  <g class="f" data-f="F">
+  <line x1="170" y1="243" x2="289" y2="243" stroke="#c92a2a" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M310,243 L288,253 L288,233 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="170" cy="243" r="7" fill="#c92a2a"/>
+  <foreignObject x="215" y="273.5" width="54" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:44px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  </g>
+</svg></figure></div><div class="stack side"><p>Which way does the current circulate now?</p><p class="f" data-f="i">The flux <b>decreases</b>, so the current circulates the other way.</p><p class="f" data-f="i">The side facing the magnet is an <b>S pole</b>.</p><p class="f" data-f="F">The ring <b>attracts</b> the magnet back.</p></div></div></div><aside class="notes"><p>Lenz's law opposes the change in the field, not the field: here $\overline{B}_\text{ind}$ is in the same direction as the field of the magnet.</p></aside></section>
+<section class="slide k-ennusta" id="energia-pohdi"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>Why couldn't the current help the change?</h2></header><div class="cols "><div class="stack"><p>Suppose the ring <b>pulled</b> an approaching magnet towards itself. What would follow?</p><p class="f">The magnet would accelerate, the flux would change faster and the pull would grow.</p><p class="f">Energy would come from nothing: a <b>perpetual motion machine</b>.</p><p class="f">So work is done in moving the magnet; it turns into electrical energy and finally into <b>internal energy</b> of the conductor.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="5 60 500 310" role="img" aria-label="Thought experiment: a magnet approaches a ring. What if the ring attracted it?" style="max-width:100%;font-size:40px">
+  <rect x="70" y="175" width="100" height="90" rx="3" fill="#d0e6fb" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="170" y="175" width="100" height="90" rx="3" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="105.5" y="178" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{S}$</div></foreignObject>
+  <foreignObject x="205.5" y="178" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{N}$</div></foreignObject>
+  <ellipse cx="450" cy="220" rx="30" ry="140" fill="none" stroke="#b8622d" stroke-width="9"/>
+  <line x1="100" y1="145" x2="219" y2="145" stroke="#1971c2" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M240,145 L218,155 L218,135 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="265" y="108.5" width="54" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:44px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <line x1="170" y1="243" x2="299" y2="243" stroke="#c92a2a" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M320,243 L298,253 L298,233 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="170" cy="243" r="7" fill="#c92a2a"/>
+  <foreignObject x="285" y="268.5" width="100" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:44px;color:#c92a2a">$\overline{F}\,?$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-muisti haspen" id="kolme-vaihetta"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>The direction of the current in three steps</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p><b>1. Flux:</b> the flux into the page <b>increases</b>, because the area of the loop grows.</p><p class="f" data-f="k"><b>2. Field:</b> $\overline{B}_\text{ind}$ opposes the growth: <b>out of the page</b>.</p><p class="f" data-f="s"><b>3. Current:</b> right-hand rule: <b>anticlockwise</b>, upwards in the rod.</p><p class="f" data-f="s">The force on the rod points left, against the motion.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="35 0 560 420" role="img" aria-label="A rod slides to the right on rails, a resistor on the left. The magnetic field points into the page." style="max-width:100%;font-size:38px">
+  <circle cx="150" cy="135" r="15" fill="#ffffff" stroke="#2b8a3e" stroke-width="2.5"/>
+  <line x1="142" y1="127" x2="158" y2="143" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="158" y1="127" x2="142" y2="143" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="150" cy="335" r="15" fill="#ffffff" stroke="#2b8a3e" stroke-width="2.5"/>
+  <line x1="142" y1="327" x2="158" y2="343" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="158" y1="327" x2="142" y2="343" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="255" cy="135" r="15" fill="#ffffff" stroke="#2b8a3e" stroke-width="2.5"/>
+  <line x1="247" y1="127" x2="263" y2="143" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="263" y1="127" x2="247" y2="143" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="255" cy="335" r="15" fill="#ffffff" stroke="#2b8a3e" stroke-width="2.5"/>
+  <line x1="247" y1="327" x2="263" y2="343" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="263" y1="327" x2="247" y2="343" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="360" cy="135" r="15" fill="#ffffff" stroke="#2b8a3e" stroke-width="2.5"/>
+  <line x1="352" y1="127" x2="368" y2="143" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="368" y1="127" x2="352" y2="143" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="360" cy="335" r="15" fill="#ffffff" stroke="#2b8a3e" stroke-width="2.5"/>
+  <line x1="352" y1="327" x2="368" y2="343" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="368" y1="327" x2="352" y2="343" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="535" cy="135" r="15" fill="#ffffff" stroke="#2b8a3e" stroke-width="2.5"/>
+  <line x1="527" y1="127" x2="543" y2="143" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="543" y1="127" x2="527" y2="143" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="535" cy="335" r="15" fill="#ffffff" stroke="#2b8a3e" stroke-width="2.5"/>
+  <line x1="527" y1="327" x2="543" y2="343" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="543" y1="327" x2="527" y2="343" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="70" y1="90" x2="570" y2="90" stroke="#6c757d" stroke-width="8" stroke-linecap="butt"/>
+  <line x1="70" y1="380" x2="570" y2="380" stroke="#6c757d" stroke-width="8" stroke-linecap="butt"/>
+  <line x1="70" y1="90" x2="70" y2="380" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <rect x="52" y="190" width="36" height="90" rx="3" fill="#ffffff" stroke="#1f2933" stroke-width="4"/>
+  <line x1="430" y1="65" x2="430" y2="405" stroke="#b8622d" stroke-width="16" stroke-linecap="butt"/>
+  <line x1="446" y1="235" x2="539" y2="235" stroke="#1971c2" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M560,235 L538,245 L538,225 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="504" y="170" width="52" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <foreignObject x="170" y="12" width="260" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px;color:#2b8a3e">$\overline{B}\ \text{into the page}$</div></foreignObject>
+  <g class="f" data-f="k">
+  <circle cx="220" cy="205" r="24" fill="#ffffff" stroke="#2b8a3e" stroke-width="2.5"/>
+  <circle cx="220" cy="205" r="7.68" fill="#2b8a3e"/>
+  <foreignObject x="258" y="181" width="110" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px;color:#2b8a3e">$\overline{B}_\text{ind}$</div></foreignObject>
+  </g>
+  <g class="f" data-f="s">
+  <line x1="300" y1="90" x2="227" y2="90" stroke="#7048e8" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M200,90 L228,77.5 L228,102.5 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <line x1="200" y1="380" x2="273" y2="380" stroke="#7048e8" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M300,380 L272,392.5 L272,367.5 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <line x1="430" y1="190" x2="430" y2="137" stroke="#7048e8" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M430,110 L442.5,138 L417.5,138 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="464" y="110" width="30" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:42px;color:#7048e8">$I$</div></foreignObject>
+  <line x1="430" y1="272" x2="311" y2="272" stroke="#c92a2a" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M290,272 L312,262 L312,282 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="430" cy="272" r="7" fill="#c92a2a"/>
+  <foreignObject x="213" y="247" width="52" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:42px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div><aside class="notes"><p>If the flux decreased, the field of the induced current would point in the same direction as the original field.</p></aside></section>
+<section class="slide k-muisti haspen" id="pyorrevirta"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Eddy currents</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols "><div class="stack"><p>A changing flux produces closed current loops, <b>eddy currents</b>, in solid metal.</p><p class="f" data-f="b"><b>Below</b> the magnet the flux increases: the eddy current <b>repels</b> the magnet.</p><p class="f" data-f="a"><b>Above</b> it the flux decreases: the eddy current <b>attracts</b> it.</p><p class="f" data-f="F">Both brake. When <span class="nw">$F_\text{j} = G$,</span> the speed is <b>constant</b>.</p><p class="f" data-f="F">The greater the speed, the greater the braking force.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="20 0 500 520" role="img" aria-label="A magnet falling in a copper pipe, N pole downwards: eddy currents below and above the magnet and the forces on the magnet." style="max-width:100%;font-size:36px">
+  <rect x="100" y="10" width="210" height="500" fill="#e9c7a4" fill-opacity="0.45"/>
+  <rect x="80" y="10" width="20" height="500" rx="2" fill="#b8622d" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="310" y="10" width="20" height="500" rx="2" fill="#b8622d" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="150" y="205" width="70" height="55" rx="3" fill="#d0e6fb" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="150" y="260" width="70" height="55" rx="3" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="171.5" y="211" width="27" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{S}$</div></foreignObject>
+  <foreignObject x="171.5" y="266" width="27" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{N}$</div></foreignObject>
+  <g class="f" data-f="b">
+  <circle cx="320" cy="415" r="19" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <line x1="309.5" y1="404.5" x2="330.5" y2="425.5" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="330.5" y1="404.5" x2="309.5" y2="425.5" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="90" cy="415" r="19" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="90" cy="415" r="6.08" fill="#7048e8"/>
+  <line x1="150" y1="460" x2="150" y2="384" stroke="#2b8a3e" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M150,365 L159,385 L141,385 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="31" y="391" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:40px;color:#7048e8">$I$</div></foreignObject>
+  <foreignObject x="165" y="393.5" width="90" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px;color:#2b8a3e">$\overline{B}_\text{ind}$</div></foreignObject>
+  </g>
+  <g class="f" data-f="a">
+  <circle cx="320" cy="105" r="19" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="320" cy="105" r="6.08" fill="#7048e8"/>
+  <circle cx="90" cy="105" r="19" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <line x1="79.5" y1="94.5" x2="100.5" y2="115.5" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="100.5" y1="94.5" x2="79.5" y2="115.5" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="150" y1="60" x2="150" y2="136" stroke="#2b8a3e" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M150,155 L141,135 L159,135 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="31" y="81" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:40px;color:#7048e8">$I$</div></foreignObject>
+  <foreignObject x="165" y="83.5" width="90" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px;color:#2b8a3e">$\overline{B}_\text{ind}$</div></foreignObject>
+  </g>
+  <g class="f" data-f="F">
+  <line x1="211" y1="260" x2="211" y2="364" stroke="#c92a2a" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M211,385 L201,363 L221,363 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="231" y="338" width="50" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="211" y1="260" x2="211" y2="156" stroke="#c92a2a" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M211,135 L221,157 L201,157 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="231" y="134" width="70" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px;color:#c92a2a">$\overline{F}_\text{j}$</div></foreignObject>
+  <circle cx="211" cy="260" r="7" fill="#c92a2a"/>
+  <line x1="460" y1="210" x2="460" y2="291" stroke="#1971c2" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M460,310 L451,290 L469,290 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="477" y="238" width="50" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div></section>
+<section class="slide k-kokeile" id="putket"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Try it</span><h2>Plastic, aluminium, copper and slit tube</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="25 10 540 470" role="img" aria-label="Two identical vertical copper pipes: a magnet is dropped into one and an unmagnetised piece of steel into the other." style="max-width:100%;font-size:36px">
+  <rect x="102" y="150" width="96" height="270" fill="#e9c7a4" fill-opacity="0.45"/>
+  <rect x="88" y="150" width="14" height="270" rx="2" fill="#b8622d" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="198" y="150" width="14" height="270" rx="2" fill="#b8622d" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="382" y="150" width="96" height="270" fill="#e9c7a4" fill-opacity="0.45"/>
+  <rect x="368" y="150" width="14" height="270" rx="2" fill="#b8622d" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="478" y="150" width="14" height="270" rx="2" fill="#b8622d" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="119" y="25" width="62" height="50" rx="3" fill="#d0e6fb" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="119" y="75" width="62" height="50" rx="3" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="137" y="29.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{S}$</div></foreignObject>
+  <foreignObject x="137" y="79.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{N}$</div></foreignObject>
+  <rect x="399" y="25" width="62" height="100" rx="4" fill="#8a96a3" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="25" y="433.5" width="250" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{magnet}$</div></foreignObject>
+  <foreignObject x="295" y="433.5" width="270" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{steel piece}$</div></foreignObject>
+</svg></figure><iframe data-src="fy7-6-en-sim.html" title="Plastic, aluminium, copper and slit tube"></iframe></div><aside class="notes"><p>Ask for a prediction before the slit tube: the slit cuts the currents circulating around the tube, but smaller eddy currents remain. Aluminium conducts worse than copper.</p></aside></section>
+<section class="slide k-muisti haspen" id="energia"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Where does the energy go?</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols "><div class="stack"><p>Potential energy turns into kinetic energy and internal energy of the tube (air resistance ignored):</p><div class="math f" data-f="q">$$mgh = \tfrac{1}{2} m v^2 + Q$$</div><div class="math key f" data-f="q">$$Q = mgh - \tfrac{1}{2} m v^2$$</div><p class="f" data-f="p">At constant speed <span class="nw">$F = mg$,</span> and the braking power is</p><div class="math key f" data-f="p">$$P = F v$$</div><p class="f" data-f="p">$Q$ increase in internal energy ($\text{J}$)</p><p class="f" data-f="p">$F$ force ($\text{N}$), $v$ speed ($\text{m/s}$)</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 360" role="img" aria-label="Bar chart to scale: the energies when a 20 g magnet has fallen through a tube one metre long. In the plastic tube the decrease of 196 mJ in potential energy has been converted entirely into kinetic energy, and no internal energy is produced. In the copper tube the potential energy decreases by the same amount, but the kinetic energy is only 0.2 mJ, so little that the bar cannot be seen, and almost all of it, 196 mJ, has been converted into internal energy of the tube." style="max-width:100%;font-size:24px">
+  <line x1="100" y1="227.5" x2="560" y2="227.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="175" x2="560" y2="175" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="122.5" x2="560" y2="122.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="70" x2="560" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="99" y1="280" x2="574" y2="280" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M586,280 L573,286 L573,274 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="100" y1="281" x2="100" y2="56" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M100,44 L106,57 L94,57 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="93" y1="227.5" x2="100" y2="227.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="55" y="213" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$50$</div></foreignObject>
+  <line x1="93" y1="175" x2="100" y2="175" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="43" y="160.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$100$</div></foreignObject>
+  <line x1="93" y1="122.5" x2="100" y2="122.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="43" y="108" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$150$</div></foreignObject>
+  <line x1="93" y1="70" x2="100" y2="70" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="43" y="55.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$200$</div></foreignObject>
+  <foreignObject x="70" y="285.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <foreignObject x="90" y="13.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E\ (\text{mJ})$</div></foreignObject>
+  <rect x="139.5" y="74" width="46" height="206" fill="#6b7480"/>
+  <foreignObject x="140" y="287.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\Delta E_\text{p}$</div></foreignObject>
+  <rect x="198.5" y="74" width="46" height="206" fill="#1971c2"/>
+  <foreignObject x="205" y="287.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$E_\text{k}$</div></foreignObject>
+  <foreignObject x="270.5" y="287.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$Q$</div></foreignObject>
+  <foreignObject x="146.5" y="327.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{plastic tube}$</div></foreignObject>
+  <rect x="363" y="74" width="46" height="206" fill="#6b7480"/>
+  <foreignObject x="363.5" y="287.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\Delta E_\text{p}$</div></foreignObject>
+  <foreignObject x="428.5" y="287.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$E_\text{k}$</div></foreignObject>
+  <rect x="481" y="74" width="46" height="206" fill="#e8590c"/>
+  <foreignObject x="494" y="287.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$Q$</div></foreignObject>
+  <foreignObject x="370" y="327.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{copper tube}$</div></foreignObject>
+  <line x1="445" y1="276" x2="445" y2="217" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
+  <foreignObject x="403.5" y="192" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$0.2\,\text{mJ}$</span></div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Data for the graph: mass of the magnet <span class="nw">$20\,\text{g}$,</span> length of the tube <span class="nw">$1.00\,\text{m}$.</span></p></aside></section>
+<section class="slide k-esim" id="esim1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Example 1</span><h2>A magnet in a copper tube</h2></header><div class="cols c64"><div class="stack"><p>A $25\,\text{g}$ magnet falls through a $1.20\,\text{m}$ copper tube in <span class="nw">$8.0\,\text{s}$,</span> at a steady speed almost all the way.</p><p><b>a)</b> What is the speed of the magnet?</p><p><b>b)</b> By how much does the internal energy of the tube increase?</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="10 10 520 520" role="img" aria-label="A magnet, 25 grams, falls through a copper pipe 1.20 metres long in 8.0 seconds." style="max-width:100%;font-size:36px">
+  <rect x="142" y="30" width="96" height="480" fill="#e9c7a4" fill-opacity="0.45"/>
+  <rect x="128" y="30" width="14" height="480" rx="2" fill="#b8622d" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="238" y="30" width="14" height="480" rx="2" fill="#b8622d" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="159" y="130" width="62" height="50" rx="3" fill="#d0e6fb" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="159" y="180" width="62" height="50" rx="3" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="177" y="134.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{S}$</div></foreignObject>
+  <foreignObject x="177" y="184.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{N}$</div></foreignObject>
+  <line x1="70" y1="30" x2="70" y2="510" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="56" y1="30" x2="84" y2="30" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="56" y1="510" x2="84" y2="510" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="23" y="246" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:40px">$h$</div></foreignObject>
+  <foreignObject x="285" y="68.5" width="230" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$h = 1.20\,\text{m}$</div></foreignObject>
+  <foreignObject x="285" y="158.5" width="230" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$m = 25\,\text{g}$</div></foreignObject>
+  <foreignObject x="285" y="248.5" width="230" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$t = 8.0\,\text{s}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ratk haspen" id="ratk1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Solution 1</span><h2>Solution: a magnet in a copper tube</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><p><span class="nw">$m = 0.025\,\text{kg}$.</span> Air resistance is negligible.</p><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">Constant speed</p><div class="math f">$$v = \frac{h}{t} = \frac{1.20\,\text{m}}{8.0\,\text{s}} = 0.15\,\text{m/s}$$</div></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f">Energy is conserved</p><div class="math key f">$$mgh = \tfrac{1}{2} m v^2 + Q \;\Rightarrow\; Q = m\left(gh - \tfrac{1}{2} v^2\right)$$</div><div class="math f">$$\begin{aligned} Q &amp;= 0.025\,\text{kg} \cdot \left(9.81\,\tfrac{\text{m}}{\text{s}^2} \cdot 1.20\,\text{m} - \tfrac{1}{2} (0.15\,\tfrac{\text{m}}{\text{s}})^2\right) \\ &amp;\approx 0.29\,\text{J} \end{aligned}$$</div></div><div class="ans f"><span class="ans-l">Answer</span> <span class="ul2">$v = 0.15\,\text{m/s}$ and $Q \approx 0.29\,\text{J}$</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="10 10 520 520" role="img" aria-label="A magnet, 25 grams, falls through a copper pipe 1.20 metres long in 8.0 seconds." style="max-width:100%;font-size:36px">
+  <rect x="142" y="30" width="96" height="480" fill="#e9c7a4" fill-opacity="0.45"/>
+  <rect x="128" y="30" width="14" height="480" rx="2" fill="#b8622d" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="238" y="30" width="14" height="480" rx="2" fill="#b8622d" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="159" y="130" width="62" height="50" rx="3" fill="#d0e6fb" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="159" y="180" width="62" height="50" rx="3" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="177" y="134.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{S}$</div></foreignObject>
+  <foreignObject x="177" y="184.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{N}$</div></foreignObject>
+  <line x1="70" y1="30" x2="70" y2="510" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="56" y1="30" x2="84" y2="30" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="56" y1="510" x2="84" y2="510" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="23" y="246" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:40px">$h$</div></foreignObject>
+  <foreignObject x="285" y="68.5" width="230" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$h = 1.20\,\text{m}$</div></foreignObject>
+  <foreignObject x="285" y="158.5" width="230" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$m = 25\,\text{g}$</div></foreignObject>
+  <foreignObject x="285" y="248.5" width="230" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$t = 8.0\,\text{s}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Reasonableness: only about $0.1\,\%$ remains as kinetic energy, so almost all of it heats the tube. Two significant figures, as in the mass and time.</p></aside></section>
+<section class="slide k-esim" id="esim2"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Example 2</span><h2>A magnet is pushed into a coil</h2></header><div class="cols c64"><div class="stack"><p>A coil closed by a resistor has $400$ turns. The N pole of a magnet is pushed in, and the flux through one turn grows steadily by $0.60\,\text{mWb}$ in <span class="nw">$0.030\,\text{s}$.</span></p><p><b>a)</b> How large is the induced voltage?</p><p><b>b)</b> Which pole appears at the end of the coil facing the magnet? Does the coil repel or attract the magnet?</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="5 15 560 370" role="img" aria-label="The N pole of a magnet is pushed into a coil of 400 turns closed through a resistor." style="max-width:100%;font-size:38px">
+  <rect x="20" y="140" width="95" height="90" rx="3" fill="#d0e6fb" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="115" y="140" width="95" height="90" rx="3" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="53.5" y="144" width="28" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px">$\text{S}$</div></foreignObject>
+  <foreignObject x="148.5" y="144" width="28" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px">$\text{N}$</div></foreignObject>
+  <rect x="320" y="110" width="220" height="150" rx="10" fill="#f3e3d0" stroke="#1f2933" stroke-width="2.5"/>
+  <ellipse cx="340" cy="185" rx="13" ry="82" fill="none" stroke="#b8622d" stroke-width="8"/>
+  <ellipse cx="370" cy="185" rx="13" ry="82" fill="none" stroke="#b8622d" stroke-width="8"/>
+  <ellipse cx="400" cy="185" rx="13" ry="82" fill="none" stroke="#b8622d" stroke-width="8"/>
+  <ellipse cx="430" cy="185" rx="13" ry="82" fill="none" stroke="#b8622d" stroke-width="8"/>
+  <ellipse cx="460" cy="185" rx="13" ry="82" fill="none" stroke="#b8622d" stroke-width="8"/>
+  <ellipse cx="490" cy="185" rx="13" ry="82" fill="none" stroke="#b8622d" stroke-width="8"/>
+  <ellipse cx="520" cy="185" rx="13" ry="82" fill="none" stroke="#b8622d" stroke-width="8"/>
+  <path d="M340,267 L340,350 L395,350" fill="none" stroke="#b8622d" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M520,267 L520,350 L465,350" fill="none" stroke="#b8622d" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="395" y="332" width="70" height="36" rx="3" fill="#ffffff" stroke="#1f2933" stroke-width="4"/>
+  <line x1="50" y1="105" x2="159" y2="105" stroke="#1971c2" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M180,105 L158,115 L158,95 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="205" y="73" width="52" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:42px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <foreignObject x="280" y="32" width="300" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px">$400\ \text{turns}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ratk" id="ratk2"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Solution 2</span><h2>Solution: magnet and coil</h2></header><div class="cols c64"><div class="stack"><p>$\Delta\Phi = 0.60\,\text{mWb} = 0.00060\,\text{Wb}$</p><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">Law of induction, magnitude without the minus sign</p><div class="math key f">$$e = N \frac{\Delta\Phi}{\Delta t}$$</div><div class="math f">$$e = 400 \cdot \frac{0.00060\,\text{Wb}}{0.030\,\text{s}} = 8.0\,\text{V}$$</div></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f" data-f="p">Lenz's law</p><p class="f" data-f="p">The flux increases, so the field of the induced current opposes the increase: an <b>N pole</b> appears at that end, and the coil <b>repels</b> the magnet.</p></div><div class="ans f"><span class="ans-l">Answer</span> <span class="ul2"><span class="nw">$e = 8.0\,\text{V}$;</span> N pole, the coil repels</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="5 15 560 370" role="img" aria-label="An N pole forms at the end of the coil facing the magnet, and the coil repels the approaching magnet." style="max-width:100%;font-size:38px">
+  <rect x="20" y="140" width="95" height="90" rx="3" fill="#d0e6fb" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="115" y="140" width="95" height="90" rx="3" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="53.5" y="144" width="28" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px">$\text{S}$</div></foreignObject>
+  <foreignObject x="148.5" y="144" width="28" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px">$\text{N}$</div></foreignObject>
+  <rect x="320" y="110" width="220" height="150" rx="10" fill="#f3e3d0" stroke="#1f2933" stroke-width="2.5"/>
+  <ellipse cx="340" cy="185" rx="13" ry="82" fill="none" stroke="#b8622d" stroke-width="8"/>
+  <ellipse cx="370" cy="185" rx="13" ry="82" fill="none" stroke="#b8622d" stroke-width="8"/>
+  <ellipse cx="400" cy="185" rx="13" ry="82" fill="none" stroke="#b8622d" stroke-width="8"/>
+  <ellipse cx="430" cy="185" rx="13" ry="82" fill="none" stroke="#b8622d" stroke-width="8"/>
+  <ellipse cx="460" cy="185" rx="13" ry="82" fill="none" stroke="#b8622d" stroke-width="8"/>
+  <ellipse cx="490" cy="185" rx="13" ry="82" fill="none" stroke="#b8622d" stroke-width="8"/>
+  <ellipse cx="520" cy="185" rx="13" ry="82" fill="none" stroke="#b8622d" stroke-width="8"/>
+  <path d="M340,267 L340,350 L395,350" fill="none" stroke="#b8622d" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M520,267 L520,350 L465,350" fill="none" stroke="#b8622d" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="395" y="332" width="70" height="36" rx="3" fill="#ffffff" stroke="#1f2933" stroke-width="4"/>
+  <line x1="50" y1="105" x2="159" y2="105" stroke="#1971c2" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M180,105 L158,115 L158,95 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="205" y="73" width="52" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:42px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <foreignObject x="280" y="32" width="300" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px">$400\ \text{turns}$</div></foreignObject>
+  <g class="f" data-f="p">
+  <foreignObject x="263.5" y="156" width="33" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:48px">$\text{N}$</div></foreignObject>
+  <line x1="115" y1="208" x2="29" y2="208" stroke="#c92a2a" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M8,208 L30,198 L30,218 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="115" cy="208" r="7" fill="#c92a2a"/>
+  <foreignObject x="20" y="235" width="52" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:42px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div><aside class="notes"><p>Reasonableness: $0.020\,\text{V}$ is induced in one turn, and the voltages of the $400$ turns add up.</p></aside></section>
+<section class="slide k-tilanne" id="sovellukset"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Situation</span><h2>Eddy currents put to use</h2></header><div class="cols "><div class="stack"><figure class="fig photo credited"><img src="../pics/fy7/eddy-current-brake.webp" alt="Eddy-current brake of a train: a metal disc on an axle and a brake unit beside it."><figcaption>Photo: Toshinori baba, CC BY-SA 4.0</figcaption></figure><p><b>Eddy-current brake:</b> no brake pads to wear out. At low speed the braking weakens.</p></div><div class="stack side"><figure class="fig photo credited"><img src="../pics/fy7/induction-hob.webp" alt="An induction hob and a steel pan."><figcaption>Photo: Grillo, CC BY-SA 3.0</figcaption></figure><p><b>Induction hob:</b> eddy currents heat the base of the pan. Glass does not conduct electricity.</p></div></div></div><aside class="notes"><p>Also the metal detector: the field of the eddy currents in metal is detected in the coil of the detector.</p></aside></section>
+<section class="slide k-ennusta" id="sydan"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>Why is a transformer core made of thin plates?</h2></header><div class="cols "><div class="stack"><p>In the iron core of a transformer the magnetic field varies continuously.</p><p class="f" data-f="a">In a solid core <b>large eddy currents</b> would circulate and heat it.</p><p class="f" data-f="b">In insulated laminations the currents stay <b>small</b>, so less energy is wasted.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="34 2 548 336" role="img" aria-label="Two schematic diagrams of the cross-section of the iron core of a transformer, not to scale. The alternating magnetic field points along the core into the paper, shown by the green crosses. On the left a solid iron core: one large eddy-current loop circulates around the whole cross-section. On the right the core is built from thin laminations with an insulating layer between them: the eddy currents circulate only inside each narrow lamination, as small and weak loops." style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="kal76c-iron-k15" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a96a3"/><stop offset="1" stop-color="#6c757d"/></linearGradient><linearGradient id="kal76c-sheet0-k15" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a96a3"/><stop offset="1" stop-color="#6c757d"/></linearGradient><linearGradient id="kal76c-sheet1-k15" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a96a3"/><stop offset="1" stop-color="#6c757d"/></linearGradient><linearGradient id="kal76c-sheet2-k15" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a96a3"/><stop offset="1" stop-color="#6c757d"/></linearGradient><linearGradient id="kal76c-sheet3-k15" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a96a3"/><stop offset="1" stop-color="#6c757d"/></linearGradient><linearGradient id="kal76c-sheet4-k15" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a96a3"/><stop offset="1" stop-color="#6c757d"/></linearGradient></defs>
+  <foreignObject x="40" y="13.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{solid core}$</div></foreignObject>
+  <foreignObject x="325" y="13.5" width="250" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{laminated core}$</div></foreignObject>
+  <line x1="300" y1="20" x2="300" y2="330" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <rect x="50" y="86" width="200" height="194" rx="4" fill="url(#kal76c-iron-k15)" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="93" y1="127.5" x2="107" y2="141.5" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="107" y1="127.5" x2="93" y2="141.5" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="93" y1="176" x2="107" y2="190" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="107" y1="176" x2="93" y2="190" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="93" y1="224.5" x2="107" y2="238.5" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="107" y1="224.5" x2="93" y2="238.5" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="143" y1="127.5" x2="157" y2="141.5" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="157" y1="127.5" x2="143" y2="141.5" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="143" y1="176" x2="157" y2="190" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="157" y1="176" x2="143" y2="190" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="143" y1="224.5" x2="157" y2="238.5" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="157" y1="224.5" x2="143" y2="238.5" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="193" y1="127.5" x2="207" y2="141.5" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="207" y1="127.5" x2="193" y2="141.5" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="193" y1="176" x2="207" y2="190" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="207" y1="176" x2="193" y2="190" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="193" y1="224.5" x2="207" y2="238.5" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="207" y1="224.5" x2="193" y2="238.5" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <g class="f" data-f="a">
+  <rect x="68" y="104" width="164" height="158" rx="22" fill="none" stroke="#7048e8" stroke-width="3.5"/>
+  <path d="M144,104 l14,-7 v14 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="50" y="295.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{large eddy current}$</div></foreignObject>
+  </g>
+  <rect x="350" y="86" width="32" height="194" rx="2" fill="url(#kal76c-sheet0-k15)" stroke="#1f2933" stroke-width="2"/>
+  <g class="f" data-f="b">
+  <rect x="357" y="102" width="18" height="162" rx="8" fill="none" stroke="#7048e8" stroke-width="2"/>
+  </g>
+  <rect x="382" y="86" width="10" height="194" fill="#f1dfb5" stroke="#1f2933" stroke-width="1"/>
+  <rect x="392" y="86" width="32" height="194" rx="2" fill="url(#kal76c-sheet1-k15)" stroke="#1f2933" stroke-width="2"/>
+  <g class="f" data-f="b">
+  <rect x="399" y="102" width="18" height="162" rx="8" fill="none" stroke="#7048e8" stroke-width="2"/>
+  </g>
+  <rect x="424" y="86" width="10" height="194" fill="#f1dfb5" stroke="#1f2933" stroke-width="1"/>
+  <rect x="434" y="86" width="32" height="194" rx="2" fill="url(#kal76c-sheet2-k15)" stroke="#1f2933" stroke-width="2"/>
+  <g class="f" data-f="b">
+  <rect x="441" y="102" width="18" height="162" rx="8" fill="none" stroke="#7048e8" stroke-width="2"/>
+  </g>
+  <rect x="466" y="86" width="10" height="194" fill="#f1dfb5" stroke="#1f2933" stroke-width="1"/>
+  <rect x="476" y="86" width="32" height="194" rx="2" fill="url(#kal76c-sheet3-k15)" stroke="#1f2933" stroke-width="2"/>
+  <g class="f" data-f="b">
+  <rect x="483" y="102" width="18" height="162" rx="8" fill="none" stroke="#7048e8" stroke-width="2"/>
+  </g>
+  <rect x="508" y="86" width="10" height="194" fill="#f1dfb5" stroke="#1f2933" stroke-width="1"/>
+  <rect x="518" y="86" width="32" height="194" rx="2" fill="url(#kal76c-sheet4-k15)" stroke="#1f2933" stroke-width="2"/>
+  <g class="f" data-f="b">
+  <rect x="525" y="102" width="18" height="162" rx="8" fill="none" stroke="#7048e8" stroke-width="2"/>
+  </g>
+  <line x1="362" y1="130.5" x2="370" y2="138.5" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="370" y1="130.5" x2="362" y2="138.5" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="362" y1="179" x2="370" y2="187" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="370" y1="179" x2="362" y2="187" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="362" y1="227.5" x2="370" y2="235.5" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="370" y1="227.5" x2="362" y2="235.5" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="404" y1="130.5" x2="412" y2="138.5" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="412" y1="130.5" x2="404" y2="138.5" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="404" y1="179" x2="412" y2="187" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="412" y1="179" x2="404" y2="187" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="404" y1="227.5" x2="412" y2="235.5" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="412" y1="227.5" x2="404" y2="235.5" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="446" y1="130.5" x2="454" y2="138.5" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="454" y1="130.5" x2="446" y2="138.5" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="446" y1="179" x2="454" y2="187" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="454" y1="179" x2="446" y2="187" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="446" y1="227.5" x2="454" y2="235.5" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="454" y1="227.5" x2="446" y2="235.5" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="488" y1="130.5" x2="496" y2="138.5" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="496" y1="130.5" x2="488" y2="138.5" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="488" y1="179" x2="496" y2="187" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="496" y1="179" x2="488" y2="187" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="488" y1="227.5" x2="496" y2="235.5" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="496" y1="227.5" x2="488" y2="235.5" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="530" y1="130.5" x2="538" y2="138.5" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="538" y1="130.5" x2="530" y2="138.5" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="530" y1="179" x2="538" y2="187" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="538" y1="179" x2="530" y2="187" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="530" y1="227.5" x2="538" y2="235.5" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="538" y1="227.5" x2="530" y2="235.5" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
+  <g class="f" data-f="b">
+  <foreignObject x="355" y="295.5" width="190" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{insulated laminations}$</div></foreignObject>
+  </g>
+  <foreignObject x="365" y="49.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}\ \text{into the page}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>The current direction in the figure is at a moment when the field into the page is increasing.</p></aside></section>
+</main></div></div>
+<noscript><p>The simulations and formulas need JavaScript.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+</body></html>

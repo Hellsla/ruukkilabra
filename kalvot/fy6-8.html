@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="fi" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | Lähdejännite ja sisäinen resistanssi (oppituntikalvot)</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+<section class="slide dark k-title" id="otsikko"><div class="title-grid"><div><p class="eyebrow">FY6 · luku 8</p><h1>Lähdejännite ja sisäinen resistanssi</h1><ul class="keys"><li><b>Lähdejännite</b> $E$</li><li><b>Sisäinen resistanssi</b> ja <b>napajännite</b></li><li><b>Oikosulku</b> ja paristojen kytkennät</li></ul><p class="penline"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg><span>= kirjoita vihkoon</span></p></div><figure class="fig"><svg style="--ar:1.5000" class="sfig" viewBox="0 25 600 400" role="img" aria-label="Pariston malli ja kuormitusvastus: virta I, sisäisen resistanssin jännite Rs I ja napajännite U." style="max-width:100%;font-size:36px">
+  <rect x="20" y="66" width="216" height="338" rx="12" fill="#eef5f9" stroke="#6b7480" stroke-width="2" stroke-dasharray="8 6"/>
+  <polyline points="230,100 110,100 110,143" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="80" y1="143" x2="140" y2="143" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="95" y1="157" x2="125" y2="157" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <polyline points="110,157 110,240" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="94" y="240" width="32" height="80" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="110,320 110,370 230,370" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="230" cy="100" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="230" cy="370" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="50" y="108.5" width="28" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$+$</div></foreignObject>
+  <foreignObject x="50" y="150.5" width="28" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$-$</div></foreignObject>
+  <foreignObject x="152" y="128.5" width="36" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$E$</div></foreignObject>
+  <foreignObject x="140" y="258.5" width="60" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$R_\text{s}$</div></foreignObject>
+  <polyline points="230,100 520,100 520,370 230,370" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="504" y="195" width="32" height="80" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="548" y="213.5" width="36" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$R$</div></foreignObject>
+  <circle cx="230" cy="100" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="230" cy="370" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <g class="f" data-f="1">
+  <path d="M395,100 L375,92 L375,108 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <path d="M375,370 L395,362 L395,378 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="367" y="38.5" width="36" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px;color:#7048e8">$I$</div></foreignObject>
+  </g>
+  <g class="f" data-f="2">
+  <foreignObject x="140" y="308.5" width="90" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px;color:#1971c2">$R_\text{s} I$</div></foreignObject>
+  </g>
+  <g class="f" data-f="3">
+  <circle cx="340" cy="100" r="6" fill="#1f2933"/>
+  <circle cx="340" cy="370" r="6" fill="#1f2933"/>
+  <polyline points="340,100 340,207" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="340,263 340,370" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="340" cy="235" r="28" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="320" y="213.5" width="40" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{V}$</div></foreignObject>
+  <foreignObject x="380" y="213.5" width="36" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px;color:#1971c2">$U$</div></foreignObject>
+  </g>
+</svg></figure></div><aside class="notes"><p>Paljasta yksi kerrallaan: virta, sisäisen resistanssin jännite, napajännite. Kysy, mihin osa lähdejännitteestä jää.</p></aside></section>
+<section class="slide k-tilanne" id="miksi"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Tilanne</span><h2>Miksi ajovalot himmenevät?</h2></header><div class="cols c64"><div class="stack"><figure class="fig photo"><img src="../pics/fy6/fy6-8-hero.webp" alt="Punaista autoa käynnistetään pimeänä talviaamuna, ajovalo loistaa."></figure></div><div class="stack side"><p>Pakkasaamuna auton ajovalot palavat jo.</p><p class="f">Käynnistettäessä ne <b>himmenevät</b> muutamaksi sekunniksi.</p><p class="f">Akku on sama koko ajan.</p></div></div></div><aside class="notes"><p>Kerää selitykset ja kirjaa ne taululle. Niihin palataan viimeisellä kalvolla.</p></aside></section>
+<section class="slide k-ennusta" id="ennuste1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Ennusta</span><h2>Miten napajännite muuttuu, kun virta kasvaa?</h2></header><div class="stack one"><p>Uudesta AA-paristosta otetaan yhä suurempaa virtaa. Napojen jännite mitataan.</p><ol class="opts"><li><span class="opt-k">A</span><svg class="sfig" viewBox="5 20 595 470" role="img" aria-label="Napajännite U virran I funktiona: pisteet tasaisesti vaakasuoralla suoralla, napajännite ei muutu virran kasvaessa." style="max-width:100%;font-size:72px">
+  <line x1="90" y1="450" x2="527" y2="450" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M550,450 L526,461 L526,439 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="90" y1="450" x2="90" y2="63" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M90,40 L101,64 L79,64 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="15" y="27" width="60" height="86" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:72px">$U$</div></foreignObject>
+  <foreignObject x="535" y="367" width="50" height="86" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:72px">$I$</div></foreignObject>
+  <path d="M135.7,150.0 L181.3,150.0 L227.0,150.0 L272.6,150.0 L318.3,150.0 L363.9,150.0 L409.6,150.0 L455.2,150.0" fill="none" stroke="#1971c2" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="135.5" cy="150" r="13" fill="#1f2933"/>
+  <circle cx="181.5" cy="150" r="13" fill="#1f2933"/>
+  <circle cx="227" cy="150" r="13" fill="#1f2933"/>
+  <circle cx="272.5" cy="150" r="13" fill="#1f2933"/>
+  <circle cx="318.5" cy="150" r="13" fill="#1f2933"/>
+  <circle cx="364" cy="150" r="13" fill="#1f2933"/>
+  <circle cx="409.5" cy="150" r="13" fill="#1f2933"/>
+  <circle cx="455" cy="150" r="13" fill="#1f2933"/>
+</svg></li><li data-right="1"><span class="opt-k">B</span><svg class="sfig" viewBox="5 20 595 470" role="img" aria-label="Napajännite U virran I funktiona: pisteet tasaisesti laskevalla suoralla, napajännite pienenee saman verran jokaista virran lisäampeeria kohti." style="max-width:100%;font-size:72px">
+  <line x1="90" y1="450" x2="527" y2="450" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M550,450 L526,461 L526,439 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="90" y1="450" x2="90" y2="63" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M90,40 L101,64 L79,64 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="15" y="27" width="60" height="86" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:72px">$U$</div></foreignObject>
+  <foreignObject x="535" y="367" width="50" height="86" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:72px">$I$</div></foreignObject>
+  <path d="M135.7,140.0 L181.3,150.0 L227.0,160.0 L272.6,170.0 L318.3,180.0 L363.9,190.0 L409.6,200.0 L455.2,210.0" fill="none" stroke="#1971c2" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="135.5" cy="140" r="13" fill="#1f2933"/>
+  <circle cx="181.5" cy="150" r="13" fill="#1f2933"/>
+  <circle cx="227" cy="160" r="13" fill="#1f2933"/>
+  <circle cx="272.5" cy="170" r="13" fill="#1f2933"/>
+  <circle cx="318.5" cy="180" r="13" fill="#1f2933"/>
+  <circle cx="364" cy="190" r="13" fill="#1f2933"/>
+  <circle cx="409.5" cy="200" r="13" fill="#1f2933"/>
+  <circle cx="455" cy="210" r="13" fill="#1f2933"/>
+</svg></li><li><span class="opt-k">C</span><svg class="sfig" viewBox="5 20 595 470" role="img" aria-label="Napajännite U virran I funktiona: pisteet nousevalla suoralla, napajännite kasvaa virran kasvaessa." style="max-width:100%;font-size:72px">
+  <line x1="90" y1="450" x2="527" y2="450" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M550,450 L526,461 L526,439 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="90" y1="450" x2="90" y2="63" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M90,40 L101,64 L79,64 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="15" y="27" width="60" height="86" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:72px">$U$</div></foreignObject>
+  <foreignObject x="535" y="367" width="50" height="86" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:72px">$I$</div></foreignObject>
+  <path d="M135.7,240.0 L181.3,230.0 L227.0,220.0 L272.6,210.0 L318.3,200.0 L363.9,190.0 L409.6,180.0 L455.2,170.0" fill="none" stroke="#1971c2" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="135.5" cy="240" r="13" fill="#1f2933"/>
+  <circle cx="181.5" cy="230" r="13" fill="#1f2933"/>
+  <circle cx="227" cy="220" r="13" fill="#1f2933"/>
+  <circle cx="272.5" cy="210" r="13" fill="#1f2933"/>
+  <circle cx="318.5" cy="200" r="13" fill="#1f2933"/>
+  <circle cx="364" cy="190" r="13" fill="#1f2933"/>
+  <circle cx="409.5" cy="180" r="13" fill="#1f2933"/>
+  <circle cx="455" cy="170" r="13" fill="#1f2933"/>
+</svg></li><li><span class="opt-k">D</span><svg class="sfig" viewBox="5 20 595 470" role="img" aria-label="Napajännite U virran I funktiona: pisteet käyrällä, joka laskee ensin hitaasti ja sitten yhä jyrkemmin, ja pisteet päättyvät äkkiä suurimman virran kohdalla." style="max-width:100%;font-size:72px">
+  <line x1="90" y1="450" x2="527" y2="450" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M550,450 L526,461 L526,439 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="90" y1="450" x2="90" y2="63" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M90,40 L101,64 L79,64 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="15" y="27" width="60" height="86" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:72px">$U$</div></foreignObject>
+  <foreignObject x="535" y="367" width="50" height="86" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:72px">$I$</div></foreignObject>
+  <path d="M135.7,135.0 L181.3,140.8 L227.0,148.8 L272.6,162.0 L318.3,184.3 L363.9,220.7 L409.6,277.5 L455.2,362.0" fill="none" stroke="#1971c2" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="135.5" cy="135" r="13" fill="#1f2933"/>
+  <circle cx="181.5" cy="141" r="13" fill="#1f2933"/>
+  <circle cx="227" cy="149" r="13" fill="#1f2933"/>
+  <circle cx="272.5" cy="162" r="13" fill="#1f2933"/>
+  <circle cx="318.5" cy="184.5" r="13" fill="#1f2933"/>
+  <circle cx="364" cy="220.5" r="13" fill="#1f2933"/>
+  <circle cx="409.5" cy="277.5" r="13" fill="#1f2933"/>
+  <circle cx="455" cy="362" r="13" fill="#1f2933"/>
+</svg></li></ol><p class="f"><b>B:</b> napajännite pienenee tasaisesti. Osa lähdejännitteestä jää pariston sisälle.</p></div></div><aside class="notes"><p>Jokainen valitsee ja perustelee ennen paljastusta. Tarkistakaa kokeella seuraavalla kalvolla.</p></aside></section>
+<section class="slide k-kokeile" id="koe1"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Kokeile</span><h2>Koe 1: muuta vain kuormitusvastusta $R$</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="0 0 600 344" role="img" aria-label="Kytkentäkaavio, ei mittakaavassa: pariston malli. Katkoviivalla rajatun pariston sisällä on ideaalinen jännitelähde, jonka lähdejännite on E, ja sen kanssa sarjassa sisäinen resistanssi Rs. Pariston plusnapa on oikealla ylhäällä ja miinusnapa oikealla alhaalla. Navoista johtimet kulkevat ulkoiseen kuormitusvastukseen R. Napojen väliin on kytketty jännitemittari, joka mittaa napajännitteen U. Violetit nuolet näyttävät virran I: ulkoisessa piirissä plusnavalta kuorman kautta miinusnavalle ja pariston sisällä miinusnavalta plusnavalle." style="max-width:100%;font-size:24px">
+  <rect x="30" y="58" width="192" height="256" rx="12" fill="#eef5f9" stroke="#6b7480" stroke-width="2" stroke-dasharray="8 6"/>
+  <foreignObject x="71" y="17.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{paristo}$</div></foreignObject>
+  <polyline points="222,88 106,88 106,116" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="94" y="116" width="24" height="60" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="106,176 106,224" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="82" y1="224" x2="130" y2="224" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="94" y1="238" x2="118" y2="238" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <polyline points="106,238 106,284 222,284" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="62" y="203.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+$</div></foreignObject>
+  <foreignObject x="62" y="231.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-$</div></foreignObject>
+  <foreignObject x="140" y="216.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E$</div></foreignObject>
+  <foreignObject x="128" y="131.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$R_\text{s}$</div></foreignObject>
+  <path d="M106,190 L98,210 L114,210 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="120" y="185.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
+  <polyline points="222,88 530,88 530,284 222,284" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="222" cy="88" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="222" cy="284" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="234" y="51.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$+$</div></foreignObject>
+  <foreignObject x="234" y="291.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$-$</div></foreignObject>
+  <rect x="518" y="156" width="24" height="60" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="552" y="171.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$R$</div></foreignObject>
+  <circle cx="352" cy="88" r="6" fill="#1f2933"/>
+  <circle cx="352" cy="284" r="6" fill="#1f2933"/>
+  <polyline points="352,88 352,166" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="352,206 352,284" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="352" cy="186" r="20" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="337" y="171.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{V}$</div></foreignObject>
+  <foreignObject x="382" y="171.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$U$</div></foreignObject>
+  <path d="M298,88 L278,80 L278,96 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="276" y="49.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
+  <path d="M458,88 L438,80 L438,96 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <path d="M438,284 L458,276 L458,292 Z" fill="#7048e8" stroke-linejoin="round"/>
+</svg></figure><iframe data-src="fy6-8-sim.html" title="Koe 1: muuta vain kuormitusvastusta $R$"></iframe></div><aside class="notes"><p>Uusi paristo, yksi paristo, kytkin kiinni. <span class="nw">$R = 1{,}0$,</span> <span class="nw">$2{,}0$,</span> $4{,}0$ ja <span class="nw">$8{,}0\,\Omega$;</span> merkitse pisteet. Mallin <span class="nw">$U$:</span> <span class="nw">$1{,}333$,</span> <span class="nw">$1{,}455$,</span> $1{,}524$ ja <span class="nw">$1{,}561\,\text{V}$.</span></p></aside></section>
+<section class="slide k-muisti haspen" id="malli"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Pariston malli</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p>Paristo on <b>ideaalinen lähde</b> ja <b>vastus</b> sarjassa.</p><p class="f"><b>Lähdejännite</b> <span class="nw">$E$:</span> energia, jonka paristo antaa varausyksikköä kohti.</p><p class="f"><b>Sisäinen resistanssi</b> <span class="nw">$R_\text{s}$:</span> pariston sisäosien resistanssi.</p><p class="f"><b>Napajännite</b> <span class="nw">$U$:</span> pariston napojen välinen jännite.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 425" role="img" aria-label="Kytkentäkaavio: pariston malli, kuormitusvastus R ja jännitemittari pariston navoissa; virta I kiertää silmukkaa." style="max-width:100%;font-size:34px">
+  <rect x="20" y="66" width="216" height="338" rx="12" fill="#eef5f9" stroke="#6b7480" stroke-width="2" stroke-dasharray="8 6"/>
+  <foreignObject x="48" y="13.5" width="160" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{paristo}$</div></foreignObject>
+  <polyline points="230,100 110,100 110,143" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="80" y1="143" x2="140" y2="143" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="95" y1="157" x2="125" y2="157" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <polyline points="110,157 110,240" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="94" y="240" width="32" height="80" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="110,320 110,370 230,370" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="230" cy="100" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="230" cy="370" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="50" y="109.5" width="28" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$+$</div></foreignObject>
+  <foreignObject x="50" y="151.5" width="28" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$-$</div></foreignObject>
+  <foreignObject x="152" y="129.5" width="36" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$E$</div></foreignObject>
+  <foreignObject x="140" y="259.5" width="60" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$R_\text{s}$</div></foreignObject>
+  <polyline points="230,100 520,100 520,370 230,370" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="504" y="195" width="32" height="80" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="548" y="214.5" width="36" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$R$</div></foreignObject>
+  <circle cx="355" cy="100" r="6" fill="#1f2933"/>
+  <circle cx="355" cy="370" r="6" fill="#1f2933"/>
+  <polyline points="355,100 355,207" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="355,263 355,370" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="355" cy="235" r="28" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="335" y="214.5" width="40" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{V}$</div></foreignObject>
+  <foreignObject x="395" y="214.5" width="36" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px;color:#1971c2">$U$</div></foreignObject>
+  <path d="M450,100 L430,92 L430,108 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <path d="M430,370 L450,362 L450,378 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="422" y="39.5" width="36" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#7048e8">$I$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Esimerkki: $1{,}5\,\text{V}$ tarkoittaa energiaa $1{,}5\,\text{J}$ jokaista coulombia kohti.</p></aside></section>
+<section class="slide k-tilanne" id="potentiaali"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Tilanne</span><h2>Potentiaali silmukkaa kierrettäessä</h2></header><div class="cols c64"><div class="stack"><figure class="fig"><svg class="sfig" viewBox="30 0 550 366" role="img" aria-label="Potentiaalikuvaaja, kaavamainen: potentiaali V, kun kierretään silmukka pariston miinusnavasta pariston sisäosien ja ulkoisen kuormitusvastuksen R kautta takaisin miinusnapaan. Miinusnavalla potentiaali on nolla. Ideaalisessa lähteessä se nousee lähdejännitteen E verran, ja pariston sisäisessä resistanssissa Rs se laskee jännitteen Rs kertaa I verran. Plusnavalla potentiaali on siksi napajännite U, joka on pienempi kuin E. Kuormitusvastuksessa potentiaali laskee U:n verran takaisin nollaan." style="max-width:100%;font-size:24px">
+  <line x1="95" y1="280" x2="490" y2="280" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M502,280 L489,286 L489,274 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="96" y1="281" x2="96" y2="50" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M96,38 L102,51 L90,51 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="508" y="265.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{kohta}$</div></foreignObject>
+  <foreignObject x="86" y="7.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$V$</div></foreignObject>
+  <rect x="139.5" y="64" width="21.5" height="216" fill="#eef5f9"/>
+  <foreignObject x="128.5" y="65.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$E$</div></foreignObject>
+  <rect x="204.5" y="64" width="54.5" height="216" fill="#eef5f9"/>
+  <foreignObject x="209.5" y="65.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$R_\text{s}$</div></foreignObject>
+  <rect x="367.5" y="64" width="54.5" height="216" fill="#eef5f9"/>
+  <foreignObject x="372.5" y="65.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$R$</div></foreignObject>
+  <foreignObject x="64" y="259.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <line x1="96" y1="100" x2="150.5" y2="100" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="96" y1="148" x2="259" y2="148" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <foreignObject x="54" y="85.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$E$</div></foreignObject>
+  <foreignObject x="54" y="133.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2">$U$</div></foreignObject>
+  <polyline points="96,280 150.5,280 150.5,100 204.5,100 259,148 313,148 367.5,148 421.5,280 476,280" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M266,100 H273 V148 H266" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="283" y="109.5" width="60" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$R_\text{s} I$</div></foreignObject>
+  <line x1="96" y1="280" x2="96" y2="287" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="84" y="289.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-$</div></foreignObject>
+  <circle cx="96" cy="280" r="5.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <line x1="313" y1="280" x2="313" y2="287" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="301" y="289.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+$</div></foreignObject>
+  <circle cx="313" cy="148" r="5.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <line x1="476" y1="280" x2="476" y2="287" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="464" y="289.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-$</div></foreignObject>
+  <circle cx="476" cy="280" r="5.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <path d="M96,322 V330 H313 V322" fill="none" stroke="#6b7480" stroke-width="2" stroke-linejoin="round"/>
+  <foreignObject x="149.5" y="331.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{paristo}$</div></foreignObject>
+</svg></figure></div><div class="stack side"><p>Lähteessä potentiaali <b>nousee</b> <span class="nw">$E$:n</span> verran.</p><p class="f">Sisäisessä resistanssissa se <b>laskee</b> <span class="nw">$R_\text{s} I$:n</span> verran.</p><p class="f">Ulkoiseen piiriin jää <span class="nw">$U$.</span></p><p class="f">Siksi paristo lämpenee, kun virta on suuri.</p></div></div></div><aside class="notes"><p>Energia: osa lähteen antamasta energiasta muuttuu pariston omaksi sisäenergiaksi.</p></aside></section>
+<section class="slide k-muisti haspen" id="kaavat"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Napajännite ja virta</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><div class="math key">$$U = E - R_\text{s} I$$</div><p class="f">Kuorma <span class="nw">$R$:</span> $E - R_\text{s} I - R I = 0$</p><div class="math f" data-f="v">$$I = \frac{E}{R + R_\text{s}}$$</div><p class="f" data-f="k">Oikosulussa <span class="nw">$R = 0$:</span></p><div class="math f" data-f="k">$$I_\text{k} = \frac{E}{R_\text{s}}$$</div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 425" role="img" aria-label="Kytkentäkaavio: pariston malli, kuormitusvastus R ja jännitemittari pariston navoissa; virta I kiertää silmukkaa." style="max-width:100%;font-size:34px">
+  <rect x="20" y="66" width="216" height="338" rx="12" fill="#eef5f9" stroke="#6b7480" stroke-width="2" stroke-dasharray="8 6"/>
+  <foreignObject x="48" y="13.5" width="160" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{paristo}$</div></foreignObject>
+  <polyline points="230,100 110,100 110,143" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="80" y1="143" x2="140" y2="143" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="95" y1="157" x2="125" y2="157" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <polyline points="110,157 110,240" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="94" y="240" width="32" height="80" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="110,320 110,370 230,370" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="230" cy="100" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="230" cy="370" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="50" y="109.5" width="28" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$+$</div></foreignObject>
+  <foreignObject x="50" y="151.5" width="28" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$-$</div></foreignObject>
+  <foreignObject x="152" y="129.5" width="36" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$E$</div></foreignObject>
+  <foreignObject x="140" y="259.5" width="60" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$R_\text{s}$</div></foreignObject>
+  <polyline points="230,100 520,100 520,370 230,370" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="504" y="195" width="32" height="80" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="548" y="214.5" width="36" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$R$</div></foreignObject>
+  <circle cx="355" cy="100" r="6" fill="#1f2933"/>
+  <circle cx="355" cy="370" r="6" fill="#1f2933"/>
+  <polyline points="355,100 355,207" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="355,263 355,370" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="355" cy="235" r="28" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="335" y="214.5" width="40" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{V}$</div></foreignObject>
+  <foreignObject x="395" y="214.5" width="36" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px;color:#1971c2">$U$</div></foreignObject>
+  <path d="M450,100 L430,92 L430,108 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <path d="M430,370 L450,362 L450,378 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="422" y="39.5" width="36" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#7048e8">$I$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Malli olettaa, että $E$ ja $R_\text{s}$ pysyvät vakioina. Ilman virtaa <span class="nw">$U = E$.</span></p></aside></section>
+<section class="slide k-ennusta" id="oikosulku"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Miksi oikosulku on vaarallinen?</h2></header><div class="cols c46"><div class="stack"><p>Lähde <span class="nw">$6{,}0\,\text{V}$,</span> <span class="nw">$R_\text{s} = 0{,}50\,\Omega$.</span> Navat yhdistetään johtimella, jonka resistanssi on lähes nolla. Kuinka suuri virta kulkee?</p><div class="ans f" data-f="a"><span class="ans-l">Vastaus</span> <span class="ul2">$I_\text{k} = \dfrac{E}{R_\text{s}} = \dfrac{6{,}0\,\text{V}}{0{,}50\,\Omega} = 12\,\text{A}$</span></div><p class="f" data-f="b">Koko teho muuttuu pariston ja johtimen sisäenergiaksi. Paristo voi vuotaa tai kuumeta vaarallisesti.</p><p class="f" data-f="b">Pariston napoja ei saa yhdistää suoraan johtimella.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 490 425" role="img" aria-label="Oikosulku: pariston navat on yhdistetty johtimella. Virta on oikosulkuvirta." style="max-width:100%;font-size:36px">
+  <rect x="20" y="66" width="216" height="338" rx="12" fill="#eef5f9" stroke="#6b7480" stroke-width="2" stroke-dasharray="8 6"/>
+  <foreignObject x="48" y="12.5" width="160" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{paristo}$</div></foreignObject>
+  <polyline points="230,100 110,100 110,143" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="80" y1="143" x2="140" y2="143" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="95" y1="157" x2="125" y2="157" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <polyline points="110,157 110,240" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="94" y="240" width="32" height="80" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="110,320 110,370 230,370" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="230" cy="100" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="230" cy="370" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="50" y="108.5" width="28" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$+$</div></foreignObject>
+  <foreignObject x="50" y="150.5" width="28" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$-$</div></foreignObject>
+  <foreignObject x="152" y="128.5" width="36" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$E$</div></foreignObject>
+  <foreignObject x="140" y="258.5" width="60" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$R_\text{s}$</div></foreignObject>
+  <polyline points="230,100 380,100 380,370 230,370" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="230" cy="100" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="230" cy="370" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <path d="M380,250 L372,230 L388,230 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="405" y="218.5" width="60" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px;color:#7048e8">$I_\text{k}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Lisää: irtoparistoja ei pidetä taskussa avainten tai kolikoiden kanssa.</p></aside></section>
+<section class="slide k-muisti haspen" id="kuvaaja"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Pariston $(I, U)$-kuvaaja</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p>Laskeva suora:</p><p class="f">Pystyakselin leikkaus: $U = E$</p><p class="f">Vaaka-akselin leikkaus: $I_\text{k}$</p><p class="f">Kulmakerroin on <span class="nw">$-R_\text{s}$:</span></p><div class="math key f">$$R_\text{s} = -\frac{\Delta U}{\Delta I}$$</div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="25 0 575 340" role="img" aria-label="Kuvaaja mittakaavassa: pariston napajännite U voltteina virran I funktiona ampeereina. Suora alkaa pystyakselilta lähdejännitteen kohdalta 1,50 V ja laskee tasaisesti, kunnes se leikkaa vaaka-akselin oikosulkuvirran kohdalla 5,0 A. Kulmakertoimen kolmiossa virta kasvaa 1,0 ampeerista 3,0 ampeeriin eli 2,0 A, ja napajännite pienenee samalla 0,60 V. Sisäinen resistanssi on 0,60 V jaettuna 2,0 A:lla eli 0,30 ohmia." style="max-width:100%;font-size:24px">
+  <line x1="163.5" y1="290" x2="163.5" y2="66" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="230.5" y1="290" x2="230.5" y2="66" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="298" y1="290" x2="298" y2="66" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="365.5" y1="290" x2="365.5" y2="66" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="432.5" y1="290" x2="432.5" y2="66" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="500" y1="290" x2="500" y2="66" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="252.5" x2="500" y2="252.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="215.5" x2="500" y2="215.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="178" x2="500" y2="178" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="140.5" x2="500" y2="140.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="103.5" x2="500" y2="103.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="66" x2="500" y2="66" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="95" y1="290" x2="514" y2="290" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,290 L513,296 L513,284 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="96" y1="291" x2="96" y2="52" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M96,40 L102,53 L90,53 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="163.5" y1="290" x2="163.5" y2="297" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="153.5" y="299.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1$</div></foreignObject>
+  <line x1="230.5" y1="290" x2="230.5" y2="297" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="220.5" y="299.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2$</div></foreignObject>
+  <line x1="298" y1="290" x2="298" y2="297" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="288" y="299.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3$</div></foreignObject>
+  <line x1="365.5" y1="290" x2="365.5" y2="297" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="355.5" y="299.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$4$</div></foreignObject>
+  <line x1="432.5" y1="290" x2="432.5" y2="297" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="422.5" y="299.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$5$</div></foreignObject>
+  <line x1="500" y1="290" x2="500" y2="297" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="490" y="299.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$6$</div></foreignObject>
+  <line x1="89" y1="252.5" x2="96" y2="252.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="238" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0{,}3$</div></foreignObject>
+  <line x1="89" y1="215.5" x2="96" y2="215.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="201" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0{,}6$</div></foreignObject>
+  <line x1="89" y1="178" x2="96" y2="178" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="163.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0{,}9$</div></foreignObject>
+  <line x1="89" y1="140.5" x2="96" y2="140.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="126" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$1{,}2$</div></foreignObject>
+  <line x1="89" y1="103.5" x2="96" y2="103.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="89" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$1{,}5$</div></foreignObject>
+  <line x1="89" y1="66" x2="96" y2="66" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="51.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$1{,}8$</div></foreignObject>
+  <foreignObject x="66" y="295.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <foreignObject x="532" y="275.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$I\ (\text{A})$</div></foreignObject>
+  <foreignObject x="86" y="9.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$U\ (\text{V})$</div></foreignObject>
+  <line x1="163.5" y1="140.5" x2="298" y2="140.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="298" y1="140.5" x2="298" y2="215.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <foreignObject x="205.5" y="106" width="50" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\Delta I$</span></div></foreignObject>
+  <foreignObject x="308" y="163.5" width="56" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\Delta U$</span></div></foreignObject>
+  <polyline points="96,103.5 432.5,290" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="96" cy="103.5" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="432.5" cy="290" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="112" y="69" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$E$</div></foreignObject>
+  <foreignObject x="436.5" y="253.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$I_\text{k}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Kuvan paristolla <span class="nw">$R_\text{s} = 0{,}60\,\text{V} : 2{,}0\,\text{A} = 0{,}30\,\Omega$.</span> Oikosulkuvirtaa ei mitata: se lasketaan tai luetaan jatketulta suoralta.</p></aside></section>
+<section class="slide k-ennusta" id="mittari"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Kertooko jännitemittari, onko paristo käyttökelpoinen?</h2></header><div class="cols c46"><div class="stack"><p>Käytetyn pariston napoihin kytketään pelkkä jännitemittari.</p><div class="ans f" data-f="a"><span class="ans-l">Vastaus</span> <span class="ul2"><b>Ei kerro.</b></span></div><p class="f" data-f="a">Ilman virtaa <span class="nw">$U = E$,</span> ja $E$ voi olla lähes sama kuin uudella.</p><p class="f" data-f="a">Sisäinen resistanssi on kasvanut. Se näkyy vasta <b>kuormitettuna</b>.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 490 425" role="img" aria-label="Pariston napoihin on kytketty pelkkä jännitemittari; paristosta ei oteta virtaa." style="max-width:100%;font-size:36px">
+  <rect x="20" y="66" width="216" height="338" rx="12" fill="#eef5f9" stroke="#6b7480" stroke-width="2" stroke-dasharray="8 6"/>
+  <foreignObject x="48" y="12.5" width="160" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{paristo}$</div></foreignObject>
+  <polyline points="230,100 110,100 110,143" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="80" y1="143" x2="140" y2="143" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="95" y1="157" x2="125" y2="157" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <polyline points="110,157 110,240" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="94" y="240" width="32" height="80" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="110,320 110,370 230,370" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="230" cy="100" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="230" cy="370" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="50" y="108.5" width="28" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$+$</div></foreignObject>
+  <foreignObject x="50" y="150.5" width="28" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$-$</div></foreignObject>
+  <foreignObject x="152" y="128.5" width="36" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$E$</div></foreignObject>
+  <foreignObject x="140" y="258.5" width="60" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$R_\text{s}$</div></foreignObject>
+  <polyline points="230,100 380,100 380,207" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="380,263 380,370 230,370" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="230" cy="100" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="230" cy="370" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="380" cy="235" r="28" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="360" y="213.5" width="40" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{V}$</div></foreignObject>
+  <foreignObject x="430" y="213.5" width="40" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px;color:#1971c2">$U$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Uudesta AA-paristosta saadaan näin noin <span class="nw">$1{,}6\,\text{V}$.</span></p></aside></section>
+<section class="slide k-esim" id="esim"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Esimerkki</span><h2>AA-pariston sisäinen resistanssi</h2></header><div class="cols c46"><div class="stack"><p>Pelkkä jännitemittari näyttää uuden AA-pariston navoissa <span class="nw">$1{,}58\,\text{V}$.</span> Kun lisäksi kytketään vastus <span class="nw">$4{,}0\,\Omega$,</span> mittari näyttää <span class="nw">$1{,}45\,\text{V}$.</span></p><p><b>a)</b> Kuinka suuri on pariston sisäinen resistanssi?</p><p><b>b)</b> Kuinka suuri olisi oikosulkuvirta?</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 425" role="img" aria-label="Kytkentäkaavio: pariston malli, kuormitusvastus R ja jännitemittari pariston navoissa; virta I kiertää silmukkaa." style="max-width:100%;font-size:34px">
+  <rect x="20" y="66" width="216" height="338" rx="12" fill="#eef5f9" stroke="#6b7480" stroke-width="2" stroke-dasharray="8 6"/>
+  <foreignObject x="48" y="13.5" width="160" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{paristo}$</div></foreignObject>
+  <polyline points="230,100 110,100 110,143" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="80" y1="143" x2="140" y2="143" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="95" y1="157" x2="125" y2="157" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <polyline points="110,157 110,240" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="94" y="240" width="32" height="80" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="110,320 110,370 230,370" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="230" cy="100" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="230" cy="370" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="50" y="109.5" width="28" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$+$</div></foreignObject>
+  <foreignObject x="50" y="151.5" width="28" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$-$</div></foreignObject>
+  <foreignObject x="152" y="129.5" width="36" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$E$</div></foreignObject>
+  <foreignObject x="140" y="259.5" width="60" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$R_\text{s}$</div></foreignObject>
+  <polyline points="230,100 520,100 520,370 230,370" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="504" y="195" width="32" height="80" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="548" y="214.5" width="36" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$R$</div></foreignObject>
+  <circle cx="355" cy="100" r="6" fill="#1f2933"/>
+  <circle cx="355" cy="370" r="6" fill="#1f2933"/>
+  <polyline points="355,100 355,207" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="355,263 355,370" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="355" cy="235" r="28" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="335" y="214.5" width="40" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{V}$</div></foreignObject>
+  <foreignObject x="395" y="214.5" width="36" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px;color:#1971c2">$U$</div></foreignObject>
+  <path d="M450,100 L430,92 L430,108 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <path d="M430,370 L450,362 L450,378 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="422" y="39.5" width="36" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#7048e8">$I$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Sama esimerkki on luvun sivulla. Kysy ensin: mikä luvuista on $E$ ja mikä <span class="nw">$U$?</span></p></aside></section>
+<section class="slide k-ratk haspen" id="ratk"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Ratkaisu</span><h2>Ratkaisu</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><p><span class="nw">$E = 1{,}58\,\text{V}$,</span> <span class="nw">$U = 1{,}45\,\text{V}$,</span> $R = 4{,}0\,\Omega$</p><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">Virta Ohmin laista, sitten napajännitteen yhtälö</p><div class="math f">$$I = \frac{U}{R} = \frac{1{,}45\,\text{V}}{4{,}0\,\Omega} = 0{,}3625\,\text{A}$$</div><div class="math f">$$R_\text{s} = \frac{E - U}{I} = \frac{1{,}58\,\text{V} - 1{,}45\,\text{V}}{0{,}3625\,\text{A}} = 0{,}3586\,\Omega$$</div></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f">Oikosulussa vain $R_\text{s}$ rajoittaa virtaa</p><div class="math f">$$I_\text{k} = \frac{E}{R_\text{s}} = \frac{1{,}58\,\text{V}}{0{,}3586\,\Omega} = 4{,}406\,\text{A}$$</div></div><div class="ans f"><span class="ans-l">Vastaus</span> <span class="ul2">$R_\text{s} \approx 0{,}36\,\Omega$ ja $I_\text{k} \approx 4{,}4\,\text{A}$</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 425" role="img" aria-label="Kytkentäkaavio: pariston malli, kuormitusvastus R ja jännitemittari pariston navoissa; virta I kiertää silmukkaa." style="max-width:100%;font-size:34px">
+  <rect x="20" y="66" width="216" height="338" rx="12" fill="#eef5f9" stroke="#6b7480" stroke-width="2" stroke-dasharray="8 6"/>
+  <foreignObject x="48" y="13.5" width="160" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{paristo}$</div></foreignObject>
+  <polyline points="230,100 110,100 110,143" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="80" y1="143" x2="140" y2="143" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="95" y1="157" x2="125" y2="157" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <polyline points="110,157 110,240" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="94" y="240" width="32" height="80" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="110,320 110,370 230,370" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="230" cy="100" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="230" cy="370" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="50" y="109.5" width="28" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$+$</div></foreignObject>
+  <foreignObject x="50" y="151.5" width="28" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$-$</div></foreignObject>
+  <foreignObject x="152" y="129.5" width="36" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$E$</div></foreignObject>
+  <foreignObject x="140" y="259.5" width="60" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$R_\text{s}$</div></foreignObject>
+  <polyline points="230,100 520,100 520,370 230,370" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="504" y="195" width="32" height="80" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="548" y="214.5" width="36" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$R$</div></foreignObject>
+  <circle cx="355" cy="100" r="6" fill="#1f2933"/>
+  <circle cx="355" cy="370" r="6" fill="#1f2933"/>
+  <polyline points="355,100 355,207" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="355,263 355,370" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="355" cy="235" r="28" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="335" y="214.5" width="40" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{V}$</div></foreignObject>
+  <foreignObject x="395" y="214.5" width="36" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px;color:#1971c2">$U$</div></foreignObject>
+  <path d="M450,100 L430,92 L430,108 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <path d="M430,370 L450,362 L450,378 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="422" y="39.5" width="36" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#7048e8">$I$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Järkevyys: <span class="nw">$0{,}3586\,\Omega \cdot 0{,}3625\,\text{A} = 0{,}13\,\text{V}$,</span> ja <span class="nw">$1{,}58\,\text{V} - 0{,}13\,\text{V} = 1{,}45\,\text{V}$.</span> Kaksi merkitsevää numeroa: jännite-ero <span class="nw">$0{,}13\,\text{V}$.</span></p></aside></section>
+<section class="slide k-ennusta" id="ennuste2"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Ennusta</span><h2>Mitä toinen paristo rinnalla tekee?</h2></header><div class="cols c46"><div class="stack"><p>Toinen samanlainen paristo kytketään rinnan. Miten vastuksen jännite muuttuu?</p><p><b>A</b> Kaksinkertaistuu.</p><p><b>B</b> Pysyy täsmälleen samana.</p><p><b>C</b> Kasvaa hieman.</p><p><b>D</b> Pienenee.</p><div class="ans f" data-f="a"><span class="ans-l">Vastaus</span> <span class="ul2"><b>C.</b> Sisäinen resistanssi puolittuu, $E$ ei muutu.</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="60 75 525 300" role="img" aria-label="Paristoon on kytketty vastus 1,0 ohmia. Sen rinnalle on kytketty toinen samanlainen paristo, plusnapa plusnapaan ja miinusnapa miinusnapaan." style="max-width:100%;font-size:36px">
+  <rect x="84" y="175" width="104" height="100" rx="12" fill="#eef5f9" stroke="#6b7480" stroke-width="2" stroke-dasharray="8 6"/>
+  <polyline points="120,175 120,198" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="96" y1="198" x2="144" y2="198" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="108" y1="212" x2="132" y2="212" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <polyline points="120,212 120,227" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="110" y="229" width="20" height="40" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="120,269 120,275" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="152" y="183.5" width="30" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$E$</div></foreignObject>
+  <foreignObject x="138" y="227.5" width="44" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$R_\text{s}$</div></foreignObject>
+  <polyline points="120,175 120,100 530,100 530,350 120,350 120,275" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="514" y="185" width="32" height="80" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="370" y="203.5" width="130" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$1{,}0\,\Omega$</div></foreignObject>
+  <polyline points="300,175 300,100" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="300,275 300,350" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="300" cy="100" r="6" fill="#1f2933"/>
+  <circle cx="300" cy="350" r="6" fill="#1f2933"/>
+  <rect x="264" y="175" width="104" height="100" rx="12" fill="#eef5f9" stroke="#6b7480" stroke-width="2" stroke-dasharray="8 6"/>
+  <polyline points="300,175 300,198" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="276" y1="198" x2="324" y2="198" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="288" y1="212" x2="312" y2="212" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <polyline points="300,212 300,227" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="290" y="229" width="20" height="40" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="300,269 300,275" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="332" y="183.5" width="30" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$E$</div></foreignObject>
+  <foreignObject x="318" y="227.5" width="44" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$R_\text{s}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Jokainen valitsee ennen paljastusta. Tarkistakaa simulaatiolla.</p></aside></section>
+<section class="slide k-kokeile" id="koe2"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Kokeile</span><h2>Koe 2: yksi, sarjaan ja rinnan</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="0 0 600 360" role="img" aria-label="Kaksi kytkentäkaaviota vierekkäin, ei mittakaavassa. Kumpikin paristo on piirretty mallinaan: lähdejännite E ja sisäinen resistanssi Rs katkoviivan sisällä. Vasemmalla kaksi samanlaista paristoa on sarjassa päällekkäin, ylemmän miinusnapa alemman plusnapaan. Kokonaisuuden lähdejännite on 2E ja sisäinen resistanssi 2Rs. Oikealla kaksi samanlaista paristoa on rinnan vierekkäin, plusnavat yhdessä ja miinusnavat yhdessä. Kokonaisuuden lähdejännite on E ja sisäinen resistanssi puolet Rs:stä." style="max-width:100%;font-size:24px">
+  <line x1="300" y1="20" x2="300" y2="340" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <foreignObject x="75" y="13.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{sarjaan}$</div></foreignObject>
+  <circle cx="130" cy="62" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="130,69 130,76" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="94" y="76" width="104" height="100" rx="12" fill="#eef5f9" stroke="#6b7480" stroke-width="2" stroke-dasharray="8 6"/>
+  <polyline points="130,76 130,99" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="106" y1="99" x2="154" y2="99" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="118" y1="113" x2="142" y2="113" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <polyline points="130,113 130,128" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="120" y="130" width="20" height="40" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="130,170 130,176" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="162" y="91.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E$</div></foreignObject>
+  <foreignObject x="148" y="135.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$R_\text{s}$</div></foreignObject>
+  <rect x="94" y="176" width="104" height="100" rx="12" fill="#eef5f9" stroke="#6b7480" stroke-width="2" stroke-dasharray="8 6"/>
+  <polyline points="130,176 130,199" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="106" y1="199" x2="154" y2="199" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="118" y1="213" x2="142" y2="213" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <polyline points="130,213 130,228" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="120" y="230" width="20" height="40" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="130,270 130,276" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="162" y="191.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E$</div></foreignObject>
+  <foreignObject x="148" y="235.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$R_\text{s}$</div></foreignObject>
+  <polyline points="130,276 130,283" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="130" cy="290" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="86" y="47.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$+$</div></foreignObject>
+  <foreignObject x="86" y="275.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$-$</div></foreignObject>
+  <foreignObject x="65" y="313.5" width="130" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2E,\ 2R_\text{s}$</div></foreignObject>
+  <foreignObject x="390" y="13.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{rinnan}$</div></foreignObject>
+  <circle cx="445" cy="62" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="445,69 445,96" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="445" cy="96" r="6" fill="#1f2933"/>
+  <polyline points="380,126 380,96 510,96 510,126" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="344" y="126" width="104" height="100" rx="12" fill="#eef5f9" stroke="#6b7480" stroke-width="2" stroke-dasharray="8 6"/>
+  <polyline points="380,126 380,149" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="356" y1="149" x2="404" y2="149" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="368" y1="163" x2="392" y2="163" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <polyline points="380,163 380,178" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="370" y="180" width="20" height="40" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="380,220 380,226" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="412" y="141.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E$</div></foreignObject>
+  <foreignObject x="398" y="185.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$R_\text{s}$</div></foreignObject>
+  <rect x="474" y="126" width="104" height="100" rx="12" fill="#eef5f9" stroke="#6b7480" stroke-width="2" stroke-dasharray="8 6"/>
+  <polyline points="510,126 510,149" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="486" y1="149" x2="534" y2="149" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="498" y1="163" x2="522" y2="163" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <polyline points="510,163 510,178" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="500" y="180" width="20" height="40" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="510,220 510,226" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="542" y="141.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E$</div></foreignObject>
+  <foreignObject x="528" y="185.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$R_\text{s}$</div></foreignObject>
+  <polyline points="380,226 380,256 510,256 510,226" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="445" cy="256" r="6" fill="#1f2933"/>
+  <polyline points="445,256 445,283" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="445" cy="290" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="401" y="47.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$+$</div></foreignObject>
+  <foreignObject x="401" y="275.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$-$</div></foreignObject>
+  <foreignObject x="380" y="313.5" width="130" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$E,\ \tfrac{1}{2} R_\text{s}$</div></foreignObject>
+</svg></figure><iframe data-src="fy6-8-sim.html" title="Koe 2: yksi, sarjaan ja rinnan"></iframe></div><aside class="notes"><p>Uusi paristo, kytkin kiinni, <span class="nw">$R = 1{,}0\,\Omega$;</span> vaihda vain kytkentää. Mallin <span class="nw">$U$:</span> yksi <span class="nw">$1{,}333$,</span> sarjaan <span class="nw">$2{,}286$,</span> rinnan <span class="nw">$1{,}455\,\text{V}$.</span></p></aside></section>
+<section class="slide k-tilanne" id="kytkennat"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Tilanne</span><h2>Paristot sarjaan ja rinnan</h2></header><div class="cols c46"><div class="stack"><p><b>Sarjaan:</b> lähdejännitteet ja sisäiset resistanssit summautuvat.</p><div class="math">$$E = E_1 + E_2, \quad R_\text{s} = R_{\text{s}1} + R_{\text{s}2}$$</div><p class="f" data-f="r"><b>Rinnan</b>, $n$ samanlaista: $E$ kuten yhdellä.</p><div class="math f" data-f="r">$$R_\text{s} = \frac{R_{\text{s}1}}{n}$$</div><p class="f">Rinnan vain samanlaisia ja yhtä täysiä paristoja.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="55 0 535 355" role="img" aria-label="Kaksi kytkentäkaaviota vierekkäin, ei mittakaavassa. Kumpikin paristo on piirretty mallinaan: lähdejännite E ja sisäinen resistanssi Rs katkoviivan sisällä. Vasemmalla kaksi samanlaista paristoa on sarjassa päällekkäin, ylemmän miinusnapa alemman plusnapaan. Kokonaisuuden lähdejännite on 2E ja sisäinen resistanssi 2Rs. Oikealla kaksi samanlaista paristoa on rinnan vierekkäin, plusnavat yhdessä ja miinusnavat yhdessä. Kokonaisuuden lähdejännite on E ja sisäinen resistanssi puolet Rs:stä." style="max-width:100%;font-size:24px">
+  <line x1="300" y1="20" x2="300" y2="340" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <foreignObject x="75" y="13.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{sarjaan}$</div></foreignObject>
+  <circle cx="130" cy="62" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="130,69 130,76" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="94" y="76" width="104" height="100" rx="12" fill="#eef5f9" stroke="#6b7480" stroke-width="2" stroke-dasharray="8 6"/>
+  <polyline points="130,76 130,99" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="106" y1="99" x2="154" y2="99" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="118" y1="113" x2="142" y2="113" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <polyline points="130,113 130,128" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="120" y="130" width="20" height="40" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="130,170 130,176" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="162" y="91.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E$</div></foreignObject>
+  <foreignObject x="148" y="135.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$R_\text{s}$</div></foreignObject>
+  <rect x="94" y="176" width="104" height="100" rx="12" fill="#eef5f9" stroke="#6b7480" stroke-width="2" stroke-dasharray="8 6"/>
+  <polyline points="130,176 130,199" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="106" y1="199" x2="154" y2="199" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="118" y1="213" x2="142" y2="213" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <polyline points="130,213 130,228" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="120" y="230" width="20" height="40" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="130,270 130,276" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="162" y="191.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E$</div></foreignObject>
+  <foreignObject x="148" y="235.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$R_\text{s}$</div></foreignObject>
+  <polyline points="130,276 130,283" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="130" cy="290" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="86" y="47.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$+$</div></foreignObject>
+  <foreignObject x="86" y="275.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$-$</div></foreignObject>
+  <foreignObject x="65" y="313.5" width="130" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2E,\ 2R_\text{s}$</div></foreignObject>
+  <foreignObject x="390" y="13.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{rinnan}$</div></foreignObject>
+  <circle cx="445" cy="62" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="445,69 445,96" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="445" cy="96" r="6" fill="#1f2933"/>
+  <polyline points="380,126 380,96 510,96 510,126" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="344" y="126" width="104" height="100" rx="12" fill="#eef5f9" stroke="#6b7480" stroke-width="2" stroke-dasharray="8 6"/>
+  <polyline points="380,126 380,149" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="356" y1="149" x2="404" y2="149" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="368" y1="163" x2="392" y2="163" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <polyline points="380,163 380,178" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="370" y="180" width="20" height="40" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="380,220 380,226" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="412" y="141.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E$</div></foreignObject>
+  <foreignObject x="398" y="185.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$R_\text{s}$</div></foreignObject>
+  <rect x="474" y="126" width="104" height="100" rx="12" fill="#eef5f9" stroke="#6b7480" stroke-width="2" stroke-dasharray="8 6"/>
+  <polyline points="510,126 510,149" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="486" y1="149" x2="534" y2="149" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="498" y1="163" x2="522" y2="163" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <polyline points="510,163 510,178" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="500" y="180" width="20" height="40" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="510,220 510,226" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="542" y="141.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E$</div></foreignObject>
+  <foreignObject x="528" y="185.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$R_\text{s}$</div></foreignObject>
+  <polyline points="380,226 380,256 510,256 510,226" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="445" cy="256" r="6" fill="#1f2933"/>
+  <polyline points="445,256 445,283" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="445" cy="290" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="401" y="47.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$+$</div></foreignObject>
+  <foreignObject x="401" y="275.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$-$</div></foreignObject>
+  <foreignObject x="380" y="313.5" width="130" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$E,\ \tfrac{1}{2} R_\text{s}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Väärin päin olevan pariston lähdejännite vähennetään, mutta sen sisäinen resistanssi lisätään muihin.</p></aside></section>
+<section class="slide k-ennusta" id="ajovalot"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Selitä nyt: miksi ajovalot himmenevät?</h2></header><div class="cols c46"><div class="stack"><p>Käynnistysmoottori ottaa akusta satojen ampeerien virran.</p><div class="math key f" data-f="a">$$U = E - R_\text{s} I$$</div><p class="f" data-f="a">$R_\text{s} I$ on voltteja, joten napajännite laskee.</p><p class="f" data-f="a">Ajovalot ovat samoissa navoissa: teho pienenee ja ne himmenevät.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 620 465" role="img" aria-label="Auton akun malli, jonka napoihin on kytketty rinnan ajovalo ja käynnistysmoottori; moottorin haarassa on suljettu kytkin." style="max-width:100%;font-size:34px">
+  <rect x="20" y="66" width="216" height="338" rx="12" fill="#eef5f9" stroke="#6b7480" stroke-width="2" stroke-dasharray="8 6"/>
+  <polyline points="230,100 110,100 110,143" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="80" y1="143" x2="140" y2="143" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="95" y1="157" x2="125" y2="157" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <polyline points="110,157 110,240" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="94" y="240" width="32" height="80" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="110,320 110,370 230,370" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="230" cy="100" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="230" cy="370" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="50" y="109.5" width="28" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$+$</div></foreignObject>
+  <foreignObject x="50" y="151.5" width="28" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$-$</div></foreignObject>
+  <foreignObject x="152" y="129.5" width="36" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$E$</div></foreignObject>
+  <foreignObject x="140" y="259.5" width="60" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$R_\text{s}$</div></foreignObject>
+  <foreignObject x="68" y="13.5" width="120" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{akku}$</div></foreignObject>
+  <polyline points="230,100 520,100 520,370 230,370" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="340,100 340,207" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="340,263 340,370" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="340" cy="100" r="6" fill="#1f2933"/>
+  <circle cx="340" cy="370" r="6" fill="#1f2933"/>
+  <circle cx="230" cy="100" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="230" cy="370" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="340" cy="235" r="28" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <line x1="320" y1="215" x2="360" y2="255" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="320" y1="255" x2="360" y2="215" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="255" y="419.5" width="170" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{ajovalo}$</div></foreignObject>
+  <circle cx="520" cy="290" r="30" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="498" y="269.5" width="44" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{M}$</div></foreignObject>
+  <rect x="504" y="160" width="32" height="56" fill="#ffffff"/>
+  <circle cx="520" cy="164" r="6" fill="#1f2933"/>
+  <circle cx="520" cy="214" r="6" fill="#1f2933"/>
+  <line x1="520" y1="214" x2="520" y2="164" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="425" y="419.5" width="190" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{moottori}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Palaa alun selityksiin. Pakkasella akun sisäinen resistanssi kasvaa, joten ilmiö on voimakkaampi.</p></aside></section>
+</main></div></div>
+<noscript><p>Simulaatiot ja kaavat vaativat JavaScriptin.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+</body></html>

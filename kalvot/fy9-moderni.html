@@ -1,0 +1,1119 @@
+<!doctype html>
+<html lang="fi" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | Kvantti-ilmiöt, ydin ja säteily (oppituntikalvot)</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+<section class="slide dark k-title" id="otsikko"><div class="title-grid"><div><p class="eyebrow">FY9 · kertaus</p><h1>Kvantti-ilmiöt, ydin ja säteily</h1><ul class="keys"><li>Energia on kvantittunut</li><li>Puoliintumisaika ja hajoamislaki</li><li>Säteilyannos ja suojautuminen</li></ul><p class="penline"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg><span>= kirjoita vihkoon</span></p></div><figure class="fig"><svg style="--ar:2.0000" class="sfig" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: lasinen kasvihuone lumisena talviyönä. Tummalla taivaalla on tähtiä, ja taustalla on kuusimetsää. Kasvihuoneen katon alla on rivissä punaisia ja sinisiä LED-valaisimia, joiden valo täyttää kasvihuoneen vaaleanpunaisena hehkuna. Sisällä kasvaa riveittäin tomaatintaimia, joissa on punaisia tomaatteja. Valo heijastuu kasvihuoneen edessä olevalle lumelle." class="fig-hero" style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy9mo-sky-k1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="470"><stop offset="0" stop-color="#1f2933"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy9mo-snow-k1" gradientUnits="userSpaceOnUse" x1="0" y1="420" x2="0" y2="600"><stop offset="0" stop-color="#eef5f9"/><stop offset="1" stop-color="#a5d8ff"/></linearGradient><linearGradient id="fy9mo-glow-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2a69c"/><stop offset="1" stop-color="#ffc078"/></linearGradient></defs>
+  <rect x="0" y="0" width="1200" height="600" fill="url(#fy9mo-sky-k1)"/>
+  <circle cx="323.5" cy="59.5" r="1.32867" fill="#ffffff"/>
+  <circle cx="504" cy="10.5" r="2.7579" fill="#ffffff"/>
+  <circle cx="1084" cy="95" r="1.58812" fill="#ffffff"/>
+  <circle cx="1088" cy="40" r="2.51508" fill="#ffffff"/>
+  <circle cx="145" cy="94" r="1.22385" fill="#ffffff"/>
+  <circle cx="1013.5" cy="273.5" r="1.52522" fill="#ffffff"/>
+  <circle cx="70.5" cy="205" r="1.59745" fill="#ffffff"/>
+  <circle cx="343.5" cy="27" r="2.06536" fill="#ffffff"/>
+  <circle cx="889.5" cy="228.5" r="2.40647" fill="#ffffff"/>
+  <circle cx="160" cy="228.5" r="2.72293" fill="#ffffff"/>
+  <circle cx="76" cy="126" r="1.22172" fill="#ffffff"/>
+  <circle cx="249.5" cy="240.5" r="1.43626" fill="#ffffff"/>
+  <circle cx="529" cy="39" r="1.89232" fill="#ffffff"/>
+  <circle cx="190.5" cy="263.5" r="1.3627" fill="#ffffff"/>
+  <circle cx="31.5" cy="293" r="1.27995" fill="#ffffff"/>
+  <circle cx="163.5" cy="203.5" r="1.61895" fill="#ffffff"/>
+  <circle cx="947" cy="17.5" r="1.37761" fill="#ffffff"/>
+  <circle cx="232" cy="239" r="2.16807" fill="#ffffff"/>
+  <circle cx="210" cy="235.5" r="1.36732" fill="#ffffff"/>
+  <circle cx="117" cy="6" r="1.64462" fill="#ffffff"/>
+  <circle cx="1191" cy="265.5" r="2.60531" fill="#ffffff"/>
+  <circle cx="86.5" cy="36" r="2.63258" fill="#ffffff"/>
+  <circle cx="962.5" cy="237" r="1.92506" fill="#ffffff"/>
+  <circle cx="464" cy="7.5" r="2.23733" fill="#ffffff"/>
+  <circle cx="903.5" cy="122" r="1.82544" fill="#ffffff"/>
+  <circle cx="1006" cy="20" r="1.65474" fill="#ffffff"/>
+  <circle cx="185" cy="193" r="1.7678" fill="#ffffff"/>
+  <circle cx="466" cy="81.5" r="1.40752" fill="#ffffff"/>
+  <circle cx="1118" cy="202.5" r="2.14312" fill="#ffffff"/>
+  <circle cx="165.5" cy="222.5" r="2.42838" fill="#ffffff"/>
+  <circle cx="432" cy="89.5" r="1.72953" fill="#ffffff"/>
+  <circle cx="442.5" cy="87" r="1.27118" fill="#ffffff"/>
+  <circle cx="802" cy="75" r="2.25431" fill="#ffffff"/>
+  <circle cx="97.5" cy="274.5" r="2.53037" fill="#ffffff"/>
+  <circle cx="65" cy="93.5" r="1.509" fill="#ffffff"/>
+  <circle cx="284.5" cy="193" r="2.15129" fill="#ffffff"/>
+  <circle cx="1040" cy="92" r="34" fill="#ffffff" fill-opacity="0.9"/>
+  <circle cx="1056" cy="82" r="30" fill="#1f2933" fill-opacity="0.85"/>
+  <path d="M-60,430 L-20,276.0700078524678 L20,430 Z" fill="#24452f" stroke-linejoin="round"/>
+  <path d="M-2,430 L38,269.10017250273086 L78,430 Z" fill="#1f3b2d" stroke-linejoin="round"/>
+  <path d="M56,430 L96,272.19386970486084 L136,430 Z" fill="#24452f" stroke-linejoin="round"/>
+  <path d="M114,430 L154,223.2819960156121 L194,430 Z" fill="#1f3b2d" stroke-linejoin="round"/>
+  <path d="M172,430 L212,266.07616059088286 L252,430 Z" fill="#24452f" stroke-linejoin="round"/>
+  <path d="M230,430 L270,266.8506396090015 L310,430 Z" fill="#1f3b2d" stroke-linejoin="round"/>
+  <path d="M288,430 L328,232.38102382878424 L368,430 Z" fill="#24452f" stroke-linejoin="round"/>
+  <path d="M346,430 L386,214.79087561441702 L426,430 Z" fill="#1f3b2d" stroke-linejoin="round"/>
+  <path d="M404,430 L444,232.97114491972025 L484,430 Z" fill="#24452f" stroke-linejoin="round"/>
+  <path d="M462,430 L502,211.7313195582392 L542,430 Z" fill="#1f3b2d" stroke-linejoin="round"/>
+  <path d="M520,430 L560,218.97985464838712 L600,430 Z" fill="#24452f" stroke-linejoin="round"/>
+  <path d="M578,430 L618,243.0599300205074 L658,430 Z" fill="#1f3b2d" stroke-linejoin="round"/>
+  <path d="M636,430 L676,215.5047766719872 L716,430 Z" fill="#24452f" stroke-linejoin="round"/>
+  <path d="M694,430 L734,243.20975481128698 L774,430 Z" fill="#1f3b2d" stroke-linejoin="round"/>
+  <path d="M752,430 L792,257.62073013276677 L832,430 Z" fill="#24452f" stroke-linejoin="round"/>
+  <path d="M810,430 L850,232.05416405653523 L890,430 Z" fill="#1f3b2d" stroke-linejoin="round"/>
+  <path d="M868,430 L908,242.24128763344197 L948,430 Z" fill="#24452f" stroke-linejoin="round"/>
+  <path d="M926,430 L966,247.34717203351465 L1006,430 Z" fill="#1f3b2d" stroke-linejoin="round"/>
+  <path d="M984,430 L1024,277.2593357505684 L1064,430 Z" fill="#24452f" stroke-linejoin="round"/>
+  <path d="M1042,430 L1082,216.98865614167516 L1122,430 Z" fill="#1f3b2d" stroke-linejoin="round"/>
+  <path d="M1100,430 L1140,214.27600169983634 L1180,430 Z" fill="#24452f" stroke-linejoin="round"/>
+  <path d="M1158,430 L1198,236.72812306431297 L1238,430 Z" fill="#1f3b2d" stroke-linejoin="round"/>
+  <rect x="0" y="420" width="1200" height="180" fill="url(#fy9mo-snow-k1)"/>
+  <ellipse cx="600" cy="470" rx="420" ry="60" fill="#f2a69c" fill-opacity="0.35"/>
+  <path d="M330,440 V270 L600,170 L870,270 V440 Z" fill="url(#fy9mo-glow-k1)" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M370,280 L406,280 L428,400 L348,400 Z" fill="#1971c2" fill-opacity="0.12"/>
+  <rect x="370" y="272" width="36" height="9" rx="2" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
+  <path d="M422,280 L458,280 L480,400 L400,400 Z" fill="#c92a2a" fill-opacity="0.12"/>
+  <rect x="422" y="272" width="36" height="9" rx="2" fill="#c92a2a" stroke="#1f2933" stroke-width="1.5"/>
+  <path d="M474,280 L510,280 L532,400 L452,400 Z" fill="#c92a2a" fill-opacity="0.12"/>
+  <rect x="474" y="272" width="36" height="9" rx="2" fill="#c92a2a" stroke="#1f2933" stroke-width="1.5"/>
+  <path d="M526,280 L562,280 L584,400 L504,400 Z" fill="#1971c2" fill-opacity="0.12"/>
+  <rect x="526" y="272" width="36" height="9" rx="2" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
+  <path d="M578,280 L614,280 L636,400 L556,400 Z" fill="#c92a2a" fill-opacity="0.12"/>
+  <rect x="578" y="272" width="36" height="9" rx="2" fill="#c92a2a" stroke="#1f2933" stroke-width="1.5"/>
+  <path d="M630,280 L666,280 L688,400 L608,400 Z" fill="#c92a2a" fill-opacity="0.12"/>
+  <rect x="630" y="272" width="36" height="9" rx="2" fill="#c92a2a" stroke="#1f2933" stroke-width="1.5"/>
+  <path d="M682,280 L718,280 L740,400 L660,400 Z" fill="#1971c2" fill-opacity="0.12"/>
+  <rect x="682" y="272" width="36" height="9" rx="2" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
+  <path d="M734,280 L770,280 L792,400 L712,400 Z" fill="#c92a2a" fill-opacity="0.12"/>
+  <rect x="734" y="272" width="36" height="9" rx="2" fill="#c92a2a" stroke="#1f2933" stroke-width="1.5"/>
+  <path d="M786,280 L822,280 L844,400 L764,400 Z" fill="#c92a2a" fill-opacity="0.12"/>
+  <rect x="786" y="272" width="36" height="9" rx="2" fill="#c92a2a" stroke="#1f2933" stroke-width="1.5"/>
+  <path d="M838,280 L874,280 L896,400 L816,400 Z" fill="#1971c2" fill-opacity="0.12"/>
+  <rect x="838" y="272" width="36" height="9" rx="2" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
+  <line x1="360" y1="410" x2="360" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <ellipse cx="351" cy="386" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 351 386)"/>
+  <ellipse cx="369" cy="380" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 369 380)"/>
+  <ellipse cx="351" cy="362" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 351 362)"/>
+  <ellipse cx="369" cy="356" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 369 356)"/>
+  <ellipse cx="351" cy="338" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 351 338)"/>
+  <ellipse cx="369" cy="332" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 369 332)"/>
+  <circle cx="366" cy="374" r="6.5" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <circle cx="353" cy="360.5" r="5.5" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="406" y1="410" x2="406" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <ellipse cx="397" cy="386" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 397 386)"/>
+  <ellipse cx="415" cy="380" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 415 380)"/>
+  <ellipse cx="397" cy="362" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 397 362)"/>
+  <ellipse cx="415" cy="356" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 415 356)"/>
+  <ellipse cx="397" cy="338" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 397 338)"/>
+  <ellipse cx="415" cy="332" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 415 332)"/>
+  <line x1="452" y1="410" x2="452" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <ellipse cx="443" cy="386" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 443 386)"/>
+  <ellipse cx="461" cy="380" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 461 380)"/>
+  <ellipse cx="443" cy="362" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 443 362)"/>
+  <ellipse cx="461" cy="356" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 461 356)"/>
+  <ellipse cx="443" cy="338" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 443 338)"/>
+  <ellipse cx="461" cy="332" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 461 332)"/>
+  <circle cx="458" cy="374" r="6.5" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="498" y1="410" x2="498" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <ellipse cx="489" cy="386" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 489 386)"/>
+  <ellipse cx="507" cy="380" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 507 380)"/>
+  <ellipse cx="489" cy="362" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 489 362)"/>
+  <ellipse cx="507" cy="356" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 507 356)"/>
+  <ellipse cx="489" cy="338" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 489 338)"/>
+  <ellipse cx="507" cy="332" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 507 332)"/>
+  <circle cx="491" cy="360.5" r="5.5" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="544" y1="410" x2="544" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <ellipse cx="535" cy="386" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 535 386)"/>
+  <ellipse cx="553" cy="380" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 553 380)"/>
+  <ellipse cx="535" cy="362" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 535 362)"/>
+  <ellipse cx="553" cy="356" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 553 356)"/>
+  <ellipse cx="535" cy="338" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 535 338)"/>
+  <ellipse cx="553" cy="332" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 553 332)"/>
+  <circle cx="550" cy="374" r="6.5" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="590" y1="410" x2="590" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <ellipse cx="581" cy="386" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 581 386)"/>
+  <ellipse cx="599" cy="380" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 599 380)"/>
+  <ellipse cx="581" cy="362" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 581 362)"/>
+  <ellipse cx="599" cy="356" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 599 356)"/>
+  <ellipse cx="581" cy="338" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 581 338)"/>
+  <ellipse cx="599" cy="332" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 599 332)"/>
+  <line x1="636" y1="410" x2="636" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <ellipse cx="627" cy="386" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 627 386)"/>
+  <ellipse cx="645" cy="380" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 645 380)"/>
+  <ellipse cx="627" cy="362" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 627 362)"/>
+  <ellipse cx="645" cy="356" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 645 356)"/>
+  <ellipse cx="627" cy="338" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 627 338)"/>
+  <ellipse cx="645" cy="332" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 645 332)"/>
+  <circle cx="642" cy="374" r="6.5" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <circle cx="629" cy="360.5" r="5.5" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="682" y1="410" x2="682" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <ellipse cx="673" cy="386" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 673 386)"/>
+  <ellipse cx="691" cy="380" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 691 380)"/>
+  <ellipse cx="673" cy="362" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 673 362)"/>
+  <ellipse cx="691" cy="356" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 691 356)"/>
+  <ellipse cx="673" cy="338" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 673 338)"/>
+  <ellipse cx="691" cy="332" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 691 332)"/>
+  <line x1="728" y1="410" x2="728" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <ellipse cx="719" cy="386" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 719 386)"/>
+  <ellipse cx="737" cy="380" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 737 380)"/>
+  <ellipse cx="719" cy="362" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 719 362)"/>
+  <ellipse cx="737" cy="356" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 737 356)"/>
+  <ellipse cx="719" cy="338" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 719 338)"/>
+  <ellipse cx="737" cy="332" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 737 332)"/>
+  <circle cx="734" cy="374" r="6.5" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="774" y1="410" x2="774" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <ellipse cx="765" cy="386" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 765 386)"/>
+  <ellipse cx="783" cy="380" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 783 380)"/>
+  <ellipse cx="765" cy="362" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 765 362)"/>
+  <ellipse cx="783" cy="356" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 783 356)"/>
+  <ellipse cx="765" cy="338" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 765 338)"/>
+  <ellipse cx="783" cy="332" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 783 332)"/>
+  <circle cx="767" cy="360.5" r="5.5" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="820" y1="410" x2="820" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <ellipse cx="811" cy="386" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 811 386)"/>
+  <ellipse cx="829" cy="380" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 829 380)"/>
+  <ellipse cx="811" cy="362" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 811 362)"/>
+  <ellipse cx="829" cy="356" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 829 356)"/>
+  <ellipse cx="811" cy="338" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 811 338)"/>
+  <ellipse cx="829" cy="332" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 829 332)"/>
+  <circle cx="826" cy="374" r="6.5" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="374" y1="392" x2="374" y2="326.5" stroke="#2b8a3e" stroke-width="3.46" stroke-linecap="butt"/>
+  <ellipse cx="366.5" cy="372.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 366.5 372.5)"/>
+  <ellipse cx="381.5" cy="367.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 381.5 367.5)"/>
+  <ellipse cx="366.5" cy="352.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 366.5 352.5)"/>
+  <ellipse cx="381.5" cy="347.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 381.5 347.5)"/>
+  <ellipse cx="366.5" cy="333" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 366.5 333)"/>
+  <ellipse cx="381.5" cy="328" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 381.5 328)"/>
+  <line x1="416" y1="392" x2="416" y2="326.5" stroke="#2b8a3e" stroke-width="3.46" stroke-linecap="butt"/>
+  <ellipse cx="408.5" cy="372.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 408.5 372.5)"/>
+  <ellipse cx="423.5" cy="367.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 423.5 367.5)"/>
+  <ellipse cx="408.5" cy="352.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 408.5 352.5)"/>
+  <ellipse cx="423.5" cy="347.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 423.5 347.5)"/>
+  <ellipse cx="408.5" cy="333" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 408.5 333)"/>
+  <ellipse cx="423.5" cy="328" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 423.5 328)"/>
+  <circle cx="421" cy="362.5" r="5.33" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="458" y1="392" x2="458" y2="326.5" stroke="#2b8a3e" stroke-width="3.46" stroke-linecap="butt"/>
+  <ellipse cx="450.5" cy="372.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 450.5 372.5)"/>
+  <ellipse cx="465.5" cy="367.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 465.5 367.5)"/>
+  <ellipse cx="450.5" cy="352.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 450.5 352.5)"/>
+  <ellipse cx="465.5" cy="347.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 465.5 347.5)"/>
+  <ellipse cx="450.5" cy="333" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 450.5 333)"/>
+  <ellipse cx="465.5" cy="328" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 465.5 328)"/>
+  <circle cx="452.5" cy="351.5" r="4.51" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="500" y1="392" x2="500" y2="326.5" stroke="#2b8a3e" stroke-width="3.46" stroke-linecap="butt"/>
+  <ellipse cx="492.5" cy="372.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 492.5 372.5)"/>
+  <ellipse cx="507.5" cy="367.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 507.5 367.5)"/>
+  <ellipse cx="492.5" cy="352.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 492.5 352.5)"/>
+  <ellipse cx="507.5" cy="347.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 507.5 347.5)"/>
+  <ellipse cx="492.5" cy="333" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 492.5 333)"/>
+  <ellipse cx="507.5" cy="328" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 507.5 328)"/>
+  <circle cx="505" cy="362.5" r="5.33" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="542" y1="392" x2="542" y2="326.5" stroke="#2b8a3e" stroke-width="3.46" stroke-linecap="butt"/>
+  <ellipse cx="534.5" cy="372.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 534.5 372.5)"/>
+  <ellipse cx="549.5" cy="367.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 549.5 367.5)"/>
+  <ellipse cx="534.5" cy="352.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 534.5 352.5)"/>
+  <ellipse cx="549.5" cy="347.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 549.5 347.5)"/>
+  <ellipse cx="534.5" cy="333" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 534.5 333)"/>
+  <ellipse cx="549.5" cy="328" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 549.5 328)"/>
+  <line x1="584" y1="392" x2="584" y2="326.5" stroke="#2b8a3e" stroke-width="3.46" stroke-linecap="butt"/>
+  <ellipse cx="576.5" cy="372.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 576.5 372.5)"/>
+  <ellipse cx="591.5" cy="367.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 591.5 367.5)"/>
+  <ellipse cx="576.5" cy="352.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 576.5 352.5)"/>
+  <ellipse cx="591.5" cy="347.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 591.5 347.5)"/>
+  <ellipse cx="576.5" cy="333" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 576.5 333)"/>
+  <ellipse cx="591.5" cy="328" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 591.5 328)"/>
+  <circle cx="589" cy="362.5" r="5.33" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <circle cx="578.5" cy="351.5" r="4.51" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="626" y1="392" x2="626" y2="326.5" stroke="#2b8a3e" stroke-width="3.46" stroke-linecap="butt"/>
+  <ellipse cx="618.5" cy="372.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 618.5 372.5)"/>
+  <ellipse cx="633.5" cy="367.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 633.5 367.5)"/>
+  <ellipse cx="618.5" cy="352.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 618.5 352.5)"/>
+  <ellipse cx="633.5" cy="347.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 633.5 347.5)"/>
+  <ellipse cx="618.5" cy="333" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 618.5 333)"/>
+  <ellipse cx="633.5" cy="328" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 633.5 328)"/>
+  <line x1="668" y1="392" x2="668" y2="326.5" stroke="#2b8a3e" stroke-width="3.46" stroke-linecap="butt"/>
+  <ellipse cx="660.5" cy="372.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 660.5 372.5)"/>
+  <ellipse cx="675.5" cy="367.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 675.5 367.5)"/>
+  <ellipse cx="660.5" cy="352.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 660.5 352.5)"/>
+  <ellipse cx="675.5" cy="347.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 675.5 347.5)"/>
+  <ellipse cx="660.5" cy="333" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 660.5 333)"/>
+  <ellipse cx="675.5" cy="328" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 675.5 328)"/>
+  <circle cx="673" cy="362.5" r="5.33" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="710" y1="392" x2="710" y2="326.5" stroke="#2b8a3e" stroke-width="3.46" stroke-linecap="butt"/>
+  <ellipse cx="702.5" cy="372.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 702.5 372.5)"/>
+  <ellipse cx="717.5" cy="367.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 717.5 367.5)"/>
+  <ellipse cx="702.5" cy="352.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 702.5 352.5)"/>
+  <ellipse cx="717.5" cy="347.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 717.5 347.5)"/>
+  <ellipse cx="702.5" cy="333" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 702.5 333)"/>
+  <ellipse cx="717.5" cy="328" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 717.5 328)"/>
+  <circle cx="704.5" cy="351.5" r="4.51" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="752" y1="392" x2="752" y2="326.5" stroke="#2b8a3e" stroke-width="3.46" stroke-linecap="butt"/>
+  <ellipse cx="744.5" cy="372.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 744.5 372.5)"/>
+  <ellipse cx="759.5" cy="367.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 759.5 367.5)"/>
+  <ellipse cx="744.5" cy="352.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 744.5 352.5)"/>
+  <ellipse cx="759.5" cy="347.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 759.5 347.5)"/>
+  <ellipse cx="744.5" cy="333" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 744.5 333)"/>
+  <ellipse cx="759.5" cy="328" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 759.5 328)"/>
+  <circle cx="757" cy="362.5" r="5.33" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="794" y1="392" x2="794" y2="326.5" stroke="#2b8a3e" stroke-width="3.46" stroke-linecap="butt"/>
+  <ellipse cx="786.5" cy="372.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 786.5 372.5)"/>
+  <ellipse cx="801.5" cy="367.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 801.5 367.5)"/>
+  <ellipse cx="786.5" cy="352.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 786.5 352.5)"/>
+  <ellipse cx="801.5" cy="347.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 801.5 347.5)"/>
+  <ellipse cx="786.5" cy="333" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 786.5 333)"/>
+  <ellipse cx="801.5" cy="328" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 801.5 328)"/>
+  <line x1="836" y1="392" x2="836" y2="326.5" stroke="#2b8a3e" stroke-width="3.46" stroke-linecap="butt"/>
+  <ellipse cx="828.5" cy="372.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 828.5 372.5)"/>
+  <ellipse cx="843.5" cy="367.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 843.5 367.5)"/>
+  <ellipse cx="828.5" cy="352.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 828.5 352.5)"/>
+  <ellipse cx="843.5" cy="347.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 843.5 347.5)"/>
+  <ellipse cx="828.5" cy="333" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 828.5 333)"/>
+  <ellipse cx="843.5" cy="328" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 843.5 328)"/>
+  <circle cx="841" cy="362.5" r="5.33" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <circle cx="830.5" cy="351.5" r="4.51" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="388" y1="378" x2="388" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="382" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 382 362)"/>
+  <ellipse cx="394" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 394 358)"/>
+  <ellipse cx="382" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 382 346.5)"/>
+  <ellipse cx="394" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 394 342.5)"/>
+  <ellipse cx="382" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 382 330.5)"/>
+  <ellipse cx="394" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 394 326.5)"/>
+  <circle cx="392" cy="354" r="4.29" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="426" y1="378" x2="426" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="420" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 420 362)"/>
+  <ellipse cx="432" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 432 358)"/>
+  <ellipse cx="420" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 420 346.5)"/>
+  <ellipse cx="432" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 432 342.5)"/>
+  <ellipse cx="420" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 420 330.5)"/>
+  <ellipse cx="432" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 432 326.5)"/>
+  <circle cx="421.5" cy="345.5" r="3.63" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="464" y1="378" x2="464" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="458" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 458 362)"/>
+  <ellipse cx="470" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 470 358)"/>
+  <ellipse cx="458" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 458 346.5)"/>
+  <ellipse cx="470" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 470 342.5)"/>
+  <ellipse cx="458" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 458 330.5)"/>
+  <ellipse cx="470" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 470 326.5)"/>
+  <circle cx="468" cy="354" r="4.29" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="502" y1="378" x2="502" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="496" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 496 362)"/>
+  <ellipse cx="508" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 508 358)"/>
+  <ellipse cx="496" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 496 346.5)"/>
+  <ellipse cx="508" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 508 342.5)"/>
+  <ellipse cx="496" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 496 330.5)"/>
+  <ellipse cx="508" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 508 326.5)"/>
+  <line x1="540" y1="378" x2="540" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="534" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 534 362)"/>
+  <ellipse cx="546" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 546 358)"/>
+  <ellipse cx="534" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 534 346.5)"/>
+  <ellipse cx="546" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 546 342.5)"/>
+  <ellipse cx="534" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 534 330.5)"/>
+  <ellipse cx="546" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 546 326.5)"/>
+  <circle cx="544" cy="354" r="4.29" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <circle cx="535.5" cy="345.5" r="3.63" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="578" y1="378" x2="578" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="572" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 572 362)"/>
+  <ellipse cx="584" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 584 358)"/>
+  <ellipse cx="572" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 572 346.5)"/>
+  <ellipse cx="584" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 584 342.5)"/>
+  <ellipse cx="572" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 572 330.5)"/>
+  <ellipse cx="584" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 584 326.5)"/>
+  <line x1="616" y1="378" x2="616" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="610" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 610 362)"/>
+  <ellipse cx="622" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 622 358)"/>
+  <ellipse cx="610" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 610 346.5)"/>
+  <ellipse cx="622" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 622 342.5)"/>
+  <ellipse cx="610" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 610 330.5)"/>
+  <ellipse cx="622" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 622 326.5)"/>
+  <circle cx="620" cy="354" r="4.29" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="654" y1="378" x2="654" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="648" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 648 362)"/>
+  <ellipse cx="660" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 660 358)"/>
+  <ellipse cx="648" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 648 346.5)"/>
+  <ellipse cx="660" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 660 342.5)"/>
+  <ellipse cx="648" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 648 330.5)"/>
+  <ellipse cx="660" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 660 326.5)"/>
+  <circle cx="649.5" cy="345.5" r="3.63" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="692" y1="378" x2="692" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="686" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 686 362)"/>
+  <ellipse cx="698" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 698 358)"/>
+  <ellipse cx="686" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 686 346.5)"/>
+  <ellipse cx="698" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 698 342.5)"/>
+  <ellipse cx="686" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 686 330.5)"/>
+  <ellipse cx="698" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 698 326.5)"/>
+  <circle cx="696" cy="354" r="4.29" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="730" y1="378" x2="730" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="724" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 724 362)"/>
+  <ellipse cx="736" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 736 358)"/>
+  <ellipse cx="724" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 724 346.5)"/>
+  <ellipse cx="736" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 736 342.5)"/>
+  <ellipse cx="724" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 724 330.5)"/>
+  <ellipse cx="736" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 736 326.5)"/>
+  <line x1="768" y1="378" x2="768" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="762" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 762 362)"/>
+  <ellipse cx="774" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 774 358)"/>
+  <ellipse cx="762" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 762 346.5)"/>
+  <ellipse cx="774" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 774 342.5)"/>
+  <ellipse cx="762" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 762 330.5)"/>
+  <ellipse cx="774" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 774 326.5)"/>
+  <circle cx="772" cy="354" r="4.29" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <circle cx="763.5" cy="345.5" r="3.63" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="806" y1="378" x2="806" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="800" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 800 362)"/>
+  <ellipse cx="812" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 812 358)"/>
+  <ellipse cx="800" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 800 346.5)"/>
+  <ellipse cx="812" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 812 342.5)"/>
+  <ellipse cx="800" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 800 330.5)"/>
+  <ellipse cx="812" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 812 326.5)"/>
+  <line x1="844" y1="378" x2="844" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="838" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 838 362)"/>
+  <ellipse cx="850" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 850 358)"/>
+  <ellipse cx="838" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 838 346.5)"/>
+  <ellipse cx="850" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 850 342.5)"/>
+  <ellipse cx="838" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 838 330.5)"/>
+  <ellipse cx="850" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 850 326.5)"/>
+  <circle cx="848" cy="354" r="4.29" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <rect x="340" y="410" width="520" height="8" rx="2" fill="#b8622d" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="365" y="392" width="470" height="8" rx="2" fill="#b8622d" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="385" y="378" width="430" height="8" rx="2" fill="#b8622d" stroke="#1f2933" stroke-width="1.5"/>
+  <line x1="330" y1="440" x2="330" y2="270" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="420" y1="440" x2="420" y2="236.5" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="510" y1="440" x2="510" y2="203.5" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="600" y1="440" x2="600" y2="170" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="690" y1="440" x2="690" y2="203.5" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="780" y1="440" x2="780" y2="236.5" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="870" y1="440" x2="870" y2="270" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="330" y1="270" x2="870" y2="270" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="330" y1="355" x2="870" y2="355" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M330,270 L600,170 L870,270" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="6"/>
+  <path d="M330,440 V270 L600,170 L870,270 V440 Z" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M324,274 L600,164 L876,274 L866,278 L600,174 L334,278 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <rect x="320" y="440" width="560" height="10" rx="2" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <rect x="120" y="330" width="150" height="110" fill="#c92a2a" stroke="#1f2933" stroke-width="3"/>
+  <line x1="134" y1="333" x2="134" y2="437" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="148" y1="333" x2="148" y2="437" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="162" y1="333" x2="162" y2="437" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="176" y1="333" x2="176" y2="437" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="190" y1="333" x2="190" y2="437" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="204" y1="333" x2="204" y2="437" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="218" y1="333" x2="218" y2="437" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="232" y1="333" x2="232" y2="437" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="246" y1="333" x2="246" y2="437" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <rect x="120" y="330" width="10" height="110" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <rect x="260" y="330" width="10" height="110" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M100,330 L195,269.5 L290,330 Z" fill="#ffffff" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M100,330 L195,269.5 L290,330 l-8,8 L195,281.5 L108,338 Z" fill="#a5d8ff" stroke-linejoin="round"/>
+  <rect x="150" y="361" width="40" height="44" fill="#eef5f9" stroke="#ffffff" stroke-width="5"/>
+  <rect x="150" y="361" width="40" height="44" fill="none" stroke="#1f2933" stroke-width="2"/>
+  <line x1="170" y1="361" x2="170" y2="405" stroke="#ffffff" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M0,520 Q300,480 600,500 T1200,505 V600 H0 Z" fill="#ffffff" stroke-linejoin="round" fill-opacity="0.8"/>
+</svg></figure></div><aside class="notes"><p>Kertaustunti: ennuste, tiivistys, tunnistaminen, yleiset virheet, yksi laskettu esimerkki ja pohdinta.</p></aside></section>
+<section class="slide k-ennusta" id="ennuste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Ennusta</span><h2>Mikä irrottaa elektroneja sinkkilevystä?</h2></header><div class="cols c46"><div class="stack"><p>Punainen valo ei irrota sinkkilevystä yhtään elektronia. Mikä auttaa?</p><ol class="opts text"><li><span class="opt-k">A</span><span class="opt-t">Punaista valoa lisää</span></li><li><span class="opt-k">B</span><span class="opt-t">Valaistaan pidempään</span></li><li data-right="1"><span class="opt-k">C</span><span class="opt-t">Himmeä UV-valo</span></li></ol><p class="f"><b>C.</b> Yksi fotoni luovuttaa energiansa yhdelle elektronille, ja fotonin energian $hf$ määrää taajuus. UV-fotonille $hf &gt; W$ (sinkki: <span class="nw">$W \approx 4{,}3\,\text{eV}$,</span> eli $\lambda &lt; 290\,\text{nm}$).</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 420" role="img" aria-label="Sinkkilevy, johon tulee kirkas punainen valo ja himmeä ultraviolettivalo." style="max-width:100%;font-size:38px">
+  <rect x="70" y="300" width="460" height="50" rx="6" fill="#c4ccd4" stroke="#1f2933" stroke-width="4"/>
+  <path d="M70.0,90.0 L68.4,93.4 L67.0,96.7 L65.9,99.9 L65.2,102.9 L64.9,105.7 L65.2,108.2 L66.1,110.5 L67.6,112.5 L69.7,114.2 L72.3,115.7 L75.3,117.1 L78.6,118.2 L82.2,119.3 L85.7,120.4 L89.2,121.5 L92.5,122.7 L95.4,124.1 L97.8,125.7 L99.7,127.5 L101.0,129.6 L101.7,132.0 L101.8,134.6 L101.4,137.5 L100.5,140.5 L99.2,143.8 L97.8,147.1 L96.2,150.5 L94.7,153.9 L93.3,157.1 L92.3,160.3 L91.7,163.2 L91.7,165.9 L92.2,168.4 L93.3,170.6 L95.0,172.5 L97.2,174.1 L100.0,175.6 L103.1,176.8 L106.5,178.0 L110.1,179.1 L113.6,180.1 L117.0,181.3 L120.2,182.5 L122.9,184.0 L125.2,185.6 L126.9,187.6 L128.0,189.7 L128.5,192.2 L128.4,194.9 L127.8,197.8 L126.8,201.0 L125.5,204.3 L124.0,207.6 L122.4,211.0 L120.9,214.3 L119.7,217.6 L118.8,220.7 L118.4,223.5 L118.5,226.1 L119.2,228.5 L120.5,230.6 L122.4,232.4 L124.8,234.0 L127.7,235.4 L130.9,236.6 L134.4,237.7 L138.0,238.8 L141.5,239.9 L144.8,241.1 L147.9,242.4 L150.5,243.9 L152.5,245.6 L154.0,247.6 L154.9,249.9 L155.3,252.4 L155.0,255.2 L154.3,258.2 L153.1,261.4 L151.7,264.7 L150.2,268.1" fill="none" stroke="#c92a2a" stroke-width="6" stroke-linejoin="round"/>
+  <line x1="147.5" y1="262.5" x2="150.5" y2="269" stroke="#c92a2a" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M160,290 L140.5,272.5 L160,263.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M120.0,90.0 L118.4,93.4 L117.0,96.7 L115.9,99.9 L115.2,102.9 L114.9,105.7 L115.2,108.2 L116.1,110.5 L117.6,112.5 L119.7,114.2 L122.3,115.7 L125.3,117.1 L128.6,118.2 L132.2,119.3 L135.7,120.4 L139.2,121.5 L142.5,122.7 L145.4,124.1 L147.8,125.7 L149.7,127.5 L151.0,129.6 L151.7,132.0 L151.8,134.6 L151.4,137.5 L150.5,140.5 L149.2,143.8 L147.8,147.1 L146.2,150.5 L144.7,153.9 L143.3,157.1 L142.3,160.3 L141.7,163.2 L141.7,165.9 L142.2,168.4 L143.3,170.6 L145.0,172.5 L147.2,174.1 L150.0,175.6 L153.1,176.8 L156.5,178.0 L160.1,179.1 L163.6,180.1 L167.0,181.3 L170.2,182.5 L172.9,184.0 L175.2,185.6 L176.9,187.6 L178.0,189.7 L178.5,192.2 L178.4,194.9 L177.8,197.8 L176.8,201.0 L175.5,204.3 L174.0,207.6 L172.4,211.0 L170.9,214.3 L169.7,217.6 L168.8,220.7 L168.4,223.5 L168.5,226.1 L169.2,228.5 L170.5,230.6 L172.4,232.4 L174.8,234.0 L177.7,235.4 L180.9,236.6 L184.4,237.7 L188.0,238.8 L191.5,239.9 L194.8,241.1 L197.9,242.4 L200.5,243.9 L202.5,245.6 L204.0,247.6 L204.9,249.9 L205.3,252.4 L205.0,255.2 L204.3,258.2 L203.1,261.4 L201.7,264.7 L200.2,268.1" fill="none" stroke="#c92a2a" stroke-width="6" stroke-linejoin="round"/>
+  <line x1="197.5" y1="262.5" x2="200.5" y2="269" stroke="#c92a2a" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M210,290 L190.5,272.5 L210,263.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M170.0,90.0 L168.4,93.4 L167.0,96.7 L165.9,99.9 L165.2,102.9 L164.9,105.7 L165.2,108.2 L166.1,110.5 L167.6,112.5 L169.7,114.2 L172.3,115.7 L175.3,117.1 L178.6,118.2 L182.2,119.3 L185.7,120.4 L189.2,121.5 L192.5,122.7 L195.4,124.1 L197.8,125.7 L199.7,127.5 L201.0,129.6 L201.7,132.0 L201.8,134.6 L201.4,137.5 L200.5,140.5 L199.2,143.8 L197.8,147.1 L196.2,150.5 L194.7,153.9 L193.3,157.1 L192.3,160.3 L191.7,163.2 L191.7,165.9 L192.2,168.4 L193.3,170.6 L195.0,172.5 L197.2,174.1 L200.0,175.6 L203.1,176.8 L206.5,178.0 L210.1,179.1 L213.6,180.1 L217.0,181.3 L220.2,182.5 L222.9,184.0 L225.2,185.6 L226.9,187.6 L228.0,189.7 L228.5,192.2 L228.4,194.9 L227.8,197.8 L226.8,201.0 L225.5,204.3 L224.0,207.6 L222.4,211.0 L220.9,214.3 L219.7,217.6 L218.8,220.7 L218.4,223.5 L218.5,226.1 L219.2,228.5 L220.5,230.6 L222.4,232.4 L224.8,234.0 L227.7,235.4 L230.9,236.6 L234.4,237.7 L238.0,238.8 L241.5,239.9 L244.8,241.1 L247.9,242.4 L250.5,243.9 L252.5,245.6 L254.0,247.6 L254.9,249.9 L255.3,252.4 L255.0,255.2 L254.3,258.2 L253.1,261.4 L251.7,264.7 L250.2,268.1" fill="none" stroke="#c92a2a" stroke-width="6" stroke-linejoin="round"/>
+  <line x1="247.5" y1="262.5" x2="250.5" y2="269" stroke="#c92a2a" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M260,290 L240.5,272.5 L260,263.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M410.0,90.0 L405.1,93.3 L401.4,96.3 L399.7,98.9 L400.6,101.1 L403.9,102.7 L409.0,104.0 L414.9,105.1 L420.4,106.3 L424.5,107.8 L426.2,109.7 L425.3,112.2 L422.2,115.1 L417.6,118.3 L412.5,121.6 L408.3,124.8 L405.9,127.5 L405.9,129.8 L408.4,131.6 L413.0,133.0 L418.8,134.1 L424.6,135.3 L429.2,136.6 L431.8,138.4 L431.8,140.7 L429.3,143.5 L425.1,146.6 L420.1,149.9 L415.4,153.1 L412.3,156.1 L411.5,158.5 L413.2,160.5 L417.2,162.0 L422.7,163.2 L428.6,164.3 L433.8,165.5 L437.1,167.2 L437.9,169.3 L436.3,171.9 L432.5,175.0 L427.6,178.2 L422.7,181.5 L419.0,184.5 L417.3,187.2 L418.2,189.3 L421.5,190.9 L426.7,192.2 L432.6,193.3 L438.1,194.5 L442.1,196.0 L443.8,197.9 L443.0,200.4 L439.9,203.3 L435.2,206.5 L430.2,209.8 L425.9,213.0 L423.5,215.8 L423.5,218.1 L426.1,219.8 L430.7,221.2 L436.5,222.3 L442.3,223.5 L446.9,224.9 L449.4,226.6 L449.4,228.9 L447.0,231.7 L442.8,234.9 L437.7,238.2 L433.1,241.4 L430.0,244.3 L429.1,246.8 L430.8,248.7 L434.8,250.2 L440.4,251.4 L446.3,252.5 L451.4,253.8 L454.7,255.4 L455.6,257.5 L453.9,260.2 L450.2,263.2 L445.3,266.5" fill="none" stroke="#7048e8" stroke-width="6" stroke-linejoin="round"/>
+  <line x1="444" y1="260.5" x2="445.5" y2="267.5" stroke="#7048e8" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M450,290 L434.5,268.5 L456,264.5 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="15" y="18.5" width="300" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px;color:#c92a2a">$\text{kirkas punainen}$</div></foreignObject>
+  <foreignObject x="325" y="18.5" width="250" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px;color:#7048e8">$\text{himmeä UV}$</div></foreignObject>
+  <foreignObject x="150" y="368.5" width="300" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{sinkkilevy}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-muisti haspen" id="fotonit"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Fotoni ja atomi</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><div class="math key">$$E = hf = \frac{hc}{\lambda}$$</div><div class="math f">$$hf = W + E_\text{k,max}$$</div><div class="math f">$$hf = E_\text{y} - E_\text{a}$$</div><p class="f">$1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$</p><p class="f">$hc \approx 1240\,\text{eV}\,\text{nm}$</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="Vetyatomin energiatasot yksi, kaksi ja kolme, ja siirtymässä tasolta kolme tasolle kaksi lähtevä fotoni." style="max-width:100%;font-size:38px">
+  <line x1="110" y1="60" x2="330" y2="60" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <foreignObject x="-56" y="39.5" width="150" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:34px">$n = 3$</div></foreignObject>
+  <foreignObject x="350" y="39.5" width="190" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$-1{,}51\,\text{eV}$</div></foreignObject>
+  <line x1="110" y1="112" x2="330" y2="112" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <foreignObject x="-56" y="91.5" width="150" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:34px">$n = 2$</div></foreignObject>
+  <foreignObject x="350" y="91.5" width="190" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$-3{,}40\,\text{eV}$</div></foreignObject>
+  <line x1="110" y1="390" x2="330" y2="390" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <foreignObject x="-56" y="369.5" width="150" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:34px">$n = 1$</div></foreignObject>
+  <foreignObject x="350" y="369.5" width="190" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$-13{,}6\,\text{eV}$</div></foreignObject>
+  <line x1="180" y1="64" x2="180" y2="83" stroke="#c92a2a" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M180,108 L168.5,82 L191.5,82 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M230.0,130.0 L231.4,135.7 L233.1,140.7 L235.3,144.6 L238.2,146.9 L241.8,147.6 L246.2,146.7 L251.1,144.7 L256.3,142.0 L261.5,139.3 L266.4,137.3 L270.8,136.4 L274.5,137.1 L277.4,139.4 L279.6,143.3 L281.2,148.3 L282.6,154.0 L284.0,159.7 L285.7,164.7 L287.9,168.6 L290.8,170.9 L294.5,171.6 L298.8,170.7 L303.8,168.7 L308.9,166.0 L314.1,163.3 L319.0,161.3 L323.4,160.4 L327.1,161.1 L330.0,163.4 L332.2,167.3 L333.9,172.3 L335.3,178.0 L336.6,183.7 L338.3,188.7 L340.5,192.6 L343.4,194.9 L347.1,195.6 L351.5,194.7 L356.4,192.7 L361.6,190.0 L366.8,187.3 L371.7,185.3 L376.1,184.4 L379.7,185.1 L382.6,187.4 L384.8,191.3 L386.5,196.3 L387.9,202.0 L389.3,207.7 L391.0,212.7 L393.2,216.6 L396.1,218.9 L399.7,219.6 L404.1,218.7 L409.0,216.7 L414.2,214.0 L419.4,211.4 L424.3,209.3 L428.7,208.4 L432.4,209.1 L435.3,211.4 L437.5,215.3 L439.1,220.4 L440.5,226.0 L441.9,231.7 L443.6,236.8 L445.8,240.6 L448.7,243.0 L452.4,243.6 L456.7,242.8 L461.7,240.7 L466.8,238.0 L472.0,235.4 L476.9,233.3 L481.3,232.5 L485.0,233.1 L487.9,235.5 L490.1,239.3 L491.8,244.4 L493.2,250.0" fill="none" stroke="#c92a2a" stroke-width="6" stroke-linejoin="round"/>
+  <line x1="487.5" y1="247.5" x2="494" y2="250.5" stroke="#c92a2a" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M515,260 L488.5,260 L497.5,240 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="500" y="263.5" width="90" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px;color:#c92a2a">$hf$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-muisti haspen" id="ydin"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Hajoaminen ja ydinenergia</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><div class="math key">$$N = N_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}}$$</div><div class="math f">$$A = \lambda N, \quad \lambda = \frac{\ln 2}{T_{1/2}}$$</div><div class="math f">$$E = \Delta m\,c^2$$</div><p class="f">Hajoamisyhtälössä massaluku ja varausluku säilyvät.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="Hajoamattomien ytimien osuus puoliintumisaikojen funktiona: yhden jälkeen puolet, kahden jälkeen neljäsosa." style="max-width:100%;font-size:36px">
+  <line x1="99" y1="360" x2="476" y2="360" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M488,360 L475,366 L475,354 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="100" y1="361" x2="100" y2="34" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M100,22 L106,35 L94,35 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="206" y1="360" x2="206" y2="367" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="192.5" y="362.5" width="27" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$1$</div></foreignObject>
+  <line x1="312" y1="360" x2="312" y2="367" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="298.5" y="362.5" width="27" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$2$</div></foreignObject>
+  <line x1="417.5" y1="360" x2="417.5" y2="367" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="404" y="362.5" width="27" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$3$</div></foreignObject>
+  <line x1="93" y1="289.5" x2="100" y2="289.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="5" y="268" width="83" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$0{,}25$</div></foreignObject>
+  <line x1="93" y1="219" x2="100" y2="219" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="24" y="197.5" width="64" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$0{,}5$</div></foreignObject>
+  <line x1="93" y1="78" x2="100" y2="78" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="61" y="56.5" width="27" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$1$</div></foreignObject>
+  <foreignObject x="63" y="358.5" width="27" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$0$</div></foreignObject>
+  <foreignObject x="494" y="338.5" width="120" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$t/T_{1/2}$</div></foreignObject>
+  <foreignObject x="114" y="6.5" width="83" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$N/N_0$</span></div></foreignObject>
+  <polyline points="100,78 103,83.5 106,88.5 108.5,93.5 111.5,98.5 114.5,103.5 117.5,108.5 120,113 123,117.5 126,122 129,126.5 131.5,131 134.5,135 137.5,139.5 140.5,143.5 143,147.5 146,151.5 149,155.5 152,159.5 154.5,163 157.5,166.5 160.5,170.5 163.5,174 166,177.5 169,181 172,184 175,187.5 178,190.5 180.5,194 183.5,197 186.5,200 189.5,203 192,206 195,208.5 198,211.5 201,214.5 203.5,217 206.5,219.5 209.5,222.5 212.5,225 215,227.5 218,230 221,232.5 224,234.5 226.5,237 229.5,239.5 232.5,241.5 235.5,244 238,246 241,248 244,250 247,252.5 250,254.5 252.5,256 255.5,258 258.5,260 261.5,262 264,264 267,265.5 270,267.5 273,269 275.5,271 278.5,272.5 281.5,274 284.5,275.5 287,277.5 290,279 293,280.5 296,282 298.5,283.5 301.5,284.5 304.5,286 307.5,287.5 310,289 313,290 316,291.5 319,293 322,294 324.5,295 327.5,296.5 330.5,297.5 333.5,299 336,300 339,301 342,302 345,303 347.5,304.5 350.5,305.5 353.5,306.5 356.5,307.5 359,308.5 362,309.5 365,310.5 368,311 370.5,312 373.5,313 376.5,314 379.5,314.5 382,315.5 385,316.5 388,317 391,318 394,319 396.5,319.5 399.5,320.5 402.5,321 405.5,322 408,322.5 411,323 414,324 417,324.5 419.5,325 422.5,326 425.5,326.5 428.5,327 431,328 434,328.5 437,329 440,329.5 442.5,330 445.5,330.5" fill="none" stroke="#e8590c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="206" y1="219" x2="206" y2="360" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="100" y1="219" x2="206" y2="219" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="206" cy="219" r="10" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+  <line x1="312" y1="289.5" x2="312" y2="360" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="100" y1="289.5" x2="312" y2="289.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="312" cy="289.5" r="10" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+</svg></figure></div></div></div></section>
+<section class="slide k-kokeile" id="simulaatio"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Kokeile</span><h2>Sattuma ja puoliintumisaika</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: lasinen kasvihuone lumisena talviyönä. Tummalla taivaalla on tähtiä, ja taustalla on kuusimetsää. Kasvihuoneen katon alla on rivissä punaisia ja sinisiä LED-valaisimia, joiden valo täyttää kasvihuoneen vaaleanpunaisena hehkuna. Sisällä kasvaa riveittäin tomaatintaimia, joissa on punaisia tomaatteja. Valo heijastuu kasvihuoneen edessä olevalle lumelle." class="fig-hero" style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy9mo-sky-k5" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="470"><stop offset="0" stop-color="#1f2933"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy9mo-snow-k5" gradientUnits="userSpaceOnUse" x1="0" y1="420" x2="0" y2="600"><stop offset="0" stop-color="#eef5f9"/><stop offset="1" stop-color="#a5d8ff"/></linearGradient><linearGradient id="fy9mo-glow-k5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2a69c"/><stop offset="1" stop-color="#ffc078"/></linearGradient></defs>
+  <rect x="0" y="0" width="1200" height="600" fill="url(#fy9mo-sky-k5)"/>
+  <circle cx="323.5" cy="59.5" r="1.32867" fill="#ffffff"/>
+  <circle cx="504" cy="10.5" r="2.7579" fill="#ffffff"/>
+  <circle cx="1084" cy="95" r="1.58812" fill="#ffffff"/>
+  <circle cx="1088" cy="40" r="2.51508" fill="#ffffff"/>
+  <circle cx="145" cy="94" r="1.22385" fill="#ffffff"/>
+  <circle cx="1013.5" cy="273.5" r="1.52522" fill="#ffffff"/>
+  <circle cx="70.5" cy="205" r="1.59745" fill="#ffffff"/>
+  <circle cx="343.5" cy="27" r="2.06536" fill="#ffffff"/>
+  <circle cx="889.5" cy="228.5" r="2.40647" fill="#ffffff"/>
+  <circle cx="160" cy="228.5" r="2.72293" fill="#ffffff"/>
+  <circle cx="76" cy="126" r="1.22172" fill="#ffffff"/>
+  <circle cx="249.5" cy="240.5" r="1.43626" fill="#ffffff"/>
+  <circle cx="529" cy="39" r="1.89232" fill="#ffffff"/>
+  <circle cx="190.5" cy="263.5" r="1.3627" fill="#ffffff"/>
+  <circle cx="31.5" cy="293" r="1.27995" fill="#ffffff"/>
+  <circle cx="163.5" cy="203.5" r="1.61895" fill="#ffffff"/>
+  <circle cx="947" cy="17.5" r="1.37761" fill="#ffffff"/>
+  <circle cx="232" cy="239" r="2.16807" fill="#ffffff"/>
+  <circle cx="210" cy="235.5" r="1.36732" fill="#ffffff"/>
+  <circle cx="117" cy="6" r="1.64462" fill="#ffffff"/>
+  <circle cx="1191" cy="265.5" r="2.60531" fill="#ffffff"/>
+  <circle cx="86.5" cy="36" r="2.63258" fill="#ffffff"/>
+  <circle cx="962.5" cy="237" r="1.92506" fill="#ffffff"/>
+  <circle cx="464" cy="7.5" r="2.23733" fill="#ffffff"/>
+  <circle cx="903.5" cy="122" r="1.82544" fill="#ffffff"/>
+  <circle cx="1006" cy="20" r="1.65474" fill="#ffffff"/>
+  <circle cx="185" cy="193" r="1.7678" fill="#ffffff"/>
+  <circle cx="466" cy="81.5" r="1.40752" fill="#ffffff"/>
+  <circle cx="1118" cy="202.5" r="2.14312" fill="#ffffff"/>
+  <circle cx="165.5" cy="222.5" r="2.42838" fill="#ffffff"/>
+  <circle cx="432" cy="89.5" r="1.72953" fill="#ffffff"/>
+  <circle cx="442.5" cy="87" r="1.27118" fill="#ffffff"/>
+  <circle cx="802" cy="75" r="2.25431" fill="#ffffff"/>
+  <circle cx="97.5" cy="274.5" r="2.53037" fill="#ffffff"/>
+  <circle cx="65" cy="93.5" r="1.509" fill="#ffffff"/>
+  <circle cx="284.5" cy="193" r="2.15129" fill="#ffffff"/>
+  <circle cx="1040" cy="92" r="34" fill="#ffffff" fill-opacity="0.9"/>
+  <circle cx="1056" cy="82" r="30" fill="#1f2933" fill-opacity="0.85"/>
+  <path d="M-60,430 L-20,276.0700078524678 L20,430 Z" fill="#24452f" stroke-linejoin="round"/>
+  <path d="M-2,430 L38,269.10017250273086 L78,430 Z" fill="#1f3b2d" stroke-linejoin="round"/>
+  <path d="M56,430 L96,272.19386970486084 L136,430 Z" fill="#24452f" stroke-linejoin="round"/>
+  <path d="M114,430 L154,223.2819960156121 L194,430 Z" fill="#1f3b2d" stroke-linejoin="round"/>
+  <path d="M172,430 L212,266.07616059088286 L252,430 Z" fill="#24452f" stroke-linejoin="round"/>
+  <path d="M230,430 L270,266.8506396090015 L310,430 Z" fill="#1f3b2d" stroke-linejoin="round"/>
+  <path d="M288,430 L328,232.38102382878424 L368,430 Z" fill="#24452f" stroke-linejoin="round"/>
+  <path d="M346,430 L386,214.79087561441702 L426,430 Z" fill="#1f3b2d" stroke-linejoin="round"/>
+  <path d="M404,430 L444,232.97114491972025 L484,430 Z" fill="#24452f" stroke-linejoin="round"/>
+  <path d="M462,430 L502,211.7313195582392 L542,430 Z" fill="#1f3b2d" stroke-linejoin="round"/>
+  <path d="M520,430 L560,218.97985464838712 L600,430 Z" fill="#24452f" stroke-linejoin="round"/>
+  <path d="M578,430 L618,243.0599300205074 L658,430 Z" fill="#1f3b2d" stroke-linejoin="round"/>
+  <path d="M636,430 L676,215.5047766719872 L716,430 Z" fill="#24452f" stroke-linejoin="round"/>
+  <path d="M694,430 L734,243.20975481128698 L774,430 Z" fill="#1f3b2d" stroke-linejoin="round"/>
+  <path d="M752,430 L792,257.62073013276677 L832,430 Z" fill="#24452f" stroke-linejoin="round"/>
+  <path d="M810,430 L850,232.05416405653523 L890,430 Z" fill="#1f3b2d" stroke-linejoin="round"/>
+  <path d="M868,430 L908,242.24128763344197 L948,430 Z" fill="#24452f" stroke-linejoin="round"/>
+  <path d="M926,430 L966,247.34717203351465 L1006,430 Z" fill="#1f3b2d" stroke-linejoin="round"/>
+  <path d="M984,430 L1024,277.2593357505684 L1064,430 Z" fill="#24452f" stroke-linejoin="round"/>
+  <path d="M1042,430 L1082,216.98865614167516 L1122,430 Z" fill="#1f3b2d" stroke-linejoin="round"/>
+  <path d="M1100,430 L1140,214.27600169983634 L1180,430 Z" fill="#24452f" stroke-linejoin="round"/>
+  <path d="M1158,430 L1198,236.72812306431297 L1238,430 Z" fill="#1f3b2d" stroke-linejoin="round"/>
+  <rect x="0" y="420" width="1200" height="180" fill="url(#fy9mo-snow-k5)"/>
+  <ellipse cx="600" cy="470" rx="420" ry="60" fill="#f2a69c" fill-opacity="0.35"/>
+  <path d="M330,440 V270 L600,170 L870,270 V440 Z" fill="url(#fy9mo-glow-k5)" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M370,280 L406,280 L428,400 L348,400 Z" fill="#1971c2" fill-opacity="0.12"/>
+  <rect x="370" y="272" width="36" height="9" rx="2" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
+  <path d="M422,280 L458,280 L480,400 L400,400 Z" fill="#c92a2a" fill-opacity="0.12"/>
+  <rect x="422" y="272" width="36" height="9" rx="2" fill="#c92a2a" stroke="#1f2933" stroke-width="1.5"/>
+  <path d="M474,280 L510,280 L532,400 L452,400 Z" fill="#c92a2a" fill-opacity="0.12"/>
+  <rect x="474" y="272" width="36" height="9" rx="2" fill="#c92a2a" stroke="#1f2933" stroke-width="1.5"/>
+  <path d="M526,280 L562,280 L584,400 L504,400 Z" fill="#1971c2" fill-opacity="0.12"/>
+  <rect x="526" y="272" width="36" height="9" rx="2" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
+  <path d="M578,280 L614,280 L636,400 L556,400 Z" fill="#c92a2a" fill-opacity="0.12"/>
+  <rect x="578" y="272" width="36" height="9" rx="2" fill="#c92a2a" stroke="#1f2933" stroke-width="1.5"/>
+  <path d="M630,280 L666,280 L688,400 L608,400 Z" fill="#c92a2a" fill-opacity="0.12"/>
+  <rect x="630" y="272" width="36" height="9" rx="2" fill="#c92a2a" stroke="#1f2933" stroke-width="1.5"/>
+  <path d="M682,280 L718,280 L740,400 L660,400 Z" fill="#1971c2" fill-opacity="0.12"/>
+  <rect x="682" y="272" width="36" height="9" rx="2" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
+  <path d="M734,280 L770,280 L792,400 L712,400 Z" fill="#c92a2a" fill-opacity="0.12"/>
+  <rect x="734" y="272" width="36" height="9" rx="2" fill="#c92a2a" stroke="#1f2933" stroke-width="1.5"/>
+  <path d="M786,280 L822,280 L844,400 L764,400 Z" fill="#c92a2a" fill-opacity="0.12"/>
+  <rect x="786" y="272" width="36" height="9" rx="2" fill="#c92a2a" stroke="#1f2933" stroke-width="1.5"/>
+  <path d="M838,280 L874,280 L896,400 L816,400 Z" fill="#1971c2" fill-opacity="0.12"/>
+  <rect x="838" y="272" width="36" height="9" rx="2" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
+  <line x1="360" y1="410" x2="360" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <ellipse cx="351" cy="386" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 351 386)"/>
+  <ellipse cx="369" cy="380" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 369 380)"/>
+  <ellipse cx="351" cy="362" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 351 362)"/>
+  <ellipse cx="369" cy="356" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 369 356)"/>
+  <ellipse cx="351" cy="338" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 351 338)"/>
+  <ellipse cx="369" cy="332" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 369 332)"/>
+  <circle cx="366" cy="374" r="6.5" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <circle cx="353" cy="360.5" r="5.5" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="406" y1="410" x2="406" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <ellipse cx="397" cy="386" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 397 386)"/>
+  <ellipse cx="415" cy="380" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 415 380)"/>
+  <ellipse cx="397" cy="362" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 397 362)"/>
+  <ellipse cx="415" cy="356" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 415 356)"/>
+  <ellipse cx="397" cy="338" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 397 338)"/>
+  <ellipse cx="415" cy="332" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 415 332)"/>
+  <line x1="452" y1="410" x2="452" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <ellipse cx="443" cy="386" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 443 386)"/>
+  <ellipse cx="461" cy="380" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 461 380)"/>
+  <ellipse cx="443" cy="362" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 443 362)"/>
+  <ellipse cx="461" cy="356" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 461 356)"/>
+  <ellipse cx="443" cy="338" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 443 338)"/>
+  <ellipse cx="461" cy="332" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 461 332)"/>
+  <circle cx="458" cy="374" r="6.5" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="498" y1="410" x2="498" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <ellipse cx="489" cy="386" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 489 386)"/>
+  <ellipse cx="507" cy="380" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 507 380)"/>
+  <ellipse cx="489" cy="362" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 489 362)"/>
+  <ellipse cx="507" cy="356" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 507 356)"/>
+  <ellipse cx="489" cy="338" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 489 338)"/>
+  <ellipse cx="507" cy="332" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 507 332)"/>
+  <circle cx="491" cy="360.5" r="5.5" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="544" y1="410" x2="544" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <ellipse cx="535" cy="386" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 535 386)"/>
+  <ellipse cx="553" cy="380" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 553 380)"/>
+  <ellipse cx="535" cy="362" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 535 362)"/>
+  <ellipse cx="553" cy="356" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 553 356)"/>
+  <ellipse cx="535" cy="338" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 535 338)"/>
+  <ellipse cx="553" cy="332" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 553 332)"/>
+  <circle cx="550" cy="374" r="6.5" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="590" y1="410" x2="590" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <ellipse cx="581" cy="386" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 581 386)"/>
+  <ellipse cx="599" cy="380" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 599 380)"/>
+  <ellipse cx="581" cy="362" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 581 362)"/>
+  <ellipse cx="599" cy="356" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 599 356)"/>
+  <ellipse cx="581" cy="338" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 581 338)"/>
+  <ellipse cx="599" cy="332" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 599 332)"/>
+  <line x1="636" y1="410" x2="636" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <ellipse cx="627" cy="386" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 627 386)"/>
+  <ellipse cx="645" cy="380" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 645 380)"/>
+  <ellipse cx="627" cy="362" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 627 362)"/>
+  <ellipse cx="645" cy="356" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 645 356)"/>
+  <ellipse cx="627" cy="338" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 627 338)"/>
+  <ellipse cx="645" cy="332" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 645 332)"/>
+  <circle cx="642" cy="374" r="6.5" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <circle cx="629" cy="360.5" r="5.5" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="682" y1="410" x2="682" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <ellipse cx="673" cy="386" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 673 386)"/>
+  <ellipse cx="691" cy="380" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 691 380)"/>
+  <ellipse cx="673" cy="362" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 673 362)"/>
+  <ellipse cx="691" cy="356" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 691 356)"/>
+  <ellipse cx="673" cy="338" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 673 338)"/>
+  <ellipse cx="691" cy="332" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 691 332)"/>
+  <line x1="728" y1="410" x2="728" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <ellipse cx="719" cy="386" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 719 386)"/>
+  <ellipse cx="737" cy="380" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 737 380)"/>
+  <ellipse cx="719" cy="362" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 719 362)"/>
+  <ellipse cx="737" cy="356" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 737 356)"/>
+  <ellipse cx="719" cy="338" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 719 338)"/>
+  <ellipse cx="737" cy="332" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 737 332)"/>
+  <circle cx="734" cy="374" r="6.5" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="774" y1="410" x2="774" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <ellipse cx="765" cy="386" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 765 386)"/>
+  <ellipse cx="783" cy="380" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 783 380)"/>
+  <ellipse cx="765" cy="362" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 765 362)"/>
+  <ellipse cx="783" cy="356" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 783 356)"/>
+  <ellipse cx="765" cy="338" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 765 338)"/>
+  <ellipse cx="783" cy="332" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 783 332)"/>
+  <circle cx="767" cy="360.5" r="5.5" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="820" y1="410" x2="820" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <ellipse cx="811" cy="386" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 811 386)"/>
+  <ellipse cx="829" cy="380" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 829 380)"/>
+  <ellipse cx="811" cy="362" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 811 362)"/>
+  <ellipse cx="829" cy="356" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 829 356)"/>
+  <ellipse cx="811" cy="338" rx="10" ry="5" fill="#2b8a3e" transform="rotate(-25 811 338)"/>
+  <ellipse cx="829" cy="332" rx="10" ry="5" fill="#2b8a3e" transform="rotate(25 829 332)"/>
+  <circle cx="826" cy="374" r="6.5" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="374" y1="392" x2="374" y2="326.5" stroke="#2b8a3e" stroke-width="3.46" stroke-linecap="butt"/>
+  <ellipse cx="366.5" cy="372.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 366.5 372.5)"/>
+  <ellipse cx="381.5" cy="367.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 381.5 367.5)"/>
+  <ellipse cx="366.5" cy="352.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 366.5 352.5)"/>
+  <ellipse cx="381.5" cy="347.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 381.5 347.5)"/>
+  <ellipse cx="366.5" cy="333" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 366.5 333)"/>
+  <ellipse cx="381.5" cy="328" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 381.5 328)"/>
+  <line x1="416" y1="392" x2="416" y2="326.5" stroke="#2b8a3e" stroke-width="3.46" stroke-linecap="butt"/>
+  <ellipse cx="408.5" cy="372.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 408.5 372.5)"/>
+  <ellipse cx="423.5" cy="367.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 423.5 367.5)"/>
+  <ellipse cx="408.5" cy="352.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 408.5 352.5)"/>
+  <ellipse cx="423.5" cy="347.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 423.5 347.5)"/>
+  <ellipse cx="408.5" cy="333" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 408.5 333)"/>
+  <ellipse cx="423.5" cy="328" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 423.5 328)"/>
+  <circle cx="421" cy="362.5" r="5.33" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="458" y1="392" x2="458" y2="326.5" stroke="#2b8a3e" stroke-width="3.46" stroke-linecap="butt"/>
+  <ellipse cx="450.5" cy="372.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 450.5 372.5)"/>
+  <ellipse cx="465.5" cy="367.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 465.5 367.5)"/>
+  <ellipse cx="450.5" cy="352.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 450.5 352.5)"/>
+  <ellipse cx="465.5" cy="347.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 465.5 347.5)"/>
+  <ellipse cx="450.5" cy="333" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 450.5 333)"/>
+  <ellipse cx="465.5" cy="328" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 465.5 328)"/>
+  <circle cx="452.5" cy="351.5" r="4.51" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="500" y1="392" x2="500" y2="326.5" stroke="#2b8a3e" stroke-width="3.46" stroke-linecap="butt"/>
+  <ellipse cx="492.5" cy="372.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 492.5 372.5)"/>
+  <ellipse cx="507.5" cy="367.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 507.5 367.5)"/>
+  <ellipse cx="492.5" cy="352.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 492.5 352.5)"/>
+  <ellipse cx="507.5" cy="347.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 507.5 347.5)"/>
+  <ellipse cx="492.5" cy="333" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 492.5 333)"/>
+  <ellipse cx="507.5" cy="328" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 507.5 328)"/>
+  <circle cx="505" cy="362.5" r="5.33" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="542" y1="392" x2="542" y2="326.5" stroke="#2b8a3e" stroke-width="3.46" stroke-linecap="butt"/>
+  <ellipse cx="534.5" cy="372.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 534.5 372.5)"/>
+  <ellipse cx="549.5" cy="367.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 549.5 367.5)"/>
+  <ellipse cx="534.5" cy="352.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 534.5 352.5)"/>
+  <ellipse cx="549.5" cy="347.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 549.5 347.5)"/>
+  <ellipse cx="534.5" cy="333" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 534.5 333)"/>
+  <ellipse cx="549.5" cy="328" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 549.5 328)"/>
+  <line x1="584" y1="392" x2="584" y2="326.5" stroke="#2b8a3e" stroke-width="3.46" stroke-linecap="butt"/>
+  <ellipse cx="576.5" cy="372.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 576.5 372.5)"/>
+  <ellipse cx="591.5" cy="367.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 591.5 367.5)"/>
+  <ellipse cx="576.5" cy="352.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 576.5 352.5)"/>
+  <ellipse cx="591.5" cy="347.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 591.5 347.5)"/>
+  <ellipse cx="576.5" cy="333" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 576.5 333)"/>
+  <ellipse cx="591.5" cy="328" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 591.5 328)"/>
+  <circle cx="589" cy="362.5" r="5.33" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <circle cx="578.5" cy="351.5" r="4.51" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="626" y1="392" x2="626" y2="326.5" stroke="#2b8a3e" stroke-width="3.46" stroke-linecap="butt"/>
+  <ellipse cx="618.5" cy="372.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 618.5 372.5)"/>
+  <ellipse cx="633.5" cy="367.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 633.5 367.5)"/>
+  <ellipse cx="618.5" cy="352.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 618.5 352.5)"/>
+  <ellipse cx="633.5" cy="347.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 633.5 347.5)"/>
+  <ellipse cx="618.5" cy="333" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 618.5 333)"/>
+  <ellipse cx="633.5" cy="328" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 633.5 328)"/>
+  <line x1="668" y1="392" x2="668" y2="326.5" stroke="#2b8a3e" stroke-width="3.46" stroke-linecap="butt"/>
+  <ellipse cx="660.5" cy="372.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 660.5 372.5)"/>
+  <ellipse cx="675.5" cy="367.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 675.5 367.5)"/>
+  <ellipse cx="660.5" cy="352.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 660.5 352.5)"/>
+  <ellipse cx="675.5" cy="347.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 675.5 347.5)"/>
+  <ellipse cx="660.5" cy="333" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 660.5 333)"/>
+  <ellipse cx="675.5" cy="328" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 675.5 328)"/>
+  <circle cx="673" cy="362.5" r="5.33" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="710" y1="392" x2="710" y2="326.5" stroke="#2b8a3e" stroke-width="3.46" stroke-linecap="butt"/>
+  <ellipse cx="702.5" cy="372.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 702.5 372.5)"/>
+  <ellipse cx="717.5" cy="367.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 717.5 367.5)"/>
+  <ellipse cx="702.5" cy="352.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 702.5 352.5)"/>
+  <ellipse cx="717.5" cy="347.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 717.5 347.5)"/>
+  <ellipse cx="702.5" cy="333" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 702.5 333)"/>
+  <ellipse cx="717.5" cy="328" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 717.5 328)"/>
+  <circle cx="704.5" cy="351.5" r="4.51" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="752" y1="392" x2="752" y2="326.5" stroke="#2b8a3e" stroke-width="3.46" stroke-linecap="butt"/>
+  <ellipse cx="744.5" cy="372.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 744.5 372.5)"/>
+  <ellipse cx="759.5" cy="367.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 759.5 367.5)"/>
+  <ellipse cx="744.5" cy="352.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 744.5 352.5)"/>
+  <ellipse cx="759.5" cy="347.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 759.5 347.5)"/>
+  <ellipse cx="744.5" cy="333" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 744.5 333)"/>
+  <ellipse cx="759.5" cy="328" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 759.5 328)"/>
+  <circle cx="757" cy="362.5" r="5.33" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="794" y1="392" x2="794" y2="326.5" stroke="#2b8a3e" stroke-width="3.46" stroke-linecap="butt"/>
+  <ellipse cx="786.5" cy="372.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 786.5 372.5)"/>
+  <ellipse cx="801.5" cy="367.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 801.5 367.5)"/>
+  <ellipse cx="786.5" cy="352.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 786.5 352.5)"/>
+  <ellipse cx="801.5" cy="347.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 801.5 347.5)"/>
+  <ellipse cx="786.5" cy="333" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 786.5 333)"/>
+  <ellipse cx="801.5" cy="328" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 801.5 328)"/>
+  <line x1="836" y1="392" x2="836" y2="326.5" stroke="#2b8a3e" stroke-width="3.46" stroke-linecap="butt"/>
+  <ellipse cx="828.5" cy="372.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 828.5 372.5)"/>
+  <ellipse cx="843.5" cy="367.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 843.5 367.5)"/>
+  <ellipse cx="828.5" cy="352.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 828.5 352.5)"/>
+  <ellipse cx="843.5" cy="347.5" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 843.5 347.5)"/>
+  <ellipse cx="828.5" cy="333" rx="8" ry="4" fill="#2b8a3e" transform="rotate(-25 828.5 333)"/>
+  <ellipse cx="843.5" cy="328" rx="8" ry="4" fill="#2b8a3e" transform="rotate(25 843.5 328)"/>
+  <circle cx="841" cy="362.5" r="5.33" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <circle cx="830.5" cy="351.5" r="4.51" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="388" y1="378" x2="388" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="382" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 382 362)"/>
+  <ellipse cx="394" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 394 358)"/>
+  <ellipse cx="382" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 382 346.5)"/>
+  <ellipse cx="394" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 394 342.5)"/>
+  <ellipse cx="382" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 382 330.5)"/>
+  <ellipse cx="394" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 394 326.5)"/>
+  <circle cx="392" cy="354" r="4.29" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="426" y1="378" x2="426" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="420" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 420 362)"/>
+  <ellipse cx="432" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 432 358)"/>
+  <ellipse cx="420" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 420 346.5)"/>
+  <ellipse cx="432" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 432 342.5)"/>
+  <ellipse cx="420" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 420 330.5)"/>
+  <ellipse cx="432" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 432 326.5)"/>
+  <circle cx="421.5" cy="345.5" r="3.63" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="464" y1="378" x2="464" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="458" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 458 362)"/>
+  <ellipse cx="470" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 470 358)"/>
+  <ellipse cx="458" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 458 346.5)"/>
+  <ellipse cx="470" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 470 342.5)"/>
+  <ellipse cx="458" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 458 330.5)"/>
+  <ellipse cx="470" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 470 326.5)"/>
+  <circle cx="468" cy="354" r="4.29" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="502" y1="378" x2="502" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="496" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 496 362)"/>
+  <ellipse cx="508" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 508 358)"/>
+  <ellipse cx="496" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 496 346.5)"/>
+  <ellipse cx="508" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 508 342.5)"/>
+  <ellipse cx="496" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 496 330.5)"/>
+  <ellipse cx="508" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 508 326.5)"/>
+  <line x1="540" y1="378" x2="540" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="534" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 534 362)"/>
+  <ellipse cx="546" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 546 358)"/>
+  <ellipse cx="534" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 534 346.5)"/>
+  <ellipse cx="546" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 546 342.5)"/>
+  <ellipse cx="534" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 534 330.5)"/>
+  <ellipse cx="546" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 546 326.5)"/>
+  <circle cx="544" cy="354" r="4.29" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <circle cx="535.5" cy="345.5" r="3.63" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="578" y1="378" x2="578" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="572" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 572 362)"/>
+  <ellipse cx="584" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 584 358)"/>
+  <ellipse cx="572" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 572 346.5)"/>
+  <ellipse cx="584" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 584 342.5)"/>
+  <ellipse cx="572" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 572 330.5)"/>
+  <ellipse cx="584" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 584 326.5)"/>
+  <line x1="616" y1="378" x2="616" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="610" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 610 362)"/>
+  <ellipse cx="622" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 622 358)"/>
+  <ellipse cx="610" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 610 346.5)"/>
+  <ellipse cx="622" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 622 342.5)"/>
+  <ellipse cx="610" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 610 330.5)"/>
+  <ellipse cx="622" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 622 326.5)"/>
+  <circle cx="620" cy="354" r="4.29" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="654" y1="378" x2="654" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="648" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 648 362)"/>
+  <ellipse cx="660" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 660 358)"/>
+  <ellipse cx="648" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 648 346.5)"/>
+  <ellipse cx="660" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 660 342.5)"/>
+  <ellipse cx="648" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 648 330.5)"/>
+  <ellipse cx="660" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 660 326.5)"/>
+  <circle cx="649.5" cy="345.5" r="3.63" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="692" y1="378" x2="692" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="686" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 686 362)"/>
+  <ellipse cx="698" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 698 358)"/>
+  <ellipse cx="686" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 686 346.5)"/>
+  <ellipse cx="698" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 698 342.5)"/>
+  <ellipse cx="686" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 686 330.5)"/>
+  <ellipse cx="698" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 698 326.5)"/>
+  <circle cx="696" cy="354" r="4.29" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="730" y1="378" x2="730" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="724" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 724 362)"/>
+  <ellipse cx="736" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 736 358)"/>
+  <ellipse cx="724" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 724 346.5)"/>
+  <ellipse cx="736" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 736 342.5)"/>
+  <ellipse cx="724" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 724 330.5)"/>
+  <ellipse cx="736" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 736 326.5)"/>
+  <line x1="768" y1="378" x2="768" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="762" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 762 362)"/>
+  <ellipse cx="774" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 774 358)"/>
+  <ellipse cx="762" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 762 346.5)"/>
+  <ellipse cx="774" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 774 342.5)"/>
+  <ellipse cx="762" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 762 330.5)"/>
+  <ellipse cx="774" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 774 326.5)"/>
+  <circle cx="772" cy="354" r="4.29" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <circle cx="763.5" cy="345.5" r="3.63" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <line x1="806" y1="378" x2="806" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="800" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 800 362)"/>
+  <ellipse cx="812" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 812 358)"/>
+  <ellipse cx="800" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 800 346.5)"/>
+  <ellipse cx="812" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 812 342.5)"/>
+  <ellipse cx="800" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 800 330.5)"/>
+  <ellipse cx="812" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 812 326.5)"/>
+  <line x1="844" y1="378" x2="844" y2="325" stroke="#2b8a3e" stroke-width="2.98" stroke-linecap="butt"/>
+  <ellipse cx="838" cy="362" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 838 362)"/>
+  <ellipse cx="850" cy="358" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 850 358)"/>
+  <ellipse cx="838" cy="346.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 838 346.5)"/>
+  <ellipse cx="850" cy="342.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 850 342.5)"/>
+  <ellipse cx="838" cy="330.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(-25 838 330.5)"/>
+  <ellipse cx="850" cy="326.5" rx="6.5" ry="3.5" fill="#2b8a3e" transform="rotate(25 850 326.5)"/>
+  <circle cx="848" cy="354" r="4.29" fill="#c92a2a" stroke="#1f2933" stroke-width="1"/>
+  <rect x="340" y="410" width="520" height="8" rx="2" fill="#b8622d" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="365" y="392" width="470" height="8" rx="2" fill="#b8622d" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="385" y="378" width="430" height="8" rx="2" fill="#b8622d" stroke="#1f2933" stroke-width="1.5"/>
+  <line x1="330" y1="440" x2="330" y2="270" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="420" y1="440" x2="420" y2="236.5" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="510" y1="440" x2="510" y2="203.5" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="600" y1="440" x2="600" y2="170" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="690" y1="440" x2="690" y2="203.5" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="780" y1="440" x2="780" y2="236.5" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="870" y1="440" x2="870" y2="270" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="330" y1="270" x2="870" y2="270" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="330" y1="355" x2="870" y2="355" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M330,270 L600,170 L870,270" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="6"/>
+  <path d="M330,440 V270 L600,170 L870,270 V440 Z" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M324,274 L600,164 L876,274 L866,278 L600,174 L334,278 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <rect x="320" y="440" width="560" height="10" rx="2" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <rect x="120" y="330" width="150" height="110" fill="#c92a2a" stroke="#1f2933" stroke-width="3"/>
+  <line x1="134" y1="333" x2="134" y2="437" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="148" y1="333" x2="148" y2="437" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="162" y1="333" x2="162" y2="437" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="176" y1="333" x2="176" y2="437" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="190" y1="333" x2="190" y2="437" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="204" y1="333" x2="204" y2="437" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="218" y1="333" x2="218" y2="437" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="232" y1="333" x2="232" y2="437" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="246" y1="333" x2="246" y2="437" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <rect x="120" y="330" width="10" height="110" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <rect x="260" y="330" width="10" height="110" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M100,330 L195,269.5 L290,330 Z" fill="#ffffff" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M100,330 L195,269.5 L290,330 l-8,8 L195,281.5 L108,338 Z" fill="#a5d8ff" stroke-linejoin="round"/>
+  <rect x="150" y="361" width="40" height="44" fill="#eef5f9" stroke="#ffffff" stroke-width="5"/>
+  <rect x="150" y="361" width="40" height="44" fill="none" stroke="#1f2933" stroke-width="2"/>
+  <line x1="170" y1="361" x2="170" y2="405" stroke="#ffffff" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M0,520 Q300,480 600,500 T1200,505 V600 H0 Z" fill="#ffffff" stroke-linejoin="round" fill-opacity="0.8"/>
+</svg></figure><iframe data-src="fy9-moderni-sim-fy8-9.html" title="Sattuma ja puoliintumisaika"></iframe></div><aside class="notes"><p>Katkoviiva ennustaa 100 ydintä hetkellä 40 s. Arvaa, onko jäljellä täsmälleen 100. Vertaa pientä ja suurta ydinmäärää ja toista arvonta.</p></aside></section>
+<section class="slide k-muisti k-teoria" id="sateily"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Teoria</span><h2>Säteily ja annos</h2></header><div class="cols c46"><div class="stack"><div class="math key">$$D = \frac{E}{m}, \quad H = w_\text{R} D$$</div><p class="f"><span class="nw">$w_\text{R}$:</span> alfa <span class="nw">$20$,</span> beeta ja gamma <span class="nw">$1$.</span></p><div class="math f">$$I = I_0 e^{-\mu x}$$</div><p class="f">Vaimenemislaki koskee gamma- ja röntgensäteilyä.</p><p class="f">Säteilyltä suojaudutaan <b>ajalla</b>, <b>etäisyydellä</b> ja <b>suojalla</b>.</p><dl class="sym long f"><div><dt>$\dot{H}$</dt><dd>annosnopeus ($\text{Sv/h}$)</dd></div></dl></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 420" role="img" aria-label="Pistemäinen lähde ja mittari etäisyydellä r ja etäisyydellä kaksi r." style="max-width:100%;font-size:38px">
+  <circle cx="70" cy="180" r="30" fill="#e8590c" stroke="#1f2933" stroke-width="4"/>
+  <line x1="108.5" y1="163" x2="230" y2="109" stroke="#e8590c" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M243.5,102.5 L232,116 L226,102.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="111.5" y1="174" x2="243.5" y2="155.5" stroke="#e8590c" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M258,153.5 L243.5,163 L241.5,148.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="111.5" y1="186" x2="243.5" y2="204.5" stroke="#e8590c" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M258,206.5 L241.5,211.5 L243.5,197 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="108.5" y1="197" x2="230" y2="251" stroke="#e8590c" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M243.5,257.5 L226,257.5 L232,244 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <rect x="278" y="140" width="44" height="80" rx="8" fill="#c4ccd4" stroke="#1f2933" stroke-width="4"/>
+  <foreignObject x="220" y="71" width="160" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\dot{H}_1$</div></foreignObject>
+  <rect x="508" y="140" width="44" height="80" rx="8" fill="#c4ccd4" stroke="#1f2933" stroke-width="4"/>
+  <foreignObject x="450" y="71" width="160" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\dot{H}_2$</div></foreignObject>
+  <line x1="70" y1="300" x2="300" y2="300" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="70" y1="286" x2="70" y2="314" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="300" y1="286" x2="300" y2="314" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="145" y="248" width="80" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$r$</div></foreignObject>
+  <line x1="70" y1="370" x2="530" y2="370" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="70" y1="356" x2="70" y2="384" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="530" y1="356" x2="530" y2="384" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="260" y="318" width="80" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$2r$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-muisti k-teoria" id="tunnista"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Teoria</span><h2>Mistä tunnistan, mitä tarvitsen?</h2></header><div class="stack one"><figure class="fig"><svg class="sfig" viewBox="0 0 1200 688" role="img" aria-label="Tunnistuskaavio: mitä tehtävä kertoo ja mitä käytetään." style="max-width:100%;font-size:34px">
+  <rect x="8" y="12" width="560" height="80" rx="14" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <foreignObject x="28" y="31.5" width="530" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{valo irrottaa elektroneja}$</div></foreignObject>
+  <line x1="580" y1="52" x2="617" y2="52" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M636,52 L616,61 L616,43 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="646" y="12" width="540" height="80" rx="14" fill="#b2f2bb" stroke="#2b8a3e" stroke-width="3"/>
+  <foreignObject x="668" y="31.5" width="510" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$hf = W + E_\text{k,max}$</div></foreignObject>
+  <rect x="8" y="108" width="560" height="80" rx="14" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <foreignObject x="28" y="127.5" width="530" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{spektriviiva ja energiatasot}$</div></foreignObject>
+  <line x1="580" y1="148" x2="617" y2="148" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M636,148 L616,157 L616,139 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="646" y="108" width="540" height="80" rx="14" fill="#b2f2bb" stroke="#2b8a3e" stroke-width="3"/>
+  <foreignObject x="668" y="127.5" width="510" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$hf = E_\text{y} - E_\text{a}$</div></foreignObject>
+  <rect x="8" y="204" width="560" height="80" rx="14" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <foreignObject x="28" y="223.5" width="530" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{puoliintumisaika, aktiivisuus}$</div></foreignObject>
+  <line x1="580" y1="244" x2="617" y2="244" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M636,244 L616,253 L616,235 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="646" y="204" width="540" height="80" rx="14" fill="#b2f2bb" stroke="#2b8a3e" stroke-width="3"/>
+  <foreignObject x="668" y="203" width="510" height="82" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$A = A_0 \left(\frac{1}{2}\right)^{t/T_{1/2}}$</div></foreignObject>
+  <rect x="8" y="300" width="560" height="80" rx="14" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <foreignObject x="28" y="319.5" width="530" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{ydinreaktion massat annettu}$</div></foreignObject>
+  <line x1="580" y1="340" x2="617" y2="340" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M636,340 L616,349 L616,331 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="646" y="300" width="540" height="80" rx="14" fill="#b2f2bb" stroke="#2b8a3e" stroke-width="3"/>
+  <foreignObject x="668" y="319.5" width="510" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$E = \Delta m\,c^2$</div></foreignObject>
+  <rect x="8" y="396" width="560" height="80" rx="14" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <foreignObject x="28" y="415.5" width="530" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{annos kudoksessa}$</div></foreignObject>
+  <line x1="580" y1="436" x2="617" y2="436" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M636,436 L616,445 L616,427 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="646" y="396" width="540" height="80" rx="14" fill="#b2f2bb" stroke="#2b8a3e" stroke-width="3"/>
+  <foreignObject x="668" y="395" width="510" height="82" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$D = \frac{E}{m},\ \ H = w_\text{R}D$</div></foreignObject>
+  <rect x="8" y="492" width="560" height="80" rx="14" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <foreignObject x="28" y="511.5" width="530" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{gammasäteilyn suojan paksuus}$</div></foreignObject>
+  <line x1="580" y1="532" x2="617" y2="532" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M636,532 L616,541 L616,523 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="646" y="492" width="540" height="80" rx="14" fill="#b2f2bb" stroke="#2b8a3e" stroke-width="3"/>
+  <foreignObject x="668" y="511.5" width="510" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$I = I_0 e^{-\mu x}$</div></foreignObject>
+  <rect x="8" y="588" width="560" height="80" rx="14" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <foreignObject x="28" y="607.5" width="530" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{etäisyys pistelähteestä}$</div></foreignObject>
+  <line x1="580" y1="628" x2="617" y2="628" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M636,628 L616,637 L616,619 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="646" y="588" width="540" height="80" rx="14" fill="#b2f2bb" stroke="#2b8a3e" stroke-width="3"/>
+  <foreignObject x="668" y="587" width="510" height="82" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\dot{H}_2 = \dot{H}_1 \left(\frac{r_1}{r_2}\right)^2$</div></foreignObject>
+</svg></figure></div></div><aside class="notes"><p>Kysy ensin: mitä yksi hiukkanen tekee? Vasta sitten lasketaan, kuinka monta niitä on.</p></aside></section>
+<section class="slide k-ennusta" id="virhe-taso"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Virhe 1: onko fotonin energia <span class="nw">$1{,}51\,\text{eV}$?</span></h2></header><div class="cols c46"><div class="stack"><p>”Vetyatomi siirtyy tasolta $3$ tasolle <span class="nw">$2$,</span> joten fotonin energia on <span class="nw">$1{,}51\,\text{eV}$.”</span> Mikä on vialla?</p><p class="f">Fotonin energia on tasojen <b>erotus</b>:</p><div class="math key f">$$hf = E_3 - E_2 = 1{,}89\,\text{eV}$$</div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="Vetyatomin energiatasot yksi, kaksi ja kolme, ja siirtymässä tasolta kolme tasolle kaksi lähtevä fotoni." style="max-width:100%;font-size:38px">
+  <line x1="110" y1="60" x2="330" y2="60" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <foreignObject x="-56" y="39.5" width="150" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:34px">$n = 3$</div></foreignObject>
+  <foreignObject x="350" y="39.5" width="190" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$-1{,}51\,\text{eV}$</div></foreignObject>
+  <line x1="110" y1="112" x2="330" y2="112" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <foreignObject x="-56" y="91.5" width="150" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:34px">$n = 2$</div></foreignObject>
+  <foreignObject x="350" y="91.5" width="190" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$-3{,}40\,\text{eV}$</div></foreignObject>
+  <line x1="110" y1="390" x2="330" y2="390" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <foreignObject x="-56" y="369.5" width="150" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:34px">$n = 1$</div></foreignObject>
+  <foreignObject x="350" y="369.5" width="190" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$-13{,}6\,\text{eV}$</div></foreignObject>
+  <line x1="180" y1="64" x2="180" y2="83" stroke="#c92a2a" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M180,108 L168.5,82 L191.5,82 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M230.0,130.0 L231.4,135.7 L233.1,140.7 L235.3,144.6 L238.2,146.9 L241.8,147.6 L246.2,146.7 L251.1,144.7 L256.3,142.0 L261.5,139.3 L266.4,137.3 L270.8,136.4 L274.5,137.1 L277.4,139.4 L279.6,143.3 L281.2,148.3 L282.6,154.0 L284.0,159.7 L285.7,164.7 L287.9,168.6 L290.8,170.9 L294.5,171.6 L298.8,170.7 L303.8,168.7 L308.9,166.0 L314.1,163.3 L319.0,161.3 L323.4,160.4 L327.1,161.1 L330.0,163.4 L332.2,167.3 L333.9,172.3 L335.3,178.0 L336.6,183.7 L338.3,188.7 L340.5,192.6 L343.4,194.9 L347.1,195.6 L351.5,194.7 L356.4,192.7 L361.6,190.0 L366.8,187.3 L371.7,185.3 L376.1,184.4 L379.7,185.1 L382.6,187.4 L384.8,191.3 L386.5,196.3 L387.9,202.0 L389.3,207.7 L391.0,212.7 L393.2,216.6 L396.1,218.9 L399.7,219.6 L404.1,218.7 L409.0,216.7 L414.2,214.0 L419.4,211.4 L424.3,209.3 L428.7,208.4 L432.4,209.1 L435.3,211.4 L437.5,215.3 L439.1,220.4 L440.5,226.0 L441.9,231.7 L443.6,236.8 L445.8,240.6 L448.7,243.0 L452.4,243.6 L456.7,242.8 L461.7,240.7 L466.8,238.0 L472.0,235.4 L476.9,233.3 L481.3,232.5 L485.0,233.1 L487.9,235.5 L490.1,239.3 L491.8,244.4 L493.2,250.0" fill="none" stroke="#c92a2a" stroke-width="6" stroke-linejoin="round"/>
+  <line x1="487.5" y1="247.5" x2="494" y2="250.5" stroke="#c92a2a" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M515,260 L488.5,260 L497.5,240 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="500" y="263.5" width="90" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px;color:#c92a2a">$hf$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ennusta" id="virhe-puoli"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Virhe 2: montako ydintä jää?</h2></header><div class="cols c46"><div class="stack"><p>Näytteessä on $16$ ydintä. Kuinka monta on keskimäärin jäljellä kahden puoliintumisajan kuluttua?</p><p class="f"><b>Neljä.</b> Ensin <span class="nw">$16 \to 8$,</span> sitten <span class="nw">$8 \to 4$.</span></p><p class="f">Jokainen puoliintumisaika puolittaa <b>jäljellä olevan</b>. Hajoamislaki kuvaa suurta ydinjoukkoa.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="Kuusitoista radioaktiivista ydintä neljän rivissä." style="max-width:100%;font-size:38px">
+  <circle cx="150" cy="70" r="34" fill="#ffc078" stroke="#e8590c" stroke-width="5"/>
+  <circle cx="150" cy="170" r="34" fill="#ffc078" stroke="#e8590c" stroke-width="5"/>
+  <circle cx="150" cy="270" r="34" fill="#ffc078" stroke="#e8590c" stroke-width="5"/>
+  <circle cx="150" cy="370" r="34" fill="#ffc078" stroke="#e8590c" stroke-width="5"/>
+  <circle cx="250" cy="70" r="34" fill="#ffc078" stroke="#e8590c" stroke-width="5"/>
+  <circle cx="250" cy="170" r="34" fill="#ffc078" stroke="#e8590c" stroke-width="5"/>
+  <circle cx="250" cy="270" r="34" fill="#ffc078" stroke="#e8590c" stroke-width="5"/>
+  <circle cx="250" cy="370" r="34" fill="#ffc078" stroke="#e8590c" stroke-width="5"/>
+  <circle cx="350" cy="70" r="34" fill="#ffc078" stroke="#e8590c" stroke-width="5"/>
+  <circle cx="350" cy="170" r="34" fill="#ffc078" stroke="#e8590c" stroke-width="5"/>
+  <circle cx="350" cy="270" r="34" fill="#ffc078" stroke="#e8590c" stroke-width="5"/>
+  <circle cx="350" cy="370" r="34" fill="#ffc078" stroke="#e8590c" stroke-width="5"/>
+  <circle cx="450" cy="70" r="34" fill="#ffc078" stroke="#e8590c" stroke-width="5"/>
+  <circle cx="450" cy="170" r="34" fill="#ffc078" stroke="#e8590c" stroke-width="5"/>
+  <circle cx="450" cy="270" r="34" fill="#ffc078" stroke="#e8590c" stroke-width="5"/>
+  <circle cx="450" cy="370" r="34" fill="#ffc078" stroke="#e8590c" stroke-width="5"/>
+</svg></figure></div></div></div></section>
+<section class="slide k-ennusta" id="virhe-etaisyys"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Virhe 3: kaksinkertainen etäisyys</h2></header><div class="cols c46"><div class="stack"><p>Etäisyys pistemäiseen lähteeseen kaksinkertaistetaan. Mitä annosnopeudelle käy?</p><p class="f">Se pienenee <b>neljäsosaan</b>, koska säteily jakautuu nelinkertaiselle pallon pinnalle.</p><div class="math key f">$$\dot{H}_2 = \dot{H}_1 \left(\frac{r_1}{r_2}\right)^2$$</div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 420" role="img" aria-label="Pistemäinen lähde ja mittari etäisyydellä r ja etäisyydellä kaksi r." style="max-width:100%;font-size:38px">
+  <circle cx="70" cy="180" r="30" fill="#e8590c" stroke="#1f2933" stroke-width="4"/>
+  <line x1="108.5" y1="163" x2="230" y2="109" stroke="#e8590c" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M243.5,102.5 L232,116 L226,102.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="111.5" y1="174" x2="243.5" y2="155.5" stroke="#e8590c" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M258,153.5 L243.5,163 L241.5,148.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="111.5" y1="186" x2="243.5" y2="204.5" stroke="#e8590c" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M258,206.5 L241.5,211.5 L243.5,197 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="108.5" y1="197" x2="230" y2="251" stroke="#e8590c" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M243.5,257.5 L226,257.5 L232,244 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <rect x="278" y="140" width="44" height="80" rx="8" fill="#c4ccd4" stroke="#1f2933" stroke-width="4"/>
+  <foreignObject x="220" y="71" width="160" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\dot{H}_1$</div></foreignObject>
+  <rect x="508" y="140" width="44" height="80" rx="8" fill="#c4ccd4" stroke="#1f2933" stroke-width="4"/>
+  <foreignObject x="450" y="71" width="160" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\dot{H}_2 = \,?$</div></foreignObject>
+  <line x1="70" y1="300" x2="300" y2="300" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="70" y1="286" x2="70" y2="314" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="300" y1="286" x2="300" y2="314" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="145" y="248" width="80" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$r$</div></foreignObject>
+  <line x1="70" y1="370" x2="530" y2="370" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="70" y1="356" x2="70" y2="384" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="530" y1="356" x2="530" y2="384" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="260" y="318" width="80" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$2r$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-esim" id="esim"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Esimerkki</span><h2>Merkkiaine sairaalassa</h2></header><div class="cols c46"><div class="stack"><p>Teknetium-99m-näytteen aktiivisuus on aluksi <span class="nw">$500\,\text{MBq}$,</span> ja puoliintumisaika on <span class="nw">$6{,}0\,\text{h}$.</span></p><p><b>a)</b> Kuinka suuri on aktiivisuus $15\,\text{h}$ kuluttua?</p><p><b>b)</b> Kuinka monta teknetium-99m-ydintä näytteessä on aluksi?</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="Lyijysuojuksessa oleva näyteampulli: aktiivisuus alussa 500 megabecquereliä, puoliintumisaika 6,0 tuntia." style="max-width:100%;font-size:38px">
+  <rect x="180" y="130" width="240" height="240" rx="14" fill="#c4ccd4" stroke="#1f2933" stroke-width="4"/>
+  <rect x="260" y="70" width="80" height="230" rx="16" fill="#d0e6fb" stroke="#1f2933" stroke-width="4"/>
+  <rect x="250" y="46" width="100" height="40" rx="8" fill="#8a96a3" stroke="#1f2933" stroke-width="4"/>
+  <rect x="266" y="200" width="68" height="94" fill="#ffc078"/>
+  <foreignObject x="30" y="386" width="540" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$A_0 = 500\,\text{MBq},\ T_{1/2} = 6{,}0\,\text{h}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ratk haspen" id="ratk"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Ratkaisu</span><h2>Ratkaisu: merkkiaine sairaalassa</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">Jokainen puoliintumisaika puolittaa aktiivisuuden</p><div class="math f">$$A = A_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}} = 500\,\text{MBq} \cdot \left(\tfrac{1}{2}\right)^{15\,\text{h}/6{,}0\,\text{h}}$$</div><div class="math f">$$A \approx 88\,\text{MBq}$$</div></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f">Aktiivisuus ja ytimien määrä: $A = \lambda N$</p><div class="math f">$$\lambda = \frac{\ln 2}{T_{1/2}} = \frac{\ln 2}{21\,600\,\text{s}} \approx 3{,}21 \cdot 10^{-5}\,\tfrac{1}{\text{s}}$$</div><div class="math f">$$N = \frac{A_0}{\lambda} = \frac{5{,}00 \cdot 10^{8}\,\text{Bq}}{3{,}21 \cdot 10^{-5}\,\tfrac{1}{\text{s}}} \approx 1{,}6 \cdot 10^{13}$$</div></div><div class="ans f"><span class="ans-l">Vastaus</span> <span class="ul2">$A \approx 88\,\text{MBq}$ ja $N \approx 1{,}6 \cdot 10^{13}$</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="Aktiivisuuden kuvaaja, jossa on merkitty piste hetkellä 15 tuntia." style="max-width:100%;font-size:36px">
+  <line x1="99" y1="360" x2="476" y2="360" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M488,360 L475,366 L475,354 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="100" y1="361" x2="100" y2="34" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M100,22 L106,35 L94,35 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="190" y1="360" x2="190" y2="367" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="176.5" y="362.5" width="27" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$6$</div></foreignObject>
+  <line x1="280" y1="360" x2="280" y2="367" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="257.5" y="362.5" width="45" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$12$</div></foreignObject>
+  <line x1="370" y1="360" x2="370" y2="367" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="347.5" y="362.5" width="45" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$18$</div></foreignObject>
+  <line x1="93" y1="304.5" x2="100" y2="304.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="24" y="283" width="64" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$100$</div></foreignObject>
+  <line x1="93" y1="221.5" x2="100" y2="221.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="24" y="200" width="64" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$250$</div></foreignObject>
+  <line x1="93" y1="83" x2="100" y2="83" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="24" y="61.5" width="64" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$500$</div></foreignObject>
+  <foreignObject x="63" y="358.5" width="27" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$0$</div></foreignObject>
+  <foreignObject x="494" y="338.5" width="102" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$t\,(\text{h})$</div></foreignObject>
+  <foreignObject x="114" y="6.5" width="139" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$A\,(\text{MBq})$</span></div></foreignObject>
+  <polyline points="100,83 103,89.5 106,95 108.5,101 111.5,106.5 114.5,112.5 117.5,117.5 120,123 123,128 126,133.5 129,138.5 131.5,143 134.5,148 137.5,152.5 140.5,157 143,161.5 146,166 149,170 152,174.5 154.5,178.5 157.5,182.5 160.5,186.5 163.5,190 166,194 169,197.5 172,201 175,204.5 178,208 180.5,211.5 183.5,214.5 186.5,217.5 189.5,221 192,224 195,227 198,230 201,232.5 203.5,235.5 206.5,238 209.5,241 212.5,243.5 215,246 218,248.5 221,251 224,253.5 226.5,255.5 229.5,258 232.5,260 235.5,262.5 238,264.5 241,266.5 244,268.5 247,270.5 250,272.5 252.5,274.5 255.5,276.5 258.5,278.5 261.5,280 264,282 267,283.5 270,285 273,287 275.5,288.5 278.5,290 281.5,291.5 284.5,293 287,294.5 290,296 293,297.5 296,299 298.5,300 301.5,301.5 304.5,302.5 307.5,304 310,305 313,306.5 316,307.5 319,308.5 322,310 324.5,311 327.5,312 330.5,313 333.5,314 336,315 339,316 342,317 345,318 347.5,319 350.5,320 353.5,320.5 356.5,321.5 359,322.5 362,323 365,324 368,325 370.5,325.5 373.5,326.5 376.5,327 379.5,328 382,328.5 385,329 388,330 391,330.5 394,331 396.5,332 399.5,332.5 402.5,333 405.5,333.5 408,334 411,335 414,335.5 417,336 419.5,336.5 422.5,337 425.5,337.5 428.5,338 431,338.5 434,339 437,339.5 440,340 442.5,340 445.5,340.5" fill="none" stroke="#e8590c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="325" y1="311" x2="325" y2="360" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="100" y1="311" x2="325" y2="311" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="325" cy="311" r="11" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="245" y="250" width="160" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$15\,\text{h}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Järkevyys: 15 h on 2,5 puoliintumisaikaa, joten aktiivisuus on 1/4:n (125 MBq) ja 1/8:n (62,5 MBq) välillä.</p></aside></section>
+<section class="slide k-ennusta" id="kasvivalo"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Miksi kasvivalo ei vaurioita DNA:ta?</h2></header><div class="cols c46"><div class="stack"><p>Kasvivalojen teho on kilowatteja, hammasröntgenin paljon pienempi. Kumpi voi ionisoida, ja miksi?</p><p class="f" data-f="x"><b>Röntgen.</b> Suurempi teho tuo vain enemmän samanlaisia fotoneja, eikä yksikään punainen fotoni irrota elektronia molekyylistä.</p><p class="f" data-f="x">Yksi röntgenfotoni kantaa yli $30\,000$-kertaisen energian.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="Fotonien energiat logaritmisella asteikolla ja veden ionisaatioenergia 12,6 elektronivolttia: kasvivalon ja röntgensäteilyn fotonit." style="max-width:100%;font-size:36px">
+  <line x1="40" y1="230" x2="569" y2="230" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M590,230 L568,240 L568,220 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="159.5" y1="60" x2="159.5" y2="255" stroke="#6b7480" stroke-width="4" stroke-linecap="butt" stroke-dasharray="12 8"/>
+  <foreignObject x="59.5" y="12.5" width="200" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$12{,}6\,\text{eV}$</div></foreignObject>
+  <foreignObject x="173.5" y="59.5" width="300" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{veden ionisaatio}$</div></foreignObject>
+  <foreignObject x="105" y="368.5" width="420" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{fotonin energia (log)}$</div></foreignObject>
+  <g class="f" data-f="x">
+  <circle cx="85" cy="230" r="16" fill="#c92a2a" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="492.5" cy="230" r="16" fill="#7048e8" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="-10" y="138.5" width="190" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px;color:#c92a2a">$1{,}9\,\text{eV}$</div></foreignObject>
+  <foreignObject x="-10" y="269.5" width="190" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\text{kasvivalo}$</div></foreignObject>
+  <foreignObject x="377.5" y="138.5" width="190" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px;color:#7048e8">$60\,\text{keV}$</div></foreignObject>
+  <foreignObject x="377.5" y="269.5" width="190" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#7048e8">$\text{röntgen}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div></section>
+<section class="slide k-ennusta" id="sidos"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Miksi sekä fissio että fuusio vapauttavat energiaa?</h2></header><div class="cols c46"><div class="stack"><p>Voimala halkaisee uraania, Aurinko yhdistää vetyä. Miten kumpikin voi vapauttaa energiaa?</p><p class="f" data-f="x">Kummassakin tuotteiden <b>sidosenergia nukleonia kohti</b> on suurempi.</p><p class="f" data-f="x">Tuotteiden massa on silloin pienempi: <span class="nw">$E = \Delta m\,c^2$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="Sidosenergia nukleonia kohti massaluvun funktiona: käyrä nousee jyrkästi, on suurimmillaan lähellä rautaa ja laskee loivasti. Nuolet: fuusio kevyistä ytimistä ja fissio raskaista ytimistä kohti huippua." style="max-width:100%;font-size:36px">
+  <line x1="79" y1="370" x2="536" y2="370" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M548,370 L535,376 L535,364 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="80" y1="371" x2="80" y2="34" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M80,22 L86,35 L74,35 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="178.5" y1="370" x2="178.5" y2="377" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="156" y="372.5" width="45" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$56$</div></foreignObject>
+  <line x1="493.5" y1="370" x2="493.5" y2="377" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="461.5" y="372.5" width="64" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$235$</div></foreignObject>
+  <line x1="73" y1="114" x2="80" y2="114" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="41" y="92.5" width="27" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$8$</div></foreignObject>
+  <foreignObject x="43" y="368.5" width="27" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$0$</div></foreignObject>
+  <foreignObject x="554" y="348.5" width="27" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$A$</div></foreignObject>
+  <foreignObject x="94" y="6.5" width="182" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$E_\text{B}/A\ (\text{MeV})$</span></div></foreignObject>
+  <polyline points="83.5,335 87,143 94,143 101,123.5 108,114 133,98 178.5,88.5 238.5,91.5 326.5,104.5 432,117 493.5,127" fill="none" stroke="#1f2933" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <g class="f" data-f="x">
+  <line x1="97.5" y1="242" x2="137.5" y2="169.5" stroke="#e8590c" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M150.5,146 L148,176.5 L126,164.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="476" y1="178" x2="335.5" y2="156.5" stroke="#e8590c" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M309,152.5 L338.5,144 L334.5,169 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="150.5" y="238" width="160" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:38px;color:#e8590c">$\text{fuusio}$</div></foreignObject>
+  <foreignObject x="317" y="193.5" width="160" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px;color:#e8590c">$\text{fissio}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div></section>
+<section class="slide k-muisti k-teoria" id="kooste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Teoria</span><h2>Kooste</h2></header><div class="cols c46"><div class="stack"><ul><li class="f"><b>Fotoni:</b> energian määrää taajuus, <span class="nw">$E = hf$.</span></li><li class="f"><b>Siirtymä:</b> fotonin energia on tasojen erotus.</li><li class="f"><b>Puoliintumisaika</b> puolittaa jäljellä olevan.</li><li class="f"><b>Ydinreaktio:</b> <span class="nw">$E = \Delta m\,c^2$.</span></li><li class="f"><b>Annos:</b> <span class="nw">$D = \frac{E}{m}$,</span> <span class="nw">$H = w_\text{R}D$.</span></li></ul></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="Hajoamattomien ytimien osuus puoliintumisaikojen funktiona: yhden jälkeen puolet, kahden jälkeen neljäsosa." style="max-width:100%;font-size:36px">
+  <line x1="99" y1="360" x2="476" y2="360" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M488,360 L475,366 L475,354 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="100" y1="361" x2="100" y2="34" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M100,22 L106,35 L94,35 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="206" y1="360" x2="206" y2="367" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="192.5" y="362.5" width="27" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$1$</div></foreignObject>
+  <line x1="312" y1="360" x2="312" y2="367" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="298.5" y="362.5" width="27" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$2$</div></foreignObject>
+  <line x1="417.5" y1="360" x2="417.5" y2="367" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="404" y="362.5" width="27" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$3$</div></foreignObject>
+  <line x1="93" y1="289.5" x2="100" y2="289.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="5" y="268" width="83" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$0{,}25$</div></foreignObject>
+  <line x1="93" y1="219" x2="100" y2="219" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="24" y="197.5" width="64" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$0{,}5$</div></foreignObject>
+  <line x1="93" y1="78" x2="100" y2="78" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="61" y="56.5" width="27" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$1$</div></foreignObject>
+  <foreignObject x="63" y="358.5" width="27" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$0$</div></foreignObject>
+  <foreignObject x="494" y="338.5" width="120" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$t/T_{1/2}$</div></foreignObject>
+  <foreignObject x="114" y="6.5" width="83" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$N/N_0$</span></div></foreignObject>
+  <polyline points="100,78 103,83.5 106,88.5 108.5,93.5 111.5,98.5 114.5,103.5 117.5,108.5 120,113 123,117.5 126,122 129,126.5 131.5,131 134.5,135 137.5,139.5 140.5,143.5 143,147.5 146,151.5 149,155.5 152,159.5 154.5,163 157.5,166.5 160.5,170.5 163.5,174 166,177.5 169,181 172,184 175,187.5 178,190.5 180.5,194 183.5,197 186.5,200 189.5,203 192,206 195,208.5 198,211.5 201,214.5 203.5,217 206.5,219.5 209.5,222.5 212.5,225 215,227.5 218,230 221,232.5 224,234.5 226.5,237 229.5,239.5 232.5,241.5 235.5,244 238,246 241,248 244,250 247,252.5 250,254.5 252.5,256 255.5,258 258.5,260 261.5,262 264,264 267,265.5 270,267.5 273,269 275.5,271 278.5,272.5 281.5,274 284.5,275.5 287,277.5 290,279 293,280.5 296,282 298.5,283.5 301.5,284.5 304.5,286 307.5,287.5 310,289 313,290 316,291.5 319,293 322,294 324.5,295 327.5,296.5 330.5,297.5 333.5,299 336,300 339,301 342,302 345,303 347.5,304.5 350.5,305.5 353.5,306.5 356.5,307.5 359,308.5 362,309.5 365,310.5 368,311 370.5,312 373.5,313 376.5,314 379.5,314.5 382,315.5 385,316.5 388,317 391,318 394,319 396.5,319.5 399.5,320.5 402.5,321 405.5,322 408,322.5 411,323 414,324 417,324.5 419.5,325 422.5,326 425.5,326.5 428.5,327 431,328 434,328.5 437,329 440,329.5 442.5,330 445.5,330.5" fill="none" stroke="#e8590c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="206" y1="219" x2="206" y2="360" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="100" y1="219" x2="206" y2="219" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="206" cy="219" r="10" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+  <line x1="312" y1="289.5" x2="312" y2="360" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="100" y1="289.5" x2="312" y2="289.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="312" cy="289.5" r="10" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+</svg></figure></div></div></div></section>
+</main></div></div>
+<noscript><p>Simulaatiot ja kaavat vaativat JavaScriptin.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+</body></html>

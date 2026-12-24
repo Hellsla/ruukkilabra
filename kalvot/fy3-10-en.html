@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | Ideal gas law (lesson slides)</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+<section class="slide dark k-title" id="otsikko"><div class="title-grid"><div><p class="eyebrow">FY3 · chapter 10</p><h1>Ideal gas law</h1><ul class="keys"><li>Amount of substance $n$ and the <b>mole</b></li><li>Equation of state $pV = nRT$</li><li>Pressure as <b>collisions of particles</b></li></ul><p class="penline"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg><span>= write it down</span></p></div><figure class="fig"><svg style="--ar:1.0000" class="sfig" viewBox="0 0 600 600" role="img" aria-label="A helium balloon rises, and an air balloon of the same size rests on the floor." style="max-width:100%;font-size:40px">
+  <rect x="0" y="0" width="600" height="600" rx="24" fill="#f6f1e3"/>
+  <rect x="0" y="510" width="600" height="90" fill="#f1dfb5"/>
+  <line x1="0" y1="510" x2="600" y2="510" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M185,319 Q59,265 65,160 Q74,37 185,34 Q296,37 305,160 Q311,265 185,319 Z" fill="#1971c2" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M170,337 L185,316 L200,337 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M110,130 Q119,76 167,61" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M185,337 C160,390 215,420 182,465" fill="none" stroke="#1f2933" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M418,492 Q292,438 298,333 Q307,210 418,207 Q529,210 538,333 Q544,438 418,492 Z" fill="#e9c98a" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M403,510 L418,489 L433,510 Z" fill="#e9c98a" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M343,303 Q352,249 400,234" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M418,510 C460,540 510,520 560,545" fill="none" stroke="#1f2933" stroke-width="3.5" stroke-linejoin="round"/>
+</svg></figure></div><aside class="notes"><p>Why is a helium balloon lighter than an air balloon of the same size? We return to this at the end of the lesson.</p></aside></section>
+<section class="slide k-ennusta" id="ennuste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Predict</span><h2>Which balloon has more particles?</h2></header><div class="cols c46"><div class="stack"><p>The balloons are the same size, and the pressure and temperature are the same.</p><p><b>A</b> The helium balloon</p><p><b>B</b> The air balloon</p><p><b>C</b> The same number</p><p><b>D</b> You cannot know without counting the particles</p><p class="f"><b>C.</b> There is the same number of particles. This can be worked out by weighing.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 520" role="img" aria-label="Two balloons of equal size, one with helium and the other with air. The volume, pressure and temperature are the same." style="max-width:100%;font-size:40px">
+  <path d="M150,324 Q24,270 30,165 Q39,42 150,39 Q261,42 270,165 Q276,270 150,324 Z" fill="#1971c2" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M135,342 L150,321 L165,342 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M75,135 Q84,81 132,66" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M150,342 q -14,14 0,24 t 0,20" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="30" y="395" width="240" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$\text{helium}$</div></foreignObject>
+  <path d="M450,324 Q324,270 330,165 Q339,42 450,39 Q561,42 570,165 Q576,270 450,324 Z" fill="#e9c98a" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M435,342 L450,321 L465,342 Z" fill="#e9c98a" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M375,135 Q384,81 432,66" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M450,342 q -14,14 0,24 t 0,20" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="330" y="395" width="240" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$\text{air}$</div></foreignObject>
+  <foreignObject x="50" y="463" width="500" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px;color:#6b7480">$\text{same }V,\ p \text{ and } T$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Everyone chooses and justifies to a partner before the reveal. B is common: the heavier one feels as if it contains more.</p></aside></section>
+<section class="slide k-tilanne" id="punnitus"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Investigate</span><h2>Weighing the same flask with four gases</h2></header><div class="cols c64"><div class="stack"><p>The molar mass $M$ is the mass of one mole. Calculate $m/M$ (invented example values).</p><ul><li>helium: <span class="nw">$0.83\,\text{g}$,</span> $4.00\,\text{g/mol}$</li><li>nitrogen: <span class="nw">$5.78\,\text{g}$,</span> $28.0\,\text{g/mol}$</li><li>air: <span class="nw">$6.02\,\text{g}$,</span> $29.0\,\text{g/mol}$</li><li>carbon dioxide: <span class="nw">$9.10\,\text{g}$,</span> $44.0\,\text{g/mol}$</li></ul><p class="f"><span class="nw">$\dfrac{m}{M}$:</span> <span class="nw">$0.2075$,</span> <span class="nw">$0.2064$,</span> $0.2076$ and $0.2068\,\text{mol}$</p><p class="f">Same <span class="nw">$p$,</span> $V$ and <span class="nw">$T$:</span> <b>the same number of moles</b>, whatever the gas.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 560" role="img" aria-label="A 5.00 litre glass flask on scales. The flask holds gas at a pressure of 101 kilopascals and a temperature of 20 degrees." style="max-width:100%;font-size:40px">
+  <foreignObject x="90" y="9" width="420" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$V = 5.00\,\textsf{l}$</div></foreignObject>
+  <foreignObject x="20" y="68" width="560" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$p = 101\,\text{kPa},\ \theta = 20\,{}^\circ\text{C}$</div></foreignObject>
+  <rect x="280" y="122" width="40" height="40" rx="4" fill="#c4ccd4" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="300" cy="290" r="135" fill="#eef5f9" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="319" cy="290" r="10" fill="#1971c2"/>
+  <circle cx="276" cy="312" r="10" fill="#1971c2"/>
+  <circle cx="303.5" cy="248" r="10" fill="#1971c2"/>
+  <circle cx="330.5" cy="329.5" r="10" fill="#1971c2"/>
+  <circle cx="244" cy="280.5" r="10" fill="#1971c2"/>
+  <circle cx="352.5" cy="256" r="10" fill="#1971c2"/>
+  <circle cx="282.5" cy="356" r="10" fill="#1971c2"/>
+  <circle cx="266" cy="225.5" r="10" fill="#1971c2"/>
+  <circle cx="373.5" cy="316" r="10" fill="#1971c2"/>
+  <circle cx="224.5" cy="322" r="10" fill="#1971c2"/>
+  <circle cx="336" cy="211.5" r="10" fill="#1971c2"/>
+  <circle cx="328" cy="376" r="10" fill="#1971c2"/>
+  <circle cx="218" cy="243.5" r="10" fill="#1971c2"/>
+  <circle cx="395.5" cy="268" r="10" fill="#1971c2"/>
+  <circle cx="242.5" cy="374" r="10" fill="#1971c2"/>
+  <circle cx="285" cy="186" r="10" fill="#1971c2"/>
+  <circle cx="384" cy="358.5" r="10" fill="#1971c2"/>
+  <rect x="170" y="424" width="260" height="16" rx="4" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <rect x="120" y="440" width="360" height="100" rx="14" fill="#c4ccd4" stroke="#1f2933" stroke-width="4"/>
+  <rect x="200" y="462" width="200" height="56" rx="8" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="205" y="466" width="190" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$m = \,?$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>The masses are invented example values with some scatter of weighing (about ±0.02 g). The flask was first weighed pumped empty.</p></aside></section>
+<section class="slide k-muisti haspen" id="ainemaara"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Amount of substance $n$</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p>The <b>amount of substance</b> $n$ tells how many <b>moles</b> of particles there are.</p><p class="f">$1\,\text{mol}$ is $6.022 \cdot 10^{23}$ particles.</p><div class="math key f">$$n = \frac{N}{N_\text{A}} = \frac{m}{M}$$</div><dl class="sym long f"><div><dt>$N$</dt><dd>number of particles</dd></div><div><dt>$N_\text{A}$</dt><dd>Avogadro constant $6.022 \cdot 10^{23}\,\tfrac{1}{\text{mol}}$</dd></div><div><dt>$m$</dt><dd>mass</dd></div><div><dt>$M$</dt><dd>molar mass (g/mol)</dd></div></dl></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 660" role="img" aria-label="Three containers of equal size, each with 1.00 mol of gas. The mass is 4.00 g for helium, 29.0 g for air and 44.0 g for carbon dioxide." style="max-width:100%;font-size:40px">
+  <rect x="20" y="10" width="170" height="170" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="60" cy="44" r="10" fill="#1971c2"/>
+  <circle cx="120" cy="38" r="10" fill="#1971c2"/>
+  <circle cx="162" cy="68" r="10" fill="#1971c2"/>
+  <circle cx="90" cy="92" r="10" fill="#1971c2"/>
+  <circle cx="146" cy="114" r="10" fill="#1971c2"/>
+  <circle cx="54" cy="136" r="10" fill="#1971c2"/>
+  <circle cx="114" cy="150" r="10" fill="#1971c2"/>
+  <circle cx="164" cy="152" r="10" fill="#1971c2"/>
+  <foreignObject x="230" y="31.5" width="360" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:44px">$\text{helium}$</div></foreignObject>
+  <foreignObject x="230" y="105" width="360" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:42px">$M = 4.00\,\text{g/mol}$</div></foreignObject>
+  <rect x="20" y="210" width="170" height="170" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="60" cy="244" r="13" fill="#6c757d"/>
+  <circle cx="120" cy="238" r="13" fill="#6c757d"/>
+  <circle cx="162" cy="268" r="13" fill="#6c757d"/>
+  <circle cx="90" cy="292" r="13" fill="#6c757d"/>
+  <circle cx="146" cy="314" r="13" fill="#6c757d"/>
+  <circle cx="54" cy="336" r="13" fill="#6c757d"/>
+  <circle cx="114" cy="350" r="13" fill="#6c757d"/>
+  <circle cx="164" cy="352" r="13" fill="#6c757d"/>
+  <foreignObject x="230" y="231.5" width="360" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:44px">$\text{air}$</div></foreignObject>
+  <foreignObject x="230" y="305" width="360" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:42px">$M = 29.0\,\text{g/mol}$</div></foreignObject>
+  <rect x="20" y="410" width="170" height="170" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="60" cy="444" r="15" fill="#b5652f"/>
+  <circle cx="120" cy="438" r="15" fill="#b5652f"/>
+  <circle cx="162" cy="468" r="15" fill="#b5652f"/>
+  <circle cx="90" cy="492" r="15" fill="#b5652f"/>
+  <circle cx="146" cy="514" r="15" fill="#b5652f"/>
+  <circle cx="54" cy="536" r="15" fill="#b5652f"/>
+  <circle cx="114" cy="550" r="15" fill="#b5652f"/>
+  <circle cx="164" cy="552" r="15" fill="#b5652f"/>
+  <foreignObject x="230" y="431.5" width="360" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:44px">$\text{carbon dioxide}$</div></foreignObject>
+  <foreignObject x="230" y="505" width="360" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:42px">$M = 44.0\,\text{g/mol}$</div></foreignObject>
+  <foreignObject x="5" y="607" width="590" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px;color:#6b7480">$\text{each }1.00\,\text{mol},\ \text{same }p, T$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ennusta" id="vakio"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>What number do the example values give?</h2></header><div class="cols c64"><div class="stack"><p>The mean amount of substance was <span class="nw">$n = 0.2071\,\text{mol}$.</span> Calculate the quotient <span class="nw">$pV/(nT)$.</span></p><div class="math f">$$\frac{pV}{nT} = \frac{101\,000\,\text{Pa} \cdot 0.00500\,\text{m}^3}{0.2071\,\text{mol} \cdot 293.15\,\text{K}}$$</div><div class="math f">$$\frac{pV}{nT} \approx 8.3\,\tfrac{\text{J}}{\text{mol}\cdot\text{K}}$$</div><p class="f">$n$ was almost the same for all the gases, so this number is also <b>the same for all of them</b>.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 520" role="img" aria-label="The same 5.00 litre glass flask: pressure 101,000 pascals, volume 0.00500 cubic metres, temperature 293.15 kelvins." style="max-width:100%;font-size:42px">
+  <rect x="280" y="20" width="40" height="40" rx="4" fill="#c4ccd4" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="300" cy="190" r="138" fill="#eef5f9" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="319" cy="190" r="10" fill="#6c757d"/>
+  <circle cx="275.5" cy="212.5" r="10" fill="#6c757d"/>
+  <circle cx="303.5" cy="147" r="10" fill="#6c757d"/>
+  <circle cx="331" cy="230" r="10" fill="#6c757d"/>
+  <circle cx="243" cy="180" r="10" fill="#6c757d"/>
+  <circle cx="353.5" cy="155.5" r="10" fill="#6c757d"/>
+  <circle cx="282.5" cy="257" r="10" fill="#6c757d"/>
+  <circle cx="265.5" cy="124" r="10" fill="#6c757d"/>
+  <circle cx="374.5" cy="216.5" r="10" fill="#6c757d"/>
+  <circle cx="223" cy="222.5" r="10" fill="#6c757d"/>
+  <circle cx="336.5" cy="110" r="10" fill="#6c757d"/>
+  <circle cx="328.5" cy="277.5" r="10" fill="#6c757d"/>
+  <circle cx="216.5" cy="143" r="10" fill="#6c757d"/>
+  <circle cx="397" cy="167.5" r="10" fill="#6c757d"/>
+  <circle cx="241.5" cy="275.5" r="10" fill="#6c757d"/>
+  <circle cx="284.5" cy="84" r="10" fill="#6c757d"/>
+  <circle cx="385.5" cy="260" r="10" fill="#6c757d"/>
+  <foreignObject x="40" y="343" width="520" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$p = 101\,000\,\text{Pa}$</div></foreignObject>
+  <foreignObject x="40" y="403" width="520" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$V = 0.00500\,\text{m}^3$</div></foreignObject>
+  <foreignObject x="40" y="463" width="520" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$T = 293.15\,\text{K}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Unit: Pa · m³ = J. Precise measurements give 8.31.</p></aside></section>
+<section class="slide k-muisti haspen" id="tilanyhtalo"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Equation of state of an ideal gas</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><div class="math key">$$pV = nRT$$</div><dl class="sym f"><div><dt>$p$</dt><dd>absolute pressure (Pa)</dd></div><div><dt>$V$</dt><dd>volume ($\text{m}^3$)</dd></div><div><dt>$n$</dt><dd>amount of substance (mol)</dd></div><div><dt>$T$</dt><dd>temperature in kelvins (K)</dd></div></dl><p class="f">Molar gas constant $R = 8.31\,\tfrac{\text{J}}{\text{mol}\cdot\text{K}}$</p><p class="f">$T$ always in kelvins: add $273.15$ to the value of <span class="nw">$\theta$.</span></p><p class="f">It works when the pressure is not very high and the temperature is not very low.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 540" role="img" aria-label="A thermometer with the Celsius and Kelvin scales side by side: 0 degrees is 273.15 kelvins and 20 degrees 293.15 kelvins." style="max-width:100%;font-size:40px">
+  <rect x="278" y="40" width="44" height="400" rx="22" fill="#ffffff" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="300" cy="460" r="48" fill="#c92a2a" stroke="#1f2933" stroke-width="4"/>
+  <rect x="290" y="260" width="20" height="170" fill="#c92a2a"/>
+  <foreignObject x="50" y="3.5" width="200" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">${}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="350" y="3.5" width="200" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\text{K}$</div></foreignObject>
+  <line x1="250" y1="100" x2="350" y2="100" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="60" y="75" width="180" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$100$</div></foreignObject>
+  <foreignObject x="360" y="75" width="200" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$373.15$</div></foreignObject>
+  <line x1="250" y1="260" x2="350" y2="260" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="60" y="235" width="180" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$20$</div></foreignObject>
+  <foreignObject x="360" y="235" width="200" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$293.15$</div></foreignObject>
+  <line x1="250" y1="300" x2="350" y2="300" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="60" y="275" width="180" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$0$</div></foreignObject>
+  <foreignObject x="360" y="275" width="200" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$273.15$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>The type of gas does not appear in the equation.</p></aside></section>
+<section class="slide k-tilanne" id="malli"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Consider</span><h2>Where does the pressure of a gas come from?</h2></header><div class="cols c46"><div class="stack"><p>The <b>ideal gas</b> is a model: the particles are points and interact only when they collide.</p><p class="f" data-f="g1">Pressure comes from <b>collisions with the walls</b>.</p><p class="f">The temperature in kelvins is proportional to the <b>mean kinetic energy</b> of the particles.</p><p class="f">The model fails at high pressures and low temperatures: the gas begins to condense into a liquid.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 480" role="img" aria-label="Particles in a closed container, enlarged. The particles move and collide with the walls." style="max-width:100%;font-size:40px">
+  <rect x="70" y="30" width="460" height="360" rx="8" fill="#eef5f9" stroke="#1f2933" stroke-width="6"/>
+  <circle cx="150" cy="110" r="19" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="129.5" y1="99.5" x2="110" y2="90" stroke="#1971c2" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M94.5,82.5 L114.5,83 L107,97.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="300" cy="90" r="19" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="306.5" y1="68" x2="313" y2="47" stroke="#1971c2" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M318,30.5 L320.5,50 L305,45.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="430" cy="150" r="19" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="452.5" y1="145.5" x2="474" y2="141" stroke="#1971c2" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M491,138 L474.5,149.5 L471.5,133.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="210" cy="220" r="19" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="228.5" y1="234" x2="246" y2="247" stroke="#1971c2" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M259.5,257 L240.5,253 L250,240 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="360" cy="250" r="19" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="343.5" y1="266.5" x2="328" y2="282" stroke="#1971c2" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M316,294 L323,275.5 L334.5,287 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="130" cy="320" r="19" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="107.5" y1="323.5" x2="85.5" y2="326.5" stroke="#1971c2" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M68.5,329 L85.5,318.5 L87.5,334.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="270" cy="330" r="19" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="272.5" y1="353" x2="274.5" y2="375" stroke="#1971c2" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M276,391.5 L266.5,374.5 L282.5,373 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="450" cy="310" r="19" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="470.5" y1="320.5" x2="490" y2="330" stroke="#1971c2" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M505.5,337.5 L485.5,337 L493,322.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="78" y1="54" x2="94" y2="44" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="78" y1="66" x2="94" y2="66" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="78" y1="78" x2="94" y2="88" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="324" y1="38" x2="334" y2="54" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="312" y1="38" x2="312" y2="54" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="300" y1="38" x2="290" y2="54" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="522" y1="142" x2="506" y2="152" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="522" y1="130" x2="506" y2="130" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="522" y1="118" x2="506" y2="108" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="78" y1="318" x2="94" y2="308" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="78" y1="330" x2="94" y2="330" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="78" y1="342" x2="94" y2="352" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="260" y1="382" x2="250" y2="366" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="272" y1="382" x2="272" y2="366" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="284" y1="382" x2="294" y2="366" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="522" y1="364" x2="506" y2="374" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="522" y1="352" x2="506" y2="352" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="522" y1="340" x2="506" y2="330" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <g class="f" data-f="g1">
+  <foreignObject x="20" y="415" width="560" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$\text{collisions} \rightarrow \text{pressure}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div></section>
+<section class="slide k-ennusta" id="ennuste-paine"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Predict</span><h2>Which change does not double the pressure?</h2></header><div class="cols c64"><div class="stack"><p>The other quantities stay the same.</p><p><b>A</b> The number of particles is doubled.</p><p><b>B</b> The temperature in kelvins is doubled.</p><p><b>C</b> The volume is halved.</p><p><b>D</b> The temperature is raised <span class="nw">$20\,{}^\circ\text{C} \rightarrow 40\,{}^\circ\text{C}$.</span></p><p class="f"><b>D.</b> In kelvins <span class="nw">$293\,\text{K} \rightarrow 313\,\text{K}$:</span> the pressure increases by only about <span class="nw">$7\,\%$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 580" role="img" aria-label="A gas cylinder closed by a piston: number of particles N, kelvin temperature T, volume V and pressure p." style="max-width:100%;font-size:44px">
+  <rect x="180" y="210" width="240" height="210" fill="#d0e6fb"/>
+  <path d="M180,90 V420 H420 V90" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="185" y="190" width="230" height="20" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="292" y="140" width="16" height="50" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="212" cy="244" r="13" fill="#6c757d"/>
+  <circle cx="292" cy="244" r="13" fill="#6c757d"/>
+  <circle cx="372" cy="244" r="13" fill="#6c757d"/>
+  <circle cx="228" cy="315" r="13" fill="#6c757d"/>
+  <circle cx="308" cy="315" r="13" fill="#6c757d"/>
+  <circle cx="388" cy="315" r="13" fill="#6c757d"/>
+  <circle cx="212" cy="386" r="13" fill="#6c757d"/>
+  <circle cx="292" cy="386" r="13" fill="#6c757d"/>
+  <circle cx="372" cy="386" r="13" fill="#6c757d"/>
+  <foreignObject x="120" y="442.5" width="360" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$N,\ T,\ V$</div></foreignObject>
+  <foreignObject x="120" y="492.5" width="360" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$\text{pressure } p$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Have the pairs justify it with particle collisions first and only then with the equation.</p></aside></section>
+<section class="slide k-muisti haspen" id="verrannollisuus"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>What does the pressure depend on?</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols "><div class="stack"><div class="math key">$$p = \frac{nRT}{V}, \quad p \propto \frac{NT}{V}$$</div><p class="f">The pressure doubles when $N$ or $T$ doubles or $V$ is halved (the others unchanged).</p><p class="f">When <b>the amount of gas does not change</b>:</p><div class="math f">$$\frac{p_1V_1}{T_1} = \frac{p_2V_2}{T_2}$$</div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 620" role="img" aria-label="Four cylinders: initially the pressure is p. The pressure is 2p when there are twice as many particles, when the kelvin temperature is doubled or when the volume is halved." style="max-width:100%;font-size:40px">
+  <rect x="60" y="40" width="180" height="180" fill="#d0e6fb"/>
+  <path d="M60,10 V220 H240 V10" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="65" y="22" width="170" height="18" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="91" cy="68" r="10" fill="#6c757d"/>
+  <circle cx="146" cy="68" r="10" fill="#6c757d"/>
+  <circle cx="201" cy="68" r="10" fill="#6c757d"/>
+  <circle cx="103" cy="192" r="10" fill="#6c757d"/>
+  <circle cx="158" cy="192" r="10" fill="#6c757d"/>
+  <circle cx="213" cy="192" r="10" fill="#6c757d"/>
+  <foreignObject x="5" y="235.5" width="290" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$N,\ T,\ V:\ p$</div></foreignObject>
+  <rect x="360" y="40" width="180" height="180" fill="#d0e6fb"/>
+  <path d="M360,10 V220 H540 V10" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="365" y="22" width="170" height="18" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="391" cy="68" r="10" fill="#6c757d"/>
+  <circle cx="446" cy="68" r="10" fill="#6c757d"/>
+  <circle cx="501" cy="68" r="10" fill="#6c757d"/>
+  <circle cx="403" cy="109.5" r="10" fill="#6c757d"/>
+  <circle cx="458" cy="109.5" r="10" fill="#6c757d"/>
+  <circle cx="513" cy="109.5" r="10" fill="#6c757d"/>
+  <circle cx="391" cy="150.5" r="10" fill="#6c757d"/>
+  <circle cx="446" cy="150.5" r="10" fill="#6c757d"/>
+  <circle cx="501" cy="150.5" r="10" fill="#6c757d"/>
+  <circle cx="403" cy="192" r="10" fill="#6c757d"/>
+  <circle cx="458" cy="192" r="10" fill="#6c757d"/>
+  <circle cx="513" cy="192" r="10" fill="#6c757d"/>
+  <foreignObject x="305" y="235.5" width="290" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$2N:\ 2p$</div></foreignObject>
+  <rect x="60" y="350" width="180" height="180" fill="#f2a69c"/>
+  <path d="M60,320 V530 H240 V320" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="65" y="332" width="170" height="18" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="91" cy="378" r="10" fill="#6c757d"/>
+  <line x1="76" y1="373" x2="64" y2="373" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="76" y1="383" x2="64" y2="383" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="146" cy="378" r="10" fill="#6c757d"/>
+  <line x1="131" y1="373" x2="119" y2="373" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="131" y1="383" x2="119" y2="383" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="201" cy="378" r="10" fill="#6c757d"/>
+  <line x1="186" y1="373" x2="174" y2="373" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="186" y1="383" x2="174" y2="383" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="103" cy="502" r="10" fill="#6c757d"/>
+  <line x1="88" y1="497" x2="76" y2="497" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="88" y1="507" x2="76" y2="507" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="158" cy="502" r="10" fill="#6c757d"/>
+  <line x1="143" y1="497" x2="131" y2="497" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="143" y1="507" x2="131" y2="507" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="213" cy="502" r="10" fill="#6c757d"/>
+  <line x1="198" y1="497" x2="186" y2="497" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="198" y1="507" x2="186" y2="507" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="5" y="545.5" width="290" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$2T:\ 2p$</div></foreignObject>
+  <rect x="360" y="440" width="180" height="90" fill="#d0e6fb"/>
+  <path d="M360,320 V530 H540 V320" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="365" y="422" width="170" height="18" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="391" cy="468" r="10" fill="#6c757d"/>
+  <circle cx="446" cy="468" r="10" fill="#6c757d"/>
+  <circle cx="501" cy="468" r="10" fill="#6c757d"/>
+  <circle cx="403" cy="502" r="10" fill="#6c757d"/>
+  <circle cx="458" cy="502" r="10" fill="#6c757d"/>
+  <circle cx="513" cy="502" r="10" fill="#6c757d"/>
+  <foreignObject x="305" y="545.5" width="290" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$V/2:\ 2p$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Keeping one quantity constant gives the gas laws of the previous chapter.</p></aside></section>
+<section class="slide k-ennusta" id="kaksi-muutosta"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>$T$ and $V$ double. What about the pressure?</h2></header><div class="cols c46"><div class="stack"><p>The amount of gas stays the same.</p><div class="math f">$$p_2 = p_1 \cdot \frac{V_1}{V_2} \cdot \frac{T_2}{T_1}$$</div><div class="math f">$$p_2 = p_1 \cdot \frac{1}{2} \cdot 2 = p_1$$</div><p class="f"><b>The pressure does not change.</b> The particles hit harder, but they hit the wall less often.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 580" role="img" aria-label="The same amount of gas before and after: the kelvin temperature and the volume are doubled. The pressure is asked." style="max-width:100%;font-size:42px">
+  <rect x="60" y="300" width="200" height="120" fill="#d0e6fb"/>
+  <path d="M60,90 V420 H260 V90" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="65" y="280" width="190" height="20" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="152" y="230" width="16" height="50" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="92" cy="334" r="13" fill="#6c757d"/>
+  <circle cx="152" cy="334" r="13" fill="#6c757d"/>
+  <circle cx="212" cy="334" r="13" fill="#6c757d"/>
+  <circle cx="108" cy="386" r="13" fill="#6c757d"/>
+  <circle cx="168" cy="386" r="13" fill="#6c757d"/>
+  <circle cx="228" cy="386" r="13" fill="#6c757d"/>
+  <rect x="340" y="180" width="200" height="240" fill="#f2a69c"/>
+  <path d="M340,90 V420 H540 V90" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="345" y="160" width="190" height="20" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="432" y="110" width="16" height="50" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="372" cy="214" r="13" fill="#6c757d"/>
+  <line x1="354" y1="208" x2="340" y2="208" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="354" y1="220" x2="340" y2="220" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="432" cy="214" r="13" fill="#6c757d"/>
+  <line x1="414" y1="208" x2="400" y2="208" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="414" y1="220" x2="400" y2="220" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="492" cy="214" r="13" fill="#6c757d"/>
+  <line x1="474" y1="208" x2="460" y2="208" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="474" y1="220" x2="460" y2="220" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="388" cy="386" r="13" fill="#6c757d"/>
+  <line x1="370" y1="380" x2="356" y2="380" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="370" y1="392" x2="356" y2="392" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="448" cy="386" r="13" fill="#6c757d"/>
+  <line x1="430" y1="380" x2="416" y2="380" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="430" y1="392" x2="416" y2="392" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="508" cy="386" r="13" fill="#6c757d"/>
+  <line x1="490" y1="380" x2="476" y2="380" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="490" y1="392" x2="476" y2="392" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="30" y="441.5" width="260" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$T,\ V$</div></foreignObject>
+  <foreignObject x="30" y="491.5" width="260" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\text{pressure }p$</div></foreignObject>
+  <foreignObject x="310" y="441.5" width="260" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$2T,\ 2V$</div></foreignObject>
+  <foreignObject x="310" y="491.5" width="260" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\text{pressure }?$</div></foreignObject>
+  <line x1="275" y1="300" x2="304" y2="300" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M325,300 L303,310 L303,290 Z" fill="#1f2933" stroke-linejoin="round"/>
+</svg></figure></div></div></div><aside class="notes"><p>First your own answer, then reveal step by step.</p></aside></section>
+<section class="slide k-kokeile" id="simulaatio"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Try it</span><h2>Try the simulation</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="0 0 600 600" role="img" aria-label="A helium balloon rises, and an air balloon of the same size rests on the floor." style="max-width:100%;font-size:40px">
+  <rect x="0" y="0" width="600" height="600" rx="24" fill="#f6f1e3"/>
+  <rect x="0" y="510" width="600" height="90" fill="#f1dfb5"/>
+  <line x1="0" y1="510" x2="600" y2="510" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M185,319 Q59,265 65,160 Q74,37 185,34 Q296,37 305,160 Q311,265 185,319 Z" fill="#1971c2" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M170,337 L185,316 L200,337 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M110,130 Q119,76 167,61" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M185,337 C160,390 215,420 182,465" fill="none" stroke="#1f2933" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M418,492 Q292,438 298,333 Q307,210 418,207 Q529,210 538,333 Q544,438 418,492 Z" fill="#e9c98a" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M403,510 L418,489 L433,510 Z" fill="#e9c98a" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M343,303 Q352,249 400,234" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M418,510 C460,540 510,520 560,545" fill="none" stroke="#1f2933" stroke-width="3.5" stroke-linejoin="round"/>
+</svg></figure><iframe data-src="fy3-10-en-sim.html" title="Try the simulation"></iframe></div><aside class="notes"><p>Change the number of particles, the temperature and the volume.</p></aside></section>
+<section class="slide k-esim" id="esim"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Example</span><h2>Party balloon</h2></header><div class="cols c64"><div class="stack"><p>A party balloon is filled with helium until its volume is <span class="nw">$5.0\,\textsf{l}$.</span> The pressure is $101\,\text{kPa}$ and the temperature <span class="nw">$20\,{}^\circ\text{C}$.</span></p><p><b>a)</b> How many moles of helium are in the balloon?</p><p><b>b)</b> What is the mass of the helium? ${M = 4.0\,\text{g/mol}}$</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 540" role="img" aria-label="A party balloon filled with helium: volume 5.0 litres, pressure 101 kilopascals and temperature 20 degrees Celsius." style="max-width:100%;font-size:42px">
+  <path d="M300,338.4 Q161.4,279 168,163.5 Q177.9,28.2 300,24.9 Q422.1,28.2 432,163.5 Q438.6,279 300,338.4 Z" fill="#1971c2" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M283.5,358.2 L300,335.1 L316.5,358.2 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M217.5,130.5 Q227.4,71.1 280.2,54.6" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M300,358.2 q -14,14 0,24 t 0,20" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="10" y="405" width="580" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$V = 5.0\,\textsf{l},\ \theta = 20\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="90" y="465" width="420" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$p = 101\,\text{kPa}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Students try on their own first. Remind them of unit conversions only if someone asks.</p></aside></section>
+<section class="slide k-ratk haspen" id="ratk"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Solution</span><h2>Solution: party balloon</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><p><span class="nw">$V = 0.0050\,\text{m}^3$,</span> <span class="nw">$p = 101\,000\,\text{Pa}$,</span> $T = 293.15\,\text{K}$</p><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">Helium behaves as an ideal gas: $pV = nRT$</p><div class="math f">$$n = \frac{pV}{RT} = \frac{101\,000\,\text{Pa} \cdot 0.0050\,\text{m}^3}{8.31\,\tfrac{\text{J}}{\text{mol}\cdot\text{K}} \cdot 293.15\,\text{K}}$$</div><div class="math f">$$n = 0.2073\,\text{mol}$$</div></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f">Mass from the amount of substance: $n = m/M$</p><div class="math f">$$m = nM = 0.2073\,\text{mol} \cdot 4.0\,\tfrac{\text{g}}{\text{mol}}$$</div></div><div class="ans f"><span class="ans-l">Answer</span> <span class="ul2">$n \approx 0.21\,\text{mol}$ and $m \approx 0.83\,\text{g}$</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 540" role="img" aria-label="A party balloon filled with helium: volume 5.0 litres, pressure 101 kilopascals and temperature 20 degrees Celsius." style="max-width:100%;font-size:42px">
+  <path d="M300,338.4 Q161.4,279 168,163.5 Q177.9,28.2 300,24.9 Q422.1,28.2 432,163.5 Q438.6,279 300,338.4 Z" fill="#1971c2" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M283.5,358.2 L300,335.1 L316.5,358.2 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M217.5,130.5 Q227.4,71.1 280.2,54.6" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M300,358.2 q -14,14 0,24 t 0,20" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="10" y="405" width="580" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$V = 5.0\,\textsf{l},\ \theta = 20\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="90" y="465" width="420" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$p = 101\,\text{kPa}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Reasonableness: at room temperature and normal pressure one mole takes up about 24 l, so 5.0 l is about 0.21 mol. Two significant figures (V and M).</p></aside></section>
+<section class="slide k-tilanne" id="virheet"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Watch out</span><h2>Three common mistakes</h2></header><div class="cols c64"><div class="stack"><p class="f" data-f="a"><b>Degrees Celsius.</b> $0\,{}^\circ\text{C}$ would give a pressure of zero, although the gas has a pressure.</p><p class="f" data-f="b"><b>Mixed units.</b> kPa with <span class="nw">$\text{m}^3$,</span> or Pa with litres: the result is wrong by a factor of a thousand.</p><p class="f" data-f="c"><b>“Less of a heavy gas fits in.”</b> $n$ depends only on pressure, volume and temperature.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 580" role="img" aria-label="The helium balloon has 0.21 mol of gas and a mass of 0.83 g, the air balloon 0.21 mol and a mass of 6.0 g." style="max-width:100%;font-size:40px">
+  <path d="M150,324 Q24,270 30,165 Q39,42 150,39 Q261,42 270,165 Q276,270 150,324 Z" fill="#1971c2" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M135,342 L150,321 L165,342 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M75,135 Q84,81 132,66" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M150,342 q -14,14 0,24 t 0,20" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="30" y="395" width="240" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$\text{helium}$</div></foreignObject>
+  <foreignObject x="5" y="458" width="290" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$n = 0.21\,\text{mol}$</div></foreignObject>
+  <foreignObject x="5" y="518" width="290" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$m = 0.83\,\text{g}$</div></foreignObject>
+  <path d="M450,324 Q324,270 330,165 Q339,42 450,39 Q561,42 570,165 Q576,270 450,324 Z" fill="#e9c98a" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M435,342 L450,321 L465,342 Z" fill="#e9c98a" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M375,135 Q384,81 432,66" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M450,342 q -14,14 0,24 t 0,20" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="330" y="395" width="240" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$\text{air}$</div></foreignObject>
+  <foreignObject x="305" y="458" width="290" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$n = 0.21\,\text{mol}$</div></foreignObject>
+  <foreignObject x="305" y="518" width="290" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$m = 6.0\,\text{g}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Safest: Pa, m³ and K. kPa and litres together also give joules.</p></aside></section>
+<section class="slide k-ennusta" id="kuumailma"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Application</span><h2>The burner heats the air. What happens inside the envelope?</h2></header><div class="cols "><div class="stack"><p>The mouth of the balloon is open: the pressure stays close to that of the outside air. The volume of the envelope hardly changes.</p><div class="math f">$$n = \frac{pV}{RT}$$</div><p class="f">$T$ increases, so $n$ <b>decreases</b>: air flows out, and there is less air in the envelope.</p></div><div class="stack side"><figure class="fig photo credited"><img src="../pics/fy3/hot-air-balloon-burner.webp" alt="The burner of a hot air balloon heats the air inside the envelope."><figcaption>Photo: Sunridin, CC BY 3.0</figcaption></figure></div></div></div><aside class="notes"><p>Ask first which of the quantities p, V, n and T stay the same.</p></aside></section>
+<section class="slide k-tilanne" id="yhteenveto"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Summary</span><h2>Why is a helium balloon lighter?</h2></header><div class="cols c46"><div class="stack"><div class="math key f">$$pV = nRT$$</div><p class="f">Same <span class="nw">$p$,</span> $V$ and <span class="nw">$T$:</span> <b>same amount of substance</b> <span class="nw">$n$.</span></p><p class="f"><span class="nw">$m = nM$:</span> helium particles are <b>lighter</b>, there are not fewer of them.</p><p class="f">Pressure comes from collisions: <span class="nw">$p \propto NT/V$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 600" role="img" aria-label="A helium balloon rises, and an air balloon of the same size rests on the floor." style="max-width:100%;font-size:40px">
+  <rect x="0" y="0" width="600" height="600" rx="24" fill="#f6f1e3"/>
+  <rect x="0" y="510" width="600" height="90" fill="#f1dfb5"/>
+  <line x1="0" y1="510" x2="600" y2="510" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M185,319 Q59,265 65,160 Q74,37 185,34 Q296,37 305,160 Q311,265 185,319 Z" fill="#1971c2" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M170,337 L185,316 L200,337 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M110,130 Q119,76 167,61" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M185,337 C160,390 215,420 182,465" fill="none" stroke="#1f2933" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M418,492 Q292,438 298,333 Q307,210 418,207 Q529,210 538,333 Q544,438 418,492 Z" fill="#e9c98a" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M403,510 L418,489 L433,510 Z" fill="#e9c98a" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M343,303 Q352,249 400,234" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M418,510 C460,540 510,520 560,545" fill="none" stroke="#1f2933" stroke-width="3.5" stroke-linejoin="round"/>
+</svg></figure></div></div></div><aside class="notes"><p>To finish: everyone answers the question in the title to a partner before the reveal.</p></aside></section>
+</main></div></div>
+<noscript><p>The simulations and formulas need JavaScript.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+</body></html>

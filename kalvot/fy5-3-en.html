@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="en" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | Circular path: period and speed (lesson slides)</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+<section class="slide dark k-title" id="otsikko"><div class="title-grid"><div><p class="eyebrow">FY5 · chapter 3</p><h1>Circular path: period and speed</h1><ul class="keys"><li>Velocity along the <b>tangent</b> of the path</li><li>Period $T$ and frequency $f$</li><li>Speed $v$</li></ul><p class="penline"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg><span>= write it down</span></p></div><figure class="fig"><svg style="--ar:0.8647" class="sfig" viewBox="55 -6 390 451" role="img" aria-label="A body on a circular path: velocity along the tangent, net force and acceleration towards the centre." style="max-width:100%;font-size:28px">
+  <path d="M415,250 A165,165 0 1 0 85,250 A165,165 0 1 0 415,250 Z" fill="none" stroke="#6b7480" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="9 8"/>
+  <circle cx="250" cy="250" r="7" fill="#1f2933"/>
+  <line x1="250" y1="250" x2="393" y2="167.5" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt"/>
+  <foreignObject x="266.5" y="191" width="23" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$r$</div></foreignObject>
+  <circle cx="393" cy="167.5" r="17" fill="#1f2933"/>
+  <g class="f" data-f="v">
+  <line x1="393" y1="167.5" x2="330.5" y2="59" stroke="#1971c2" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M318,37.5 L341,54.5 L321,66 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="244" y="16" width="56" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  </g>
+  <g class="f" data-f="F">
+  <line x1="393" y1="167.5" x2="321" y2="209" stroke="#c92a2a" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M299.5,221.5 L316,198.5 L327.5,218.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="289" y="136" width="56" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  </g>
+  <g class="f" data-f="a">
+  <line x1="408" y1="193.5" x2="332.5" y2="237" stroke="#e8590c" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M314.5,247.5 L328.5,228 L338.5,245 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="290.5" y="254" width="56" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px;color:#e8590c">$\overline{a}$</div></foreignObject>
+  </g>
+</svg></figure></div><aside class="notes"><p>Reveal the arrows one at a time: velocity, force, acceleration. Ask first each time which way the arrow points.</p></aside></section>
+<section class="slide k-kokeile" id="kiekko"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Try it</span><h2>A puck on a string on ice</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="0 0 600 340" role="img" aria-label="Schematic figure: a puck tied to a string circles a peg anticlockwise along a circular path drawn with a dashed line. At the lowest point of the path the string breaks, and the puck continues straight to the right along the tangent of the path. The positions of the puck are marked at equal time intervals: the gaps are equally long, so the speed stays the same." style="max-width:100%;font-size:24px">
+  <path d="M168,260 L175.5,259.5 L183.5,259 L191,257.5 L198.5,255.5 L205.5,253.5 L212.5,250.5 L219.5,247 L226.5,243.5 L232.5,239 L238.5,234.5 L244.5,229 L249.5,223.5 L254.5,217.5 L259,211.5 L263.5,205 L267,198 L270,191 L272.5,184 L274.5,176.5 L276.5,169 L277.5,161.5 L278,154 L278,146 L277.5,138.5 L276.5,131 L274.5,123.5 L272.5,116 L270,109 L267,102 L263.5,95 L259,88.5 L254.5,82.5 L249.5,76.5 L244.5,71 L238.5,65.5 L232.5,61 L226.5,56.5 L219.5,53 L212.5,49.5 L205.5,46.5 L198.5,44.5 L191,42.5 L183.5,41 L175.5,40.5 L168,40 L160.5,40.5 L152.5,41 L145,42.5 L137.5,44.5 L130.5,46.5 L123.5,49.5 L116.5,53 L109.5,56.5 L103.5,61 L97.5,65.5 L91.5,71 L86.5,76.5 L81.5,82.5 L77,88.5 L72.5,95 L69,102 L66,109 L63.5,116 L61.5,123.5 L59.5,131 L58.5,138.5 L58,146 L58,154 L58.5,161.5 L59.5,169 L61.5,176.5 L63.5,184 L66,191 L69,198 L72.5,205 L77,211.5 L81.5,217.5 L86.5,223.5 L91.5,229 L97.5,234.5 L103.5,239 L109.5,243.5 L116.5,247 L123.5,250.5 L130.5,253.5 L137.5,255.5 L145,257.5 L152.5,259 L160.5,259.5 L168,260" fill="none" stroke="#c9c2b2" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 7"/>
+  <circle cx="168" cy="150" r="8" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <line x1="168" y1="150" x2="178" y2="196" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M178,196 l5,4 l-6,3" fill="none" stroke="#6b7480" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="72.5" cy="205" r="7" fill="#1f2933"/>
+  <circle cx="72.5" cy="205" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="97.5" cy="234.5" r="7" fill="#1f2933"/>
+  <circle cx="97.5" cy="234.5" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="130.5" cy="253.5" r="7" fill="#1f2933"/>
+  <circle cx="130.5" cy="253.5" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <line x1="168" y1="260" x2="520" y2="260" stroke="#1f2933" stroke-width="2" stroke-linecap="butt" stroke-dasharray="5 6"/>
+  <circle cx="168" cy="260" r="7" fill="#1f2933"/>
+  <circle cx="168" cy="260" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="206.5" cy="260" r="7" fill="#1f2933"/>
+  <circle cx="206.5" cy="260" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="245" cy="260" r="7" fill="#1f2933"/>
+  <circle cx="245" cy="260" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="283" cy="260" r="7" fill="#1f2933"/>
+  <circle cx="283" cy="260" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="321.5" cy="260" r="7" fill="#1f2933"/>
+  <circle cx="321.5" cy="260" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="360" cy="260" r="7" fill="#1f2933"/>
+  <circle cx="360" cy="260" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="398.5" cy="260" r="7" fill="#1f2933"/>
+  <circle cx="398.5" cy="260" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="437" cy="260" r="7" fill="#1f2933"/>
+  <circle cx="437" cy="260" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="475" cy="260" r="10" fill="#1f2933"/>
+  <line x1="489" y1="260" x2="548" y2="260" stroke="#1971c2" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M563,260 L547,267 L547,253 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="510.5" y="219.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <foreignObject x="70.5" y="275.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{the string breaks}$</div></foreignObject>
+  <foreignObject x="292" y="275.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{straight, steadily}$</div></foreignObject>
+</svg></figure><iframe data-src="fy5-3-en-sim.html" title="A puck on a string on ice"></iframe></div><aside class="notes"><p>Start. Do not cut the string yet: the prediction is on the next slide. Ask what happens to the velocity arrow as the puck goes round: its length stays the same, its direction changes. Change the radius and the period.</p></aside></section>
+<section class="slide k-ennusta" id="ennuste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Predict</span><h2>The string breaks. Which way does the puck go?</h2></header><div class="stack one"><p>The puck circles anticlockwise, and the string breaks at the marked point.</p><ol class="opts thick"><li><span class="opt-k">A</span><svg class="sfig" viewBox="60 35 440 390" role="img" aria-label="Option: the string breaks at the marked point, and the puck continues along a straight path away from the peg in the direction of the string." style="max-width:100%;font-size:24px">
+  <path d="M310,170 L309.5,161.5 L309,153.5 L307.5,145 L305.5,137 L303,129 L299.5,121 L296,113.5 L292,106.5 L287,99.5 L282,93 L276.5,86.5 L270.5,81 L264,75.5 L257,70.5 L250,66 L242.5,62 L235,58.5 L227,56 L219,53.5 L211,52 L202.5,50.5 L194,50 L186,50 L177.5,50.5 L169,52 L161,53.5 L153,56 L145,58.5 L137.5,62 L130,66 L123,70.5 L116,75.5 L109.5,81 L103.5,86.5 L98,93 L93,99.5 L88,106.5 L84,113.5 L80.5,121 L77,129 L74.5,137 L72.5,145 L71,153.5 L70.5,161.5 L70,170 L70.5,178.5 L71,186.5 L72.5,195 L74.5,203 L77,211 L80.5,219 L84,226.5 L88,233.5 L93,240.5 L98,247 L103.5,253.5 L109.5,259 L116,264.5 L123,269.5 L130,274 L137.5,278 L145,281.5 L153,284 L161,286.5 L169,288 L177.5,289.5 L186,290 L194,290 L202.5,289.5 L211,288 L219,286.5 L227,284 L235,281.5 L242.5,278 L250,274 L257,269.5 L264,264.5 L270.5,259 L276.5,253.5 L282,247 L287,240.5 L292,233.5 L296,226.5 L299.5,219 L303,211 L305.5,203 L307.5,195 L309,186.5 L309.5,178.5 L310,170 Z" fill="none" stroke="#c9c2b2" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 7"/>
+  <circle cx="190" cy="170" r="8" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <line x1="190" y1="170" x2="228" y2="208" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M118,294.5 L126,299 L134,302.5 L142.5,306 L151,308.5 L159.5,311 L168.5,312.5 L177.5,313.5 L186.5,314 L195.5,314 L204.5,313.5 L213,312 L222,310.5 L230.5,308 L239.5,305.5" fill="none" stroke="#6b7480" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M252.5,300.5 L240,312.5 L235,299.5 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <path d="M275,255 L416.5,396.5" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 7"/>
+  <path d="M429,409 L410,402.5 L422.5,390 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="275" cy="255" r="11" fill="#1f2933"/>
+  <circle cx="275" cy="255" r="18" fill="none" stroke="#6b7480" stroke-width="2.5"/>
+</svg></li><li><span class="opt-k">B</span><svg class="sfig" viewBox="60 35 440 390" role="img" aria-label="Option: the string breaks at the marked point, and the puck still follows the same circular path for some distance." style="max-width:100%;font-size:24px">
+  <path d="M310,170 L309.5,161.5 L309,153.5 L307.5,145 L305.5,137 L303,129 L299.5,121 L296,113.5 L292,106.5 L287,99.5 L282,93 L276.5,86.5 L270.5,81 L264,75.5 L257,70.5 L250,66 L242.5,62 L235,58.5 L227,56 L219,53.5 L211,52 L202.5,50.5 L194,50 L186,50 L177.5,50.5 L169,52 L161,53.5 L153,56 L145,58.5 L137.5,62 L130,66 L123,70.5 L116,75.5 L109.5,81 L103.5,86.5 L98,93 L93,99.5 L88,106.5 L84,113.5 L80.5,121 L77,129 L74.5,137 L72.5,145 L71,153.5 L70.5,161.5 L70,170 L70.5,178.5 L71,186.5 L72.5,195 L74.5,203 L77,211 L80.5,219 L84,226.5 L88,233.5 L93,240.5 L98,247 L103.5,253.5 L109.5,259 L116,264.5 L123,269.5 L130,274 L137.5,278 L145,281.5 L153,284 L161,286.5 L169,288 L177.5,289.5 L186,290 L194,290 L202.5,289.5 L211,288 L219,286.5 L227,284 L235,281.5 L242.5,278 L250,274 L257,269.5 L264,264.5 L270.5,259 L276.5,253.5 L282,247 L287,240.5 L292,233.5 L296,226.5 L299.5,219 L303,211 L305.5,203 L307.5,195 L309,186.5 L309.5,178.5 L310,170 Z" fill="none" stroke="#c9c2b2" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 7"/>
+  <circle cx="190" cy="170" r="8" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <line x1="190" y1="170" x2="228" y2="208" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M118,294.5 L126,299 L134,302.5 L142.5,306 L151,308.5 L159.5,311 L168.5,312.5 L177.5,313.5 L186.5,314 L195.5,314 L204.5,313.5 L213,312 L222,310.5 L230.5,308 L239.5,305.5" fill="none" stroke="#6b7480" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M252.5,300.5 L240,312.5 L235,299.5 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <path d="M275,255 L282,247 L288.5,239 L294,230 L299,220.5 L303,211 L306,201 L308,191 L309.5,180.5 L310,170 L309.5,159.5 L308,149 L306,139 L303,129 L299,119.5 L294,110 L288.5,101 L282,93 L275,85 L267,78 L259,71.5 L250,66" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 7"/>
+  <path d="M234.5,57 L254.5,58.5 L245.5,74 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="275" cy="255" r="11" fill="#1f2933"/>
+  <circle cx="275" cy="255" r="18" fill="none" stroke="#6b7480" stroke-width="2.5"/>
+</svg></li><li data-right="1"><span class="opt-k">C</span><svg class="sfig" viewBox="60 35 440 390" role="img" aria-label="Option: the string breaks at the marked point, and the puck continues along a straight path that is along the tangent of the path, that is, perpendicular to the direction of the string." style="max-width:100%;font-size:24px">
+  <path d="M310,170 L309.5,161.5 L309,153.5 L307.5,145 L305.5,137 L303,129 L299.5,121 L296,113.5 L292,106.5 L287,99.5 L282,93 L276.5,86.5 L270.5,81 L264,75.5 L257,70.5 L250,66 L242.5,62 L235,58.5 L227,56 L219,53.5 L211,52 L202.5,50.5 L194,50 L186,50 L177.5,50.5 L169,52 L161,53.5 L153,56 L145,58.5 L137.5,62 L130,66 L123,70.5 L116,75.5 L109.5,81 L103.5,86.5 L98,93 L93,99.5 L88,106.5 L84,113.5 L80.5,121 L77,129 L74.5,137 L72.5,145 L71,153.5 L70.5,161.5 L70,170 L70.5,178.5 L71,186.5 L72.5,195 L74.5,203 L77,211 L80.5,219 L84,226.5 L88,233.5 L93,240.5 L98,247 L103.5,253.5 L109.5,259 L116,264.5 L123,269.5 L130,274 L137.5,278 L145,281.5 L153,284 L161,286.5 L169,288 L177.5,289.5 L186,290 L194,290 L202.5,289.5 L211,288 L219,286.5 L227,284 L235,281.5 L242.5,278 L250,274 L257,269.5 L264,264.5 L270.5,259 L276.5,253.5 L282,247 L287,240.5 L292,233.5 L296,226.5 L299.5,219 L303,211 L305.5,203 L307.5,195 L309,186.5 L309.5,178.5 L310,170 Z" fill="none" stroke="#c9c2b2" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 7"/>
+  <circle cx="190" cy="170" r="8" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <line x1="190" y1="170" x2="228" y2="208" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M118,294.5 L126,299 L134,302.5 L142.5,306 L151,308.5 L159.5,311 L168.5,312.5 L177.5,313.5 L186.5,314 L195.5,314 L204.5,313.5 L213,312 L222,310.5 L230.5,308 L239.5,305.5" fill="none" stroke="#6b7480" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M252.5,300.5 L240,312.5 L235,299.5 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <path d="M275,255 L416.5,113.5" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 7"/>
+  <path d="M429,100.5 L422.5,120 L410,107 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="275" cy="255" r="11" fill="#1f2933"/>
+  <circle cx="275" cy="255" r="18" fill="none" stroke="#6b7480" stroke-width="2.5"/>
+</svg></li><li><span class="opt-k">D</span><svg class="sfig" viewBox="60 35 440 390" role="img" aria-label="Option: the string breaks at the marked point, and the puck continues along a straight path diagonally between the tangent of the path and the direction of the string." style="max-width:100%;font-size:24px">
+  <path d="M310,170 L309.5,161.5 L309,153.5 L307.5,145 L305.5,137 L303,129 L299.5,121 L296,113.5 L292,106.5 L287,99.5 L282,93 L276.5,86.5 L270.5,81 L264,75.5 L257,70.5 L250,66 L242.5,62 L235,58.5 L227,56 L219,53.5 L211,52 L202.5,50.5 L194,50 L186,50 L177.5,50.5 L169,52 L161,53.5 L153,56 L145,58.5 L137.5,62 L130,66 L123,70.5 L116,75.5 L109.5,81 L103.5,86.5 L98,93 L93,99.5 L88,106.5 L84,113.5 L80.5,121 L77,129 L74.5,137 L72.5,145 L71,153.5 L70.5,161.5 L70,170 L70.5,178.5 L71,186.5 L72.5,195 L74.5,203 L77,211 L80.5,219 L84,226.5 L88,233.5 L93,240.5 L98,247 L103.5,253.5 L109.5,259 L116,264.5 L123,269.5 L130,274 L137.5,278 L145,281.5 L153,284 L161,286.5 L169,288 L177.5,289.5 L186,290 L194,290 L202.5,289.5 L211,288 L219,286.5 L227,284 L235,281.5 L242.5,278 L250,274 L257,269.5 L264,264.5 L270.5,259 L276.5,253.5 L282,247 L287,240.5 L292,233.5 L296,226.5 L299.5,219 L303,211 L305.5,203 L307.5,195 L309,186.5 L309.5,178.5 L310,170 Z" fill="none" stroke="#c9c2b2" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 7"/>
+  <circle cx="190" cy="170" r="8" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <line x1="190" y1="170" x2="228" y2="208" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M118,294.5 L126,299 L134,302.5 L142.5,306 L151,308.5 L159.5,311 L168.5,312.5 L177.5,313.5 L186.5,314 L195.5,314 L204.5,313.5 L213,312 L222,310.5 L230.5,308 L239.5,305.5" fill="none" stroke="#6b7480" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M252.5,300.5 L240,312.5 L235,299.5 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <path d="M275,255 L475,255" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 7"/>
+  <path d="M493,255 L475,264 L475,246 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="275" cy="255" r="11" fill="#1f2933"/>
+  <circle cx="275" cy="255" r="18" fill="none" stroke="#6b7480" stroke-width="2.5"/>
+</svg></li></ol><p class="f"><b>C:</b> straight along the tangent of the path. No force pushes the puck outwards.</p></div></div><aside class="notes"><p>Everyone chooses and gives a reason before the reveal. Then compare with the simulation.</p></aside></section>
+<section class="slide k-kokeile" id="katkaise"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Try it</span><h2>Try the simulation</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="0 0 600 340" role="img" aria-label="Schematic figure: a puck tied to a string circles a peg anticlockwise along a circular path drawn with a dashed line. At the lowest point of the path the string breaks, and the puck continues straight to the right along the tangent of the path. The positions of the puck are marked at equal time intervals: the gaps are equally long, so the speed stays the same." style="max-width:100%;font-size:24px">
+  <path d="M168,260 L175.5,259.5 L183.5,259 L191,257.5 L198.5,255.5 L205.5,253.5 L212.5,250.5 L219.5,247 L226.5,243.5 L232.5,239 L238.5,234.5 L244.5,229 L249.5,223.5 L254.5,217.5 L259,211.5 L263.5,205 L267,198 L270,191 L272.5,184 L274.5,176.5 L276.5,169 L277.5,161.5 L278,154 L278,146 L277.5,138.5 L276.5,131 L274.5,123.5 L272.5,116 L270,109 L267,102 L263.5,95 L259,88.5 L254.5,82.5 L249.5,76.5 L244.5,71 L238.5,65.5 L232.5,61 L226.5,56.5 L219.5,53 L212.5,49.5 L205.5,46.5 L198.5,44.5 L191,42.5 L183.5,41 L175.5,40.5 L168,40 L160.5,40.5 L152.5,41 L145,42.5 L137.5,44.5 L130.5,46.5 L123.5,49.5 L116.5,53 L109.5,56.5 L103.5,61 L97.5,65.5 L91.5,71 L86.5,76.5 L81.5,82.5 L77,88.5 L72.5,95 L69,102 L66,109 L63.5,116 L61.5,123.5 L59.5,131 L58.5,138.5 L58,146 L58,154 L58.5,161.5 L59.5,169 L61.5,176.5 L63.5,184 L66,191 L69,198 L72.5,205 L77,211.5 L81.5,217.5 L86.5,223.5 L91.5,229 L97.5,234.5 L103.5,239 L109.5,243.5 L116.5,247 L123.5,250.5 L130.5,253.5 L137.5,255.5 L145,257.5 L152.5,259 L160.5,259.5 L168,260" fill="none" stroke="#c9c2b2" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 7"/>
+  <circle cx="168" cy="150" r="8" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <line x1="168" y1="150" x2="178" y2="196" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M178,196 l5,4 l-6,3" fill="none" stroke="#6b7480" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="72.5" cy="205" r="7" fill="#1f2933"/>
+  <circle cx="72.5" cy="205" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="97.5" cy="234.5" r="7" fill="#1f2933"/>
+  <circle cx="97.5" cy="234.5" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="130.5" cy="253.5" r="7" fill="#1f2933"/>
+  <circle cx="130.5" cy="253.5" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <line x1="168" y1="260" x2="520" y2="260" stroke="#1f2933" stroke-width="2" stroke-linecap="butt" stroke-dasharray="5 6"/>
+  <circle cx="168" cy="260" r="7" fill="#1f2933"/>
+  <circle cx="168" cy="260" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="206.5" cy="260" r="7" fill="#1f2933"/>
+  <circle cx="206.5" cy="260" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="245" cy="260" r="7" fill="#1f2933"/>
+  <circle cx="245" cy="260" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="283" cy="260" r="7" fill="#1f2933"/>
+  <circle cx="283" cy="260" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="321.5" cy="260" r="7" fill="#1f2933"/>
+  <circle cx="321.5" cy="260" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="360" cy="260" r="7" fill="#1f2933"/>
+  <circle cx="360" cy="260" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="398.5" cy="260" r="7" fill="#1f2933"/>
+  <circle cx="398.5" cy="260" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="437" cy="260" r="7" fill="#1f2933"/>
+  <circle cx="437" cy="260" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="475" cy="260" r="10" fill="#1f2933"/>
+  <line x1="489" y1="260" x2="548" y2="260" stroke="#1971c2" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M563,260 L547,267 L547,253 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="510.5" y="219.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <foreignObject x="70.5" y="275.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{the string breaks}$</div></foreignObject>
+  <foreignObject x="292" y="275.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{straight, steadily}$</div></foreignObject>
+</svg></figure><iframe data-src="fy5-3-en-sim.html" title="Try the simulation"></iframe></div><aside class="notes"><p>Cut the string at different points. Show the angle $\alpha$ and the speed after release.</p></aside></section>
+<section class="slide k-muisti haspen" id="ympyraliike"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Uniform circular motion</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p><b>The path is a circle</b> and <b>the speed stays the same</b>.</p><p class="f">The velocity $\qv{\overline{v}}$ is at every moment along the <b>tangent</b> of the path.</p><div class="math f">$$|\qv{\overline{v}_1}| = |\qv{\overline{v}_2}|, \quad \qv{\overline{v}_1} \neq \qv{\overline{v}_2}$$</div><p class="f">The magnitude is the same, but the direction changes.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 380" role="img" aria-label="Schematic figure: an object circles a circular path anticlockwise. A blue velocity vector is drawn at four points: all are equally long and along the tangent of the path, perpendicular to the radius drawn from the centre. On the right it says that the magnitudes of the velocities are equal but the vectors are different." style="max-width:100%;font-size:24px">
+  <path d="M292,192 L291.5,183.5 L291,175.5 L289.5,167 L287.5,159 L285,151 L281.5,143 L278,135.5 L274,128.5 L269,121.5 L264,115 L258.5,108.5 L252.5,103 L246,97.5 L239,92.5 L232,88 L224.5,84 L217,80.5 L209,78 L201,75.5 L193,74 L184.5,72.5 L176,72 L168,72 L159.5,72.5 L151,74 L143,75.5 L135,78 L127,80.5 L119.5,84 L112,88 L105,92.5 L98,97.5 L91.5,103 L85.5,108.5 L80,115 L75,121.5 L70,128.5 L66,135.5 L62.5,143 L59,151 L56.5,159 L54.5,167 L53,175.5 L52.5,183.5 L52,192 L52.5,200.5 L53,208.5 L54.5,217 L56.5,225 L59,233 L62.5,241 L66,248.5 L70,255.5 L75,262.5 L80,269 L85.5,275.5 L91.5,281 L98,286.5 L105,291.5 L112,296 L119.5,300 L127,303.5 L135,306 L143,308.5 L151,310 L159.5,311.5 L168,312 L176,312 L184.5,311.5 L193,310 L201,308.5 L209,306 L217,303.5 L224.5,300 L232,296 L239,291.5 L246,286.5 L252.5,281 L258.5,275.5 L264,269 L269,262.5 L274,255.5 L278,248.5 L281.5,241 L285,233 L287.5,225 L289.5,217 L291,208.5 L291.5,200.5 L292,192 Z" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="172" cy="192" r="5" fill="#1f2933"/>
+  <line x1="172" y1="192" x2="292" y2="192" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="292" y1="192" x2="292" y2="125" stroke="#1971c2" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M292,110 L299,126 L285,126 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="292" cy="192" r="9" fill="#1f2933"/>
+  <foreignObject x="302" y="95.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\overline{v}_1$</div></foreignObject>
+  <line x1="172" y1="192" x2="172" y2="72" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="172" y1="72" x2="105" y2="72" stroke="#1971c2" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M90,72 L106,65 L106,79 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="172" cy="72" r="9" fill="#1f2933"/>
+  <foreignObject x="35" y="35.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2">$\overline{v}_2$</div></foreignObject>
+  <line x1="172" y1="192" x2="52" y2="192" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="52" y1="192" x2="52" y2="259" stroke="#1971c2" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M52,274 L45,258 L59,258 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="52" cy="192" r="9" fill="#1f2933"/>
+  <foreignObject x="64" y="267.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\overline{v}_3$</div></foreignObject>
+  <line x1="172" y1="192" x2="172" y2="312" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="172" y1="312" x2="239" y2="312" stroke="#1971c2" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M254,312 L238,319 L238,305 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="172" cy="312" r="9" fill="#1f2933"/>
+  <foreignObject x="264" y="319.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\overline{v}_4$</div></foreignObject>
+  <path d="M278,192 V178 H292" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <foreignObject x="222" y="197.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$r$</div></foreignObject>
+  <path d="M295,121 L291.5,115.5 L288,110 L284,104.5 L279.5,99.5 L275.5,94.5 L270.5,90 L266,85.5 L260.5,81 L255.5,77 L250,73.5 L244.5,70 L238.5,66.5" fill="none" stroke="#6b7480" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M228,61 L243,62.5 L237.5,73 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <line x1="362" y1="40" x2="362" y2="340" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <foreignObject x="380" y="135.5" width="206" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$v_1 = v_2 = v_3 = v_4$</div></foreignObject>
+  <foreignObject x="380" y="207.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\overline{v}_1 \neq \overline{v}_2$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-muisti haspen" id="kiihtyvyys"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>A change of direction is a change of velocity</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><div class="math f">$$\Delta\overline{v} = \qv{\overline{v}_2} - \qv{\overline{v}_1} \neq \overline{0}$$</div><p class="f">The object is in <b>accelerated motion</b>, although its speed is constant.</p><p class="f">The net force $\Sigma\overline{F}$ is not zero. It points to the <b>inside</b> of the path.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 340" role="img" aria-label="Schematic figure: on the left an arc of a circular path and two successive positions of an object, where the velocities are equally long but point in different directions. On the right the same vectors have been moved to start from the same point, and the black arrow from the tip of the first to the tip of the second is the change of velocity. The second velocity is the first velocity plus the change of velocity." style="max-width:100%;font-size:24px">
+  <path d="M290,300 L290,292 L289,283.5 L288,275.5 L287,267.5 L285,259.5 L283,251.5 L280.5,244 L277.5,236.5 L274.5,229 L271,221.5 L267,214.5 L262.5,207.5 L258,200.5 L253,194 L248,188 L242.5,182 L236.5,176 L230.5,170.5 L224,165.5 L217.5,160.5 L210.5,156 L203.5,152 L196.5,148 L189,144.5 L181.5,141.5 L174,139 L166,136.5 L158,134.5 L150.5,132.5 L142,131.5 L134,130.5 L126,130 L118,130 L109.5,130.5 L101.5,131 L93.5,132 L85.5,133.5 L77.5,135.5 L69.5,137.5 L62,140.5" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="120" cy="300" r="5" fill="#1f2933"/>
+  <line x1="120" y1="300" x2="267" y2="215" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="267" y1="215" x2="216.5" y2="127.5" stroke="#1971c2" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M209,114.5 L223.5,125 L211,132 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="267" cy="215" r="8" fill="#1f2933"/>
+  <foreignObject x="221" y="96" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\overline{v}_1$</div></foreignObject>
+  <line x1="120" y1="300" x2="164" y2="136" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="164" y1="136" x2="66.5" y2="109.5" stroke="#1971c2" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M52,106 L69.5,103 L65.5,117 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="164" cy="136" r="8" fill="#1f2933"/>
+  <foreignObject x="-3" y="99.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2">$\overline{v}_2$</div></foreignObject>
+  <line x1="340" y1="30" x2="340" y2="320" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <line x1="540" y1="262" x2="489.5" y2="174.5" stroke="#1971c2" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M482,161.5 L496,172 L484,179 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="540" y1="262" x2="442.5" y2="236" stroke="#1971c2" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M428,232 L445.5,229 L441.5,243 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="482" y1="161.5" x2="436" y2="221.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M428,232 L431.5,217 L441.5,224.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="540" cy="262" r="5" fill="#1f2933"/>
+  <foreignObject x="490" y="137" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\overline{v}_1$</div></foreignObject>
+  <foreignObject x="375" y="233.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2">$\overline{v}_2$</div></foreignObject>
+  <foreignObject x="394" y="166.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\Delta\overline{v}$</div></foreignObject>
+  <foreignObject x="366" y="297.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\overline{v}_2 = \overline{v}_1 + \Delta\overline{v}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-tilanne" id="naru"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Situation</span><h2>Puck on a string</h2></header><div class="cols "><div class="stack"><figure class="fig"><svg class="sfig" viewBox="0 0 600 420" role="img" aria-label="Seen from above: a puck tied to a string circles a peg on ice, and its velocity is along the tangent of the path." style="max-width:100%;font-size:30px">
+  <rect x="0" y="0" width="600" height="420" rx="14" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2"/>
+  <path d="M450,225 A150,150 0 1 0 150,225 A150,150 0 1 0 450,225 Z" fill="none" stroke="#6b7480" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="9 8"/>
+  <line x1="300" y1="225" x2="450" y2="225" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <circle cx="300" cy="225" r="10" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="450" cy="225" r="24" fill="#1f2933"/>
+  <circle cx="450" cy="225" r="13" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+  <line x1="450" y1="201" x2="450" y2="105" stroke="#1971c2" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M450,86 L459,106 L441,106 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="476" y="71" width="50" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <foreignObject x="324" y="232" width="102" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$\text{string}$</div></foreignObject>
+</svg></figure></div><div class="stack side"><figure class="fig f"><svg class="sfig" viewBox="95 10 382 292" role="img" aria-label="Force diagram: horizontally only the tension of the string acts on the puck, towards the peg." style="max-width:100%;font-size:34px">
+  <foreignObject x="163.5" y="22" width="273" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$\text{forces (from above)}$</div></foreignObject>
+  <rect x="270" y="170" width="120" height="120" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="330" y1="230" x2="157" y2="230" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M140,230 L158,222 L158,238 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="110.5" y="169.5" width="43" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{T}$</div></foreignObject>
+  <circle cx="330" cy="230" r="6" fill="#1f2933"/>
+</svg></figure><p class="f">The string pulls the puck <b>towards the peg</b>.</p></div></div></div><aside class="notes"><p>Seen from above. The vertical forces, the weight and the support force of the ice, cancel each other.</p></aside></section>
+<section class="slide k-tilanne" id="auto"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Situation</span><h2>Car on a roundabout</h2></header><div class="cols "><div class="stack"><figure class="fig"><svg class="sfig" viewBox="92 22 444 406" role="img" aria-label="Seen from above: a car drives anticlockwise round a roundabout, and its velocity is along the tangent." style="max-width:100%;font-size:30px">
+  <circle cx="300" cy="225" r="190" fill="#8a96a3"/>
+  <circle cx="300" cy="225" r="108" fill="#b2f2bb" stroke="#ffffff" stroke-width="6"/>
+  <circle cx="300" cy="225" r="190" fill="none" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M449,225 A149,149 0 1 0 151,225 A149,149 0 1 0 449,225 Z" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="14 12"/>
+  <circle cx="300" cy="225" r="6" fill="#1f2933"/>
+  <path d="M300,225 L449,225" fill="none" stroke="#6b7480" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 6"/>
+  <rect x="425" y="185" width="48" height="80" rx="12" fill="#c92a2a" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="432" y="201" width="34" height="20" rx="4" fill="#d0e6fb"/>
+  <rect x="419" y="193" width="8" height="18" rx="3" fill="#1f2933"/>
+  <rect x="419" y="241" width="8" height="18" rx="3" fill="#1f2933"/>
+  <rect x="471" y="193" width="8" height="18" rx="3" fill="#1f2933"/>
+  <rect x="471" y="241" width="8" height="18" rx="3" fill="#1f2933"/>
+  <line x1="449" y1="179" x2="449" y2="84" stroke="#1971c2" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M449,65 L458,85 L440,85 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="467" y="71" width="50" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px;color:#1971c2">$\overline{v}$</div></foreignObject>
+</svg></figure></div><div class="stack side"><figure class="fig f"><svg class="sfig" viewBox="88 8 388 296" role="img" aria-label="Force diagram: the static friction on the tyres of the car points towards the centre of the roundabout." style="max-width:100%;font-size:34px">
+  <foreignObject x="163.5" y="22" width="273" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$\text{forces (from above)}$</div></foreignObject>
+  <rect x="270" y="170" width="120" height="120" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="330" y1="230" x2="157" y2="230" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M140,230 L158,222 L158,238 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="101.5" y="169.5" width="61" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{F}_\mu$</div></foreignObject>
+  <circle cx="330" cy="230" r="6" fill="#1f2933"/>
+</svg></figure><p class="f"><b>Static friction</b> on the tyres points towards the centre.</p></div></div></div><aside class="notes"><p>Ask: what would happen if the road were completely slippery?</p></aside></section>
+<section class="slide k-tilanne" id="satelliitti"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Situation</span><h2>Satellite in orbit</h2></header><div class="cols "><div class="stack"><figure class="fig"><svg class="sfig" viewBox="0 0 600 420" role="img" aria-label="A satellite circles the Earth, and its velocity is along the tangent of the orbit." style="max-width:100%;font-size:30px">
+  <rect x="0" y="0" width="600" height="420" rx="14" fill="#101a2b"/>
+  <circle cx="5" cy="5" r="1.4" fill="#ffffff"/>
+  <circle cx="142" cy="88" r="1.4" fill="#ffffff"/>
+  <circle cx="279" cy="171" r="1.4" fill="#ffffff"/>
+  <circle cx="416" cy="254" r="1.4" fill="#ffffff"/>
+  <circle cx="553" cy="337" r="1.4" fill="#ffffff"/>
+  <circle cx="100" cy="10" r="1.4" fill="#ffffff"/>
+  <circle cx="237" cy="93" r="1.4" fill="#ffffff"/>
+  <circle cx="374" cy="176" r="1.4" fill="#ffffff"/>
+  <circle cx="511" cy="259" r="1.4" fill="#ffffff"/>
+  <circle cx="58" cy="342" r="1.4" fill="#ffffff"/>
+  <circle cx="195" cy="15" r="1.4" fill="#ffffff"/>
+  <circle cx="332" cy="98" r="1.4" fill="#ffffff"/>
+  <circle cx="469" cy="181" r="1.4" fill="#ffffff"/>
+  <circle cx="16" cy="264" r="1.4" fill="#ffffff"/>
+  <circle cx="153" cy="347" r="1.4" fill="#ffffff"/>
+  <circle cx="290" cy="20" r="1.4" fill="#ffffff"/>
+  <circle cx="427" cy="103" r="1.4" fill="#ffffff"/>
+  <circle cx="564" cy="186" r="1.4" fill="#ffffff"/>
+  <circle cx="111" cy="269" r="1.4" fill="#ffffff"/>
+  <circle cx="248" cy="352" r="1.4" fill="#ffffff"/>
+  <circle cx="385" cy="25" r="1.4" fill="#ffffff"/>
+  <circle cx="522" cy="108" r="1.4" fill="#ffffff"/>
+  <circle cx="69" cy="191" r="1.4" fill="#ffffff"/>
+  <circle cx="206" cy="274" r="1.4" fill="#ffffff"/>
+  <circle cx="343" cy="357" r="1.4" fill="#ffffff"/>
+  <circle cx="480" cy="30" r="1.4" fill="#ffffff"/>
+  <circle cx="27" cy="113" r="1.4" fill="#ffffff"/>
+  <circle cx="164" cy="196" r="1.4" fill="#ffffff"/>
+  <circle cx="301" cy="279" r="1.4" fill="#ffffff"/>
+  <circle cx="438" cy="362" r="1.4" fill="#ffffff"/>
+  <circle cx="575" cy="35" r="1.4" fill="#ffffff"/>
+  <circle cx="122" cy="118" r="1.4" fill="#ffffff"/>
+  <circle cx="259" cy="201" r="1.4" fill="#ffffff"/>
+  <circle cx="396" cy="284" r="1.4" fill="#ffffff"/>
+  <circle cx="533" cy="367" r="1.4" fill="#ffffff"/>
+  <circle cx="80" cy="40" r="1.4" fill="#ffffff"/>
+  <circle cx="217" cy="123" r="1.4" fill="#ffffff"/>
+  <circle cx="354" cy="206" r="1.4" fill="#ffffff"/>
+  <circle cx="491" cy="289" r="1.4" fill="#ffffff"/>
+  <circle cx="38" cy="372" r="1.4" fill="#ffffff"/>
+  <circle cx="260" cy="230" r="68" fill="#2f6fbf" stroke="#d0e6fb" stroke-width="3"/>
+  <path d="M220,200 q30,-20 52,-2 q22,14 0,28 q-30,8 -20,34 q-28,6 -34,-22 q-14,-18 2,-38 Z" fill="#3d7a46" stroke-linejoin="round"/>
+  <path d="M420,230 A160,160 0 1 0 100,230 A160,160 0 1 0 420,230 Z" fill="none" stroke="#b8c4d6" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="9 8"/>
+  <rect x="406" y="216" width="28" height="28" rx="4" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <rect x="368" y="221" width="32" height="18" rx="2" fill="#4a7fc9" stroke="#ffffff" stroke-width="1.5"/>
+  <rect x="440" y="221" width="32" height="18" rx="2" fill="#4a7fc9" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="420" y1="208" x2="420" y2="109" stroke="#6fb3f2" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M420,90 L429,110 L411,110 Z" fill="#6fb3f2" stroke-linejoin="round"/>
+  <foreignObject x="438" y="96" width="50" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px;color:#6fb3f2">$\overline{v}$</div></foreignObject>
+  <foreignObject x="217" y="312" width="86" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;color:#ffffff">$\text{Earth}$</div></foreignObject>
+</svg></figure></div><div class="stack side"><figure class="fig f"><svg class="sfig" viewBox="95 10 382 292" role="img" aria-label="Force diagram: only the gravitational force of the Earth acts on the satellite, towards the centre of the Earth." style="max-width:100%;font-size:34px">
+  <foreignObject x="163.5" y="22" width="273" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$\text{forces (from above)}$</div></foreignObject>
+  <rect x="270" y="170" width="120" height="120" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="330" y1="230" x2="157" y2="230" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M140,230 L158,222 L158,238 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="110.5" y="169.5" width="43" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <circle cx="330" cy="230" r="6" fill="#1f2933"/>
+</svg></figure><p class="f">The Earth's <b>gravitational force</b> keeps turning the velocity of the satellite.</p></div></div></div><aside class="notes"><p>Without the force the satellite would carry straight on along the tangent.</p></aside></section>
+<section class="slide k-muisti haspen" id="ratanopeus"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Period and speed</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="stack one"><p>The <b>period</b> $T$ is the time of one revolution.</p><p class="f">The <b>frequency</b> tells how many revolutions are made per unit of time:</p><div class="math f" data-f="f1">$$f = \frac{1}{T}$$</div><p class="f">In one revolution the object travels the circumference $2\pi r$ in the time <span class="nw">$T$:</span></p><div class="math key f" data-f="f2">$$\qv{v} = \frac{2\pi r}{T} = 2\pi r f$$</div><dl class="sym long f" data-f="f2"><div><dt>$\qv{v}$</dt><dd>speed ($\text{m/s}$)</dd></div><div><dt>$r$</dt><dd>radius of the path ($\text{m}$)</dd></div><div><dt>$T$</dt><dd>period ($\text{s}$)</dd></div><div><dt>$f$</dt><dd>frequency ($\tfrac{1}{\text{s}}$)</dd></div></dl></div></div></section>
+<section class="slide k-ennusta" id="reunalla"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>Eetu (A) near the centre, Aino (B) at the edge: whose speed is greater?</h2></header><div class="cols "><div class="stack"><p>A roundabout turns once in <span class="nw">$4.0\,\text{s}$.</span> Eetu stands $1.0\,\text{m}$ from the centre, Aino $2.0\,\text{m}$ from it.</p><div class="math f">$$\qv{v}_\text{Eetu} = \frac{2\pi \cdot 1.0\,\text{m}}{4.0\,\text{s}} \approx 1.6\,\text{m/s}$$</div><div class="math f">$$\qv{v}_\text{Aino} = \frac{2\pi \cdot 2.0\,\text{m}}{4.0\,\text{s}} \approx 3.1\,\text{m/s}$$</div><p class="f">The same <span class="nw">$T$,</span> twice the radius: <b>twice the speed</b>.</p></div><div class="stack side"><figure class="fig photo credited"><img src="../pics/fy5/playground-carousel.webp" alt="A red playground roundabout."><figcaption>Photo: Reda Kerbouche, CC BY-SA 4.0</figcaption></figure></div></div></div></section>
+<section class="slide k-tilanne" id="kaksisade"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Situation</span><h2>Same period, twice the radius</h2></header><div class="stack one"><figure class="fig"><svg class="sfig" viewBox="74 30 494 336" role="img" aria-label="Schematic figure from above: two points A and B on a rotating roundabout are on the same straight line from the centre, A at the distance r and B at the distance 2r from the centre. In the same time each turns through the same fraction of a revolution, but the arc travelled by B is twice as long, and the blue velocity vector of B is twice as long as that of A. The proportions are to scale." style="max-width:100%;font-size:24px">
+  <path d="M366,326 L366,315 L365,304 L364,293 L362.5,282 L360.5,271.5 L358.5,260.5 L355.5,250 L352.5,239.5 L348.5,229 L344.5,219 L340.5,209 L335.5,199 L330.5,189 L324.5,179.5 L319,170.5 L312.5,161.5 L306,152.5 L299,144 L291.5,136 L284,128 L276,120.5 L268,113 L259.5,106 L250.5,99.5 L241.5,93 L232.5,87.5 L223,81.5 L213,76.5 L203,71.5 L193,67.5 L183,63.5 L172.5,59.5 L162,56.5 L151.5,53.5 L140.5,51.5 L130,49.5 L119,48 L108,47 L97,46 L86,46" fill="none" stroke="#c9c2b2" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 6"/>
+  <path d="M226,326 L226,320.5 L225.5,315 L225,309.5 L224.5,304 L223.5,298.5 L222,293.5 L220.5,288 L219,282.5 L217.5,277.5 L215.5,272.5 L213,267.5 L210.5,262.5 L208,257.5 L205.5,253 L202.5,248 L199.5,243.5 L196,239.5 L192.5,235 L189,231 L185,227 L181,223 L177,219.5 L172.5,216 L168.5,212.5 L164,209.5 L159,206.5 L154.5,204 L149.5,201.5 L144.5,199 L139.5,196.5 L134.5,194.5 L129.5,193 L124,191.5 L118.5,190 L113.5,188.5 L108,187.5 L102.5,187 L97,186.5 L91.5,186 L86,186" fill="none" stroke="#c9c2b2" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 6"/>
+  <line x1="86" y1="326" x2="366" y2="326" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="86" y1="326" x2="300.5" y2="146" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M226,326 L226,321 L225.5,316 L225,311.5 L224.5,306.5 L224,301.5 L223,297 L222,292 L220.5,287.5 L219,282.5 L217.5,278 L216,273.5 L214,269 L212,264.5 L209.5,260.5 L207,256 L204.5,252 L202,247.5 L199.5,243.5 L196.5,240 L193,236" fill="none" stroke="#1f2933" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M366,326 L366,319.5 L365.5,313 L365.5,306.5 L365,300 L364,293.5 L363.5,287 L362.5,280.5 L361,274 L360,268 L358.5,261.5 L357,255 L355,249 L353.5,242.5 L351.5,236.5 L349,230 L347,224 L344.5,218 L342,212 L339,206 L336,200.5 L333,194.5 L330,189 L327,183 L323.5,177.5 L320,172 L316.5,166.5 L312.5,161.5 L308.5,156 L304.5,151 L300.5,146" fill="none" stroke="#1f2933" stroke-width="4.5" stroke-linejoin="round"/>
+  <circle cx="86" cy="326" r="6" fill="#1f2933"/>
+  <circle cx="226" cy="326" r="8" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="220" y="335.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{A}$</div></foreignObject>
+  <circle cx="366" cy="326" r="8" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="360" y="335.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{B}$</div></foreignObject>
+  <foreignObject x="146" y="333.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$r$</div></foreignObject>
+  <foreignObject x="286" y="333.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$r$</div></foreignObject>
+  <line x1="193" y1="236" x2="169.5" y2="207.5" stroke="#1971c2" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M160,196 L175.5,204 L164.5,213 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="193" cy="236" r="8" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="168" y="167.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\overline{v}_\text{A}$</div></foreignObject>
+  <line x1="300.5" y1="146" x2="243.5" y2="78" stroke="#1971c2" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M233.5,66.5 L249.5,74 L238.5,83 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="300.5" cy="146" r="8" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="241.5" y="38" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\overline{v}_\text{B}$</div></foreignObject>
+  <foreignObject x="240" y="255.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$s_\text{A}$</div></foreignObject>
+  <foreignObject x="370" y="208" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$s_\text{B}$</div></foreignObject>
+  <foreignObject x="440" y="105.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{same } T$</div></foreignObject>
+  <foreignObject x="440" y="161.5" width="130" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$s_\text{B} = 2\,s_\text{A}$</div></foreignObject>
+  <foreignObject x="440" y="217.5" width="130" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$v_\text{B} = 2\,v_\text{A}$</div></foreignObject>
+</svg></figure></div></div></section>
+<section class="slide k-esim" id="esim1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Example 1</span><h2>A spinning washing machine</h2></header><div class="cols c64"><div class="stack"><p>The drum of a washing machine has a diameter of <span class="nw">$46\,\text{cm}$.</span> When spinning it makes $1200$ revolutions per minute.</p><p><b>a)</b> What is the period of the drum?</p><p><b>b)</b> What is the speed of a sock pressed against the wall of the drum?</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="104 20 392 440" role="img" aria-label="The drum of a washing machine from the front: diameter 46 centimetres and a sock against the wall." style="max-width:100%;font-size:30px">
+  <circle cx="300" cy="200" r="172" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="300" cy="200" r="150" fill="#eef0f2" stroke="#8a96a3" stroke-width="3"/>
+  <circle cx="436" cy="200" r="4.5" fill="#8a96a3"/>
+  <circle cx="431.5" cy="165" r="4.5" fill="#8a96a3"/>
+  <circle cx="418" cy="132" r="4.5" fill="#8a96a3"/>
+  <circle cx="396" cy="104" r="4.5" fill="#8a96a3"/>
+  <circle cx="368" cy="82" r="4.5" fill="#8a96a3"/>
+  <circle cx="335" cy="68.5" r="4.5" fill="#8a96a3"/>
+  <circle cx="300" cy="64" r="4.5" fill="#8a96a3"/>
+  <circle cx="265" cy="68.5" r="4.5" fill="#8a96a3"/>
+  <circle cx="232" cy="82" r="4.5" fill="#8a96a3"/>
+  <circle cx="204" cy="104" r="4.5" fill="#8a96a3"/>
+  <circle cx="182" cy="132" r="4.5" fill="#8a96a3"/>
+  <circle cx="168.5" cy="165" r="4.5" fill="#8a96a3"/>
+  <circle cx="164" cy="200" r="4.5" fill="#8a96a3"/>
+  <circle cx="168.5" cy="235" r="4.5" fill="#8a96a3"/>
+  <circle cx="182" cy="268" r="4.5" fill="#8a96a3"/>
+  <circle cx="204" cy="296" r="4.5" fill="#8a96a3"/>
+  <circle cx="232" cy="318" r="4.5" fill="#8a96a3"/>
+  <circle cx="265" cy="331.5" r="4.5" fill="#8a96a3"/>
+  <circle cx="300" cy="336" r="4.5" fill="#8a96a3"/>
+  <circle cx="335" cy="331.5" r="4.5" fill="#8a96a3"/>
+  <circle cx="368" cy="318" r="4.5" fill="#8a96a3"/>
+  <circle cx="396" cy="296" r="4.5" fill="#8a96a3"/>
+  <circle cx="418" cy="268" r="4.5" fill="#8a96a3"/>
+  <circle cx="431.5" cy="235" r="4.5" fill="#8a96a3"/>
+  <circle cx="400.5" cy="173" r="4.5" fill="#8a96a3"/>
+  <circle cx="373.5" cy="126.5" r="4.5" fill="#8a96a3"/>
+  <circle cx="327" cy="99.5" r="4.5" fill="#8a96a3"/>
+  <circle cx="273" cy="99.5" r="4.5" fill="#8a96a3"/>
+  <circle cx="226.5" cy="126.5" r="4.5" fill="#8a96a3"/>
+  <circle cx="199.5" cy="173" r="4.5" fill="#8a96a3"/>
+  <circle cx="199.5" cy="227" r="4.5" fill="#8a96a3"/>
+  <circle cx="226.5" cy="273.5" r="4.5" fill="#8a96a3"/>
+  <circle cx="273" cy="300.5" r="4.5" fill="#8a96a3"/>
+  <circle cx="327" cy="300.5" r="4.5" fill="#8a96a3"/>
+  <circle cx="373.5" cy="273.5" r="4.5" fill="#8a96a3"/>
+  <circle cx="400.5" cy="227" r="4.5" fill="#8a96a3"/>
+  <circle cx="300" cy="200" r="8" fill="#1f2933"/>
+  <path d="M422,160 h22 v46 q0,20 -26,22 q-20,0 -18,-18 q2,-10 22,-10 Z" fill="#c0563a" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="423.5" y="162" width="19" height="9" rx="2" fill="#e08a6c" stroke="#e08a6c" stroke-width="0"/>
+  <circle cx="300" cy="200" r="144" fill="none" stroke="#dde1e6" stroke-width="9"/>
+  <line x1="150" y1="395" x2="450" y2="395" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="150" y1="383" x2="150" y2="407" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="450" y1="383" x2="450" y2="407" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <foreignObject x="170" y="407" width="260" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$d = 46\,\text{cm}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ratk haspen" id="ratk1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Solution 1</span><h2>Solution: the washing machine</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><p>$d = 46\,\text{cm} = 0.46\,\text{m}$</p><p>$f = 1200\,\tfrac{1}{\text{min}} = \dfrac{1200}{60\,\text{s}} = 20\,\tfrac{1}{\text{s}}$</p><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">The period is the reciprocal of the frequency</p><div class="math f">$$T = \frac{1}{f} = \frac{1}{20\,\tfrac{1}{\text{s}}} = 0.050\,\text{s}$$</div></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f">The sock is in uniform circular motion</p><div class="math key f">$$\qv{v} = 2\pi r f, \quad r = \tfrac{d}{2} \;\Rightarrow\; \qv{v} = \pi d f$$</div><div class="math f">$$\qv{v} = \pi \cdot 0.46\,\text{m} \cdot 20\,\tfrac{1}{\text{s}} = 28.9\,\text{m/s}$$</div></div><div class="ans f"><span class="ans-l">Answer</span> <span class="ul2">$T = 0.050\,\text{s}$ and $\qv{v} \approx 29\,\text{m/s}$</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="92 40 376 362" role="img" aria-label="The drum from the front: radius r and the velocity of the sock along the tangent." style="max-width:100%;font-size:34px">
+  <circle cx="270" cy="225" r="172" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="270" cy="225" r="150" fill="#eef0f2" stroke="#8a96a3" stroke-width="3"/>
+  <circle cx="406" cy="225" r="4.5" fill="#8a96a3"/>
+  <circle cx="401.5" cy="190" r="4.5" fill="#8a96a3"/>
+  <circle cx="388" cy="157" r="4.5" fill="#8a96a3"/>
+  <circle cx="366" cy="129" r="4.5" fill="#8a96a3"/>
+  <circle cx="338" cy="107" r="4.5" fill="#8a96a3"/>
+  <circle cx="305" cy="93.5" r="4.5" fill="#8a96a3"/>
+  <circle cx="270" cy="89" r="4.5" fill="#8a96a3"/>
+  <circle cx="235" cy="93.5" r="4.5" fill="#8a96a3"/>
+  <circle cx="202" cy="107" r="4.5" fill="#8a96a3"/>
+  <circle cx="174" cy="129" r="4.5" fill="#8a96a3"/>
+  <circle cx="152" cy="157" r="4.5" fill="#8a96a3"/>
+  <circle cx="138.5" cy="190" r="4.5" fill="#8a96a3"/>
+  <circle cx="134" cy="225" r="4.5" fill="#8a96a3"/>
+  <circle cx="138.5" cy="260" r="4.5" fill="#8a96a3"/>
+  <circle cx="152" cy="293" r="4.5" fill="#8a96a3"/>
+  <circle cx="174" cy="321" r="4.5" fill="#8a96a3"/>
+  <circle cx="202" cy="343" r="4.5" fill="#8a96a3"/>
+  <circle cx="235" cy="356.5" r="4.5" fill="#8a96a3"/>
+  <circle cx="270" cy="361" r="4.5" fill="#8a96a3"/>
+  <circle cx="305" cy="356.5" r="4.5" fill="#8a96a3"/>
+  <circle cx="338" cy="343" r="4.5" fill="#8a96a3"/>
+  <circle cx="366" cy="321" r="4.5" fill="#8a96a3"/>
+  <circle cx="388" cy="293" r="4.5" fill="#8a96a3"/>
+  <circle cx="401.5" cy="260" r="4.5" fill="#8a96a3"/>
+  <circle cx="370.5" cy="198" r="4.5" fill="#8a96a3"/>
+  <circle cx="343.5" cy="151.5" r="4.5" fill="#8a96a3"/>
+  <circle cx="297" cy="124.5" r="4.5" fill="#8a96a3"/>
+  <circle cx="243" cy="124.5" r="4.5" fill="#8a96a3"/>
+  <circle cx="196.5" cy="151.5" r="4.5" fill="#8a96a3"/>
+  <circle cx="169.5" cy="198" r="4.5" fill="#8a96a3"/>
+  <circle cx="169.5" cy="252" r="4.5" fill="#8a96a3"/>
+  <circle cx="196.5" cy="298.5" r="4.5" fill="#8a96a3"/>
+  <circle cx="243" cy="325.5" r="4.5" fill="#8a96a3"/>
+  <circle cx="297" cy="325.5" r="4.5" fill="#8a96a3"/>
+  <circle cx="343.5" cy="298.5" r="4.5" fill="#8a96a3"/>
+  <circle cx="370.5" cy="252" r="4.5" fill="#8a96a3"/>
+  <circle cx="270" cy="225" r="8" fill="#1f2933"/>
+  <path d="M392,185 h22 v46 q0,20 -26,22 q-20,0 -18,-18 q2,-10 22,-10 Z" fill="#c0563a" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="393.5" y="187" width="19" height="9" rx="2" fill="#e08a6c" stroke="#e08a6c" stroke-width="0"/>
+  <circle cx="270" cy="225" r="144" fill="none" stroke="#dde1e6" stroke-width="9"/>
+  <line x1="270" y1="225" x2="402" y2="225" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <foreignObject x="321.5" y="171" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$r$</div></foreignObject>
+  <line x1="402" y1="225" x2="402" y2="76" stroke="#1971c2" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M402,55 L412,77 L392,77 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="402" cy="225" r="6" fill="#1f2933"/>
+  <foreignObject x="420" y="51.5" width="56" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:46px;color:#1971c2">$\overline{v}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Sense check: the circumference of the drum is about <span class="nw">$1.45\,\text{m}$,</span> and $20$ revolutions per second give about $29\,\text{m}$ per second, that is, about <span class="nw">$104\,\text{km/h}$.</span></p></aside></section>
+<section class="slide k-kokeile" id="sade"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Try it</span><h2>Halve the period. What happens to the speed?</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="0 0 600 340" role="img" aria-label="Schematic figure: a puck tied to a string circles a peg anticlockwise along a circular path drawn with a dashed line. At the lowest point of the path the string breaks, and the puck continues straight to the right along the tangent of the path. The positions of the puck are marked at equal time intervals: the gaps are equally long, so the speed stays the same." style="max-width:100%;font-size:24px">
+  <path d="M168,260 L175.5,259.5 L183.5,259 L191,257.5 L198.5,255.5 L205.5,253.5 L212.5,250.5 L219.5,247 L226.5,243.5 L232.5,239 L238.5,234.5 L244.5,229 L249.5,223.5 L254.5,217.5 L259,211.5 L263.5,205 L267,198 L270,191 L272.5,184 L274.5,176.5 L276.5,169 L277.5,161.5 L278,154 L278,146 L277.5,138.5 L276.5,131 L274.5,123.5 L272.5,116 L270,109 L267,102 L263.5,95 L259,88.5 L254.5,82.5 L249.5,76.5 L244.5,71 L238.5,65.5 L232.5,61 L226.5,56.5 L219.5,53 L212.5,49.5 L205.5,46.5 L198.5,44.5 L191,42.5 L183.5,41 L175.5,40.5 L168,40 L160.5,40.5 L152.5,41 L145,42.5 L137.5,44.5 L130.5,46.5 L123.5,49.5 L116.5,53 L109.5,56.5 L103.5,61 L97.5,65.5 L91.5,71 L86.5,76.5 L81.5,82.5 L77,88.5 L72.5,95 L69,102 L66,109 L63.5,116 L61.5,123.5 L59.5,131 L58.5,138.5 L58,146 L58,154 L58.5,161.5 L59.5,169 L61.5,176.5 L63.5,184 L66,191 L69,198 L72.5,205 L77,211.5 L81.5,217.5 L86.5,223.5 L91.5,229 L97.5,234.5 L103.5,239 L109.5,243.5 L116.5,247 L123.5,250.5 L130.5,253.5 L137.5,255.5 L145,257.5 L152.5,259 L160.5,259.5 L168,260" fill="none" stroke="#c9c2b2" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 7"/>
+  <circle cx="168" cy="150" r="8" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <line x1="168" y1="150" x2="178" y2="196" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M178,196 l5,4 l-6,3" fill="none" stroke="#6b7480" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="72.5" cy="205" r="7" fill="#1f2933"/>
+  <circle cx="72.5" cy="205" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="97.5" cy="234.5" r="7" fill="#1f2933"/>
+  <circle cx="97.5" cy="234.5" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="130.5" cy="253.5" r="7" fill="#1f2933"/>
+  <circle cx="130.5" cy="253.5" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <line x1="168" y1="260" x2="520" y2="260" stroke="#1f2933" stroke-width="2" stroke-linecap="butt" stroke-dasharray="5 6"/>
+  <circle cx="168" cy="260" r="7" fill="#1f2933"/>
+  <circle cx="168" cy="260" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="206.5" cy="260" r="7" fill="#1f2933"/>
+  <circle cx="206.5" cy="260" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="245" cy="260" r="7" fill="#1f2933"/>
+  <circle cx="245" cy="260" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="283" cy="260" r="7" fill="#1f2933"/>
+  <circle cx="283" cy="260" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="321.5" cy="260" r="7" fill="#1f2933"/>
+  <circle cx="321.5" cy="260" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="360" cy="260" r="7" fill="#1f2933"/>
+  <circle cx="360" cy="260" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="398.5" cy="260" r="7" fill="#1f2933"/>
+  <circle cx="398.5" cy="260" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="437" cy="260" r="7" fill="#1f2933"/>
+  <circle cx="437" cy="260" r="7" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="475" cy="260" r="10" fill="#1f2933"/>
+  <line x1="489" y1="260" x2="548" y2="260" stroke="#1971c2" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M563,260 L547,267 L547,253 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="510.5" y="219.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <foreignObject x="70.5" y="275.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{the string breaks}$</div></foreignObject>
+  <foreignObject x="292" y="275.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{straight, steadily}$</div></foreignObject>
+</svg></figure><iframe data-src="fy5-3-en-sim.html" title="Halve the period. What happens to the speed?"></iframe></div><aside class="notes"><p>Keep $r = 2.0\,\text{m}$ the same and change <span class="nw">$T$:</span> $4\,\text{s}$ → <span class="nw">$2\,\text{s}$.</span> Ask for a prediction before changing it. The speed goes from $3.14\,\text{m/s}$ to <span class="nw">$6.28\,\text{m/s}$,</span> so it doubles.</p></aside></section>
+<section class="slide k-esim" id="esim2"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Example 2</span><h2>Ferris wheel</h2></header><div class="cols c64"><div class="stack"><p>A smaller Ferris wheel has a diameter of <span class="nw">$30\,\text{m}$,</span> and a gondola on its rim moves at a constant speed of <span class="nw">$0.45\,\text{m/s}$.</span></p><p>How long does one revolution take? Give the answer in minutes.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="100 -44 396 482" role="img" aria-label="A Ferris wheel, diameter 30 metres, the velocity of a gondola along the tangent." style="max-width:100%;font-size:30px">
+  <path d="M170,430 L280,225 L390,430" fill="none" stroke="#6c757d" stroke-width="10" stroke-linejoin="round"/>
+  <line x1="120" y1="430" x2="440" y2="430" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <circle cx="280" cy="225" r="160" fill="none" stroke="#6c757d" stroke-width="6"/>
+  <circle cx="280" cy="225" r="136" fill="none" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="280" y1="225" x2="440" y2="225" stroke="#8a96a3" stroke-width="2.5" stroke-linecap="butt"/>
+  <rect x="426" y="225" width="28" height="22" rx="6" fill="#d8a843" stroke="#1f2933" stroke-width="2"/>
+  <line x1="280" y1="225" x2="409.5" y2="131" stroke="#8a96a3" stroke-width="2.5" stroke-linecap="butt"/>
+  <rect x="395.5" y="131" width="28" height="22" rx="6" fill="#c0563a" stroke="#1f2933" stroke-width="2"/>
+  <line x1="280" y1="225" x2="329.5" y2="73" stroke="#8a96a3" stroke-width="2.5" stroke-linecap="butt"/>
+  <rect x="315.5" y="73" width="28" height="22" rx="6" fill="#d8a843" stroke="#1f2933" stroke-width="2"/>
+  <line x1="280" y1="225" x2="230.5" y2="73" stroke="#8a96a3" stroke-width="2.5" stroke-linecap="butt"/>
+  <rect x="216.5" y="73" width="28" height="22" rx="6" fill="#c0563a" stroke="#1f2933" stroke-width="2"/>
+  <line x1="280" y1="225" x2="150.5" y2="131" stroke="#8a96a3" stroke-width="2.5" stroke-linecap="butt"/>
+  <rect x="136.5" y="131" width="28" height="22" rx="6" fill="#d8a843" stroke="#1f2933" stroke-width="2"/>
+  <line x1="280" y1="225" x2="120" y2="225" stroke="#8a96a3" stroke-width="2.5" stroke-linecap="butt"/>
+  <rect x="106" y="225" width="28" height="22" rx="6" fill="#c0563a" stroke="#1f2933" stroke-width="2"/>
+  <line x1="280" y1="225" x2="150.5" y2="319" stroke="#8a96a3" stroke-width="2.5" stroke-linecap="butt"/>
+  <rect x="136.5" y="319" width="28" height="22" rx="6" fill="#d8a843" stroke="#1f2933" stroke-width="2"/>
+  <line x1="280" y1="225" x2="230.5" y2="377" stroke="#8a96a3" stroke-width="2.5" stroke-linecap="butt"/>
+  <rect x="216.5" y="377" width="28" height="22" rx="6" fill="#c0563a" stroke="#1f2933" stroke-width="2"/>
+  <line x1="280" y1="225" x2="329.5" y2="377" stroke="#8a96a3" stroke-width="2.5" stroke-linecap="butt"/>
+  <rect x="315.5" y="377" width="28" height="22" rx="6" fill="#d8a843" stroke="#1f2933" stroke-width="2"/>
+  <line x1="280" y1="225" x2="409.5" y2="319" stroke="#8a96a3" stroke-width="2.5" stroke-linecap="butt"/>
+  <rect x="395.5" y="319" width="28" height="22" rx="6" fill="#c0563a" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="280" cy="225" r="11" fill="#1f2933"/>
+  <line x1="440" y1="213" x2="440" y2="114" stroke="#1971c2" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M440,95 L449,115 L431,115 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="456" y="101" width="50" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <line x1="120" y1="20" x2="440" y2="20" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="120" y1="10" x2="120" y2="30" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="440" y1="10" x2="440" y2="30" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <foreignObject x="170" y="-32" width="220" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$d = 30\,\text{m}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ratk" id="ratk2"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Solution 2</span><h2>Solution: the Ferris wheel</h2></header><div class="cols c64"><div class="stack"><p><span class="nw">$r = \dfrac{30\,\text{m}}{2} = 15\,\text{m}$,</span> $\ \qv{v} = 0.45\,\text{m/s}$</p><p class="h f">Solve the period from the formula for the speed</p><div class="math f">$$\qv{v} = \frac{2\pi r}{T} \;\Rightarrow\; T = \frac{2\pi r}{\qv{v}}$$</div><div class="math f">$$T = \frac{2\pi \cdot 15\,\text{m}}{0.45\,\text{m/s}} = 209.4\,\text{s}$$</div><div class="math f">$$T = 209.4 \cdot \tfrac{1}{60}\,\text{min} = 3.49\,\text{min}$$</div><div class="ans f"><span class="ans-l">Answer</span> <span class="ul2">One revolution takes about <span class="nw">$3.5\,\text{min}$.</span></span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="100 -44 396 482" role="img" aria-label="A Ferris wheel, diameter 30 metres, the velocity of a gondola along the tangent." style="max-width:100%;font-size:30px">
+  <path d="M170,430 L280,225 L390,430" fill="none" stroke="#6c757d" stroke-width="10" stroke-linejoin="round"/>
+  <line x1="120" y1="430" x2="440" y2="430" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <circle cx="280" cy="225" r="160" fill="none" stroke="#6c757d" stroke-width="6"/>
+  <circle cx="280" cy="225" r="136" fill="none" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="280" y1="225" x2="440" y2="225" stroke="#8a96a3" stroke-width="2.5" stroke-linecap="butt"/>
+  <rect x="426" y="225" width="28" height="22" rx="6" fill="#d8a843" stroke="#1f2933" stroke-width="2"/>
+  <line x1="280" y1="225" x2="409.5" y2="131" stroke="#8a96a3" stroke-width="2.5" stroke-linecap="butt"/>
+  <rect x="395.5" y="131" width="28" height="22" rx="6" fill="#c0563a" stroke="#1f2933" stroke-width="2"/>
+  <line x1="280" y1="225" x2="329.5" y2="73" stroke="#8a96a3" stroke-width="2.5" stroke-linecap="butt"/>
+  <rect x="315.5" y="73" width="28" height="22" rx="6" fill="#d8a843" stroke="#1f2933" stroke-width="2"/>
+  <line x1="280" y1="225" x2="230.5" y2="73" stroke="#8a96a3" stroke-width="2.5" stroke-linecap="butt"/>
+  <rect x="216.5" y="73" width="28" height="22" rx="6" fill="#c0563a" stroke="#1f2933" stroke-width="2"/>
+  <line x1="280" y1="225" x2="150.5" y2="131" stroke="#8a96a3" stroke-width="2.5" stroke-linecap="butt"/>
+  <rect x="136.5" y="131" width="28" height="22" rx="6" fill="#d8a843" stroke="#1f2933" stroke-width="2"/>
+  <line x1="280" y1="225" x2="120" y2="225" stroke="#8a96a3" stroke-width="2.5" stroke-linecap="butt"/>
+  <rect x="106" y="225" width="28" height="22" rx="6" fill="#c0563a" stroke="#1f2933" stroke-width="2"/>
+  <line x1="280" y1="225" x2="150.5" y2="319" stroke="#8a96a3" stroke-width="2.5" stroke-linecap="butt"/>
+  <rect x="136.5" y="319" width="28" height="22" rx="6" fill="#d8a843" stroke="#1f2933" stroke-width="2"/>
+  <line x1="280" y1="225" x2="230.5" y2="377" stroke="#8a96a3" stroke-width="2.5" stroke-linecap="butt"/>
+  <rect x="216.5" y="377" width="28" height="22" rx="6" fill="#c0563a" stroke="#1f2933" stroke-width="2"/>
+  <line x1="280" y1="225" x2="329.5" y2="377" stroke="#8a96a3" stroke-width="2.5" stroke-linecap="butt"/>
+  <rect x="315.5" y="377" width="28" height="22" rx="6" fill="#d8a843" stroke="#1f2933" stroke-width="2"/>
+  <line x1="280" y1="225" x2="409.5" y2="319" stroke="#8a96a3" stroke-width="2.5" stroke-linecap="butt"/>
+  <rect x="395.5" y="319" width="28" height="22" rx="6" fill="#c0563a" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="280" cy="225" r="11" fill="#1f2933"/>
+  <line x1="440" y1="213" x2="440" y2="114" stroke="#1971c2" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M440,95 L449,115 L431,115 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="456" y="101" width="50" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <line x1="120" y1="20" x2="440" y2="20" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="120" y1="10" x2="120" y2="30" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="440" y1="10" x2="440" y2="30" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <foreignObject x="170" y="-32" width="220" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$d = 30\,\text{m}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Sense check: the circumference is about <span class="nw">$94\,\text{m}$,</span> and $0.45\,\text{m}$ per second takes about <span class="nw">$210\,\text{s}$.</span></p></aside></section>
+</main></div></div>
+<noscript><p>The simulations and formulas need JavaScript.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+</body></html>

@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | Heat and changes of state (lesson slides)</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+<section class="slide dark k-title" id="otsikko"><div class="title-grid"><div><p class="eyebrow">FY9 · revision</p><h1>Heat and changes of state</h1><ul class="keys"><li>Heat and internal energy</li><li>Heating and changes of state</li><li>Energy is conserved</li></ul><p class="penline"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg><span>= write it down</span></p></div><figure class="fig"><svg style="--ar:2.0000" class="sfig" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a sunny winter day in Lapland. On the left is a log lean-to shelter with snow on its roof. In front of the shelter a campfire burns in a ring of stones, and above it a black, sooty pot full of snow hangs from a tripod. Steam rises from the pot. Beside the campfire is a bucket of snow. In the background are snowy fells and spruces." class="fig-hero" style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy9la-sky-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d0e6fb"/><stop offset="1" stop-color="#eef5f9"/></linearGradient><linearGradient id="fy9la-snow-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e6eff5"/></linearGradient><linearGradient id="fy9la-log0-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9c98a"/><stop offset="1" stop-color="#d9b26a"/></linearGradient><linearGradient id="fy9la-log1-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9c98a"/><stop offset="1" stop-color="#d9b26a"/></linearGradient><linearGradient id="fy9la-log2-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9c98a"/><stop offset="1" stop-color="#d9b26a"/></linearGradient><linearGradient id="fy9la-log3-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9c98a"/><stop offset="1" stop-color="#d9b26a"/></linearGradient><linearGradient id="fy9la-log4-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9c98a"/><stop offset="1" stop-color="#d9b26a"/></linearGradient><linearGradient id="fy9la-log5-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9c98a"/><stop offset="1" stop-color="#d9b26a"/></linearGradient><linearGradient id="fy9la-log6-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9c98a"/><stop offset="1" stop-color="#d9b26a"/></linearGradient><linearGradient id="fy9la-bench-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9c98a"/><stop offset="1" stop-color="#d9b26a"/></linearGradient><linearGradient id="fy9la-flame-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc078"/><stop offset="1" stop-color="#e8590c"/></linearGradient><linearGradient id="fy9la-bucket-k1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a96a3"/><stop offset="0.3" stop-color="#ffffff"/><stop offset="0.65" stop-color="#c4ccd4"/><stop offset="1" stop-color="#8a96a3"/></linearGradient></defs>
+  <rect x="0" y="0" width="1200" height="600" fill="url(#fy9la-sky-k1)"/>
+  <circle cx="930" cy="214" r="92" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="930" cy="214" r="46" fill="#f1dfb5"/>
+  <path d="M0,300 Q100,253 200,297 Q300,242.5 400,299 Q500,251 600,297 Q700,209 800,305.5 Q900,229 1000,301.5 Q1100,208.5 1200,305.5 Q1300,224 1400,302.5 V600 H0 Z" fill="#c3d3e0" stroke-linejoin="round"/>
+  <path d="M0,363 Q100,315 200,359 Q300,283 400,367.5 Q500,291 600,363.5 Q700,325.5 800,356.5 Q900,330.5 1000,357.5 Q1100,320.5 1200,359.5 Q1300,300.5 1400,369.5 V600 H0 Z" fill="#dfe9f1" stroke-linejoin="round"/>
+  <path d="M0,392 L9.5,370 L19,392 L29.5,367.5 L39.5,392 L49.5,368.5 L59.5,392 L75,351 L90.5,392 L101,366.5 L112,392 L122.5,366.5 L133,392 L147.5,354 L161.5,392 L178,347.5 L194.5,392 L209,354.5 L223,392 L240,346.5 L256.5,392 L272.5,349 L288.5,392 L301.5,358 L315,392 L331,348 L347.5,392 L360.5,358 L374,392 L385.5,363 L397,392 L411.5,354 L426,392 L439,357.5 L452.5,392 L465,359.5 L478,392 L487.5,370.5 L496.5,392 L513,348.5 L529,392 L545.5,347.5 L562,392 L575.5,355.5 L589.5,392 L605,351.5 L620,392 L634,355.5 L648,392 L663,352 L678,392 L693.5,350.5 L709,392 L720.5,363.5 L732.5,392 L743,367 L753,392 L769.5,347.5 L786,392 L803,346 L820,392 L834,355 L848,392 L864.5,347.5 L881,392 L894.5,356.5 L908.5,392 L922.5,354 L937,392 L951,355 L965,392 L976,365.5 L987,392 L1002,351.5 L1017.5,392 L1033,349.5 L1049,392 L1065.5,347.5 L1082,392 L1093,364.5 L1104.5,392 L1114,370 L1123.5,392 L1139,349.5 L1155,392 L1167.5,359.5 L1180.5,392 L1190,369 L1200,392 V408 H0 Z" fill="#2f4a3c" stroke-linejoin="round"/>
+  <path d="M0,400 Q300,384 600,396 T1200,392 V600 H0 Z" fill="url(#fy9la-snow-k1)" stroke-linejoin="round"/>
+  <path d="M0,520 Q360,500 720,514 T1200,506 V600 H0 Z" fill="#e6eff5" stroke-linejoin="round"/>
+  <rect x="62.5" y="447" width="15" height="23" fill="#b8622d"/>
+  <path d="M1.5,451 L70,375 L138.5,451 Z" fill="#2b6a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M70,375 L138.5,451 H70 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M17,409 L70,333 L123,409 Z" fill="#2b6a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M70,333 L123,409 H70 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M32,367.5 L70,280 L108,367.5 Z" fill="#2b6a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M70,280 L108,367.5 H70 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M41.5,398 L70,375 L98.5,398 Q70,390 41.5,398 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M47.5,356 L70,333 L92.5,356 Q70,348.5 47.5,356 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M54,303 L70,280 L86,303 Q70,295 54,303 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <rect x="144" y="452" width="12" height="18" fill="#b8622d"/>
+  <path d="M96,455 L150,395 L204,455 Z" fill="#2b6a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M150,395 L204,455 H150 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M108,422 L150,362 L192,422 Z" fill="#2b6a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M150,362 L192,422 H150 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M120,389 L150,320 L180,389 Z" fill="#2b6a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M150,320 L180,389 H150 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M127.5,413 L150,395 L172.5,413 Q150,407 127.5,413 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M132.5,380 L150,362 L167.5,380 Q150,374 132.5,380 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M137.5,338 L150,320 L162.5,338 Q150,332 137.5,338 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <rect x="1052" y="446" width="16" height="24" fill="#b8622d"/>
+  <path d="M988,450 L1060,370 L1132,450 Z" fill="#2b6a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M1060,370 L1132,450 H1060 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M1004,406 L1060,326 L1116,406 Z" fill="#2b6a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M1060,326 L1116,406 H1060 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M1020,362 L1060,270 L1100,362 Z" fill="#2b6a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M1060,270 L1100,362 H1060 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M1030,394 L1060,370 L1090,394 Q1060,386 1030,394 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M1036.5,350 L1060,326 L1083.5,350 Q1060,342 1036.5,350 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M1043,294 L1060,270 L1077,294 Q1060,286 1043,294 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <rect x="1143.5" y="451" width="13" height="19" fill="#b8622d"/>
+  <path d="M1092.5,454 L1150,390 L1207.5,454 Z" fill="#2b6a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M1150,390 L1207.5,454 H1150 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M1105,419 L1150,355 L1195,419 Z" fill="#2b6a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M1150,355 L1195,419 H1150 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M1118,383.5 L1150,310 L1182,383.5 Z" fill="#2b6a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M1150,310 L1182,383.5 H1150 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M1126,409 L1150,390 L1174,409 Q1150,403 1126,409 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M1131,374 L1150,355 L1169,374 Q1150,367.5 1131,374 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M1136.5,329 L1150,310 L1163.5,329 Q1150,323 1136.5,329 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M232,300 L560,262 L560,470 L232,470 Z" fill="#6b4a2b" stroke-linejoin="round"/>
+  <rect x="240" y="330" width="312" height="18" rx="9" fill="url(#fy9la-log0-k1)" stroke="#1f2933" stroke-width="2"/>
+  <rect x="240" y="350" width="312" height="18" rx="9" fill="url(#fy9la-log1-k1)" stroke="#1f2933" stroke-width="2"/>
+  <rect x="240" y="370" width="312" height="18" rx="9" fill="url(#fy9la-log2-k1)" stroke="#1f2933" stroke-width="2"/>
+  <rect x="240" y="390" width="312" height="18" rx="9" fill="url(#fy9la-log3-k1)" stroke="#1f2933" stroke-width="2"/>
+  <rect x="240" y="410" width="312" height="18" rx="9" fill="url(#fy9la-log4-k1)" stroke="#1f2933" stroke-width="2"/>
+  <rect x="240" y="430" width="312" height="18" rx="9" fill="url(#fy9la-log5-k1)" stroke="#1f2933" stroke-width="2"/>
+  <rect x="240" y="450" width="312" height="18" rx="9" fill="url(#fy9la-log6-k1)" stroke="#1f2933" stroke-width="2"/>
+  <path d="M222,300 L570,262 L570,276 L222,314 Z" fill="#a0552a" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M224,292 L568,254 L568,268 L224,306 Z" fill="#b8622d" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M226,284 L566,246 L566,260 L226,298 Z" fill="#a0552a" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M228,276 L564,238 L564,252 L228,290 Z" fill="#b8622d" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M230,268 L562,230 L562,244 L230,282 Z" fill="#a0552a" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M232,260 L560,222 L560,236 L232,274 Z" fill="#b8622d" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M216,258 Q390,226 576,214 L576,222 Q390,236 216,268 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="228" y="296" width="16" height="174" rx="4" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="540" y="262" width="16" height="208" rx="4" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="258" y="440" width="276" height="22" rx="10" fill="url(#fy9la-bench-k1)" stroke="#1f2933" stroke-width="2.5"/>
+  <ellipse cx="660" cy="508" rx="170" ry="34" fill="#ffc078" fill-opacity="0.35"/>
+  <ellipse cx="590" cy="508" rx="13" ry="9" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <ellipse cx="607.5" cy="512" rx="13" ry="9" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <ellipse cx="625" cy="508" rx="13" ry="9" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <ellipse cx="642.5" cy="512" rx="13" ry="9" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <ellipse cx="660" cy="508" rx="13" ry="9" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <ellipse cx="677.5" cy="512" rx="13" ry="9" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <ellipse cx="695" cy="508" rx="13" ry="9" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <ellipse cx="712.5" cy="512" rx="13" ry="9" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <ellipse cx="730" cy="508" rx="13" ry="9" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <path d="M612,500 L708,470 L714,480 L618,510 Z" fill="#b8622d" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M606,472 L702,504 L696,512 L600,482 Z" fill="#a0552a" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M624,490 Q620,450 642,424 Q644,446 656,452 Q652,420 668,396 Q676,430 690,444 Q700,428 698,410 Q718,446 704,492 Z" fill="url(#fy9la-flame-k1)" stroke="#c92a2a" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M646,490 Q644,466 656,450 Q662,468 672,470 Q676,456 680,448 Q690,470 682,492 Z" fill="#ffc078" stroke-linejoin="round"/>
+  <line x1="566" y1="520" x2="664" y2="246" stroke="#7a5230" stroke-width="6" stroke-linecap="round"/>
+  <line x1="764" y1="520" x2="664" y2="246" stroke="#7a5230" stroke-width="6" stroke-linecap="round"/>
+  <line x1="650" y1="528" x2="664" y2="246" stroke="#7a5230" stroke-width="6" stroke-linecap="round"/>
+  <line x1="664" y1="250" x2="664" y2="318" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M624,322 Q664,300 704,322" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M618,330 L710,330 L702,392 Q664,404 626,392 Z" fill="#1f2933" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M706,346 Q732,342 742,322" fill="none" stroke="#1f2933" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M614,332 Q626,300 652,306 Q664,288 684,300 Q708,296 714,332 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="664" cy="331" rx="48" ry="5" fill="#a5d8ff" fill-opacity="0.8"/>
+  <circle cx="676" cy="262" r="12" fill="#ffffff" fill-opacity="0.85"/>
+  <circle cx="690.5" cy="243.5" r="16.5" fill="#ffffff" fill-opacity="0.85"/>
+  <circle cx="710" cy="223.5" r="21" fill="#ffffff" fill-opacity="0.85"/>
+  <circle cx="735.5" cy="207" r="25.5" fill="#ffffff" fill-opacity="0.85"/>
+  <circle cx="738" cy="300" r="9" fill="#ffffff" fill-opacity="0.75"/>
+  <circle cx="748.5" cy="286.5" r="12" fill="#ffffff" fill-opacity="0.75"/>
+  <circle cx="763" cy="272" r="15" fill="#ffffff" fill-opacity="0.75"/>
+  <circle cx="781" cy="260" r="18.5" fill="#ffffff" fill-opacity="0.75"/>
+  <path d="M842,454 L906,454 L898,520 L850,520 Z" fill="url(#fy9la-bucket-k1)" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M838,456 Q852,426 872,434 Q890,420 910,456 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M844,454 Q874,404 904,454" fill="none" stroke="#8a96a3" stroke-width="2.5" stroke-linejoin="round"/>
+</svg></figure></div><aside class="notes"><p>Revision lesson: prediction, summary, recognising the method, common mistakes, one worked example and applied questions.</p></aside></section>
+<section class="slide k-ennusta" id="ennuste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Predict</span><h2>Which burns you worse?</h2></header><div class="cols c46"><div class="stack"><p>The same mass of boiling water or of steam hits your skin.</p><ol class="opts text"><li><span class="opt-k">A</span><span class="opt-t">Water</span></li><li data-right="1"><span class="opt-k">B</span><span class="opt-t">Steam</span></li><li><span class="opt-k">C</span><span class="opt-t">Same</span></li></ol><p class="f"><b>B)</b> The steam condenses on the skin and first releases the heat <span class="nw">$Q = rm$.</span> The water formed then cools as well.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 480" role="img" aria-label="Two containers: boiling water at 100 degrees Celsius on the left and steam at 100 degrees Celsius on the right. The masses are equal." style="max-width:100%;font-size:40px">
+  <rect x="60" y="284" width="200" height="126" fill="#a9d1f0"/>
+  <path d="M60,130 L60,410 L260,410 L260,130" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="340" y="130" width="200" height="280" rx="8" fill="#f1f3f5" stroke="#1f2933" stroke-width="5"/>
+  <circle cx="380" cy="180" r="13" fill="#2f74b5"/>
+  <circle cx="450" cy="230" r="13" fill="#2f74b5"/>
+  <circle cx="400" cy="310" r="13" fill="#2f74b5"/>
+  <circle cx="500" cy="350" r="13" fill="#2f74b5"/>
+  <circle cx="480" cy="170" r="13" fill="#2f74b5"/>
+  <circle cx="370" cy="380" r="13" fill="#2f74b5"/>
+  <foreignObject x="60" y="53.5" width="200" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\text{water}$</div></foreignObject>
+  <foreignObject x="340" y="53.5" width="200" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\text{steam}$</div></foreignObject>
+  <foreignObject x="60" y="426" width="200" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px;color:#c92a2a">$100\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="340" y="426" width="200" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px;color:#c92a2a">$100\,{}^\circ\text{C}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>For water r is 2260 kJ/kg, far more than is released as water cools from 100 degrees to skin temperature.</p></aside></section>
+<section class="slide k-muisti haspen" id="kasitteet"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Temperature, internal energy and heat</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p><b>Temperature</b> describes the thermal motion of the particles.</p><p class="f"><b>Internal energy</b> is the kinetic and interaction energy of the particles.</p><p class="f"><b>Heat</b> is energy transferred because of a temperature difference.</p><div class="math f">$$T = \theta + 273.15$$</div><div class="math key f">$$\Delta U = Q + W$$</div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="Two containers of particles: in the cold substance the particles move slowly, in the hot one fast. An arrow from hot to cold shows energy transferred as heat." style="max-width:100%;font-size:42px">
+  <rect x="30" y="110" width="200" height="240" rx="14" fill="#d0e6fb" stroke="#1f2933" stroke-width="4"/>
+  <line x1="75" y1="160" x2="85.5" y2="156" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M95.5,152.5 L86,161.5 L82.5,151.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="75" cy="160" r="12" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <line x1="170" y1="170" x2="160.5" y2="164.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M151,159 L164,160.5 L158.5,169.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="170" cy="170" r="12" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <line x1="90" y1="240" x2="94" y2="250.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M97.5,260.5 L88.5,251 L98.5,247.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="90" cy="240" r="12" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <line x1="170" y1="250" x2="178" y2="242" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M185.5,234.5 L181,246.5 L173.5,239 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="170" cy="250" r="12" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <line x1="85" y1="305" x2="74.5" y2="309" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M64.5,312.5 L74,303.5 L77.5,313.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="85" cy="305" r="12" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <line x1="165" y1="310" x2="174.5" y2="315.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M184,321 L171,319.5 L176.5,310.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="165" cy="310" r="12" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="35" y="373.5" width="190" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\text{cold}$</div></foreignObject>
+  <rect x="370" y="110" width="200" height="240" rx="14" fill="#f2a69c" stroke="#1f2933" stroke-width="4"/>
+  <line x1="415" y1="160" x2="456.5" y2="145" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M466.5,141 L457.5,150.5 L453.5,140 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="415" cy="160" r="12" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <line x1="510" y1="170" x2="472" y2="148" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M462.5,142.5 L475.5,144 L470,153 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="510" cy="170" r="12" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <line x1="430" y1="240" x2="445" y2="281.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M449,291.5 L439.5,282.5 L450,278.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="430" cy="240" r="12" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <line x1="510" y1="250" x2="541" y2="219" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M549,211 L544,223.5 L536.5,216 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="510" cy="250" r="12" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <line x1="425" y1="305" x2="383.5" y2="320" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M373.5,324 L382.5,314.5 L386.5,325 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="425" cy="305" r="12" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <line x1="505" y1="310" x2="543" y2="332" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M552.5,337.5 L539.5,336 L545,327 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="505" cy="310" r="12" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="375" y="373.5" width="190" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\text{hot}$</div></foreignObject>
+  <path d="M355,215 L290,215 L290,195 L245,230 L290,265 L290,245 L355,245 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="282.5" y="129" width="35" height="62" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:52px;color:#e8590c">$Q$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-muisti haspen" id="lampomaarat"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Heating and changes of state</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p class="h">The state does not change</p><div class="math key f">$$Q = cm\Delta T$$</div><p class="h f" data-f="s">The state changes, temperature constant</p><div class="math key f" data-f="s">$$Q = sm, \quad Q = rm$$</div><p class="f">Water: <span class="nw">$c = 4190\,\text{J/(kg}\cdot\text{K)}$,</span> <span class="nw">$s = 334\,\text{kJ/kg}$,</span> <span class="nw">$r = 2260\,\text{kJ/kg}$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 500" role="img" aria-label="Temperature as a function of transferred heat: the ice warms and melts, the water warms and vaporises. Melting and vaporisation appear as horizontal parts." style="max-width:100%;font-size:40px">
+  <line x1="79" y1="430" x2="546" y2="430" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M558,430 L545,436 L545,424 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="80" y1="431" x2="80" y2="44" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M80,32 L86,45 L74,45 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="564" y="406" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px">$Q$</div></foreignObject>
+  <foreignObject x="94" y="14" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\theta$</span></div></foreignObject>
+  <polyline points="80,408 107,319" fill="none" stroke="#1971c2" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="107,319 215,319" fill="none" stroke="#c92a2a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="215,319 332,134" fill="none" stroke="#1971c2" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="332,134 512,134" fill="none" stroke="#c92a2a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="150.5" y="338.5" width="210" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px;color:#c92a2a">$Q = sm$</div></foreignObject>
+  <foreignObject x="317" y="63.5" width="210" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px;color:#c92a2a">$Q = rm$</div></foreignObject>
+  <foreignObject x="314" y="226" width="250" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:44px;color:#1971c2">$Q = cm\Delta T$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-kokeile" id="simulaatio"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Try it</span><h2>Where does the energy go when the temperature does not change?</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a sunny winter day in Lapland. On the left is a log lean-to shelter with snow on its roof. In front of the shelter a campfire burns in a ring of stones, and above it a black, sooty pot full of snow hangs from a tripod. Steam rises from the pot. Beside the campfire is a bucket of snow. In the background are snowy fells and spruces." class="fig-hero" style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy9la-sky-k5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d0e6fb"/><stop offset="1" stop-color="#eef5f9"/></linearGradient><linearGradient id="fy9la-snow-k5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e6eff5"/></linearGradient><linearGradient id="fy9la-log0-k5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9c98a"/><stop offset="1" stop-color="#d9b26a"/></linearGradient><linearGradient id="fy9la-log1-k5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9c98a"/><stop offset="1" stop-color="#d9b26a"/></linearGradient><linearGradient id="fy9la-log2-k5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9c98a"/><stop offset="1" stop-color="#d9b26a"/></linearGradient><linearGradient id="fy9la-log3-k5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9c98a"/><stop offset="1" stop-color="#d9b26a"/></linearGradient><linearGradient id="fy9la-log4-k5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9c98a"/><stop offset="1" stop-color="#d9b26a"/></linearGradient><linearGradient id="fy9la-log5-k5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9c98a"/><stop offset="1" stop-color="#d9b26a"/></linearGradient><linearGradient id="fy9la-log6-k5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9c98a"/><stop offset="1" stop-color="#d9b26a"/></linearGradient><linearGradient id="fy9la-bench-k5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9c98a"/><stop offset="1" stop-color="#d9b26a"/></linearGradient><linearGradient id="fy9la-flame-k5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc078"/><stop offset="1" stop-color="#e8590c"/></linearGradient><linearGradient id="fy9la-bucket-k5" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a96a3"/><stop offset="0.3" stop-color="#ffffff"/><stop offset="0.65" stop-color="#c4ccd4"/><stop offset="1" stop-color="#8a96a3"/></linearGradient></defs>
+  <rect x="0" y="0" width="1200" height="600" fill="url(#fy9la-sky-k5)"/>
+  <circle cx="930" cy="214" r="92" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="930" cy="214" r="46" fill="#f1dfb5"/>
+  <path d="M0,300 Q100,253 200,297 Q300,242.5 400,299 Q500,251 600,297 Q700,209 800,305.5 Q900,229 1000,301.5 Q1100,208.5 1200,305.5 Q1300,224 1400,302.5 V600 H0 Z" fill="#c3d3e0" stroke-linejoin="round"/>
+  <path d="M0,363 Q100,315 200,359 Q300,283 400,367.5 Q500,291 600,363.5 Q700,325.5 800,356.5 Q900,330.5 1000,357.5 Q1100,320.5 1200,359.5 Q1300,300.5 1400,369.5 V600 H0 Z" fill="#dfe9f1" stroke-linejoin="round"/>
+  <path d="M0,392 L9.5,370 L19,392 L29.5,367.5 L39.5,392 L49.5,368.5 L59.5,392 L75,351 L90.5,392 L101,366.5 L112,392 L122.5,366.5 L133,392 L147.5,354 L161.5,392 L178,347.5 L194.5,392 L209,354.5 L223,392 L240,346.5 L256.5,392 L272.5,349 L288.5,392 L301.5,358 L315,392 L331,348 L347.5,392 L360.5,358 L374,392 L385.5,363 L397,392 L411.5,354 L426,392 L439,357.5 L452.5,392 L465,359.5 L478,392 L487.5,370.5 L496.5,392 L513,348.5 L529,392 L545.5,347.5 L562,392 L575.5,355.5 L589.5,392 L605,351.5 L620,392 L634,355.5 L648,392 L663,352 L678,392 L693.5,350.5 L709,392 L720.5,363.5 L732.5,392 L743,367 L753,392 L769.5,347.5 L786,392 L803,346 L820,392 L834,355 L848,392 L864.5,347.5 L881,392 L894.5,356.5 L908.5,392 L922.5,354 L937,392 L951,355 L965,392 L976,365.5 L987,392 L1002,351.5 L1017.5,392 L1033,349.5 L1049,392 L1065.5,347.5 L1082,392 L1093,364.5 L1104.5,392 L1114,370 L1123.5,392 L1139,349.5 L1155,392 L1167.5,359.5 L1180.5,392 L1190,369 L1200,392 V408 H0 Z" fill="#2f4a3c" stroke-linejoin="round"/>
+  <path d="M0,400 Q300,384 600,396 T1200,392 V600 H0 Z" fill="url(#fy9la-snow-k5)" stroke-linejoin="round"/>
+  <path d="M0,520 Q360,500 720,514 T1200,506 V600 H0 Z" fill="#e6eff5" stroke-linejoin="round"/>
+  <rect x="62.5" y="447" width="15" height="23" fill="#b8622d"/>
+  <path d="M1.5,451 L70,375 L138.5,451 Z" fill="#2b6a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M70,375 L138.5,451 H70 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M17,409 L70,333 L123,409 Z" fill="#2b6a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M70,333 L123,409 H70 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M32,367.5 L70,280 L108,367.5 Z" fill="#2b6a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M70,280 L108,367.5 H70 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M41.5,398 L70,375 L98.5,398 Q70,390 41.5,398 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M47.5,356 L70,333 L92.5,356 Q70,348.5 47.5,356 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M54,303 L70,280 L86,303 Q70,295 54,303 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <rect x="144" y="452" width="12" height="18" fill="#b8622d"/>
+  <path d="M96,455 L150,395 L204,455 Z" fill="#2b6a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M150,395 L204,455 H150 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M108,422 L150,362 L192,422 Z" fill="#2b6a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M150,362 L192,422 H150 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M120,389 L150,320 L180,389 Z" fill="#2b6a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M150,320 L180,389 H150 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M127.5,413 L150,395 L172.5,413 Q150,407 127.5,413 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M132.5,380 L150,362 L167.5,380 Q150,374 132.5,380 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M137.5,338 L150,320 L162.5,338 Q150,332 137.5,338 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <rect x="1052" y="446" width="16" height="24" fill="#b8622d"/>
+  <path d="M988,450 L1060,370 L1132,450 Z" fill="#2b6a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M1060,370 L1132,450 H1060 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M1004,406 L1060,326 L1116,406 Z" fill="#2b6a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M1060,326 L1116,406 H1060 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M1020,362 L1060,270 L1100,362 Z" fill="#2b6a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M1060,270 L1100,362 H1060 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M1030,394 L1060,370 L1090,394 Q1060,386 1030,394 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M1036.5,350 L1060,326 L1083.5,350 Q1060,342 1036.5,350 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M1043,294 L1060,270 L1077,294 Q1060,286 1043,294 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <rect x="1143.5" y="451" width="13" height="19" fill="#b8622d"/>
+  <path d="M1092.5,454 L1150,390 L1207.5,454 Z" fill="#2b6a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M1150,390 L1207.5,454 H1150 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M1105,419 L1150,355 L1195,419 Z" fill="#2b6a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M1150,355 L1195,419 H1150 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M1118,383.5 L1150,310 L1182,383.5 Z" fill="#2b6a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M1150,310 L1182,383.5 H1150 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M1126,409 L1150,390 L1174,409 Q1150,403 1126,409 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M1131,374 L1150,355 L1169,374 Q1150,367.5 1131,374 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M1136.5,329 L1150,310 L1163.5,329 Q1150,323 1136.5,329 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M232,300 L560,262 L560,470 L232,470 Z" fill="#6b4a2b" stroke-linejoin="round"/>
+  <rect x="240" y="330" width="312" height="18" rx="9" fill="url(#fy9la-log0-k5)" stroke="#1f2933" stroke-width="2"/>
+  <rect x="240" y="350" width="312" height="18" rx="9" fill="url(#fy9la-log1-k5)" stroke="#1f2933" stroke-width="2"/>
+  <rect x="240" y="370" width="312" height="18" rx="9" fill="url(#fy9la-log2-k5)" stroke="#1f2933" stroke-width="2"/>
+  <rect x="240" y="390" width="312" height="18" rx="9" fill="url(#fy9la-log3-k5)" stroke="#1f2933" stroke-width="2"/>
+  <rect x="240" y="410" width="312" height="18" rx="9" fill="url(#fy9la-log4-k5)" stroke="#1f2933" stroke-width="2"/>
+  <rect x="240" y="430" width="312" height="18" rx="9" fill="url(#fy9la-log5-k5)" stroke="#1f2933" stroke-width="2"/>
+  <rect x="240" y="450" width="312" height="18" rx="9" fill="url(#fy9la-log6-k5)" stroke="#1f2933" stroke-width="2"/>
+  <path d="M222,300 L570,262 L570,276 L222,314 Z" fill="#a0552a" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M224,292 L568,254 L568,268 L224,306 Z" fill="#b8622d" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M226,284 L566,246 L566,260 L226,298 Z" fill="#a0552a" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M228,276 L564,238 L564,252 L228,290 Z" fill="#b8622d" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M230,268 L562,230 L562,244 L230,282 Z" fill="#a0552a" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M232,260 L560,222 L560,236 L232,274 Z" fill="#b8622d" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M216,258 Q390,226 576,214 L576,222 Q390,236 216,268 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="228" y="296" width="16" height="174" rx="4" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="540" y="262" width="16" height="208" rx="4" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="258" y="440" width="276" height="22" rx="10" fill="url(#fy9la-bench-k5)" stroke="#1f2933" stroke-width="2.5"/>
+  <ellipse cx="660" cy="508" rx="170" ry="34" fill="#ffc078" fill-opacity="0.35"/>
+  <ellipse cx="590" cy="508" rx="13" ry="9" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <ellipse cx="607.5" cy="512" rx="13" ry="9" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <ellipse cx="625" cy="508" rx="13" ry="9" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <ellipse cx="642.5" cy="512" rx="13" ry="9" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <ellipse cx="660" cy="508" rx="13" ry="9" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <ellipse cx="677.5" cy="512" rx="13" ry="9" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <ellipse cx="695" cy="508" rx="13" ry="9" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <ellipse cx="712.5" cy="512" rx="13" ry="9" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <ellipse cx="730" cy="508" rx="13" ry="9" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <path d="M612,500 L708,470 L714,480 L618,510 Z" fill="#b8622d" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M606,472 L702,504 L696,512 L600,482 Z" fill="#a0552a" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M624,490 Q620,450 642,424 Q644,446 656,452 Q652,420 668,396 Q676,430 690,444 Q700,428 698,410 Q718,446 704,492 Z" fill="url(#fy9la-flame-k5)" stroke="#c92a2a" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M646,490 Q644,466 656,450 Q662,468 672,470 Q676,456 680,448 Q690,470 682,492 Z" fill="#ffc078" stroke-linejoin="round"/>
+  <line x1="566" y1="520" x2="664" y2="246" stroke="#7a5230" stroke-width="6" stroke-linecap="round"/>
+  <line x1="764" y1="520" x2="664" y2="246" stroke="#7a5230" stroke-width="6" stroke-linecap="round"/>
+  <line x1="650" y1="528" x2="664" y2="246" stroke="#7a5230" stroke-width="6" stroke-linecap="round"/>
+  <line x1="664" y1="250" x2="664" y2="318" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M624,322 Q664,300 704,322" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M618,330 L710,330 L702,392 Q664,404 626,392 Z" fill="#1f2933" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M706,346 Q732,342 742,322" fill="none" stroke="#1f2933" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M614,332 Q626,300 652,306 Q664,288 684,300 Q708,296 714,332 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="664" cy="331" rx="48" ry="5" fill="#a5d8ff" fill-opacity="0.8"/>
+  <circle cx="676" cy="262" r="12" fill="#ffffff" fill-opacity="0.85"/>
+  <circle cx="690.5" cy="243.5" r="16.5" fill="#ffffff" fill-opacity="0.85"/>
+  <circle cx="710" cy="223.5" r="21" fill="#ffffff" fill-opacity="0.85"/>
+  <circle cx="735.5" cy="207" r="25.5" fill="#ffffff" fill-opacity="0.85"/>
+  <circle cx="738" cy="300" r="9" fill="#ffffff" fill-opacity="0.75"/>
+  <circle cx="748.5" cy="286.5" r="12" fill="#ffffff" fill-opacity="0.75"/>
+  <circle cx="763" cy="272" r="15" fill="#ffffff" fill-opacity="0.75"/>
+  <circle cx="781" cy="260" r="18.5" fill="#ffffff" fill-opacity="0.75"/>
+  <path d="M842,454 L906,454 L898,520 L850,520 Z" fill="url(#fy9la-bucket-k5)" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M838,456 Q852,426 872,434 Q890,420 910,456 Z" fill="#ffffff" stroke="#4f8fbf" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M844,454 Q874,404 904,454" fill="none" stroke="#8a96a3" stroke-width="2.5" stroke-linejoin="round"/>
+</svg></figure><iframe data-src="fy9-lampo-en-sim-fy3-7.html" title="Where does the energy go when the temperature does not change?"></iframe></div><aside class="notes"><p>Set the mass to 1.00 kg, the power to 500 W and the speed to slow, then heat from ice to steam. During melting, ask why the temperature stays the same.</p></aside></section>
+<section class="slide k-muisti k-teoria" id="tasapaino"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Theory</span><h2>Insulated container: energy is conserved</h2></header><div class="cols c46"><div class="stack"><div class="math key">$$Q_\text{released} = Q_\text{received}$$</div><p class="f">The hot part releases heat and the cold part receives it.</p><p class="f">With ice, first check whether the heat is <b>enough</b> to melt all of it.</p><p class="f">If both ice and water are left at the end, the temperature is <span class="nw">$0\,{}^\circ\text{C}$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 460" role="img" aria-label="An insulated container with a hot object in water. Arrows from the object to the water show the heat transferred, and no heat leaves." style="max-width:100%;font-size:42px">
+  <rect x="100" y="40" width="400" height="340" rx="24" fill="#d9b26a" stroke="#1f2933" stroke-width="4"/>
+  <rect x="135" y="75" width="330" height="270" rx="10" fill="#a9d1f0" stroke="#1f2933" stroke-width="4"/>
+  <rect x="240" y="190" width="120" height="100" rx="8" fill="#f2a69c" stroke="#c92a2a" stroke-width="5"/>
+  <line x1="240" y1="240" x2="187" y2="240" stroke="#e8590c" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M160,240 L188,227.5 L188,252.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="360" y1="240" x2="413" y2="240" stroke="#e8590c" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M440,240 L412,252.5 L412,227.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="300" y1="190" x2="300" y2="127" stroke="#e8590c" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M300,100 L312.5,128 L287.5,128 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="330" y="95" width="34" height="60" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:50px;color:#e8590c">$Q$</div></foreignObject>
+  <foreignObject x="120" y="401" width="360" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{insulated container}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-muisti k-teoria" id="siirtyminen"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Theory</span><h2>Heat transfer and expansion</h2></header><div class="cols c46"><div class="stack"><p>Heat goes from warmer to colder by conduction, convection and radiation.</p><div class="math key f">$$P = UA\Delta T$$</div><div class="math f">$$\Delta l = \alpha l_0 \Delta T$$</div><div class="math f">$$\Delta V = \gamma V_0 \Delta T$$</div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 460" role="img" aria-label="A wall between a warm room and cold outdoor air. An arrow through the wall points from warm to cold." style="max-width:100%;font-size:42px">
+  <rect x="0" y="40" width="230" height="340" fill="#f2a69c"/>
+  <rect x="370" y="40" width="230" height="340" fill="#d0e6fb"/>
+  <rect x="230" y="40" width="140" height="340" fill="#d9b26a" stroke="#1f2933" stroke-width="4"/>
+  <path d="M150,232 L425,232 L425,255 L480,215 L425,175 L425,198 L150,198 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="15" y="72.5" width="200" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px;color:#c92a2a">$21\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="385" y="72.5" width="200" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px;color:#1971c2">$-15\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="235" y="280" width="130" height="60" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:50px">$A,\,U$</div></foreignObject>
+  <foreignObject x="170" y="401" width="260" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{wall}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-muisti k-teoria" id="tunnista"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Theory</span><h2>How do I know what to use?</h2></header><div class="stack one"><figure class="fig"><svg class="sfig" viewBox="0 0 1200 596" role="img" aria-label="Recognition chart: what the problem says and what to use." style="max-width:100%;font-size:34px">
+  <rect x="8" y="20" width="600" height="80" rx="14" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <foreignObject x="28" y="41" width="570" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$\text{temperature changes, state does not}$</div></foreignObject>
+  <line x1="622" y1="60" x2="661" y2="60" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M680,60 L660,69 L660,51 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="690" y="20" width="500" height="80" rx="14" fill="#b2f2bb" stroke="#2b8a3e" stroke-width="3"/>
+  <foreignObject x="712" y="41" width="470" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$Q = cm\Delta T$</div></foreignObject>
+  <rect x="8" y="116" width="600" height="80" rx="14" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <foreignObject x="28" y="137" width="570" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$\text{melting, vaporising or condensing}$</div></foreignObject>
+  <line x1="622" y1="156" x2="661" y2="156" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M680,156 L660,165 L660,147 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="690" y="116" width="500" height="80" rx="14" fill="#b2f2bb" stroke="#2b8a3e" stroke-width="3"/>
+  <foreignObject x="712" y="137" width="470" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$Q = sm,\ Q = rm$</div></foreignObject>
+  <rect x="8" y="212" width="600" height="80" rx="14" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <foreignObject x="28" y="233" width="570" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$\text{insulated container, two substances}$</div></foreignObject>
+  <line x1="622" y1="252" x2="661" y2="252" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M680,252 L660,261 L660,243 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="690" y="212" width="500" height="80" rx="14" fill="#b2f2bb" stroke="#2b8a3e" stroke-width="3"/>
+  <foreignObject x="712" y="233" width="470" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$Q_\text{released} = Q_\text{received}$</div></foreignObject>
+  <rect x="8" y="308" width="600" height="80" rx="14" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <foreignObject x="28" y="329" width="570" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$\text{heat, work and internal energy}$</div></foreignObject>
+  <line x1="622" y1="348" x2="661" y2="348" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M680,348 L660,357 L660,339 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="690" y="308" width="500" height="80" rx="14" fill="#b2f2bb" stroke="#2b8a3e" stroke-width="3"/>
+  <foreignObject x="712" y="329" width="470" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$\Delta U = Q + W$</div></foreignObject>
+  <rect x="8" y="404" width="600" height="80" rx="14" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <foreignObject x="28" y="425" width="570" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$\text{a solid or liquid expands}$</div></foreignObject>
+  <line x1="622" y1="444" x2="661" y2="444" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M680,444 L660,453 L660,435 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="690" y="404" width="500" height="80" rx="14" fill="#b2f2bb" stroke="#2b8a3e" stroke-width="3"/>
+  <foreignObject x="712" y="425" width="470" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$\Delta l = \alpha l_0 \Delta T,\ \Delta V = \gamma V_0 \Delta T$</div></foreignObject>
+  <rect x="8" y="500" width="600" height="80" rx="14" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <foreignObject x="28" y="521" width="570" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$\text{heat through a wall or window}$</div></foreignObject>
+  <line x1="622" y1="540" x2="661" y2="540" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M680,540 L660,549 L660,531 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="690" y="500" width="500" height="80" rx="14" fill="#b2f2bb" stroke="#2b8a3e" stroke-width="3"/>
+  <foreignObject x="712" y="521" width="470" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$P = UA\Delta T$</div></foreignObject>
+</svg></figure></div></div><aside class="notes"><p>Follow the energy first: where it comes from, where it goes and whether the state changes on the way.</p></aside></section>
+<section class="slide k-ennusta" id="virhe-sulaminen"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>Mistake 1: $cm\Delta T$ for melting</h2></header><div class="cols c46"><div class="stack"><p>A student calculates melting ice: <span class="nw">$\Delta T = 0$,</span> so <span class="nw">$Q = 0$.</span> What is wrong?</p><p class="f" data-f="x">During melting the temperature does not change, but energy is needed: <b>$Q = sm$</b>.</p><p class="f" data-f="x">The energy increases the interaction energy of the particles.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 460" role="img" aria-label="Temperature as a function of transferred heat: the ice warms, the temperature stays constant while it melts, and then the water warms." style="max-width:100%;font-size:40px">
+  <line x1="79" y1="390" x2="546" y2="390" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M558,390 L545,396 L545,384 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="80" y1="391" x2="80" y2="54" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M80,42 L86,55 L74,55 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="564" y="366" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px">$Q$</div></foreignObject>
+  <foreignObject x="70" y="2" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px">$\theta$</div></foreignObject>
+  <polyline points="80,358 170,262" fill="none" stroke="#1971c2" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="170,262 350,262" fill="none" stroke="#c92a2a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="350,262 467,199.5" fill="none" stroke="#1971c2" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="160" y="196" width="200" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{melting}$</div></foreignObject>
+  <foreignObject x="55" y="206" width="140" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{ice}$</div></foreignObject>
+  <foreignObject x="426.5" y="267" width="140" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px">$\text{water}$</div></foreignObject>
+  <g class="f" data-f="x">
+  <foreignObject x="190.5" y="284.5" width="220" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px;color:#c92a2a">$Q = sm$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div></section>
+<section class="slide k-ennusta" id="virhe-keskiarvo"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>Mistake 2: is the final temperature the average?</h2></header><div class="cols c46"><div class="stack"><p>The waters are poured together in an insulated container. Is the final temperature <span class="nw">$50\,{}^\circ\text{C}$?</span></p><p class="f"><b>No.</b> The masses give the weighting: <span class="nw">$\theta = 35\,{}^\circ\text{C}$.</span></p><div class="math f">$$\theta = \frac{m_1\theta_1 + m_2\theta_2}{m_1 + m_2}$$</div><p class="f">The formula holds when the substance is the same and the state does not change.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 430" role="img" aria-label="Two containers: 0.30 kilograms of water at 20 degrees Celsius in the large one and 0.10 kilograms at 80 degrees Celsius in the small one. The waters are poured together." style="max-width:100%;font-size:40px">
+  <rect x="40" y="165" width="240" height="195" fill="#d0e6fb"/>
+  <path d="M40,100 L40,360 L280,360 L280,100" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="380" y="272" width="160" height="88" fill="#f2a69c"/>
+  <path d="M380,200 L380,360 L540,360 L540,200" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <foreignObject x="40" y="35" width="240" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$0.30\,\text{kg}$</div></foreignObject>
+  <foreignObject x="340" y="135" width="240" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$0.10\,\text{kg}$</div></foreignObject>
+  <foreignObject x="50" y="375" width="220" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px;color:#1971c2">$20\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="350" y="375" width="220" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px;color:#c92a2a">$80\,{}^\circ\text{C}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ennusta" id="virhe-reika"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>Mistake 3: what happens to the hole?</h2></header><div class="cols c46"><div class="stack"><p>A metal plate is heated evenly. What happens to the hole in it?</p><p class="f" data-f="x"><b>The hole gets bigger.</b> The plate expands like an enlarged photograph.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 800 440" role="img" aria-label="A metal plate with a round hole: on the left before heating, on the right warm, when both the plate and the hole have grown. The original edges are drawn with dashed lines." style="max-width:100%;font-size:42px">
+  <rect x="20" y="80" width="300" height="240" rx="6" fill="#c4ccd4" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="170" cy="200" r="64" fill="#ffffff" stroke="#1f2933" stroke-width="4"/>
+  <foreignObject x="60" y="375" width="220" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$\text{before}$</div></foreignObject>
+  <g class="f" data-f="x">
+  <rect x="385" y="44" width="390" height="312" rx="6" fill="#e2b9a8" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="580" cy="200" r="83" fill="#ffffff" stroke="#1f2933" stroke-width="4"/>
+  <rect x="430" y="80" width="300" height="240" fill="none" stroke="#6b7480" stroke-width="4" stroke-dasharray="12 9"/>
+  <circle cx="580" cy="200" r="64" fill="none" stroke="#6b7480" stroke-width="4" stroke-dasharray="12 9"/>
+  <foreignObject x="470" y="375" width="220" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px;color:#c92a2a">$\text{warm}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div></section>
+<section class="slide k-esim" id="esim"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Example</span><h2>A kettle</h2></header><div class="cols c64"><div class="stack"><p>A $2.0\,\text{kW}$ kettle heats $1.2\,\text{kg}$ of water from $8\,{}^\circ\text{C}$ to $100\,{}^\circ\text{C}$ in <span class="nw">$260\,\text{s}$.</span></p><p><b>a)</b> What is the efficiency of the kettle?</p><p><b>b)</b> How much water vaporises if the kettle stays on for another $60\,\text{s}$ with the same efficiency?</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 460" role="img" aria-label="A kettle containing 1.2 kilograms of water. Its power is 2.0 kilowatts." style="max-width:100%;font-size:40px">
+  <rect x="160" y="180" width="250" height="210" fill="#a9d1f0"/>
+  <path d="M160,90 L160,390 L410,390 L410,90" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M410,140 Q500,140 495,230 Q490,320 410,320" fill="none" stroke="#1f2933" stroke-width="14" stroke-linejoin="round"/>
+  <rect x="140" y="390" width="290" height="36" rx="8" fill="#6c757d" stroke="#1f2933" stroke-width="4"/>
+  <path d="M200,365 l30,-24 l30,24 l30,-24 l30,24 l30,-24 l30,24" fill="none" stroke="#c92a2a" stroke-width="8" stroke-linejoin="round"/>
+  <foreignObject x="165" y="246" width="240" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$m = 1.2\,\text{kg}$</div></foreignObject>
+  <foreignObject x="155" y="25" width="260" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$P = 2.0\,\text{kW}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ratk haspen" id="ratk"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Solution</span><h2>Solution: a kettle</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">The useful output is the heat transferred to the water</p><div class="math key f">$$\eta = \frac{Q}{E} = \frac{cm\Delta T}{Pt}$$</div><div class="math f">$$\eta = \frac{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 1.2\,\text{kg} \cdot 92\,\text{K}}{2000\,\text{W} \cdot 260\,\text{s}} \approx 89\,\%$$</div></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f">The heat vaporises water</p><div class="math f">$$\eta Pt = rm \ \Rightarrow\ m = \frac{\eta Pt}{r}$$</div><div class="math f">$$m = \frac{0.890 \cdot 2000\,\text{W} \cdot 60\,\text{s}}{2260\,\text{kJ/kg}} \approx 47\,\text{g}$$</div></div><div class="ans f"><span class="ans-l">Answer</span> <span class="ul2">$\eta \approx 89\,\%$ and $m \approx 47\,\text{g}$</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="Energy diagram: most of the electrical energy goes to the water as heat and a small part to the surroundings." style="max-width:100%;font-size:42px">
+  <rect x="20" y="120" width="320" height="90" fill="#ffc078"/>
+  <path d="M330,200 L510,200 L510,230 L580,160 L510,90 L510,120 L330,120 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <path d="M330,205 Q410,205 410,320" fill="none" stroke="#6b7480" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M398,318 L422,318 L410,344 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <foreignObject x="45" y="136" width="260" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:48px">$E = Pt$</div></foreignObject>
+  <foreignObject x="345" y="38" width="220" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{to water}$</div></foreignObject>
+  <foreignObject x="300" y="381" width="220" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{losses}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Check: the efficiency is below 100 %, and the losses warm the kettle and the room.</p></aside></section>
+<section class="slide k-ennusta" id="hiki"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>Why does sweating cool you?</h2></header><div class="cols c46"><div class="stack"><p>Sweat evaporates from the skin. Where does evaporation get its energy?</p><p class="f" data-f="x"><b>Mainly from the skin.</b> Vaporisation takes <span class="nw">$Q = rm$.</span></p><p class="f" data-f="k">Why does humid air feel oppressive?</p><p class="f" data-f="k2">Sweat then evaporates more slowly, so the skin cools less.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="Skin with drops of water on it. Vapour leaves the drops upwards." style="max-width:100%;font-size:42px">
+  <rect x="20" y="300" width="560" height="120" rx="16" fill="#f2c9a5" stroke="#1f2933" stroke-width="4"/>
+  <path d="M150,215 Q195,270 190,285 Q150,310 110,285 Q105,270 150,215 Z" fill="#a9d1f0" stroke="#2f74b5" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="150" y1="200" x2="150" y2="123" stroke="#1971c2" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M150,100 L161,124 L139,124 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <path d="M300,215 Q345,270 340,285 Q300,310 260,285 Q255,270 300,215 Z" fill="#a9d1f0" stroke="#2f74b5" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="300" y1="200" x2="300" y2="123" stroke="#1971c2" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M300,100 L311,124 L289,124 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <path d="M450,215 Q495,270 490,285 Q450,310 410,285 Q405,270 450,215 Z" fill="#a9d1f0" stroke="#2f74b5" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="450" y1="200" x2="450" y2="123" stroke="#1971c2" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M450,100 L461,124 L439,124 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="140" y="30" width="320" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px;color:#1971c2">$\text{evaporation}$</div></foreignObject>
+  <g class="f" data-f="x">
+  <line x1="150" y1="375" x2="150" y2="327" stroke="#e8590c" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M150,300 L162.5,328 L137.5,328 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="300" y1="375" x2="300" y2="327" stroke="#e8590c" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M300,300 L312.5,328 L287.5,328 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="450" y1="375" x2="450" y2="327" stroke="#e8590c" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M450,300 L462.5,328 L437.5,328 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="357.5" y="349" width="35" height="62" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:52px;color:#e8590c">$Q$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div><aside class="notes"><p>Evaporation also happens below the boiling point.</p></aside></section>
+<section class="slide k-muisti k-teoria" id="kooste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Theory</span><h2>Summary</h2></header><div class="cols c46"><div class="stack"><ul><li class="f">Heat is energy <b>in transfer</b>. A body has internal energy.</li><li class="f">$Q = cm\Delta T$ only when the state does not change.</li><li class="f">Melting <span class="nw">$Q = sm$,</span> vaporisation <span class="nw">$Q = rm$.</span></li><li class="f">In an insulated container: heat released = heat received.</li><li class="f">Temperature differences in kelvins or degrees Celsius, ratios in kelvins.</li></ul></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="Two containers of particles: in the cold substance the particles move slowly, in the hot one fast. An arrow from hot to cold shows energy transferred as heat." style="max-width:100%;font-size:42px">
+  <rect x="30" y="110" width="200" height="240" rx="14" fill="#d0e6fb" stroke="#1f2933" stroke-width="4"/>
+  <line x1="75" y1="160" x2="85.5" y2="156" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M95.5,152.5 L86,161.5 L82.5,151.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="75" cy="160" r="12" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <line x1="170" y1="170" x2="160.5" y2="164.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M151,159 L164,160.5 L158.5,169.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="170" cy="170" r="12" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <line x1="90" y1="240" x2="94" y2="250.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M97.5,260.5 L88.5,251 L98.5,247.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="90" cy="240" r="12" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <line x1="170" y1="250" x2="178" y2="242" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M185.5,234.5 L181,246.5 L173.5,239 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="170" cy="250" r="12" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <line x1="85" y1="305" x2="74.5" y2="309" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M64.5,312.5 L74,303.5 L77.5,313.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="85" cy="305" r="12" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <line x1="165" y1="310" x2="174.5" y2="315.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M184,321 L171,319.5 L176.5,310.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="165" cy="310" r="12" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="35" y="373.5" width="190" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\text{cold}$</div></foreignObject>
+  <rect x="370" y="110" width="200" height="240" rx="14" fill="#f2a69c" stroke="#1f2933" stroke-width="4"/>
+  <line x1="415" y1="160" x2="456.5" y2="145" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M466.5,141 L457.5,150.5 L453.5,140 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="415" cy="160" r="12" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <line x1="510" y1="170" x2="472" y2="148" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M462.5,142.5 L475.5,144 L470,153 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="510" cy="170" r="12" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <line x1="430" y1="240" x2="445" y2="281.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M449,291.5 L439.5,282.5 L450,278.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="430" cy="240" r="12" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <line x1="510" y1="250" x2="541" y2="219" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M549,211 L544,223.5 L536.5,216 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="510" cy="250" r="12" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <line x1="425" y1="305" x2="383.5" y2="320" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M373.5,324 L382.5,314.5 L386.5,325 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="425" cy="305" r="12" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <line x1="505" y1="310" x2="543" y2="332" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M552.5,337.5 L539.5,336 L545,327 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="505" cy="310" r="12" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="375" y="373.5" width="190" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\text{hot}$</div></foreignObject>
+  <path d="M355,215 L290,215 L290,195 L245,230 L290,265 L290,245 L355,245 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="282.5" y="129" width="35" height="62" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:52px;color:#e8590c">$Q$</div></foreignObject>
+</svg></figure></div></div></div></section>
+</main></div></div>
+<noscript><p>The simulations and formulas need JavaScript.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+</body></html>

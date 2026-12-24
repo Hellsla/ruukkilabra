@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="en" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | Magnetic field of a wire and a coil (lesson slides)</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+<section class="slide dark k-title" id="otsikko"><div class="title-grid"><div><p class="eyebrow">FY7 · chapter 3</p><h1>Magnetic field of a wire and a coil</h1><ul class="keys"><li>The <b>right-hand rule</b> gives the direction</li><li>Field of a straight <b>wire</b></li><li><b>Coil</b> and electromagnet</li></ul><p class="penline"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg><span>= write it down</span></p></div><figure class="fig"><svg style="--ar:1.2043" class="sfig" viewBox="20 15 560 465" role="img" aria-label="A vertical current-carrying wire through a board, current upwards, and a question mark: what kind of magnetic field surrounds the wire?" style="max-width:100%;font-size:46px">
+  <path d="M75,300 L525,300 L475,390 L25,390 Z" fill="#f1dfb5" stroke="#d9b26a" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="261" y="40" width="18" height="430" rx="4" fill="#b8622d" stroke="#1f2933" stroke-width="3"/>
+  <g class="f" data-f="I">
+  <line x1="310" y1="130" x2="310" y2="67" stroke="#7048e8" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M310,40 L322.5,68 L297.5,68 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="336" y="43" width="35" height="62" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:52px;color:#7048e8">$I$</div></foreignObject>
+  </g>
+  <foreignObject x="330" y="158" width="120" height="144" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:120px;color:#2b8a3e">$\text{?}$</div></foreignObject>
+</svg></figure></div><aside class="notes"><p>Reveal the current. Ask: what does the field around the wire look like? The answer comes on slide 3.</p></aside></section>
+<section class="slide k-ennusta" id="ennuste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Predict</span><h2>Current flows towards you. How do the compasses turn?</h2></header><div class="stack one"><p>The field of the wire is much stronger than the Earth's field. The orange end is the north end of the needle.</p><ol class="opts"><li><span class="opt-k">A</span><svg class="sfig" viewBox="0 0 260 260" role="img" aria-label="A wire whose current comes towards the viewer, and four compasses whose north ends point away from the wire." style="max-width:100%;font-size:24px">
+  <circle cx="130" cy="130" r="84" fill="none" stroke="#c9c2b2" stroke-width="3"/>
+  <circle cx="130" cy="130" r="17" fill="#ffffff" stroke="#7048e8" stroke-width="4"/>
+  <circle cx="130" cy="130" r="5.1" fill="#7048e8"/>
+  <circle cx="214" cy="130" r="38" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M243.0,130.0 L214.0,140.0 L214.0,120.0 Z" fill="#e8590c" stroke="#e8590c" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M185.0,130.0 L214.0,140.0 L214.0,120.0 Z" fill="#a5d8ff" stroke="#1971c2" stroke-width="1" stroke-linejoin="round"/>
+  <circle cx="130" cy="46" r="38" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M130.0,17.0 L140.0,46.0 L120.0,46.0 Z" fill="#e8590c" stroke="#e8590c" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M130.0,75.0 L140.0,46.0 L120.0,46.0 Z" fill="#a5d8ff" stroke="#1971c2" stroke-width="1" stroke-linejoin="round"/>
+  <circle cx="46" cy="130" r="38" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M17.0,130.0 L46.0,120.0 L46.0,140.0 Z" fill="#e8590c" stroke="#e8590c" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M75.0,130.0 L46.0,120.0 L46.0,140.0 Z" fill="#a5d8ff" stroke="#1971c2" stroke-width="1" stroke-linejoin="round"/>
+  <circle cx="130" cy="214" r="38" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M130.0,243.0 L120.0,214.0 L140.0,214.0 Z" fill="#e8590c" stroke="#e8590c" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M130.0,185.0 L120.0,214.0 L140.0,214.0 Z" fill="#a5d8ff" stroke="#1971c2" stroke-width="1" stroke-linejoin="round"/>
+</svg></li><li><span class="opt-k">B</span><svg class="sfig" viewBox="0 0 260 260" role="img" aria-label="A wire whose current comes towards the viewer, and four compasses whose north ends go round clockwise." style="max-width:100%;font-size:24px">
+  <circle cx="130" cy="130" r="84" fill="none" stroke="#c9c2b2" stroke-width="3"/>
+  <circle cx="130" cy="130" r="17" fill="#ffffff" stroke="#7048e8" stroke-width="4"/>
+  <circle cx="130" cy="130" r="5.1" fill="#7048e8"/>
+  <circle cx="214" cy="130" r="38" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M214.0,159.0 L204.0,130.0 L224.0,130.0 Z" fill="#e8590c" stroke="#e8590c" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M214.0,101.0 L204.0,130.0 L224.0,130.0 Z" fill="#a5d8ff" stroke="#1971c2" stroke-width="1" stroke-linejoin="round"/>
+  <circle cx="130" cy="46" r="38" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M159.0,46.0 L130.0,56.0 L130.0,36.0 Z" fill="#e8590c" stroke="#e8590c" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M101.0,46.0 L130.0,56.0 L130.0,36.0 Z" fill="#a5d8ff" stroke="#1971c2" stroke-width="1" stroke-linejoin="round"/>
+  <circle cx="46" cy="130" r="38" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M46.0,101.0 L56.0,130.0 L36.0,130.0 Z" fill="#e8590c" stroke="#e8590c" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M46.0,159.0 L56.0,130.0 L36.0,130.0 Z" fill="#a5d8ff" stroke="#1971c2" stroke-width="1" stroke-linejoin="round"/>
+  <circle cx="130" cy="214" r="38" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M101.0,214.0 L130.0,204.0 L130.0,224.0 Z" fill="#e8590c" stroke="#e8590c" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M159.0,214.0 L130.0,204.0 L130.0,224.0 Z" fill="#a5d8ff" stroke="#1971c2" stroke-width="1" stroke-linejoin="round"/>
+</svg></li><li data-right="1"><span class="opt-k">C</span><svg class="sfig" viewBox="0 0 260 260" role="img" aria-label="A wire whose current comes towards the viewer, and four compasses whose north ends go round anticlockwise." style="max-width:100%;font-size:24px">
+  <circle cx="130" cy="130" r="84" fill="none" stroke="#c9c2b2" stroke-width="3"/>
+  <circle cx="130" cy="130" r="17" fill="#ffffff" stroke="#7048e8" stroke-width="4"/>
+  <circle cx="130" cy="130" r="5.1" fill="#7048e8"/>
+  <circle cx="214" cy="130" r="38" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M214.0,101.0 L224.0,130.0 L204.0,130.0 Z" fill="#e8590c" stroke="#e8590c" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M214.0,159.0 L224.0,130.0 L204.0,130.0 Z" fill="#a5d8ff" stroke="#1971c2" stroke-width="1" stroke-linejoin="round"/>
+  <circle cx="130" cy="46" r="38" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M101.0,46.0 L130.0,36.0 L130.0,56.0 Z" fill="#e8590c" stroke="#e8590c" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M159.0,46.0 L130.0,36.0 L130.0,56.0 Z" fill="#a5d8ff" stroke="#1971c2" stroke-width="1" stroke-linejoin="round"/>
+  <circle cx="46" cy="130" r="38" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M46.0,159.0 L36.0,130.0 L56.0,130.0 Z" fill="#e8590c" stroke="#e8590c" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M46.0,101.0 L36.0,130.0 L56.0,130.0 Z" fill="#a5d8ff" stroke="#1971c2" stroke-width="1" stroke-linejoin="round"/>
+  <circle cx="130" cy="214" r="38" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M159.0,214.0 L130.0,224.0 L130.0,204.0 Z" fill="#e8590c" stroke="#e8590c" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M101.0,214.0 L130.0,224.0 L130.0,204.0 Z" fill="#a5d8ff" stroke="#1971c2" stroke-width="1" stroke-linejoin="round"/>
+</svg></li><li><span class="opt-k">D</span><svg class="sfig" viewBox="0 0 260 260" role="img" aria-label="A wire whose current comes towards the viewer, and four compasses whose north ends all point up." style="max-width:100%;font-size:24px">
+  <circle cx="130" cy="130" r="84" fill="none" stroke="#c9c2b2" stroke-width="3"/>
+  <circle cx="130" cy="130" r="17" fill="#ffffff" stroke="#7048e8" stroke-width="4"/>
+  <circle cx="130" cy="130" r="5.1" fill="#7048e8"/>
+  <circle cx="214" cy="130" r="38" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M214.0,101.0 L224.0,130.0 L204.0,130.0 Z" fill="#e8590c" stroke="#e8590c" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M214.0,159.0 L224.0,130.0 L204.0,130.0 Z" fill="#a5d8ff" stroke="#1971c2" stroke-width="1" stroke-linejoin="round"/>
+  <circle cx="130" cy="46" r="38" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M130.0,17.0 L140.0,46.0 L120.0,46.0 Z" fill="#e8590c" stroke="#e8590c" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M130.0,75.0 L140.0,46.0 L120.0,46.0 Z" fill="#a5d8ff" stroke="#1971c2" stroke-width="1" stroke-linejoin="round"/>
+  <circle cx="46" cy="130" r="38" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M46.0,101.0 L56.0,130.0 L36.0,130.0 Z" fill="#e8590c" stroke="#e8590c" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M46.0,159.0 L56.0,130.0 L36.0,130.0 Z" fill="#a5d8ff" stroke="#1971c2" stroke-width="1" stroke-linejoin="round"/>
+  <circle cx="130" cy="214" r="38" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M130.0,185.0 L140.0,214.0 L120.0,214.0 Z" fill="#e8590c" stroke="#e8590c" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M130.0,243.0 L140.0,214.0 L120.0,214.0 Z" fill="#a5d8ff" stroke="#1971c2" stroke-width="1" stroke-linejoin="round"/>
+</svg></li></ol><p class="f"><b>C:</b> the needles line up along the tangent of a circle round the wire, anticlockwise.</p></div></div><aside class="notes"><p>Everyone chooses and justifies before the reveal. Ørsted noticed in 1820 that a current turns a compass needle.</p></aside></section>
+<section class="slide k-muisti haspen" id="kentta"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>A current creates a magnetic field</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p><b>Every current-carrying wire has a magnetic field around it.</b></p><p class="f">The field lines of a straight wire are <b>concentric circles</b> perpendicular to the wire.</p><p class="f">Current grows: field stronger. Current reverses: field reverses.</p><p class="f">The farther from the wire, the weaker the field.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 372" role="img" aria-label="Schematic figure, not to scale, in two parts. On the left a vertical current-carrying wire through a table top seen from the side: a purple arrow shows the current upwards, and around the wire there are three green circular field lines whose arrows go round anticlockwise seen from above. On the right the same situation from above: the wire is a dot inside a circle, because the current comes towards the viewer, and around it there are three concentric field lines going anticlockwise. Four compasses on a field line: the north end of each needle, pink, points in the direction of the field line." style="max-width:100%;font-size:24px">
+  <foreignObject x="77.5" y="9.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{from the side}$</div></foreignObject>
+  <foreignObject x="390" y="9.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{from above}$</div></foreignObject>
+  <line x1="300" y1="48" x2="300" y2="356" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <path d="M30,236 L270,236 L246,276 L54,276 Z" fill="#f1dfb5" stroke="#d9b26a" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M58,196 A92,22 0 0 1 242,196" fill="none" stroke="#2b8a3e" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.55"/>
+  <path d="M38,256 A112,26 0 0 1 262,256" fill="none" stroke="#2b8a3e" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.55"/>
+  <path d="M86,128 A64,15 0 0 1 214,128" fill="none" stroke="#2b8a3e" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.55"/>
+  <rect x="145" y="64" width="10" height="286" rx="3" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <path d="M242,196 A92,22 0 0 1 58,196" fill="none" stroke="#2b8a3e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M128,218 L114,224.5 L114,211.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M262,256 A112,26 0 0 1 38,256" fill="none" stroke="#2b8a3e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M128,282 L114,288.5 L114,275.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M214,128 A64,15 0 0 1 86,128" fill="none" stroke="#2b8a3e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M128,143 L114,149.5 L114,136.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="176" y1="338" x2="176" y2="301" stroke="#7048e8" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M176,288 L182.5,302 L169.5,302 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="186" y="303.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
+  <foreignObject x="250" y="145.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}$</div></foreignObject>
+  <circle cx="450" cy="200" r="52" fill="none" stroke="#2b8a3e" stroke-width="2.5"/>
+  <path d="M487,163 L500,168.5 L492,176.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M413,163 L418.5,150 L426.5,158 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M413,237 L400,231.5 L408,223.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M487,237 L481.5,250 L473.5,242 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <circle cx="450" cy="200" r="96" fill="none" stroke="#2b8a3e" stroke-width="3"/>
+  <path d="M518,132 L531,137 L523,145.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M382,132 L387,119 L395.5,127 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M382,268 L369,263 L377,254.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M518,268 L513,281 L504.5,273 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <circle cx="450" cy="200" r="136" fill="none" stroke="#2b8a3e" stroke-width="2.5"/>
+  <path d="M546,104 L559.5,109 L551,117 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M354,104 L359,90.5 L367,99 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M354,296 L340.5,291 L349,283 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M546,296 L541,309.5 L533,301 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <circle cx="450" cy="200" r="14" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="450" cy="200" r="3.92" fill="#7048e8"/>
+  <foreignObject x="470" y="209.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
+  <circle cx="546" cy="200" r="26" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M546,180 L552,200 L540,200 Z" fill="#f2a69c" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M546,220 L552,200 L540,200 Z" fill="#d0e6fb" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="546" cy="200" r="2.5" fill="#1f2933"/>
+  <circle cx="450" cy="104" r="26" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M430,104 L450,98 L450,110 Z" fill="#f2a69c" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M470,104 L450,98 L450,110 Z" fill="#d0e6fb" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="450" cy="104" r="2.5" fill="#1f2933"/>
+  <circle cx="354" cy="200" r="26" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M354,220 L348,200 L360,200 Z" fill="#f2a69c" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M354,180 L348,200 L360,200 Z" fill="#d0e6fb" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="354" cy="200" r="2.5" fill="#1f2933"/>
+  <circle cx="450" cy="296" r="26" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M470,296 L450,302 L450,290 Z" fill="#f2a69c" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M430,296 L450,302 L450,290 Z" fill="#d0e6fb" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="450" cy="296" r="2.5" fill="#1f2933"/>
+  <foreignObject x="554" y="65.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Common mistake: the field does not point away from the wire or towards it.</p></aside></section>
+<section class="slide k-tilanne" id="neulat"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Situation</span><h2>Compass needles around a wire</h2></header><div class="cols c64"><div class="stack"><figure class="fig photo credited"><img src="../pics/fy7/compass-needles-wire.webp" alt="A blue wire passes through a board, surrounded by four rows of small compass needles."><figcaption>Photo: MikeRun, CC BY-SA 4.0</figcaption></figure></div><div class="stack side"><p class="f">Close to the wire, the needles turn along the field lines that circle the wire.</p><p class="f">Copper is not a magnetic material: the field is created by <b>moving charges</b>.</p></div></div></div></section>
+<section class="slide k-muisti haspen" id="saanto"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Right-hand rule</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p><b>Thumb</b> in the direction of the current:</p><p class="f">curled <b>fingers</b> go round in the direction of the field lines.</p><p class="f" data-f="a">$\odot$ current towards the viewer: field <b>anticlockwise</b>.</p><p class="f" data-f="b">$\otimes$ current away: field <b>clockwise</b>.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="18 45 564 325" role="img" aria-label="Two wires seen end-on. On the left the current is towards the viewer (dot) and the field circles anticlockwise; on the right the current is away (cross) and the field circles clockwise." style="max-width:100%;font-size:34px">
+  <g class="f" data-f="a">
+  <circle cx="150" cy="180" r="110" fill="none" stroke="#2b8a3e" stroke-width="5"/>
+  <path d="M137.0,70.0 L167.0,55.0 L167.0,85.0 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M61.2,246.3 L33.2,227.8 L59.2,212.8 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M251.8,223.7 L249.8,257.2 L223.8,242.2 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <circle cx="150" cy="180" r="30" fill="#ffffff" stroke="#7048e8" stroke-width="4"/>
+  <circle cx="150" cy="180" r="9" fill="#7048e8"/>
+  <foreignObject x="10" y="319.5" width="280" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{towards you}$</div></foreignObject>
+  </g>
+  <g class="f" data-f="b">
+  <circle cx="450" cy="180" r="110" fill="none" stroke="#2b8a3e" stroke-width="5"/>
+  <path d="M463.0,70.0 L433.0,85.0 L433.0,55.0 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M348.2,223.7 L376.2,242.2 L350.2,257.2 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M538.8,246.3 L540.8,212.8 L566.8,227.8 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <circle cx="450" cy="180" r="30" fill="#ffffff" stroke="#7048e8" stroke-width="4"/>
+  <line x1="433.5" y1="163.5" x2="466.5" y2="196.5" stroke="#7048e8" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="433.5" y1="196.5" x2="466.5" y2="163.5" stroke="#7048e8" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="310" y="319.5" width="280" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{away from you}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div><aside class="notes"><p>Everyone tries it with their own right hand. The dot is the tip of an arrow, the cross its tail feathers.</p></aside></section>
+<section class="slide k-ennusta" id="alaspain"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>Current flows down. Which way does the field go round?</h2></header><div class="cols c46"><div class="stack"><p>You look at a vertical wire <b>from above</b>.</p><p class="f">The thumb points down, along the current.</p><p class="f">Seen from above, the fingers curl <b>clockwise</b>.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="50 8 470 420" role="img" aria-label="A vertical wire in which the current flows downwards. Around the wire there is a field line without a direction, and it is viewed from above." style="max-width:100%;font-size:38px">
+  <path d="M130,250 A170,50 0 0 1 470,250" fill="none" stroke="#2b8a3e" stroke-width="4" stroke-linejoin="round" stroke-opacity="0.55"/>
+  <rect x="291" y="40" width="18" height="380" rx="4" fill="#b8622d" stroke="#1f2933" stroke-width="3"/>
+  <path d="M470,250 A170,50 0 0 1 130,250" fill="none" stroke="#2b8a3e" stroke-width="5" stroke-linejoin="round"/>
+  <line x1="340" y1="60" x2="340" y2="138" stroke="#7048e8" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M340,165 L327.5,137 L352.5,137 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="366" y="82.5" width="32" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:46px;color:#7048e8">$I$</div></foreignObject>
+  <line x1="130" y1="60" x2="130" y2="129" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M130,150 L120,128 L140,128 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="50" y="11" width="160" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px">$\text{view}$</div></foreignObject>
+  <foreignObject x="461.5" y="156.5" width="37" height="67" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:56px;color:#2b8a3e">$?$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-muisti haspen" id="johdin"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Field of a straight wire</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p>Magnetic flux density at distance $r$ from a long straight wire:</p><div class="math key f">$$B = \frac{\mu_0 I}{2\pi r}$$</div><p class="f" data-f="s">$B$ magnetic flux density ($\text{T}$)</p><p class="f" data-f="s">$I$ current ($\text{A}$)</p><p class="f" data-f="s">$r$ distance from the wire ($\text{m}$)</p><p class="f" data-f="s">$\mu_0 \approx 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$</p><p class="f">Doubling the distance <b>halves</b> the field.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="24 0 556 336" role="img" aria-label="Graph to scale: the magnetic flux density B of a straight wire in microtesla as a function of the distance r in centimetres, when the current is 10 A. The curve falls as the distance grows: at a distance of 1 cm B is 200 µT, at 2 cm it is 100 µT and at 4 cm it is 50 µT. When the distance doubles, the field is halved." style="max-width:100%;font-size:24px">
+  <line x1="171" y1="290" x2="171" y2="56" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="245.5" y1="290" x2="245.5" y2="56" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="320.5" y1="290" x2="320.5" y2="56" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="395" y1="290" x2="395" y2="56" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="470" y1="290" x2="470" y2="56" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="243" x2="470" y2="243" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="196.5" x2="470" y2="196.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="149.5" x2="470" y2="149.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="103" x2="470" y2="103" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="56" x2="470" y2="56" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="95" y1="290" x2="484" y2="290" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M496,290 L483,296 L483,284 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="96" y1="291" x2="96" y2="42" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M96,30 L102,43 L90,43 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="171" y1="290" x2="171" y2="297" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="161" y="299.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1$</div></foreignObject>
+  <line x1="245.5" y1="290" x2="245.5" y2="297" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="235.5" y="299.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2$</div></foreignObject>
+  <line x1="320.5" y1="290" x2="320.5" y2="297" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="310.5" y="299.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3$</div></foreignObject>
+  <line x1="395" y1="290" x2="395" y2="297" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="385" y="299.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$4$</div></foreignObject>
+  <line x1="470" y1="290" x2="470" y2="297" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="460" y="299.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$5$</div></foreignObject>
+  <line x1="89" y1="243" x2="96" y2="243" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="51" y="228.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$50$</div></foreignObject>
+  <line x1="89" y1="196.5" x2="96" y2="196.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="182" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$100$</div></foreignObject>
+  <line x1="89" y1="149.5" x2="96" y2="149.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="135" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$150$</div></foreignObject>
+  <line x1="89" y1="103" x2="96" y2="103" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="88.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$200$</div></foreignObject>
+  <line x1="89" y1="56" x2="96" y2="56" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="41.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$250$</div></foreignObject>
+  <foreignObject x="66" y="295.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <foreignObject x="502" y="275.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$r\ (\text{cm})$</div></foreignObject>
+  <foreignObject x="86" y="-0.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$B\ (\mu\text{T})$</div></foreignObject>
+  <polyline points="156,56 158.5,66 161,75 163.5,83 166.5,91 169,98 171.5,104.5 174,111 177,116.5 179.5,122 182,127 184.5,132 187.5,136.5 190,141 192.5,145 195,148.5 197.5,152.5 200.5,156 203,159 205.5,162 208,165 211,168 213.5,171 216,173.5 218.5,176 221.5,178 224,180.5 226.5,182.5 229,185 232,187 234.5,189 237,190.5 239.5,192.5 242,194 245,196 247.5,197.5 250,199 252.5,200.5 255.5,202 258,203.5 260.5,205 263,206 266,207.5 268.5,209 271,210 273.5,211 276.5,212.5 279,213.5 281.5,214.5 284,215.5 286.5,216.5 289.5,217.5 292,218.5 294.5,219.5 297,220.5 300,221.5 302.5,222 305,223 307.5,224 310.5,224.5 313,225.5 315.5,226 318,227 321,227.5 323.5,228.5 326,229 328.5,230 331,230.5 334,231 336.5,232 339,232.5 341.5,233 344.5,233.5 347,234 349.5,235 352,235.5 355,236 357.5,236.5 360,237 362.5,237.5 365.5,238 368,238.5 370.5,239 373,239.5 376,240 378.5,240.5 381,241 383.5,241.5 386,242 389,242 391.5,242.5 394,243 396.5,243.5 399.5,244 402,244 404.5,244.5 407,245 410,245.5 412.5,245.5 415,246 417.5,246.5 420.5,247 423,247 425.5,247.5 428,248 430.5,248 433.5,248.5 436,249 438.5,249 441,249.5 444,249.5 446.5,250 449,250.5 451.5,250.5 454.5,251 457,251 459.5,251.5 462,252 465,252 467.5,252.5 470,252.5" fill="none" stroke="#2b8a3e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="171" y1="103" x2="171" y2="290" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="96" y1="103" x2="171" y2="103" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="171" cy="103" r="6.5" fill="#2b8a3e" stroke="#ffffff" stroke-width="2"/>
+  <line x1="245.5" y1="196.5" x2="245.5" y2="290" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="96" y1="196.5" x2="245.5" y2="196.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="245.5" cy="196.5" r="6.5" fill="#2b8a3e" stroke="#ffffff" stroke-width="2"/>
+  <line x1="395" y1="243" x2="395" y2="290" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="96" y1="243" x2="395" y2="243" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="395" cy="243" r="6.5" fill="#2b8a3e" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="268" y="83.5" width="180" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$I = 10\,\text{A}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>The formula holds when the wire is much longer than the distance $r$ and other wires are far away.</p></aside></section>
+<section class="slide k-esim" id="esim1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Example 1</span><h2>Field next to a wire</h2></header><div class="cols c46"><div class="stack"><p>A long vertical wire carries a current of $18\,\text{A}$ upwards. Point $P$ is $4.0\,\text{cm}$ to the right of the wire.</p><p><b>a)</b> How large is the magnetic flux density of the wire at <span class="nw">$P$?</span></p><p><b>b)</b> Which way does the field point at <span class="nw">$P$?</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="-70 15 570 415" role="img" aria-label="A vertical wire, current upwards, and a point P to the right of the wire at a distance r." style="max-width:100%;font-size:36px">
+  <rect x="181" y="30" width="18" height="390" rx="4" fill="#b8622d" stroke="#1f2933" stroke-width="3"/>
+  <line x1="148" y1="150" x2="148" y2="72" stroke="#7048e8" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M148,45 L160.5,73 L135.5,73 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="-60" y="66.5" width="190" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px;color:#7048e8">$I = 18\,\text{A}$</div></foreignObject>
+  <line x1="199" y1="230" x2="396" y2="230" stroke="#1f2933" stroke-width="3" stroke-linecap="butt" stroke-dasharray="9 7"/>
+  <foreignObject x="207" y="236.5" width="210" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$r = 4.0\,\text{cm}$</div></foreignObject>
+  <circle cx="420" cy="230" r="11" fill="#1f2933"/>
+  <foreignObject x="450" y="246" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px">$P$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ratk" id="ratk1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Solution 1</span><h2>Solution: field next to a wire</h2></header><div class="cols c64"><div class="stack"><p><span class="nw">$I = 18\,\text{A}$,</span> $\ r = 4.0\,\text{cm} = 0.040\,\text{m}$</p><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">Field of a long straight wire</p><div class="math key f">$$B = \frac{\mu_0 I}{2\pi r}$$</div><div class="math f">$$B = \frac{4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} \cdot 18\,\text{A}}{2\pi \cdot 0.040\,\text{m}} = 90\,\mu\text{T}$$</div></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f">Right-hand rule</p><p class="f" data-f="dir">Thumb up: to the right of the wire the fingers point <b>into the page</b>.</p></div><div class="ans f"><span class="ans-l">Answer</span> <span class="ul2"><span class="nw">$B = 90\,\mu\text{T}$,</span> into the page.</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="-70 15 570 415" role="img" aria-label="A vertical wire, current upwards, and a point P to the right of the wire at a distance r. At the point P the magnetic field points into the page; a field line circles the wire." style="max-width:100%;font-size:36px">
+  <g class="f" data-f="dir">
+  <path d="M-40,230 A230,62 0 0 1 420,230" fill="none" stroke="#2b8a3e" stroke-width="4" stroke-linejoin="round" stroke-opacity="0.55"/>
+  </g>
+  <rect x="181" y="30" width="18" height="390" rx="4" fill="#b8622d" stroke="#1f2933" stroke-width="3"/>
+  <g class="f" data-f="dir">
+  <path d="M420,230 A230,62 0 0 1 -40,230" fill="none" stroke="#2b8a3e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M150.0,292.0 L122.0,306.0 L122.0,278.0 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  </g>
+  <line x1="148" y1="150" x2="148" y2="72" stroke="#7048e8" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M148,45 L160.5,73 L135.5,73 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="-60" y="66.5" width="190" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px;color:#7048e8">$I = 18\,\text{A}$</div></foreignObject>
+  <line x1="199" y1="230" x2="396" y2="230" stroke="#1f2933" stroke-width="3" stroke-linecap="butt" stroke-dasharray="9 7"/>
+  <foreignObject x="287.5" y="180" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$r$</div></foreignObject>
+  <circle cx="420" cy="230" r="11" fill="#1f2933"/>
+  <g class="f" data-f="dir">
+  <circle cx="420" cy="230" r="22" fill="#ffffff" stroke="#2b8a3e" stroke-width="4"/>
+  <line x1="408" y1="218" x2="432" y2="242" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="408" y1="242" x2="432" y2="218" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="397" y="141.5" width="54" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px;color:#2b8a3e">$\overline{B}$</div></foreignObject>
+  </g>
+  <foreignObject x="450" y="246" width="29" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px">$P$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Reasonableness: at $1\,\text{cm}$ the field of a $10\,\text{A}$ wire is <span class="nw">$200\,\mu\text{T}$.</span> Almost twice the current and four times the distance give about half of that.</p></aside></section>
+<section class="slide k-muisti k-teoria" id="kaami"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Theory</span><h2>Field of a coil</h2></header><div class="cols c46"><div class="stack"><p>A <b>coil</b> is a wire wound into a spiral. The fields of the turns strengthen each other inside.</p><p class="f">Inside a long coil the field is <b>almost uniform</b> and parallel to the axis.</p><p class="f">Outside, the field is like a bar magnet's. Field lines emerge from end <b>N</b>.</p><p class="f">Fingers along the current: the thumb points towards the north pole.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="24 -20 552 352" role="img" aria-label="A long coil in section: at the top the current is towards the viewer, at the bottom away. Inside, the field points to the right; outside, the lines curve from the right end (N) to the left (S) and do not cross." style="max-width:100%;font-size:26px">
+  <path d="M140,134 H460 C510,134 510,66 300,66 C90,66 90,134 140,134" fill="none" stroke="#2b8a3e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M320.0,134.0 L305.0,141.5 L305.0,126.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M282.0,66.0 L297.0,58.5 L297.0,73.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M140,156 H460 C568,156 568,26 300,26 C32,26 32,156 140,156" fill="none" stroke="#2b8a3e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M320.0,156.0 L305.0,163.5 L305.0,148.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M282.0,26.0 L297.0,18.5 L297.0,33.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M140,218 H460 C510,218 510,286 300,286 C90,286 90,218 140,218" fill="none" stroke="#2b8a3e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M320.0,218.0 L305.0,225.5 L305.0,210.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M282.0,286.0 L297.0,278.5 L297.0,293.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M140,196 H460 C568,196 568,326 300,326 C32,326 32,196 140,196" fill="none" stroke="#2b8a3e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M320.0,196.0 L305.0,203.5 L305.0,188.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M282.0,326.0 L297.0,318.5 L297.0,333.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="96" y1="176" x2="504" y2="176" stroke="#2b8a3e" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M320.0,176.0 L305.0,183.5 L305.0,168.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <circle cx="168" cy="100" r="11" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="168" cy="100" r="3.5" fill="#7048e8"/>
+  <circle cx="168" cy="252" r="11" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <line x1="162" y1="246" x2="174" y2="258" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="162" y1="258" x2="174" y2="246" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="201" cy="100" r="11" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="201" cy="100" r="3.5" fill="#7048e8"/>
+  <circle cx="201" cy="252" r="11" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <line x1="195" y1="246" x2="207" y2="258" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="195" y1="258" x2="207" y2="246" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="234" cy="100" r="11" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="234" cy="100" r="3.5" fill="#7048e8"/>
+  <circle cx="234" cy="252" r="11" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <line x1="228" y1="246" x2="240" y2="258" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="228" y1="258" x2="240" y2="246" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="267" cy="100" r="11" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="267" cy="100" r="3.5" fill="#7048e8"/>
+  <circle cx="267" cy="252" r="11" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <line x1="261" y1="246" x2="273" y2="258" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="261" y1="258" x2="273" y2="246" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="300" cy="100" r="11" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="300" cy="100" r="3.5" fill="#7048e8"/>
+  <circle cx="300" cy="252" r="11" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <line x1="294" y1="246" x2="306" y2="258" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="294" y1="258" x2="306" y2="246" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="333" cy="100" r="11" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="333" cy="100" r="3.5" fill="#7048e8"/>
+  <circle cx="333" cy="252" r="11" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <line x1="327" y1="246" x2="339" y2="258" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="327" y1="258" x2="339" y2="246" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="366" cy="100" r="11" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="366" cy="100" r="3.5" fill="#7048e8"/>
+  <circle cx="366" cy="252" r="11" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <line x1="360" y1="246" x2="372" y2="258" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="360" y1="258" x2="372" y2="246" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="399" cy="100" r="11" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="399" cy="100" r="3.5" fill="#7048e8"/>
+  <circle cx="399" cy="252" r="11" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <line x1="393" y1="246" x2="405" y2="258" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="393" y1="258" x2="405" y2="246" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="432" cy="100" r="11" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="432" cy="100" r="3.5" fill="#7048e8"/>
+  <circle cx="432" cy="252" r="11" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <line x1="426" y1="246" x2="438" y2="258" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="426" y1="258" x2="438" y2="246" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="542" cy="176" r="24" fill="#ffc9c9" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="517" y="159" width="50" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$\text{N}$</div></foreignObject>
+  <circle cx="58" cy="176" r="24" fill="#d0ebff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="33" y="159" width="50" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$\text{S}$</div></foreignObject>
+  <foreignObject x="526.5" y="45.5" width="43" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#2b8a3e">$\overline{B}$</div></foreignObject>
+  <foreignObject x="90" y="-15.5" width="420" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px">$\odot \text{ towards you, } \otimes \text{ away}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-muisti haspen" id="kaamikaava"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Magnetic flux density of a long coil</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p>Coil much longer than wide, only air inside. At the centre:</p><div class="math key f">$$B = \mu_0 \frac{N I}{l}$$</div><p class="f" data-f="s">$N$ number of turns</p><p class="f" data-f="s">$I$ current ($\text{A}$)</p><p class="f" data-f="s">$l$ length ($\text{m}$)</p><p class="f">What matters is the <b>turn density</b> <span class="nw">$N : l$,</span> not just the number of turns.</p><p class="f">At the end of the coil the field is about half its value at the centre.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="40 16 544 228" role="img" aria-label="Schematic figure, not to scale: a coil seen from the side. The coil has N turns of copper wire over a length l. A current I, marked with a purple arrow, flows through the ends of the wire. Inside the coil a green arrow points along the axis; its label B is on the left of the coil, level with the arrow." style="max-width:100%;font-size:24px">
+  <rect x="120" y="103.5" width="290" height="93" fill="#eef5f9" stroke="#8a96a3" stroke-width="1.5"/>
+  <line x1="136.5" y1="92" x2="124" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="157.5" y1="92" x2="145" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="178" y1="92" x2="165.5" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="198.5" y1="92" x2="186.5" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="219.5" y1="92" x2="207" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="240" y1="92" x2="227.5" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="261" y1="92" x2="248.5" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="281.5" y1="92" x2="269" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="302.5" y1="92" x2="290" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="323" y1="92" x2="310.5" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="343.5" y1="92" x2="331.5" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="364.5" y1="92" x2="352" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="385" y1="92" x2="372.5" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="406" y1="92" x2="393.5" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="150" y1="150" x2="363" y2="150" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M380,150 L362,158 L362,142 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="73" y="135.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}$</div></foreignObject>
+  <line x1="124" y1="92" x2="136.5" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="145" y1="92" x2="157.5" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="165.5" y1="92" x2="178" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="186.5" y1="92" x2="198.5" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="207" y1="92" x2="219.5" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="227.5" y1="92" x2="240" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="248.5" y1="92" x2="261" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="269" y1="92" x2="281.5" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="290" y1="92" x2="302.5" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="310.5" y1="92" x2="323" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="331.5" y1="92" x2="343.5" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="352" y1="92" x2="364.5" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="372.5" y1="92" x2="385" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="393.5" y1="92" x2="406" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <path d="M124.14285714285714,208 V242 H50" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M405.85714285714283,208 V242 H470" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="60" y1="242" x2="92" y2="242" stroke="#7048e8" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M104,242 L91,248 L91,236 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="60" y="253.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
+  <line x1="120" y1="52" x2="410" y2="52" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="120" y1="43" x2="120" y2="61" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="410" y1="43" x2="410" y2="61" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="255" y="15.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$l$</span></div></foreignObject>
+  <foreignObject x="426" y="135.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$N\ \text{turns}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>The formula holds when the coil is much longer than it is wide and has only air inside.</p></aside></section>
+<section class="slide k-esim" id="esim2"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Example 2</span><h2>A school coil</h2></header><div class="cols c46"><div class="stack"><p>A school coil: $600$ turns, length <span class="nw">$15.0\,\text{cm}$,</span> current <span class="nw">$2.50\,\text{A}$.</span></p><p>The coil is long compared with its width, and it has air inside.</p><p><b>a)</b> How large is the magnetic flux density at the centre of the coil?</p><p><b>b)</b> How many times the Earth's field of $50\,\mu\text{T}$ is it?</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="20 56 560 310" role="img" aria-label="A coil from the side: 600 turns, length 15.0 centimetres and current 2.50 amperes." style="max-width:100%;font-size:36px">
+  <rect x="90" y="171" width="420" height="57.5" fill="#eef5f9" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="102.0" y1="164" x2="93.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="117.0" y1="164" x2="108.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="132.0" y1="164" x2="123.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="147.0" y1="164" x2="138.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="162.0" y1="164" x2="153.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="177.0" y1="164" x2="168.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="192.0" y1="164" x2="183.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="207.0" y1="164" x2="198.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="222.0" y1="164" x2="213.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="237.0" y1="164" x2="228.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="252.0" y1="164" x2="243.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="267.0" y1="164" x2="258.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="282.0" y1="164" x2="273.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="297.0" y1="164" x2="288.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="312.0" y1="164" x2="303.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="327.0" y1="164" x2="318.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="342.0" y1="164" x2="333.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="357.0" y1="164" x2="348.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="372.0" y1="164" x2="363.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="387.0" y1="164" x2="378.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="402.0" y1="164" x2="393.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="417.0" y1="164" x2="408.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="432.0" y1="164" x2="423.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="447.0" y1="164" x2="438.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="462.0" y1="164" x2="453.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="477.0" y1="164" x2="468.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="492.0" y1="164" x2="483.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="507.0" y1="164" x2="498.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="93.0" y1="164" x2="102.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="108.0" y1="164" x2="117.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="123.0" y1="164" x2="132.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="138.0" y1="164" x2="147.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="153.0" y1="164" x2="162.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="168.0" y1="164" x2="177.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="183.0" y1="164" x2="192.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="198.0" y1="164" x2="207.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="213.0" y1="164" x2="222.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="228.0" y1="164" x2="237.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="243.0" y1="164" x2="252.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="258.0" y1="164" x2="267.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="273.0" y1="164" x2="282.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="288.0" y1="164" x2="297.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="303.0" y1="164" x2="312.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="318.0" y1="164" x2="327.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="333.0" y1="164" x2="342.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="348.0" y1="164" x2="357.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="363.0" y1="164" x2="372.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="378.0" y1="164" x2="387.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="393.0" y1="164" x2="402.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="408.0" y1="164" x2="417.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="423.0" y1="164" x2="432.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="438.0" y1="164" x2="447.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="453.0" y1="164" x2="462.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="468.0" y1="164" x2="477.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="483.0" y1="164" x2="492.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="498.0" y1="164" x2="507.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <path d="M93.0,236 V296 H30" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M507.0,236 V296 H570" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="32" y1="296" x2="57" y2="296" stroke="#7048e8" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M82,296 L56,307.5 L56,284.5 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="185" y="314.5" width="230" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px;color:#7048e8">$I = 2.50\,\text{A}$</div></foreignObject>
+  <line x1="90" y1="130" x2="510" y2="130" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="90" y1="117" x2="90" y2="143" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="510" y1="117" x2="510" y2="143" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="175" y="72.5" width="250" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$l = 15.0\,\text{cm}$</div></foreignObject>
+  <foreignObject x="200" y="246.5" width="200" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$N = 600$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ratk haspen" id="ratk2"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Solution 2</span><h2>Solution: a school coil</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><p><span class="nw">$N = 600$,</span> <span class="nw">$\ I = 2.50\,\text{A}$,</span> $\ l = 0.150\,\text{m}$</p><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">Long coil, air inside</p><div class="math key f">$$B = \mu_0 \frac{N I}{l}$$</div><div class="math f">$$B = 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} \cdot \frac{600 \cdot 2.50\,\text{A}}{0.150\,\text{m}} = 12.6\,\text{mT}$$</div></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f">Divide by the Earth's field</p><div class="math f">$$\frac{B}{B_\text{Earth}} = \frac{12.6\,\text{mT}}{0.050\,\text{mT}} \approx 250$$</div></div><div class="ans f"><span class="ans-l">Answer</span> <span class="ul2"><span class="nw">$B = 12.6\,\text{mT}$,</span> about $250$ times the Earth's field.</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="20 56 560 310" role="img" aria-label="A coil from the side: 600 turns, length 15.0 centimetres and current 2.50 amperes. Inside the coil the magnetic field is along the axis and points to the right." style="max-width:100%;font-size:36px">
+  <rect x="90" y="171" width="420" height="57.5" fill="#eef5f9" stroke="#8a96a3" stroke-width="2"/>
+  <line x1="102.0" y1="164" x2="93.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="117.0" y1="164" x2="108.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="132.0" y1="164" x2="123.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="147.0" y1="164" x2="138.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="162.0" y1="164" x2="153.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="177.0" y1="164" x2="168.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="192.0" y1="164" x2="183.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="207.0" y1="164" x2="198.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="222.0" y1="164" x2="213.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="237.0" y1="164" x2="228.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="252.0" y1="164" x2="243.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="267.0" y1="164" x2="258.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="282.0" y1="164" x2="273.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="297.0" y1="164" x2="288.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="312.0" y1="164" x2="303.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="327.0" y1="164" x2="318.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="342.0" y1="164" x2="333.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="357.0" y1="164" x2="348.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="372.0" y1="164" x2="363.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="387.0" y1="164" x2="378.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="402.0" y1="164" x2="393.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="417.0" y1="164" x2="408.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="432.0" y1="164" x2="423.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="447.0" y1="164" x2="438.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="462.0" y1="164" x2="453.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="477.0" y1="164" x2="468.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="492.0" y1="164" x2="483.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="507.0" y1="164" x2="498.0" y2="236" stroke="#b8622d" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="114" y1="200" x2="463" y2="200" stroke="#2b8a3e" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M486,200 L462,211 L462,189 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="93.0" y1="164" x2="102.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="108.0" y1="164" x2="117.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="123.0" y1="164" x2="132.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="138.0" y1="164" x2="147.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="153.0" y1="164" x2="162.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="168.0" y1="164" x2="177.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="183.0" y1="164" x2="192.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="198.0" y1="164" x2="207.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="213.0" y1="164" x2="222.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="228.0" y1="164" x2="237.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="243.0" y1="164" x2="252.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="258.0" y1="164" x2="267.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="273.0" y1="164" x2="282.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="288.0" y1="164" x2="297.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="303.0" y1="164" x2="312.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="318.0" y1="164" x2="327.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="333.0" y1="164" x2="342.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="348.0" y1="164" x2="357.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="363.0" y1="164" x2="372.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="378.0" y1="164" x2="387.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="393.0" y1="164" x2="402.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="408.0" y1="164" x2="417.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="423.0" y1="164" x2="432.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="438.0" y1="164" x2="447.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="453.0" y1="164" x2="462.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="468.0" y1="164" x2="477.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="483.0" y1="164" x2="492.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="498.0" y1="164" x2="507.0" y2="236" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <path d="M93.0,236 V296 H30" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M507.0,236 V296 H570" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="32" y1="296" x2="57" y2="296" stroke="#7048e8" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M82,296 L56,307.5 L56,284.5 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="185" y="314.5" width="230" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px;color:#7048e8">$I = 2.50\,\text{A}$</div></foreignObject>
+  <line x1="90" y1="130" x2="510" y2="130" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="90" y1="117" x2="90" y2="143" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="510" y1="117" x2="510" y2="143" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="175" y="72.5" width="250" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$l = 15.0\,\text{cm}$</div></foreignObject>
+  <foreignObject x="200" y="246.5" width="200" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$N = 600$</div></foreignObject>
+  <foreignObject x="526" y="172.5" width="56" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px;color:#2b8a3e">$\overline{B}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Reasonableness: $1\,\text{A}$ and $1000$ turns per metre give about <span class="nw">$1.3\,\text{mT}$.</span> Here the current is $2.5$ times and the density four times as large.</p></aside></section>
+<section class="slide k-kokeile" id="venytys"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Try it</span><h2><span class="nw">$I = 2.0\,\text{A}$,</span> <span class="nw">$N = 200$:</span> length <span class="nw">$20 \to 40\,\text{cm}$.</span> What happens to the field?</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="0 0 600 330" role="img" aria-label="Schematic figure, not to scale: a coil seen from the side. The coil has N turns of copper wire over a length l. A current I, marked with a purple arrow, flows through the ends of the wire. Inside the coil a green arrow points along the axis; its label B is on the left of the coil, level with the arrow." style="max-width:100%;font-size:24px">
+  <rect x="120" y="103.5" width="290" height="93" fill="#eef5f9" stroke="#8a96a3" stroke-width="1.5"/>
+  <line x1="136.5" y1="92" x2="124" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="157.5" y1="92" x2="145" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="178" y1="92" x2="165.5" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="198.5" y1="92" x2="186.5" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="219.5" y1="92" x2="207" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="240" y1="92" x2="227.5" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="261" y1="92" x2="248.5" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="281.5" y1="92" x2="269" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="302.5" y1="92" x2="290" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="323" y1="92" x2="310.5" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="343.5" y1="92" x2="331.5" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="364.5" y1="92" x2="352" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="385" y1="92" x2="372.5" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="406" y1="92" x2="393.5" y2="208" stroke="#b8622d" stroke-width="2" stroke-opacity="0.45"/>
+  <line x1="150" y1="150" x2="363" y2="150" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M380,150 L362,158 L362,142 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="73" y="135.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}$</div></foreignObject>
+  <line x1="124" y1="92" x2="136.5" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="145" y1="92" x2="157.5" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="165.5" y1="92" x2="178" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="186.5" y1="92" x2="198.5" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="207" y1="92" x2="219.5" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="227.5" y1="92" x2="240" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="248.5" y1="92" x2="261" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="269" y1="92" x2="281.5" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="290" y1="92" x2="302.5" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="310.5" y1="92" x2="323" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="331.5" y1="92" x2="343.5" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="352" y1="92" x2="364.5" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="372.5" y1="92" x2="385" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <line x1="393.5" y1="92" x2="406" y2="208" stroke="#b8622d" stroke-width="4" stroke-linecap="round"/>
+  <path d="M124.14285714285714,208 V242 H50" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M405.85714285714283,208 V242 H470" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="60" y1="242" x2="92" y2="242" stroke="#7048e8" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M104,242 L91,248 L91,236 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="60" y="253.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
+  <line x1="120" y1="52" x2="410" y2="52" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="120" y1="43" x2="120" y2="61" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="410" y1="43" x2="410" y2="61" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="255" y="15.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$l$</span></div></foreignObject>
+  <foreignObject x="426" y="135.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$N\ \text{turns}$</div></foreignObject>
+</svg></figure><iframe data-src="fy7-3-en-sim.html" title="$I = 2.0\,\text{A}$, $N = 200$: length $20 \to 40\,\text{cm}$. What happens to the field?"></iframe></div><aside class="notes"><p>Set the current to $2.0\,\text{A}$ and $200$ turns. Ask for a prediction, then change the length $20\,\text{cm}$ → <span class="nw">$40\,\text{cm}$.</span> Finally move the sensor to the end of the coil.</p></aside></section>
+<section class="slide k-tilanne" id="sahkomagneetti"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Situation</span><h2>Crane electromagnet: why does the scrap come off when the current is switched off?</h2></header><div class="cols c64"><div class="stack"><figure class="fig"><svg class="sfig" viewBox="20 6 560 330" role="img" aria-label="Schematic figure, not to scale: an electromagnet. A copper coil is wound round a vertical grey iron core, and the wires of the coil go to a battery and a switch. On the left the switch is closed and a current flows: the lower end of the iron core attracts iron nails, which hang from it in a chain. On the right the same electromagnet with the switch open: the blade of the switch is lifted off its contact, the circuit is broken and the nails have fallen onto the table." style="max-width:100%;font-size:24px">
+  <line x1="300" y1="40" x2="300" y2="344" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <foreignObject x="71" y="9.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{current flows}$</div></foreignObject>
+  <foreignObject x="333.5" y="9.5" width="233" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{current switched off}$</div></foreignObject>
+  <line x1="12" y1="316" x2="588" y2="316" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <rect x="132" y="70" width="36" height="170" rx="3" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M124,92 Q150,102 176,96" fill="none" stroke="#b8622d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M124,105 Q150,115 176,109" fill="none" stroke="#b8622d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M124,118 Q150,128 176,122" fill="none" stroke="#b8622d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M124,131 Q150,141 176,135" fill="none" stroke="#b8622d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M124,144 Q150,154 176,148" fill="none" stroke="#b8622d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M124,157 Q150,167 176,161" fill="none" stroke="#b8622d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M124,170 Q150,180 176,174" fill="none" stroke="#b8622d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M124,183 Q150,193 176,187" fill="none" stroke="#b8622d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M124,196 Q150,206 176,200" fill="none" stroke="#b8622d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M124,209 Q150,219 176,213" fill="none" stroke="#b8622d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M176,96 H184" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M212,96 H224 V128" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="184" cy="96" r="4" fill="#1f2933"/>
+  <circle cx="212" cy="96" r="4" fill="#1f2933"/>
+  <path d="M176,210 H224 V182" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="208" y="128" width="32" height="54" rx="4" fill="#ffc078" stroke="#1f2933" stroke-width="2"/>
+  <rect x="217" y="122" width="14" height="6" fill="#1f2933"/>
+  <line x1="184" y1="96" x2="212" y2="96" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="190" y1="210" x2="202" y2="210" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M212,210 L201,215 L201,205 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="191" y="221.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
+  <rect x="147" y="246" width="6" height="16" rx="1" fill="#8a96a3" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="143" y="246" width="14" height="3" fill="#8a96a3"/>
+  <rect x="147" y="263" width="6" height="16" rx="1" fill="#8a96a3" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="143" y="263" width="14" height="3" fill="#8a96a3"/>
+  <rect x="147" y="280" width="6" height="16" rx="1" fill="#8a96a3" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="143" y="280" width="14" height="3" fill="#8a96a3"/>
+  <rect x="147" y="297" width="6" height="16" rx="1" fill="#8a96a3" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="143" y="297" width="14" height="3" fill="#8a96a3"/>
+  <foreignObject x="56" y="145.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{iron}$</div></foreignObject>
+  <rect x="432" y="70" width="36" height="170" rx="3" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M424,92 Q450,102 476,96" fill="none" stroke="#b8622d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M424,105 Q450,115 476,109" fill="none" stroke="#b8622d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M424,118 Q450,128 476,122" fill="none" stroke="#b8622d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M424,131 Q450,141 476,135" fill="none" stroke="#b8622d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M424,144 Q450,154 476,148" fill="none" stroke="#b8622d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M424,157 Q450,167 476,161" fill="none" stroke="#b8622d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M424,170 Q450,180 476,174" fill="none" stroke="#b8622d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M424,183 Q450,193 476,187" fill="none" stroke="#b8622d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M424,196 Q450,206 476,200" fill="none" stroke="#b8622d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M424,209 Q450,219 476,213" fill="none" stroke="#b8622d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M476,96 H484" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M512,96 H524 V128" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="484" cy="96" r="4" fill="#1f2933"/>
+  <circle cx="512" cy="96" r="4" fill="#1f2933"/>
+  <path d="M476,210 H524 V182" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="508" y="128" width="32" height="54" rx="4" fill="#ffc078" stroke="#1f2933" stroke-width="2"/>
+  <rect x="517" y="122" width="14" height="6" fill="#1f2933"/>
+  <line x1="484" y1="96" x2="506" y2="72" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="410" y="306" width="22" height="6" rx="1" fill="#8a96a3" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="444" y="306" width="22" height="6" rx="1" fill="#8a96a3" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="476" y="306" width="22" height="6" rx="1" fill="#8a96a3" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="504" y="306" width="22" height="6" rx="1" fill="#8a96a3" stroke="#1f2933" stroke-width="1.5"/>
+  <foreignObject x="356" y="145.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{iron}$</div></foreignObject>
+</svg></figure></div><div class="stack side"><p class="f">An <b>electromagnet</b> is a coil with an iron core. The iron makes the field many times stronger.</p><p class="f">Current off: the coil's field disappears, and soft iron loses almost all its magnetisation.</p><p class="f">A permanent magnet cannot be switched off.</p></div></div></div><aside class="notes"><p>Ask first: why does a fridge magnet never let go? Its magnetic domains stay aligned.</p></aside></section>
+</main></div></div>
+<noscript><p>The simulations and formulas need JavaScript.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+</body></html>

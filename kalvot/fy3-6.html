@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="fi" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | Aineen lämpeneminen ja jäähtyminen (oppituntikalvot)</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+<section class="slide dark k-title" id="otsikko"><div class="title-grid"><div><p class="eyebrow">FY3 · luku 6</p><h1>Aineen lämpeneminen ja jäähtyminen</h1><ul class="keys"><li>Ominaislämpökapasiteetti $c$</li><li>Lämpömäärä $Q = cm\Delta T$</li><li>Miksi hiekka polttaa, kun vesi on viileää?</li></ul><p class="penline"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg><span>= kirjoita vihkoon</span></p></div><figure class="fig"><svg style="--ar:0.9753" class="sfig" viewBox="150 -210 790 810" role="img" aria-label="Kuvitus: järven uimaranta aamupäivällä. Aurinko paistaa sekä hiekkaan että veteen. Hiekan yllä väreilee kuumuus, ja hiekkaan pistetyn lämpömittarin punainen pylväs on korkealla. Rantaveteen pistetyn lämpömittarin pylväs on matalalla, koska vesi on vielä viileää." class="fig-hero" style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy36h-sky-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a5d8ff"/><stop offset="1" stop-color="#eef5f9"/></linearGradient><linearGradient id="fy36h-lake-k1" gradientUnits="userSpaceOnUse" x1="0" y1="300" x2="0" y2="600"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy36h-sand-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1dfb5"/><stop offset="1" stop-color="#d9b26a"/></linearGradient><pattern id="fy36h-grain-k1" width="22" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.8" fill="#a97a35"/><circle cx="15" cy="11" r="1.4" fill="#a97a35"/><circle cx="12" cy="3" r="1" fill="#8a5f22"/></pattern><radialGradient id="fy36h-sun-k1" cx="0.4" cy="0.4" r="0.7"><stop offset="0" stop-color="#ffc078"/><stop offset="1" stop-color="#e8590c"/></radialGradient></defs><rect x="0" y="-210" width="1200" height="211" fill="#a5d8ff"/>
+  <rect x="0" y="0" width="1200" height="600" fill="url(#fy36h-sky-k1)"/>
+  <circle cx="250" cy="118" r="96" fill="#ffffff" fill-opacity="0.5"/>
+  <circle cx="250" cy="118" r="60" fill="url(#fy36h-sun-k1)"/>
+  <path d="M670,112 Q668,78 708,82 Q724,46 764,58 Q800,38 820,76 Q856,80 852,112 Z" fill="#ffffff" stroke-linejoin="round"/>
+  <path d="M947,164 Q945.5,140 973.5,143 Q985,118 1013,126 Q1038,112 1052,139 Q1077,141.5 1074.5,164 Z" fill="#ffffff" stroke-linejoin="round"/>
+  <path d="M0,292 L11,264.5 L22.5,292 L32.5,268 L42.5,292 L57,253.5 L72,292 L81.5,270.5 L90.5,292 L103,261.5 L115,292 L124.5,270 L134,292 L143,271 L152.5,292 L169,247 L185.5,292 L198.5,258.5 L211.5,292 L228.5,246 L245,292 L260,253.5 L274.5,292 L289.5,251 L305,292 L321,249 L337,292 L349.5,260.5 L362,292 L372.5,266 L383.5,292 L400,247 L416.5,292 L431,254 L445.5,292 L455,270 L464.5,292 L477,259 L490,292 L500,267.5 L510.5,292 L521.5,265.5 L532.5,292 L547,253 L562,292 L575,259 L587.5,292 L598,267.5 L608,292 L622.5,255 L636.5,292 L646,269 L656,292 L668,263 L679.5,292 L693.5,255.5 L707.5,292 L724,246.5 L741,292 L750.5,269.5 L760,292 L775,252.5 L790,292 L804,254.5 L818.5,292 L828,269.5 L837.5,292 L851,257 L864.5,292 L875.5,266 L886,292 L901.5,251 L917,292 L931.5,253 L946.5,292 L956.5,269 L966,292 L978.5,260 L991,292 L1002.5,264 L1014,292 L1030,248.5 L1046.5,292 L1062.5,247.5 L1079,292 L1091,262.5 L1102.5,292 L1118.5,249.5 L1134,292 L1147.5,258 L1160.5,292 L1172,263.5 L1183.5,292 L1194,267.5 L1204,292 V322 H0 Z" fill="#c4ccd4" stroke-linejoin="round"/>
+  <path d="M0,306 L7.5,289.5 L14.5,306 L25,281 L35,306 L47,274.5 L59.5,306 L66.5,290 L73.5,306 L81,290 L88,306 L96.5,286 L105,306 L114,285 L122.5,306 L132.5,282 L142.5,306 L149.5,290.5 L156.5,306 L167,280.5 L177,306 L190,272 L203,306 L214.5,276.5 L226,306 L238.5,273.5 L251,306 L261,282 L271,306 L278.5,289 L286,306 L293,290.5 L300,306 L312.5,273 L325.5,306 L333,288.5 L340.5,306 L348,290 L355,306 L366.5,277.5 L377.5,306 L385,290.5 L392,306 L401.5,282.5 L411,306 L418.5,290 L425.5,306 L438,274 L450.5,306 L462,277 L473.5,306 L483.5,281.5 L493.5,306 L506,272.5 L519,306 L528,285.5 L536.5,306 L545,286 L553.5,306 L561.5,288.5 L569,306 L578,284 L587,306 L596,284.5 L605,306 L616.5,276.5 L628,306 L635.5,289.5 L643,306 L654.5,276 L666.5,306 L676,282 L686,306 L697.5,276 L709.5,306 L720.5,278 L731.5,306 L744.5,272.5 L757.5,306 L765,288.5 L773,306 L785,274 L797.5,306 L809.5,276 L821,306 L834,272 L847,306 L858,277.5 L869.5,306 L881,276 L893,306 L903.5,279.5 L914,306 L923.5,283 L933,306 L945.5,272.5 L958.5,306 L969.5,278 L980.5,306 L988,289.5 L995.5,306 L1003,288.5 L1010.5,306 L1019.5,284.5 L1028.5,306 L1036.5,287.5 L1044.5,306 L1055.5,278 L1066.5,306 L1077,280 L1088,306 L1095.5,288.5 L1103,306 L1113.5,280 L1124,306 L1133.5,282.5 L1143,306 L1151.5,287 L1159.5,306 L1169,284 L1178,306 L1189,277.5 L1200.5,306 V336 H0 Z" fill="#8a96a3" stroke-linejoin="round"/>
+  <rect x="0" y="300" width="1200" height="300" fill="url(#fy36h-lake-k1)"/>
+  <path d="M640,340 q22.5,-6 45,0 t45,0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M860,330 q30,-6 60,0 t60,0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M1040,362 q20,-6 40,0 t40,0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M760,392 q35,-6 70,0 t70,0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M980,428 q27.5,-6 55,0 t55,0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M900,500 q37.5,-6 75,0 t75,0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M1080,540 q22.5,-6 45,0 t45,0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M0,330 C260,336 470,402 610,470 C700,514 760,560 790,600 H0 Z" fill="#d9b26a" stroke-linejoin="round"/>
+  <path d="M0,340 C250,348 450,410 585,474 C670,516 726,562 752,600 H0 Z" fill="url(#fy36h-sand-k1)" stroke-linejoin="round"/>
+  <path d="M0,340 C250,348 450,410 585,474 C670,516 726,562 752,600 H0 Z" fill="url(#fy36h-grain-k1)" stroke-linejoin="round" fill-opacity="0.55"/>
+  <path d="M0,330 C260,336 470,402 610,470 C700,514 760,560 790,600" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
+  <ellipse cx="318" cy="590" rx="13" ry="7" transform="rotate(-22 318 590)" fill="#a97a35" fill-opacity="0.45"/>
+  <ellipse cx="392" cy="560" rx="13" ry="7" transform="rotate(-22 392 560)" fill="#a97a35" fill-opacity="0.45"/>
+  <ellipse cx="420" cy="532" rx="13" ry="7" transform="rotate(-22 420 532)" fill="#a97a35" fill-opacity="0.45"/>
+  <ellipse cx="496" cy="506" rx="13" ry="7" transform="rotate(-22 496 506)" fill="#a97a35" fill-opacity="0.45"/>
+  <ellipse cx="524" cy="484" rx="13" ry="7" transform="rotate(-22 524 484)" fill="#a97a35" fill-opacity="0.45"/>
+  <path d="M40,486 L220,470 L262,540 L70,562 Z" fill="#ffffff" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M46,501 L228.5,484 L233.5,492.5 L49.5,510.5 Z" fill="#d0e6fb" stroke-linejoin="round"/>
+  <path d="M53.5,520 L239,501.5 L244,510 L57,529.5 Z" fill="#d0e6fb" stroke-linejoin="round"/>
+  <path d="M61,539 L249.5,519 L254.5,527.5 L64.5,548.5 Z" fill="#d0e6fb" stroke-linejoin="round"/>
+  <path d="M40,486 L220,470 L262,540 L70,562 Z" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M230,446 q-12,-16 0,-32 t0,-32 t0,-32" fill="none" stroke="#e8590c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.75"/>
+  <path d="M300,446 q-12,-16 0,-32 t0,-32 t0,-32" fill="none" stroke="#e8590c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.75"/>
+  <path d="M370,446 q-12,-16 0,-32 t0,-32 t0,-32" fill="none" stroke="#e8590c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.75"/>
+  <rect x="441" y="350" width="18" height="150" rx="9" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="450" cy="500" r="16" fill="#c92a2a" stroke="#1f2933" stroke-width="3"/>
+  <rect x="446" y="372" width="8" height="128" fill="#c92a2a"/>
+  <line x1="459" y1="480" x2="467" y2="480" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="459" y1="460" x2="467" y2="460" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="459" y1="440" x2="467" y2="440" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="459" y1="420" x2="467" y2="420" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="459" y1="400" x2="467" y2="400" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="459" y1="380" x2="467" y2="380" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <ellipse cx="450" cy="504" rx="40" ry="12" fill="#d9b26a"/>
+  <ellipse cx="450" cy="500" rx="30" ry="8" fill="url(#fy36h-grain-k1)"/>
+  <rect x="871" y="370" width="18" height="150" rx="9" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="880" cy="520" r="16" fill="#f2a69c" stroke="#1f2933" stroke-width="3"/>
+  <rect x="876" y="454" width="8" height="66" fill="#f2a69c"/>
+  <line x1="889" y1="500" x2="897" y2="500" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="889" y1="480" x2="897" y2="480" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="889" y1="460" x2="897" y2="460" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="889" y1="440" x2="897" y2="440" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="889" y1="420" x2="897" y2="420" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="889" y1="400" x2="897" y2="400" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="840" y="482" width="80" height="118" fill="url(#fy36h-lake-k1)" fill-opacity="0.8"/>
+  <ellipse cx="880" cy="482" rx="30" ry="6" fill="none" stroke="#ffffff" stroke-width="3"/>
+</svg></figure></div></section>
+<section class="slide k-ennusta" id="ennuste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Ennusta</span><h2>Minkä lämpötila nousee eniten?</h2></header><div class="stack one"><p>Jokaisessa on $1\,\text{kg}$ ainetta, ja jokaiseen siirtyy <b>yhtä suuri lämpömäärä</b> <span class="nw">$Q$.</span> Olomuoto ei muutu.</p><ol class="opts"><li><span class="opt-k">A</span><svg class="sfig" viewBox="0 0 300 200" role="img" aria-label="Yksi kilogramma ainetta: vesi." style="max-width:100%;font-size:46px">
+  <rect x="70" y="14" width="160" height="118" rx="12" fill="#2f74b5" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="85" y="49" width="130" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px;color:#ffffff">$1\,\text{kg}$</div></foreignObject>
+  <foreignObject x="5" y="140.5" width="290" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$\text{vesi}$</div></foreignObject>
+  <path d="M20,82 L42,82 L42,93 L66,73 L42,53 L42,64 L20,64 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="5" y="6" width="50" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px;color:#e8590c">$Q$</div></foreignObject>
+</svg></li><li><span class="opt-k">B</span><svg class="sfig" viewBox="0 0 300 200" role="img" aria-label="Yksi kilogramma ainetta: alumiini." style="max-width:100%;font-size:46px">
+  <rect x="70" y="14" width="160" height="118" rx="12" fill="#c4ccd4" stroke="#8a96a3" stroke-width="3"/>
+  <foreignObject x="85" y="49" width="130" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$1\,\text{kg}$</div></foreignObject>
+  <foreignObject x="5" y="140.5" width="290" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$\text{alumiini}$</div></foreignObject>
+  <path d="M20,82 L42,82 L42,93 L66,73 L42,53 L42,64 L20,64 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="5" y="6" width="50" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px;color:#e8590c">$Q$</div></foreignObject>
+</svg></li><li><span class="opt-k">C</span><svg class="sfig" viewBox="0 0 300 200" role="img" aria-label="Yksi kilogramma ainetta: hiekka." style="max-width:100%;font-size:46px">
+  <rect x="70" y="14" width="160" height="118" rx="12" fill="#d9b26a" stroke="#a97a35" stroke-width="3"/>
+  <foreignObject x="85" y="49" width="130" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$1\,\text{kg}$</div></foreignObject>
+  <foreignObject x="5" y="140.5" width="290" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$\text{hiekka}$</div></foreignObject>
+  <path d="M20,82 L42,82 L42,93 L66,73 L42,53 L42,64 L20,64 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="5" y="6" width="50" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px;color:#e8590c">$Q$</div></foreignObject>
+</svg></li><li data-right="1"><span class="opt-k">D</span><svg class="sfig" viewBox="0 0 300 200" role="img" aria-label="Yksi kilogramma ainetta: kupari." style="max-width:100%;font-size:46px">
+  <rect x="70" y="14" width="160" height="118" rx="12" fill="#b8622d" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="85" y="49" width="130" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px;color:#ffffff">$1\,\text{kg}$</div></foreignObject>
+  <foreignObject x="5" y="140.5" width="290" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$\text{kupari}$</div></foreignObject>
+  <path d="M20,82 L42,82 L42,93 L66,73 L42,53 L42,64 L20,64 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="5" y="6" width="50" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px;color:#e8590c">$Q$</div></foreignObject>
+</svg></li></ol><p class="f"><b>D: kupari.</b> Se tarvitsee vähiten energiaa yhtä kelviniä kohti.</p></div></div><aside class="notes"><p>Jokainen valitsee ja perustelee. Kysy perustelu ennen paljastusta; taulukko on seuraavalla kalvolla.</p></aside></section>
+<section class="slide k-muisti haspen" id="ominais"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Ominaislämpökapasiteetti c</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p><b>Ominaislämpökapasiteetti</b> $c$ kertoo, kuinka paljon energiaa tarvitaan, kun $1\,\text{kg}$ ainetta lämpenee <span class="nw">$1\,\text{K}$.</span></p><p class="f">Sama energia vapautuu, kun aine jäähtyy <span class="nw">$1\,\text{K}$.</span></p><div class="math f">$$[c] = \tfrac{\text{J}}{\text{kg}\cdot\text{K}}$$</div><p class="f">Esim. vesi $4190\,\text{J/(kg}\cdot\text{K)}$ ja kupari <span class="nw">$385\,\text{J/(kg}\cdot\text{K)}$.</span> $c$ riippuu <b>aineesta</b>.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="-16 0 616 350" role="img" aria-label="Vaakapylväskaavio ominaislämpökapasiteeteista yksikössä J/(kg·K): vesi 4190, jää 2100, alumiini 900, hiekka 800, rauta 450 ja kupari 385. Pylväiden pituudet ovat mittakaavassa: veden pylväs on noin viisi kertaa hiekan pylvään pituinen." style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy36-sandbar-k6" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9b26a"/><stop offset="1" stop-color="#e9c98a"/></linearGradient></defs>
+  <foreignObject x="130" y="9.5" width="230" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$c\ \left(\text{J/(kg}\cdot\text{K)}\right)$</div></foreignObject>
+  <line x1="223.5" y1="50" x2="223.5" y2="304" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="316.5" y1="50" x2="316.5" y2="304" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="410" y1="50" x2="410" y2="304" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="503.5" y1="50" x2="503.5" y2="304" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <rect x="130" y="52" width="391" height="28" rx="3" fill="#2f74b5"/>
+  <foreignObject x="62" y="51.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{vesi}$</div></foreignObject>
+  <foreignObject x="529" y="51.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$4190$</div></foreignObject>
+  <rect x="130" y="94" width="196" height="28" rx="3" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <foreignObject x="75" y="93.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{jää}$</div></foreignObject>
+  <foreignObject x="334" y="93.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$2100$</div></foreignObject>
+  <rect x="130" y="136" width="84" height="28" rx="3" fill="#c4ccd4" stroke="#8a96a3" stroke-width="1.5"/>
+  <foreignObject x="12" y="135.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{alumiini}$</div></foreignObject>
+  <foreignObject x="222" y="135.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$900$</div></foreignObject>
+  <rect x="130" y="178" width="74.5" height="28" rx="3" fill="url(#fy36-sandbar-k6)" stroke="#a97a35" stroke-width="1.5"/>
+  <foreignObject x="37" y="177.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{hiekka}$</div></foreignObject>
+  <foreignObject x="212.5" y="177.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$800$</div></foreignObject>
+  <rect x="130" y="220" width="42" height="28" rx="3" fill="#6c757d"/>
+  <foreignObject x="50" y="219.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{rauta}$</div></foreignObject>
+  <foreignObject x="180" y="219.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$450$</div></foreignObject>
+  <rect x="130" y="262" width="36" height="28" rx="3" fill="#b8622d"/>
+  <foreignObject x="37" y="261.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{kupari}$</div></foreignObject>
+  <foreignObject x="174" y="261.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$385$</div></foreignObject>
+  <line x1="130" y1="304" x2="517" y2="304" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M529,304 L516,310 L516,298 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="130" y1="46" x2="130" y2="306" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <foreignObject x="120" y="315.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$0$</div></foreignObject>
+  <line x1="223.5" y1="304" x2="223.5" y2="311" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="194.5" y="315.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$1000$</div></foreignObject>
+  <line x1="316.5" y1="304" x2="316.5" y2="311" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="287.5" y="315.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$2000$</div></foreignObject>
+  <line x1="410" y1="304" x2="410" y2="311" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="381" y="315.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$3000$</div></foreignObject>
+  <line x1="503.5" y1="304" x2="503.5" y2="311" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="474.5" y="315.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$4000$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ennusta" id="ranta"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Miksi hiekka polttaa jalkapohjia, mutta vesi on viileää?</h2></header><div class="cols "><div class="stack"><figure class="fig"><svg class="sfig" viewBox="0 0 600 450" role="img" aria-label="Uimaranta: aurinko paistaa yhtä kauan hiekkaan ja veteen." style="max-width:100%;font-size:34px">
+  <rect x="0" y="0" width="600" height="450" rx="14" fill="#a5d8ff"/>
+  <circle cx="300" cy="92" r="58" fill="#ffe8a3"/>
+  <circle cx="300" cy="92" r="42" fill="#f4b400"/>
+  <rect x="0" y="250" width="600" height="200" fill="#2f74b5"/>
+  <path d="M0,230 C150,240 270,290 330,450 H0 Z" fill="#d9b26a" stroke-linejoin="round"/>
+  <path d="M0,230 C150,240 270,290 330,450" fill="none" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="30" cy="290" r="4" fill="#a97a35"/>
+  <circle cx="50" cy="390" r="4" fill="#a97a35"/>
+  <circle cx="110" cy="420" r="4" fill="#a97a35"/>
+  <circle cx="180" cy="400" r="4" fill="#a97a35"/>
+  <circle cx="230" cy="380" r="4" fill="#a97a35"/>
+  <circle cx="200" cy="330" r="4" fill="#a97a35"/>
+  <path d="M380,300 q18,-9 36,0 t36,0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M460,360 q18,-9 36,0 t36,0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M370,420 q18,-9 36,0 t36,0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M500,290 q18,-9 36,0 t36,0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M233,125 L164,199.5 L156.5,193 L150,225 L181.5,216 L174,209 L243,135 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <path d="M357,135 L426,209 L418.5,216 L450,225 L443.5,193 L436,199.5 L367,125 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="15" y="316" width="180" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{hiekka}$</div></foreignObject>
+  <foreignObject x="410" y="376" width="140" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px;color:#ffffff">$\text{vesi}$</div></foreignObject>
+</svg></figure><p>Aurinko on paistanut molempiin yhtä kauan.</p></div><div class="stack side"><figure class="fig f"><svg class="sfig" viewBox="-6 0 650 384" role="img" aria-label="Kaavakuva: yhtä suuriin massoihin vettä ja hiekkaa siirtyy sama lämpömäärä Q, mitä kuvaavat yhtä pitkät nuolet. Veden lämpömittarin lukema nousee vähän, hiekan noin viisi kertaa enemmän, koska hiekan ominaislämpökapasiteetti 800 J/(kg·K) on noin viidesosa veden arvosta 4190 J/(kg·K). Lämpötilan nousut on piirretty mittakaavassa ja korostettu punaisella. Hiekkaa on astiassa tilavuutena vähemmän, koska se on tiheämpää kuin vesi." style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy36-water-k8" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy36-sand-k8" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1dfb5"/><stop offset="1" stop-color="#d9b26a"/></linearGradient><pattern id="fy36-grain-k8" width="14" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#a97a35"/><circle cx="10" cy="8" r="1.1" fill="#a97a35"/><circle cx="8" cy="2" r="0.8" fill="#8a5f22"/></pattern><linearGradient id="fy36-heat-k8" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc078"/><stop offset="1" stop-color="#e8590c"/></linearGradient></defs>
+  <foreignObject x="221" y="9.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{sama } Q \text{ ja sama } m$</div></foreignObject>
+  
+  <path d="M115,140 V250 Q115,262 127,262 H258 Q270,262 270,250 V140 Z" fill="#eef5f9" stroke-linejoin="round"/>
+  <path d="M117,172 Q136,165 155,172 T193,172 T231,172 T268,172 V250 Q268,260 258,260 H127 Q117,260 117,250 Z" fill="url(#fy36-water-k8)" stroke-linejoin="round"/>
+  <path d="M120,172 Q136,166 155,172 T193,172 T231,172 T265,172" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M115,140 V250 Q115,262 127,262 H258 Q270,262 270,250 V140" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M184,56 H200 V112 H212 L192,140 L172,112 H184 Z" fill="url(#fy36-heat-k8)" stroke-linejoin="round"/>
+  <foreignObject x="216" y="65.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$Q$</div></foreignObject>
+  <rect x="85" y="64" width="14" height="206" rx="7" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <line x1="99" y1="86" x2="105" y2="86" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="99" y1="101" x2="105" y2="101" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="99" y1="116" x2="105" y2="116" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="99" y1="131" x2="105" y2="131" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="99" y1="146" x2="105" y2="146" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="99" y1="161" x2="105" y2="161" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="99" y1="176" x2="105" y2="176" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="99" y1="191" x2="105" y2="191" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="99" y1="206" x2="105" y2="206" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="99" y1="221" x2="105" y2="221" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="99" y1="236" x2="105" y2="236" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="99" y1="251" x2="105" y2="251" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <rect x="89" y="236" width="6" height="36" fill="#f2a69c"/>
+  <circle cx="92" cy="276" r="13" fill="#f2a69c" stroke="#1f2933" stroke-width="2"/>
+  <rect x="89" y="216" width="6" height="20" fill="#c92a2a"/>
+  <line x1="77" y1="236" x2="107" y2="236" stroke="#1f2933" stroke-width="2" stroke-linecap="butt" stroke-dasharray="4 3"/>
+  <path d="M69,216 H63 V236 H69" fill="none" stroke="#c92a2a" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="24" y="211.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\Delta T$</div></foreignObject>
+  <foreignObject x="163" y="279.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{vesi}$</div></foreignObject>
+  <foreignObject x="42" y="317" width="300" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$c = 4190\,\text{J/(kg}\cdot\text{K)}$</div></foreignObject>
+  <path d="M435,140 V250 Q435,262 447,262 H578 Q590,262 590,250 V140 Z" fill="#eef5f9" stroke-linejoin="round"/>
+  <path d="M437,218 L455,213 L473,217 L492,212 L511,216 L531,211 L551,215 L588,212 V250 Q588,260 578,260 H447 Q437,260 437,250 Z" fill="url(#fy36-sand-k8)" stroke-linejoin="round"/>
+  <path d="M437,218 L455,213 L473,217 L492,212 L511,216 L531,211 L551,215 L588,212 V250 Q588,260 578,260 H447 Q437,260 437,250 Z" fill="url(#fy36-grain-k8)" stroke-linejoin="round" fill-opacity="0.6"/>
+  <path d="M435,140 V250 Q435,262 447,262 H578 Q590,262 590,250 V140" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M504,56 H520 V112 H532 L512,140 L492,112 H504 Z" fill="url(#fy36-heat-k8)" stroke-linejoin="round"/>
+  <foreignObject x="536" y="65.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$Q$</div></foreignObject>
+  <rect x="405" y="64" width="14" height="206" rx="7" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <line x1="419" y1="86" x2="425" y2="86" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="419" y1="101" x2="425" y2="101" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="419" y1="116" x2="425" y2="116" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="419" y1="131" x2="425" y2="131" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="419" y1="146" x2="425" y2="146" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="419" y1="161" x2="425" y2="161" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="419" y1="176" x2="425" y2="176" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="419" y1="191" x2="425" y2="191" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="419" y1="206" x2="425" y2="206" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="419" y1="221" x2="425" y2="221" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="419" y1="236" x2="425" y2="236" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="419" y1="251" x2="425" y2="251" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <rect x="409" y="236" width="6" height="36" fill="#f2a69c"/>
+  <circle cx="412" cy="276" r="13" fill="#f2a69c" stroke="#1f2933" stroke-width="2"/>
+  <rect x="409" y="131" width="6" height="105" fill="#c92a2a"/>
+  <line x1="397" y1="236" x2="427" y2="236" stroke="#1f2933" stroke-width="2" stroke-linecap="butt" stroke-dasharray="4 3"/>
+  <path d="M389,131 H383 V236 H389" fill="none" stroke="#c92a2a" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="227" y="168.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\approx 5\,\Delta T$</div></foreignObject>
+  <foreignObject x="470.5" y="279.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{hiekka}$</div></foreignObject>
+  <foreignObject x="362" y="317" width="300" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$c = 800\,\text{J/(kg}\cdot\text{K)}$</div></foreignObject>
+</svg></figure><p class="f">Hiekan $c$ on noin viidesosa veden arvosta.</p><p class="f">Lisäksi aurinko lämmittää hiekasta vain ohutta <b>pintakerrosta</b>, vedessä lämpeneminen ulottuu syvemmälle.</p></div></div></div><aside class="notes"><p>Parikeskustelu ensin. Kuvassa on sama lämpömäärä ja sama massa; rannalla massat eivät ole samat, siksi myös pintakerros.</p></aside></section>
+<section class="slide k-muisti haspen" id="kaava"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Lämpömäärä</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><p>Kun aineen <b>olomuoto ei muutu</b>:</p><div class="math key f">$$Q = c m \Delta T$$</div><dl class="sym long f"><div><dt>$Q$</dt><dd>lämpömäärä ($\text{J}$)</dd></div><div><dt>$c$</dt><dd>ominaislämpökapasiteetti ($\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$)</dd></div><div><dt>$m$</dt><dd>massa ($\text{kg}$)</dd></div><div><dt>$\Delta T$</dt><dd>lämpötilan muutos ($\text{K}$)</dd></div></dl><div class="math f">$$\Delta T = T_\text{loppu} - T_\text{alku}$$</div><p class="f">Lämpenee: <span class="nw">$Q &gt; 0$.</span> Jäähtyy: <span class="nw">$Q &lt; 0$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="10 60 630 410" role="img" aria-label="Kattilassa on vettä, ja liedeltä veteen siirtyy lämpömäärä Q. Veden massa on m, ominaislämpökapasiteetti c ja lämpötilan muutos delta T." style="max-width:100%;font-size:40px">
+  <rect x="59" y="158" width="242" height="188" fill="#a9d1f0"/>
+  <path d="M55,140 V336 Q55,350 69,350 H291 Q305,350 305,336 V140" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <line x1="31" y1="162" x2="55" y2="162" stroke="#1f2933" stroke-width="8" stroke-linecap="round"/>
+  <line x1="305" y1="162" x2="329" y2="162" stroke="#1f2933" stroke-width="8" stroke-linecap="round"/>
+  <path d="M94,396 q-4,-20 16,-36 q20,16 16,36 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <path d="M164,396 q-4,-20 16,-36 q20,16 16,36 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <path d="M234,396 q-4,-20 16,-36 q20,16 16,36 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="110" y="192.5" width="140" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$c,\ m$</div></foreignObject>
+  <foreignObject x="150" y="412.5" width="60" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px;color:#e8590c">$Q$</div></foreignObject>
+  <rect x="470" y="80" width="26" height="270" rx="13" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="483" cy="366" r="30" fill="#c92a2a" stroke="#1f2933" stroke-width="3"/>
+  <rect x="477" y="150" width="12" height="200" fill="#c92a2a"/>
+  <line x1="455" y1="270" x2="505" y2="270" stroke="#1f2933" stroke-width="3" stroke-linecap="butt" stroke-dasharray="7 5"/>
+  <line x1="455" y1="150" x2="505" y2="150" stroke="#1f2933" stroke-width="3" stroke-linecap="butt" stroke-dasharray="7 5"/>
+  <foreignObject x="348" y="248.5" width="100" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px;color:#1971c2">$T_\text{alku}$</div></foreignObject>
+  <foreignObject x="338" y="128.5" width="110" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px;color:#c92a2a">$T_\text{loppu}$</div></foreignObject>
+  <line x1="540" y1="270" x2="540" y2="171" stroke="#c92a2a" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M540,152 L549,172 L531,172 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="550" y="188" width="80" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px;color:#c92a2a">$\Delta T$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-tilanne" id="verrannollisuus"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Ajattele</span><h2>Kuinka paljon energiaa vesi tarvitsee?</h2></header><div class="cols "><div class="stack"><p>Vertaa kattiloita B ja C kattilaan A. Montako kertaa enemmän energiaa veteen pitää siirtää?</p><figure class="fig"><svg class="sfig" viewBox="5 0 670 300" role="img" aria-label="Kolme kattilaa: 1 kg vettä lämpenee 10 K, 2 kg vettä lämpenee 10 K ja 1 kg vettä lämpenee 20 K." style="max-width:100%;font-size:40px">
+  <rect x="44" y="98" width="112" height="88" fill="#a9d1f0"/>
+  <path d="M40,80 V176 Q40,190 54,190 H146 Q160,190 160,176 V80" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <line x1="16" y1="102" x2="40" y2="102" stroke="#1f2933" stroke-width="8" stroke-linecap="round"/>
+  <line x1="160" y1="102" x2="184" y2="102" stroke="#1f2933" stroke-width="8" stroke-linecap="round"/>
+  <path d="M50.5,236 q-4,-20 16,-36 q20,16 16,36 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <path d="M84,236 q-4,-20 16,-36 q20,16 16,36 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <path d="M117.5,236 q-4,-20 16,-36 q20,16 16,36 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="30" y="113.5" width="140" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$1{,}0\,\text{kg}$</div></foreignObject>
+  <foreignObject x="30" y="9" width="140" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px;color:#c92a2a">$+10\,\text{K}$</div></foreignObject>
+  <rect x="244" y="98" width="192" height="88" fill="#a9d1f0"/>
+  <path d="M240,80 V176 Q240,190 254,190 H426 Q440,190 440,176 V80" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <line x1="216" y1="102" x2="240" y2="102" stroke="#1f2933" stroke-width="8" stroke-linecap="round"/>
+  <line x1="440" y1="102" x2="464" y2="102" stroke="#1f2933" stroke-width="8" stroke-linecap="round"/>
+  <path d="M268,236 q-4,-20 16,-36 q20,16 16,36 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <path d="M324,236 q-4,-20 16,-36 q20,16 16,36 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <path d="M380,236 q-4,-20 16,-36 q20,16 16,36 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="270" y="113.5" width="140" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$2{,}0\,\text{kg}$</div></foreignObject>
+  <foreignObject x="270" y="9" width="140" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px;color:#c92a2a">$+10\,\text{K}$</div></foreignObject>
+  <rect x="524" y="98" width="112" height="88" fill="#a9d1f0"/>
+  <path d="M520,80 V176 Q520,190 534,190 H626 Q640,190 640,176 V80" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <line x1="496" y1="102" x2="520" y2="102" stroke="#1f2933" stroke-width="8" stroke-linecap="round"/>
+  <line x1="640" y1="102" x2="664" y2="102" stroke="#1f2933" stroke-width="8" stroke-linecap="round"/>
+  <path d="M530.5,236 q-4,-20 16,-36 q20,16 16,36 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <path d="M564,236 q-4,-20 16,-36 q20,16 16,36 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <path d="M597.5,236 q-4,-20 16,-36 q20,16 16,36 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="510" y="113.5" width="140" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$1{,}0\,\text{kg}$</div></foreignObject>
+  <foreignObject x="510" y="9" width="140" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px;color:#c92a2a">$+20\,\text{K}$</div></foreignObject>
+  <foreignObject x="70" y="245.5" width="60" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\text{A}$</div></foreignObject>
+  <foreignObject x="310" y="245.5" width="60" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\text{B}$</div></foreignObject>
+  <foreignObject x="550" y="245.5" width="60" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\text{C}$</div></foreignObject>
+</svg></figure></div><div class="stack side"><div class="math f">$$Q_\text{A} = c m \Delta T = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 1{,}0\,\text{kg} \cdot 10\,\text{K} \approx 42\,\text{kJ}$$</div><div class="math f">$$Q_\text{B} = Q_\text{C} \approx 84\,\text{kJ}$$</div><p class="f">Kaksinkertainen massa <b>tai</b> kaksinkertainen <span class="nw">$\Delta T$:</span> kaksinkertainen lämpömäärä.</p></div></div></div><aside class="notes"><p>Ensin suhteet ilman laskinta, sitten paljastus.</p></aside></section>
+<section class="slide k-ennusta" id="lampokapasiteetti"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Rautapata vai vesilasi?</h2></header><div class="cols "><div class="stack"><p>Kumman lämpötilan nostaminen $1\,\text{K}$ vaatii enemmän energiaa?</p><figure class="fig"><svg class="sfig" viewBox="20 60 608 340" role="img" aria-label="Saunan kiukaalla on 10 kg:n rautapata, ja pöydällä on lasi, jossa on 0,20 kg vettä." style="max-width:100%;font-size:40px">
+  <circle cx="60" cy="300" r="32" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="110" cy="310" r="32" fill="#8a96a3" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="165" cy="300" r="32" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="220" cy="310" r="32" fill="#8a96a3" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="270" cy="300" r="32" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M62,130 H268 L252,240 Q248,268 215,268 H115 Q82,268 78,240 Z" fill="#6c757d" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M70,130 Q165,20 260,130" fill="none" stroke="#1f2933" stroke-width="7" stroke-linejoin="round"/>
+  <line x1="52" y1="130" x2="278" y2="130" stroke="#1f2933" stroke-width="10" stroke-linecap="round"/>
+  <foreignObject x="30" y="346" width="270" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$10\,\text{kg rautaa}$</div></foreignObject>
+  <rect x="360" y="290" width="230" height="18" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="455" y="192" width="62" height="96" fill="#a9d1f0"/>
+  <path d="M448,160 L456,290 H516 L524,160" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <foreignObject x="335" y="346" width="280" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$0{,}20\,\text{kg vettä}$</div></foreignObject>
+</svg></figure></div><div class="stack side"><p class="f"><b>Lämpökapasiteetti</b> koskee koko kappaletta:</p><div class="math key f" data-f="C">$$C = c m$$</div><p class="f" data-f="C">$[C] = \text{J/K}$</p><div class="math f">$$C_\text{pata} = 450\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 10\,\text{kg} = 4500\,\tfrac{\text{J}}{\text{K}}$$</div><div class="math f">$$C_\text{vesi} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0{,}20\,\text{kg} \approx 840\,\tfrac{\text{J}}{\text{K}}$$</div><p class="f"><b>Pata</b>, vaikka raudan $c$ on pieni.</p></div></div></div><aside class="notes"><p>Erota $c$ (aineen ominaisuus) ja $C$ (tietyn kappaleen ominaisuus). Lasin omaa lämpökapasiteettia ei oteta huomioon.</p></aside></section>
+<section class="slide k-ennusta" id="virhe"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Etsi virhe</h2></header><div class="cols "><div class="stack"><p>Vesi lämpenee <span class="nw">$20\,{}^\circ\text{C}$:sta</span> <span class="nw">$30\,{}^\circ\text{C}$:seen.</span> Opiskelija kirjoittaa:</p><div class="math">$$\Delta T = (30 - 20 + 273)\,\text{K} = 283\,\text{K}$$</div><p>Mikä meni vikaan?</p><p class="f">Lämpötilan <b>muutos</b> on yhtä suuri celsiusasteina ja kelvineinä: lukua $273$ ei lisätä.</p><div class="math f">$$\Delta T = 30\,{}^\circ\text{C} - 20\,{}^\circ\text{C} = 10\,\text{K}$$</div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 420" role="img" aria-label="Kaksi lämpömittaria: alussa 20 celsiusastetta, lopussa 30 celsiusastetta." style="max-width:100%;font-size:44px">
+  <rect x="122" y="40" width="36" height="270" rx="18" fill="#ffffff" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="140" cy="318" r="38" fill="#1971c2" stroke="#1f2933" stroke-width="4"/>
+  <rect x="132" y="200" width="16" height="100" fill="#1971c2"/>
+  <line x1="158" y1="60" x2="172" y2="60" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="158" y1="95" x2="172" y2="95" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="158" y1="130" x2="172" y2="130" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="158" y1="165" x2="172" y2="165" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="158" y1="200" x2="172" y2="200" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="158" y1="235" x2="172" y2="235" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="158" y1="270" x2="172" y2="270" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="185" y="173.5" width="140" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:44px;color:#1971c2">$20\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="55" y="366" width="170" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{alussa}$</div></foreignObject>
+  <rect x="382" y="40" width="36" height="270" rx="18" fill="#ffffff" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="400" cy="318" r="38" fill="#c92a2a" stroke="#1f2933" stroke-width="4"/>
+  <rect x="392" y="130" width="16" height="170" fill="#c92a2a"/>
+  <line x1="418" y1="60" x2="432" y2="60" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="418" y1="95" x2="432" y2="95" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="418" y1="130" x2="432" y2="130" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="418" y1="165" x2="432" y2="165" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="418" y1="200" x2="432" y2="200" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="418" y1="235" x2="432" y2="235" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="418" y1="270" x2="432" y2="270" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="445" y="103.5" width="140" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:44px;color:#c92a2a">$30\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="315" y="366" width="170" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{lopussa}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Vertaa: absoluuttinen lämpötila muunnetaan kelvineiksi lisäämällä <span class="nw">$273{,}15$,</span> muutosta ei.</p></aside></section>
+<section class="slide k-muisti haspen" id="tasapaino"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Lämpötasapaino</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><p><b>Eristetyssä</b> astiassa lämpöä siirtyy kuumemmasta kylmempään, kunnes lämpötila on sama.</p><div class="math key f">$$Q_\text{luovutettu} = Q_\text{vastaanotettu}$$</div><p class="f">Kun olomuoto ei muutu:</p><div class="math f">$$c_1 m_1 (T_1 - T) = c_2 m_2 (T - T_2)$$</div><p class="f"><span class="nw">$T_1$,</span> $T_2$ alkulämpötilat, $T$ loppulämpötila. Astian lämpökapasiteettia ei oteta huomioon.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="Eristetyssä astiassa kuuma kappale 1 luovuttaa lämpöä kylmälle nesteelle 2, kunnes lämpötila on sama." style="max-width:100%;font-size:42px">
+  <rect x="30" y="30" width="540" height="380" rx="24" fill="#f1dfb5" stroke="#1f2933" stroke-width="4"/>
+  <rect x="70" y="70" width="460" height="300" rx="8" fill="#d0e6fb" stroke="#1f2933" stroke-width="3"/>
+  <rect x="82" y="150" width="186" height="140" rx="14" fill="#f2a69c" stroke="#c92a2a" stroke-width="5"/>
+  <foreignObject x="85" y="172" width="180" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$\text{1: kuuma}$</div></foreignObject>
+  <foreignObject x="135" y="222.5" width="80" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px;color:#c92a2a">$T_1$</div></foreignObject>
+  <path d="M280,234 L326,234 L326,252 L370,220 L326,188 L326,206 L280,206 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="292" y="125" width="60" height="60" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:50px;color:#e8590c">$Q$</div></foreignObject>
+  <foreignObject x="365" y="173" width="150" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$\text{2: kylmä}$</div></foreignObject>
+  <foreignObject x="400" y="222.5" width="80" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px;color:#1971c2">$T_2$</div></foreignObject>
+  <foreignObject x="90" y="312" width="420" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px">$\text{lopuksi molemmat } T$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ennusta" id="sekoitus"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Ennusta</span><h2>Mihin lämpötila asettuu?</h2></header><div class="cols "><div class="stack"><p>Vedet kaadetaan eristettyyn astiaan. Astia ei ota lämpöä.</p><ol class="opts text"><li data-right="1"><span class="opt-k">A</span><span class="opt-t">$35\,{}^\circ\text{C}$</span></li><li><span class="opt-k">B</span><span class="opt-t">$50\,{}^\circ\text{C}$</span></li><li><span class="opt-k">C</span><span class="opt-t">$65\,{}^\circ\text{C}$</span></li><li><span class="opt-k">D</span><span class="opt-t">$80\,{}^\circ\text{C}$</span></li></ol><p class="f"><b>A.</b> Kylmää vettä on kolme kertaa enemmän, joten sen lämpötila muuttuu vähemmän.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="30 0 540 485" role="img" aria-label="1,0 kg 80-asteista ja 3,0 kg 20-asteista vettä kaadetaan samaan eristettyyn astiaan." style="max-width:100%;font-size:40px">
+  <rect x="60" y="116" width="110" height="84" fill="#f2a69c"/>
+  <path d="M60,100 V200 H170 V100" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <foreignObject x="45" y="135" width="140" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px">$1{,}0\,\text{kg}$</div></foreignObject>
+  <foreignObject x="45" y="43.5" width="140" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px;color:#c92a2a">$80\,{}^\circ\text{C}$</div></foreignObject>
+  <rect x="350" y="56" width="190" height="144" fill="#d0e6fb"/>
+  <path d="M350,40 V200 H540 V40" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <foreignObject x="375" y="105" width="140" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px">$3{,}0\,\text{kg}$</div></foreignObject>
+  <foreignObject x="375" y="-16.5" width="140" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px;color:#1971c2">$20\,{}^\circ\text{C}$</div></foreignObject>
+  <rect x="154" y="343" width="292" height="125" fill="#a9d1f0"/>
+  <path d="M150,285 V472 H450 V285" fill="none" stroke="#1f2933" stroke-width="8" stroke-linejoin="round"/>
+  <foreignObject x="225" y="377.5" width="150" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$T = \,?$</div></foreignObject>
+  <line x1="120" y1="212" x2="180.5" y2="275" stroke="#1f2933" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M195,290 L172.5,281 L187,267.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="445" y1="212" x2="414.5" y2="271.5" stroke="#1f2933" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M405,290 L406,266 L424,275 Z" fill="#1f2933" stroke-linejoin="round"/>
+</svg></figure></div></div></div><aside class="notes"><p>Äänestys ennen paljastusta. Yleisin virhe on keskiarvo <span class="nw">$50\,{}^\circ\text{C}$.</span></p></aside></section>
+<section class="slide k-tilanne" id="painotettu"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Ajattele</span><h2>Painotettu keskiarvo</h2></header><div class="cols c46"><div class="stack"><p>Lämpötasapainon yhtälöstä:</p><div class="math f">$$T = \frac{c_1 m_1 T_1 + c_2 m_2 T_2}{c_1 m_1 + c_2 m_2}$$</div><p class="f">Sama aine, joten $c$ supistuu:</p><div class="math f">$$T = \frac{m_1 T_1 + m_2 T_2}{m_1 + m_2} = 35\,{}^\circ\text{C}$$</div><p class="f">Tavallinen keskiarvo vain, kun lämpökapasiteetit $cm$ ovat yhtä suuret.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="10 50 580 250" role="img" aria-label="Lämpötila-akseli: 20 asteessa 3,0 kg vettä ja 80 asteessa 1,0 kg. Tasapainolämpötila 35 astetta on tasapainopiste, lähempänä suurempaa massaa." style="max-width:100%;font-size:40px">
+  <line x1="50" y1="180" x2="550" y2="180" stroke="#1f2933" stroke-width="7" stroke-linecap="round"/>
+  <rect x="20" y="90" width="120" height="86" rx="8" fill="#d0e6fb" stroke="#1971c2" stroke-width="4"/>
+  <foreignObject x="20" y="111.5" width="120" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$3{,}0\,\text{kg}$</div></foreignObject>
+  <rect x="480" y="120" width="80" height="56" rx="8" fill="#f2a69c" stroke="#c92a2a" stroke-width="4"/>
+  <foreignObject x="455" y="63.5" width="130" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$1{,}0\,\text{kg}$</div></foreignObject>
+  <path d="M190,184 L160,236 H220 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="15" y="201" width="130" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px;color:#1971c2">$20\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="455" y="201" width="130" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px;color:#c92a2a">$80\,{}^\circ\text{C}$</div></foreignObject>
+  <g class="f">
+  <foreignObject x="80" y="247" width="220" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$T = 35\,{}^\circ\text{C}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div><aside class="notes"><p>Keinulauta: suurempi lämpökapasiteetti vetää loppulämpötilaa puoleensa.</p></aside></section>
+<section class="slide k-esim" id="esim"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Esimerkki</span><h2>Mitä metallia kappale on?</h2></header><div class="cols c64"><div class="stack"><p>Kalorimetrissä on $0{,}300\,\text{kg}$ vettä lämpötilassa <span class="nw">$20{,}0\,{}^\circ\text{C}$.</span> Siihen upotetaan <span class="nw">$0{,}200\,\text{kg}$:n</span> metallikappale, jonka lämpötila on <span class="nw">$100{,}0\,{}^\circ\text{C}$.</span> Lämpötila asettuu arvoon <span class="nw">$24{,}5\,{}^\circ\text{C}$.</span></p><p><b>a)</b> Kuinka suuren lämpömäärän vesi vastaanottaa?</p><p><b>b)</b> Mikä on metallin ominaislämpökapasiteetti?</p><p>Lämpöhäviöt ja kalorimetrin lämpökapasiteetti jätetään huomiotta.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="60 0 420 450" role="img" aria-label="Kalorimetri ennen upotusta: eristetyssä astiassa 0,300 kg vettä 20,0 celsiusasteessa ja sen yläpuolella 0,200 kg:n metallikappale 100,0 celsiusasteessa." style="max-width:100%;font-size:34px">
+  <rect x="84" y="210" width="272" height="176" rx="14" fill="#f1dfb5" stroke="#1f2933" stroke-width="3"/>
+  <rect x="100" y="210" width="240" height="160" fill="none" stroke="#1f2933" stroke-width="3"/>
+  <rect x="102" y="250" width="236" height="118" fill="#a9d1f0"/>
+  <line x1="170" y1="10" x2="170" y2="80" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="130" y="80" width="80" height="80" rx="8" fill="#b4bac2" stroke="#1f2933" stroke-width="3"/>
+  <line x1="170" y1="170" x2="170" y2="213" stroke="#1f2933" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M170,232 L161,212 L179,212 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="235" y="77" width="220" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:38px;color:#c92a2a">$100{,}0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="235" y="122" width="200" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:38px">$0{,}200\,\text{kg}$</div></foreignObject>
+  <foreignObject x="104" y="275.5" width="232" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{vesi } 0{,}300\,\text{kg}$</div></foreignObject>
+  <foreignObject x="120" y="395" width="200" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px;color:#1971c2">$20{,}0\,{}^\circ\text{C}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ratk haspen" id="ratk"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Ratkaisu</span><h2>Ratkaisu: metallikappale</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">Vesi lämpenee $4{,}5\,\text{K}$</p><div class="math f">$$\begin{aligned} Q_\text{v} &amp;= c_\text{v} m_\text{v} \Delta T_\text{v} \\ &amp;= 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0{,}300\,\text{kg} \cdot 4{,}5\,\text{K} \approx 5700\,\text{J} \end{aligned}$$</div></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f">Energia säilyy, metalli jäähtyy $75{,}5\,\text{K}$</p><div class="math f">$$Q_\text{luovutettu} = Q_\text{vastaanotettu}$$</div><div class="math key f">$$c_\text{m} m_\text{m} \Delta T_\text{m} = Q_\text{v} \;\Rightarrow\; c_\text{m} = \frac{Q_\text{v}}{m_\text{m} \Delta T_\text{m}}$$</div><div class="math f">$$c_\text{m} = \frac{5656{,}5\,\text{J}}{0{,}200\,\text{kg} \cdot 75{,}5\,\text{K}} \approx 370\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$$</div></div><div class="ans f"><span class="ans-l">Vastaus</span> <span class="ul2">$Q_\text{v} \approx 5{,}7\,\text{kJ}$ ja <span class="nw">$c_\text{m} \approx 370\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$,</span> lähellä kuparia ($385\,\text{J/(kg}\cdot\text{K)}$).</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="75 25 390 365" role="img" aria-label="Kalorimetri lopussa: metallikappale on vedessä, ja molempien lämpötila on 24,5 celsiusastetta. Metalli on luovuttanut lämpöä veteen." style="max-width:100%;font-size:40px">
+  <rect x="84" y="40" width="372" height="276" rx="14" fill="#f1dfb5" stroke="#1f2933" stroke-width="3"/>
+  <rect x="100" y="40" width="340" height="260" fill="none" stroke="#1f2933" stroke-width="3"/>
+  <rect x="102" y="80" width="336" height="218" fill="#a9d1f0"/>
+  <rect x="140" y="205" width="90" height="90" rx="8" fill="#b4bac2" stroke="#1f2933" stroke-width="3"/>
+  <path d="M240,262 L322,262 L322,278 L360,250 L322,222 L322,238 L240,238 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="222" y="163.5" width="200" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#e8590c">$\text{siirtynyt } Q$</div></foreignObject>
+  <foreignObject x="120" y="105" width="300" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$T = 24{,}5\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="110" y="338.5" width="320" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{metalli ja vesi}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Kaksi merkitsevää numeroa, koska veden lämpötilan muutos $4{,}5\,\text{K}$ tunnetaan kahden numeron tarkkuudella. Tässä $\Delta T_\text{m}$ ja $\Delta T_\text{v}$ ovat muutosten suuruudet.</p></aside></section>
+<section class="slide k-kokeile" id="simulaatio"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Kokeile</span><h2>Kokeile simulaatiota</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="150 -210 790 810" role="img" aria-label="Kuvitus: järven uimaranta aamupäivällä. Aurinko paistaa sekä hiekkaan että veteen. Hiekan yllä väreilee kuumuus, ja hiekkaan pistetyn lämpömittarin punainen pylväs on korkealla. Rantaveteen pistetyn lämpömittarin pylväs on matalalla, koska vesi on vielä viileää." class="fig-hero" style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy36h-sky-k18" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a5d8ff"/><stop offset="1" stop-color="#eef5f9"/></linearGradient><linearGradient id="fy36h-lake-k18" gradientUnits="userSpaceOnUse" x1="0" y1="300" x2="0" y2="600"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy36h-sand-k18" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1dfb5"/><stop offset="1" stop-color="#d9b26a"/></linearGradient><pattern id="fy36h-grain-k18" width="22" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.8" fill="#a97a35"/><circle cx="15" cy="11" r="1.4" fill="#a97a35"/><circle cx="12" cy="3" r="1" fill="#8a5f22"/></pattern><radialGradient id="fy36h-sun-k18" cx="0.4" cy="0.4" r="0.7"><stop offset="0" stop-color="#ffc078"/><stop offset="1" stop-color="#e8590c"/></radialGradient></defs><rect x="0" y="-210" width="1200" height="211" fill="#a5d8ff"/>
+  <rect x="0" y="0" width="1200" height="600" fill="url(#fy36h-sky-k18)"/>
+  <circle cx="250" cy="118" r="96" fill="#ffffff" fill-opacity="0.5"/>
+  <circle cx="250" cy="118" r="60" fill="url(#fy36h-sun-k18)"/>
+  <path d="M670,112 Q668,78 708,82 Q724,46 764,58 Q800,38 820,76 Q856,80 852,112 Z" fill="#ffffff" stroke-linejoin="round"/>
+  <path d="M947,164 Q945.5,140 973.5,143 Q985,118 1013,126 Q1038,112 1052,139 Q1077,141.5 1074.5,164 Z" fill="#ffffff" stroke-linejoin="round"/>
+  <path d="M0,292 L11,264.5 L22.5,292 L32.5,268 L42.5,292 L57,253.5 L72,292 L81.5,270.5 L90.5,292 L103,261.5 L115,292 L124.5,270 L134,292 L143,271 L152.5,292 L169,247 L185.5,292 L198.5,258.5 L211.5,292 L228.5,246 L245,292 L260,253.5 L274.5,292 L289.5,251 L305,292 L321,249 L337,292 L349.5,260.5 L362,292 L372.5,266 L383.5,292 L400,247 L416.5,292 L431,254 L445.5,292 L455,270 L464.5,292 L477,259 L490,292 L500,267.5 L510.5,292 L521.5,265.5 L532.5,292 L547,253 L562,292 L575,259 L587.5,292 L598,267.5 L608,292 L622.5,255 L636.5,292 L646,269 L656,292 L668,263 L679.5,292 L693.5,255.5 L707.5,292 L724,246.5 L741,292 L750.5,269.5 L760,292 L775,252.5 L790,292 L804,254.5 L818.5,292 L828,269.5 L837.5,292 L851,257 L864.5,292 L875.5,266 L886,292 L901.5,251 L917,292 L931.5,253 L946.5,292 L956.5,269 L966,292 L978.5,260 L991,292 L1002.5,264 L1014,292 L1030,248.5 L1046.5,292 L1062.5,247.5 L1079,292 L1091,262.5 L1102.5,292 L1118.5,249.5 L1134,292 L1147.5,258 L1160.5,292 L1172,263.5 L1183.5,292 L1194,267.5 L1204,292 V322 H0 Z" fill="#c4ccd4" stroke-linejoin="round"/>
+  <path d="M0,306 L7.5,289.5 L14.5,306 L25,281 L35,306 L47,274.5 L59.5,306 L66.5,290 L73.5,306 L81,290 L88,306 L96.5,286 L105,306 L114,285 L122.5,306 L132.5,282 L142.5,306 L149.5,290.5 L156.5,306 L167,280.5 L177,306 L190,272 L203,306 L214.5,276.5 L226,306 L238.5,273.5 L251,306 L261,282 L271,306 L278.5,289 L286,306 L293,290.5 L300,306 L312.5,273 L325.5,306 L333,288.5 L340.5,306 L348,290 L355,306 L366.5,277.5 L377.5,306 L385,290.5 L392,306 L401.5,282.5 L411,306 L418.5,290 L425.5,306 L438,274 L450.5,306 L462,277 L473.5,306 L483.5,281.5 L493.5,306 L506,272.5 L519,306 L528,285.5 L536.5,306 L545,286 L553.5,306 L561.5,288.5 L569,306 L578,284 L587,306 L596,284.5 L605,306 L616.5,276.5 L628,306 L635.5,289.5 L643,306 L654.5,276 L666.5,306 L676,282 L686,306 L697.5,276 L709.5,306 L720.5,278 L731.5,306 L744.5,272.5 L757.5,306 L765,288.5 L773,306 L785,274 L797.5,306 L809.5,276 L821,306 L834,272 L847,306 L858,277.5 L869.5,306 L881,276 L893,306 L903.5,279.5 L914,306 L923.5,283 L933,306 L945.5,272.5 L958.5,306 L969.5,278 L980.5,306 L988,289.5 L995.5,306 L1003,288.5 L1010.5,306 L1019.5,284.5 L1028.5,306 L1036.5,287.5 L1044.5,306 L1055.5,278 L1066.5,306 L1077,280 L1088,306 L1095.5,288.5 L1103,306 L1113.5,280 L1124,306 L1133.5,282.5 L1143,306 L1151.5,287 L1159.5,306 L1169,284 L1178,306 L1189,277.5 L1200.5,306 V336 H0 Z" fill="#8a96a3" stroke-linejoin="round"/>
+  <rect x="0" y="300" width="1200" height="300" fill="url(#fy36h-lake-k18)"/>
+  <path d="M640,340 q22.5,-6 45,0 t45,0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M860,330 q30,-6 60,0 t60,0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M1040,362 q20,-6 40,0 t40,0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M760,392 q35,-6 70,0 t70,0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M980,428 q27.5,-6 55,0 t55,0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M900,500 q37.5,-6 75,0 t75,0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M1080,540 q22.5,-6 45,0 t45,0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M0,330 C260,336 470,402 610,470 C700,514 760,560 790,600 H0 Z" fill="#d9b26a" stroke-linejoin="round"/>
+  <path d="M0,340 C250,348 450,410 585,474 C670,516 726,562 752,600 H0 Z" fill="url(#fy36h-sand-k18)" stroke-linejoin="round"/>
+  <path d="M0,340 C250,348 450,410 585,474 C670,516 726,562 752,600 H0 Z" fill="url(#fy36h-grain-k18)" stroke-linejoin="round" fill-opacity="0.55"/>
+  <path d="M0,330 C260,336 470,402 610,470 C700,514 760,560 790,600" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
+  <ellipse cx="318" cy="590" rx="13" ry="7" transform="rotate(-22 318 590)" fill="#a97a35" fill-opacity="0.45"/>
+  <ellipse cx="392" cy="560" rx="13" ry="7" transform="rotate(-22 392 560)" fill="#a97a35" fill-opacity="0.45"/>
+  <ellipse cx="420" cy="532" rx="13" ry="7" transform="rotate(-22 420 532)" fill="#a97a35" fill-opacity="0.45"/>
+  <ellipse cx="496" cy="506" rx="13" ry="7" transform="rotate(-22 496 506)" fill="#a97a35" fill-opacity="0.45"/>
+  <ellipse cx="524" cy="484" rx="13" ry="7" transform="rotate(-22 524 484)" fill="#a97a35" fill-opacity="0.45"/>
+  <path d="M40,486 L220,470 L262,540 L70,562 Z" fill="#ffffff" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M46,501 L228.5,484 L233.5,492.5 L49.5,510.5 Z" fill="#d0e6fb" stroke-linejoin="round"/>
+  <path d="M53.5,520 L239,501.5 L244,510 L57,529.5 Z" fill="#d0e6fb" stroke-linejoin="round"/>
+  <path d="M61,539 L249.5,519 L254.5,527.5 L64.5,548.5 Z" fill="#d0e6fb" stroke-linejoin="round"/>
+  <path d="M40,486 L220,470 L262,540 L70,562 Z" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M230,446 q-12,-16 0,-32 t0,-32 t0,-32" fill="none" stroke="#e8590c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.75"/>
+  <path d="M300,446 q-12,-16 0,-32 t0,-32 t0,-32" fill="none" stroke="#e8590c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.75"/>
+  <path d="M370,446 q-12,-16 0,-32 t0,-32 t0,-32" fill="none" stroke="#e8590c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.75"/>
+  <rect x="441" y="350" width="18" height="150" rx="9" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="450" cy="500" r="16" fill="#c92a2a" stroke="#1f2933" stroke-width="3"/>
+  <rect x="446" y="372" width="8" height="128" fill="#c92a2a"/>
+  <line x1="459" y1="480" x2="467" y2="480" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="459" y1="460" x2="467" y2="460" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="459" y1="440" x2="467" y2="440" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="459" y1="420" x2="467" y2="420" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="459" y1="400" x2="467" y2="400" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="459" y1="380" x2="467" y2="380" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <ellipse cx="450" cy="504" rx="40" ry="12" fill="#d9b26a"/>
+  <ellipse cx="450" cy="500" rx="30" ry="8" fill="url(#fy36h-grain-k18)"/>
+  <rect x="871" y="370" width="18" height="150" rx="9" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="880" cy="520" r="16" fill="#f2a69c" stroke="#1f2933" stroke-width="3"/>
+  <rect x="876" y="454" width="8" height="66" fill="#f2a69c"/>
+  <line x1="889" y1="500" x2="897" y2="500" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="889" y1="480" x2="897" y2="480" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="889" y1="460" x2="897" y2="460" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="889" y1="440" x2="897" y2="440" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="889" y1="420" x2="897" y2="420" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="889" y1="400" x2="897" y2="400" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="840" y="482" width="80" height="118" fill="url(#fy36h-lake-k18)" fill-opacity="0.8"/>
+  <ellipse cx="880" cy="482" rx="30" ry="6" fill="none" stroke="#ffffff" stroke-width="3"/>
+</svg></figure><iframe data-src="fy3-6-sim.html" title="Kokeile simulaatiota"></iframe></div><aside class="notes"><p>Vaihda aine: mikä antaa loppulämpötilan lähimpänä mitattua <span class="nw">$24{,}5\,{}^\circ\text{C}$:ta?</span></p></aside></section>
+<section class="slide k-ennusta" id="jarvi"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Miksi syysyöt ovat järven rannalla lauhoja?</h2></header><div class="cols "><div class="stack"><figure class="fig"><svg class="sfig" viewBox="0 0 600 430" role="img" aria-label="Syksyinen järvenranta yöllä: järvestä siirtyy lämpöä rannan ilmaan." style="max-width:100%;font-size:40px">
+  <rect x="0" y="0" width="600" height="430" rx="14" fill="#243457"/>
+  <circle cx="500" cy="70" r="36" fill="#fdf3c4"/>
+  <circle cx="486" cy="60" r="32" fill="#243457"/>
+  <rect x="0" y="270" width="600" height="160" fill="#2f74b5"/>
+  <path d="M330,430 C350,330 450,270 600,255 V430 Z" fill="#3d5c3a" stroke-linejoin="round"/>
+  <rect x="450" y="225" width="90" height="70" fill="#a8432f" stroke="#1f2933" stroke-width="3"/>
+  <path d="M440,228 L495,182 L550,228 Z" fill="#6c757d" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="478" y="250" width="30" height="26" fill="#ffd966"/>
+  <g class="f" data-f="g1"></g><g class="f" data-f="g2">
+  <path d="M80,262 q-18,-24 0,-48 t0,-48 t0,-40" fill="none" stroke="#e8590c" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M66,132 L80,108 L94,132" fill="none" stroke="#e8590c" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M170,262 q-18,-24 0,-48 t0,-48 t0,-40" fill="none" stroke="#e8590c" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M156,132 L170,108 L184,132" fill="none" stroke="#e8590c" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M260,262 q-18,-24 0,-48 t0,-48 t0,-40" fill="none" stroke="#e8590c" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M246,132 L260,108 L274,132" fill="none" stroke="#e8590c" stroke-width="8" stroke-linejoin="round"/>
+  <foreignObject x="5" y="46" width="340" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px;color:#ffffff">$\text{lämpöä ilmaan}$</div></foreignObject>
+  </g>
+  <foreignObject x="85" y="323.5" width="130" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px;color:#ffffff">$\text{järvi}$</div></foreignObject>
+</svg></figure></div><div class="stack side"><p>Selitä käsitteillä <span class="nw">$c$,</span> $m$ ja <span class="nw">$Q$.</span></p><p class="f" data-f="g1">Veden $c$ on suuri ja järvessä on paljon vettä, joten $C = cm$ on hyvin suuri.</p><p class="f" data-f="g2">Järvi jäähtyy hitaasti. Se on yöllä ilmaa lämpimämpi, joten siitä siirtyy rannan ilmaan paljon lämpöä.</p><p class="f">Keväällä sama järvi lämpenee hitaasti, on ilmaa kylmempi ja viilentää rantaa.</p></div></div></div><aside class="notes"><p>Sama ominaisuus tekee vedestä hyvän lämmönsiirtoaineen lämmitysputkissa.</p></aside></section>
+<section class="slide k-tilanne" id="yhteen"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Kokoa yhteen</span><h2>Kerro parille</h2></header><div class="cols c46"><div class="stack"><p>Kiukaalle heitetään vettä. Sitä ennen kivet on lämmitetty.</p><ul><li class="f">Mitä ero on suureilla $c$ ja <span class="nw">$C$?</span></li><li class="f">Mitä tarvitset, jotta voit laskea kivien lämmittämiseen tarvittavan energian?</li><li class="f">Miksi tasapainolämpötila ei yleensä ole alkulämpötilojen tavallinen keskiarvo?</li></ul></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 360" role="img" aria-label="Kuvitus: saunan kiuas. Kuumille kiville heitetään kauhalla vettä, ja kivistä nousee löylyhöyryä. Taustalla on puiset lauteet." style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy36s-fire-k20" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc078"/><stop offset="1" stop-color="#e8590c"/></linearGradient></defs>
+  <rect x="0" y="0" width="600" height="360" fill="#e9c98a"/>
+  <line x1="0" y1="0" x2="600" y2="0" stroke="#d9b26a" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="0" y1="30" x2="600" y2="30" stroke="#d9b26a" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="0" y1="60" x2="600" y2="60" stroke="#d9b26a" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="0" y1="90" x2="600" y2="90" stroke="#d9b26a" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="0" y1="120" x2="600" y2="120" stroke="#d9b26a" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="0" y1="150" x2="600" y2="150" stroke="#d9b26a" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="0" y1="180" x2="600" y2="180" stroke="#d9b26a" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="0" y1="210" x2="600" y2="210" stroke="#d9b26a" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="0" y1="240" x2="600" y2="240" stroke="#d9b26a" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="0" y1="270" x2="600" y2="270" stroke="#d9b26a" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="0" y1="300" x2="600" y2="300" stroke="#d9b26a" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="0" y1="330" x2="600" y2="330" stroke="#d9b26a" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="330" y="150" width="270" height="22" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="330" y="172" width="270" height="188" fill="#f1dfb5"/>
+  <line x1="330" y1="172" x2="330" y2="360" stroke="#d9b26a" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="384" y1="172" x2="384" y2="360" stroke="#d9b26a" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="438" y1="172" x2="438" y2="360" stroke="#d9b26a" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="492" y1="172" x2="492" y2="360" stroke="#d9b26a" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="546" y1="172" x2="546" y2="360" stroke="#d9b26a" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="330" y="250" width="270" height="18" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="100" y="200" width="170" height="150" rx="6" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <rect x="130" y="270" width="110" height="50" rx="4" fill="#1f2933"/>
+  <rect x="140" y="280" width="90" height="30" rx="3" fill="url(#fy36s-fire-k20)"/>
+  <circle cx="120" cy="194" r="18" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="152" cy="186" r="20" fill="#8a96a3" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="186" cy="192" r="19" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="220" cy="186" r="21" fill="#8a96a3" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="250" cy="196" r="16" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="136" cy="168" r="17" fill="#8a96a3" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="172" cy="164" r="19" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="206" cy="166" r="18" fill="#8a96a3" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="238" cy="172" r="15" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="188" cy="144" r="16" fill="#8a96a3" stroke="#1f2933" stroke-width="2"/>
+  <path d="M330,70 L250,120" fill="none" stroke="#d9b26a" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M226,112 q24,30 48,6 Z" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="232" cy="136" r="3" fill="#2f74b5"/>
+  <circle cx="238" cy="142" r="3" fill="#2f74b5"/>
+  <circle cx="244" cy="148" r="3" fill="#2f74b5"/>
+  <circle cx="250" cy="154" r="3" fill="#2f74b5"/>
+  <circle cx="256" cy="160" r="3" fill="#2f74b5"/>
+  <path d="M150,140 c14,-24 -14,-40 0,-64 s-14,-40 0,-60" fill="none" stroke="#c9c2b2" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.55"/>
+  <path d="M150,140 c14,-24 -14,-40 0,-64 s-14,-40 0,-60" fill="none" stroke="#ffffff" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M196,140 c14,-24 -14,-40 0,-64 s-14,-40 0,-60" fill="none" stroke="#c9c2b2" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.55"/>
+  <path d="M196,140 c14,-24 -14,-40 0,-64 s-14,-40 0,-60" fill="none" stroke="#ffffff" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M236,140 c14,-24 -14,-40 0,-64 s-14,-40 0,-60" fill="none" stroke="#c9c2b2" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.55"/>
+  <path d="M236,140 c14,-24 -14,-40 0,-64 s-14,-40 0,-60" fill="none" stroke="#ffffff" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+</svg></figure></div></div></div><aside class="notes"><p>Vastaukset: $c$ aineelle kilogrammaa kohti, $C = cm$ koko kappaleelle; <span class="nw">$c$,</span> $m$ ja <span class="nw">$\Delta T$;</span> painoina ovat lämpökapasiteetit.</p></aside></section>
+</main></div></div>
+<noscript><p>Simulaatiot ja kaavat vaativat JavaScriptin.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+</body></html>

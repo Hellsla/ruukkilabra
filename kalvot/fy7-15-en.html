@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="en" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | Polarisation of light (lesson slides)</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+<section class="slide dark k-title" id="otsikko"><div class="title-grid"><div><p class="eyebrow">FY7 · chapter 15</p><h1>Polarisation of light</h1><ul class="keys"><li>Direction of oscillation of the <b>electric field</b></li><li>Polariser and analyser</li><li>Reflection, glare and polarised sunglasses</li></ul><p class="penline"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg><span>= write it down</span></p></div><figure class="fig"><svg style="--ar:0.9600" class="sfig" viewBox="240 0 720 750" role="img" aria-label="Illustration: a sunny lake with bright glare sparkling on its surface. A wooded shore is in the background. In the middle of the picture are sunglasses. Seen through the lenses the glare is gone: the water looks darker and transparent, and the stones and a fish on the bottom are visible." class="fig-hero" style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy715h-sky-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a5d8ff"/><stop offset="1" stop-color="#eef5f9"/></linearGradient><radialGradient id="fy715h-sun-k1" cx="0.4" cy="0.4" r="0.7"><stop offset="0" stop-color="#ffc078"/><stop offset="1" stop-color="#e8590c"/></radialGradient><linearGradient id="fy715h-lake-k1" gradientUnits="userSpaceOnUse" x1="0" y1="260" x2="0" y2="600"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><clipPath id="fy715h-lens-k1"><ellipse cx="470" cy="360" rx="118" ry="92"/><ellipse cx="730" cy="360" rx="118" ry="92"/></clipPath><linearGradient id="fy715h-deep-k1" gradientUnits="userSpaceOnUse" x1="0" y1="260" x2="0" y2="600"><stop offset="0" stop-color="#2f74b5"/><stop offset="1" stop-color="#1d4f7c"/></linearGradient></defs>
+  <rect x="0" y="0" width="1200" height="260" fill="url(#fy715h-sky-k1)"/>
+  <circle cx="850" cy="92" r="83" fill="#ffffff" fill-opacity="0.5"/>
+  <circle cx="850" cy="92" r="52" fill="url(#fy715h-sun-k1)"/>
+  <path d="M0,262 L20,220 L39.5,262 L61.5,214.5 L83.5,262 L103.5,219 L124,262 L152.5,195.5 L181,262 L205.5,206.5 L230,262 L259,195.5 L287.5,262 L313,204 L338.5,262 L356.5,226 L374,262 L402,198 L429.5,262 L446.5,228 L463.5,262 L483.5,219.5 L503.5,262 L530,202 L556,262 L581,206 L606,262 L624,225.5 L641.5,262 L658.5,228 L675.5,262 L694.5,222.5 L713.5,262 L736.5,211.5 L759.5,262 L781.5,213.5 L803.5,262 L822,224.5 L840.5,262 L857,229.5 L873,262 L891,225.5 L909,262 L934,206.5 L958.5,262 L985.5,200 L1012.5,262 L1031.5,223 L1050,262 L1068.5,224 L1087,262 L1104.5,226.5 L1122,262 L1152,192.5 L1181.5,262 L1198.5,227.5 L1216,262 V292 H0 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <rect x="0" y="260" width="1200" height="340" fill="url(#fy715h-lake-k1)"/>
+  <ellipse cx="67.5" cy="515.5" rx="87.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="187" cy="290.5" rx="60" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="134" cy="539.5" rx="93" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="972.5" cy="569.5" rx="74.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="238.5" cy="517" rx="47" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="225.5" cy="418.5" rx="34.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="816.5" cy="392.5" rx="56.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="1118" cy="507" rx="80" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="806" cy="369" rx="95" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="1170.5" cy="384.5" rx="39.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="1046" cy="573" rx="50.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="633.5" cy="511.5" rx="81.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="1105.5" cy="292" rx="93.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="630.5" cy="286" rx="66.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="383.5" cy="280.5" rx="52" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="822" cy="487.5" rx="63" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="647.5" cy="362.5" rx="78.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="560" cy="316.5" rx="37.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="47" cy="431" rx="29" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="1080" cy="321" rx="30" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="1126.5" cy="281" rx="45" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="742" cy="280.5" rx="73" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="933.5" cy="374" rx="72.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="746.5" cy="317" rx="48.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="927" cy="325.5" rx="33" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="984" cy="521.5" rx="34" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="381" cy="352" rx="81" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="209" cy="550" rx="94.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="1132" cy="376.5" rx="85" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="1189" cy="318" rx="57.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="782" cy="312.5" rx="59" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="1119" cy="343.5" rx="54.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="704.5" cy="528" rx="33.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="809" cy="519" rx="69" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="769" cy="355" rx="95.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="277.5" cy="347.5" rx="96" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="933.5" cy="288.5" rx="55.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="1045" cy="283" rx="38.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="1133" cy="412" rx="43.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="318.5" cy="343" rx="60.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="63.5" cy="299" rx="90" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="1033" cy="414" rx="81" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="550" cy="322.5" rx="74" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="110.5" cy="520" rx="43.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="268.5" cy="474" rx="48.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="1062" cy="282" rx="57.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="902" cy="548" rx="51" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="83" cy="476" rx="42.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="529" cy="454.5" rx="77" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="1024" cy="378.5" rx="51.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="996.5" cy="297.5" rx="89.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="428.5" cy="490.5" rx="28" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="894.5" cy="297" rx="45" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="499.5" cy="475.5" rx="54" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="476" cy="316" rx="78.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="546" cy="436.5" rx="90.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="360" cy="482" rx="93.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="747.5" cy="312" rx="91.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="806.5" cy="398" rx="88" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="44.5" cy="312.5" rx="36" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="296.5" cy="300" rx="45" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="239" cy="516" rx="66.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="5.5" cy="280.5" rx="40" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="223" cy="310" rx="40" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="831" cy="481.5" rx="46.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="1052" cy="298.5" rx="89" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="828.5" cy="434" rx="58.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="1185.5" cy="281" rx="79" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="1139" cy="330" rx="50.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <ellipse cx="573.5" cy="283.5" rx="33.5" ry="4" fill="#ffffff" fill-opacity="0.85"/>
+  <g clip-path="url(#fy715h-lens-k1)">
+  <rect x="330" y="260" width="540" height="200" fill="url(#fy715h-deep-k1)"/>
+  <ellipse cx="812" cy="391" rx="26.5" ry="19" fill="#f1dfb5" stroke="#a97a35" stroke-width="2"/>
+  <ellipse cx="494.5" cy="432.5" rx="24.5" ry="17.5" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <ellipse cx="559.5" cy="435.5" rx="25.5" ry="18" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <ellipse cx="606.5" cy="411.5" rx="23" ry="16.5" fill="#f1dfb5" stroke="#a97a35" stroke-width="2"/>
+  <ellipse cx="405.5" cy="442.5" rx="22" ry="15.5" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <ellipse cx="647.5" cy="441.5" rx="24.5" ry="17.5" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <ellipse cx="513" cy="437" rx="31" ry="22" fill="#f1dfb5" stroke="#a97a35" stroke-width="2"/>
+  <ellipse cx="617.5" cy="446.5" rx="21.5" ry="15.5" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <ellipse cx="551.5" cy="415" rx="25.5" ry="18" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <ellipse cx="518.5" cy="428.5" rx="27.5" ry="19.5" fill="#f1dfb5" stroke="#a97a35" stroke-width="2"/>
+  <ellipse cx="737.5" cy="385" rx="17" ry="12" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <ellipse cx="498" cy="400.5" rx="24" ry="17" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <ellipse cx="763.5" cy="438" rx="28" ry="20" fill="#f1dfb5" stroke="#a97a35" stroke-width="2"/>
+  <ellipse cx="769.5" cy="448" rx="25.5" ry="18.5" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <ellipse cx="845" cy="386" rx="18" ry="13" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <ellipse cx="540.5" cy="402.5" rx="27.5" ry="19.5" fill="#f1dfb5" stroke="#a97a35" stroke-width="2"/>
+  <ellipse cx="517.5" cy="413.5" rx="13" ry="9" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <ellipse cx="420" cy="447.5" rx="25.5" ry="18" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <ellipse cx="463" cy="418" rx="29.5" ry="21" fill="#f1dfb5" stroke="#a97a35" stroke-width="2"/>
+  <ellipse cx="721.5" cy="384.5" rx="20.5" ry="14.5" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <ellipse cx="401" cy="433" rx="29.5" ry="21" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <ellipse cx="353.5" cy="440" rx="31" ry="22" fill="#f1dfb5" stroke="#a97a35" stroke-width="2"/>
+  <ellipse cx="689" cy="402.5" rx="13" ry="9" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <ellipse cx="719.5" cy="381.5" rx="33.5" ry="24" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <ellipse cx="587.5" cy="422.5" rx="25.5" ry="18" fill="#f1dfb5" stroke="#a97a35" stroke-width="2"/>
+  <ellipse cx="659.5" cy="437.5" rx="31.5" ry="22.5" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <path d="M660,330 Q690,312 724,330 Q690,348 660,330 Z M660,330 L642,318 L642,342 Z" fill="#e8590c" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="710" cy="327" r="3.5" fill="#1f2933"/>
+  </g>
+  <ellipse cx="470" cy="360" rx="118" ry="92" fill="#1f2933" fill-opacity="0.12" stroke="#1f2933" stroke-width="10"/>
+  <ellipse cx="730" cy="360" rx="118" ry="92" fill="#1f2933" fill-opacity="0.12" stroke="#1f2933" stroke-width="10"/>
+  <path d="M588,344 Q600,326 612,344" fill="none" stroke="#1f2933" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M352,340 L250,316" fill="none" stroke="#1f2933" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M848,340 L950,316" fill="none" stroke="#1f2933" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="0" y="599" width="1200" height="161" fill="#2f74b5"/><ellipse cx="330" cy="625" rx="60" ry="4" fill="#ffffff" fill-opacity="0.85"/><ellipse cx="520" cy="690" rx="80" ry="4" fill="#ffffff" fill-opacity="0.85"/><ellipse cx="760" cy="640" rx="50" ry="4" fill="#ffffff" fill-opacity="0.85"/><ellipse cx="880" cy="715" rx="70" ry="4" fill="#ffffff" fill-opacity="0.85"/><ellipse cx="400" cy="730" rx="45" ry="4" fill="#ffffff" fill-opacity="0.85"/><ellipse cx="650" cy="725" rx="35" ry="4" fill="#ffffff" fill-opacity="0.85"/></svg></figure></div><aside class="notes"><p>Ask: why do polarised sunglasses remove glare, when ordinary glasses just as dark only dim everything? We return to this on the last slide.</p></aside></section>
+<section class="slide k-ennusta" id="ennuste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Predict</span><h2>The second film is turned. How does the intensity change?</h2></header><div class="stack one"><p>Light from a lamp passes through two polarising films. The second one is turned: the angle $\theta$ between the films grows <span class="nw">$0^\circ \to 90^\circ$.</span> $I_1$ is the intensity after the first film.</p><ol class="opts"><li><span class="opt-k">A</span><svg class="sfig" viewBox="0 0 440 420" role="img" aria-label="Graph: transmitted intensity as a function of the angle theta from zero to 90 degrees. A straight line falls from 1 to zero." style="max-width:100%;font-size:40px">
+  <line x1="80" y1="340" x2="415" y2="340" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="80" y1="340" x2="80" y2="85" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="80" y1="110" x2="390" y2="110" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="8 7"/>
+  <path d="M80,110 L390,340" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round"/>
+  <foreignObject x="26" y="86" width="40" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:40px">$1$</div></foreignObject>
+  <foreignObject x="26" y="316" width="40" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:40px">$0$</div></foreignObject>
+  <foreignObject x="345" y="356" width="90" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$90^\circ$</div></foreignObject>
+  <foreignObject x="205" y="356" width="40" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\theta$</div></foreignObject>
+  <foreignObject x="102" y="36" width="140" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px">$I : I_1$</div></foreignObject>
+</svg></li><li><span class="opt-k">B</span><svg class="sfig" viewBox="0 0 440 420" role="img" aria-label="Graph: transmitted intensity as a function of the angle theta from zero to 90 degrees. A horizontal line at 1." style="max-width:100%;font-size:40px">
+  <line x1="80" y1="340" x2="415" y2="340" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="80" y1="340" x2="80" y2="85" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="80" y1="110" x2="390" y2="110" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="8 7"/>
+  <path d="M80,110 L390,110" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round"/>
+  <foreignObject x="26" y="86" width="40" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:40px">$1$</div></foreignObject>
+  <foreignObject x="26" y="316" width="40" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:40px">$0$</div></foreignObject>
+  <foreignObject x="345" y="356" width="90" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$90^\circ$</div></foreignObject>
+  <foreignObject x="205" y="356" width="40" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\theta$</div></foreignObject>
+  <foreignObject x="102" y="36" width="140" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px">$I : I_1$</div></foreignObject>
+</svg></li><li data-right="1"><span class="opt-k">C</span><svg class="sfig" viewBox="0 0 440 420" role="img" aria-label="Graph: transmitted intensity as a function of the angle theta from zero to 90 degrees. The curve falls gently at first, then more steeply to zero." style="max-width:100%;font-size:40px">
+  <line x1="80" y1="340" x2="415" y2="340" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="80" y1="340" x2="80" y2="85" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="80" y1="110" x2="390" y2="110" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="8 7"/>
+  <path d="M80,110 L87,110.5 L94,111 L100.5,112.5 L107.5,114.5 L114.5,117 L121.5,120 L128,123.5 L135,127.5 L142,132 L149,137 L156,142.5 L162.5,148 L169.5,154 L176.5,160.5 L183.5,167.5 L190,174.5 L197,182 L204,189.5 L211,197 L218,205 L224.5,213 L231.5,221 L238.5,229 L245.5,237 L252,245 L259,253 L266,260.5 L273,268 L280,275.5 L286.5,282.5 L293.5,289.5 L300.5,296 L307.5,302 L314,307.5 L321,313 L328,318 L335,322.5 L342,326.5 L348.5,330 L355.5,333 L362.5,335.5 L369.5,337.5 L376,339 L383,339.5 L390,340" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round"/>
+  <foreignObject x="26" y="86" width="40" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:40px">$1$</div></foreignObject>
+  <foreignObject x="26" y="316" width="40" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:40px">$0$</div></foreignObject>
+  <foreignObject x="345" y="356" width="90" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$90^\circ$</div></foreignObject>
+  <foreignObject x="205" y="356" width="40" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\theta$</div></foreignObject>
+  <foreignObject x="102" y="36" width="140" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px">$I : I_1$</div></foreignObject>
+</svg></li><li><span class="opt-k">D</span><svg class="sfig" viewBox="0 0 440 420" role="img" aria-label="Graph: transmitted intensity as a function of the angle theta from zero to 90 degrees. The curve drops at once to a half and stays there." style="max-width:100%;font-size:40px">
+  <line x1="80" y1="340" x2="415" y2="340" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="80" y1="340" x2="80" y2="85" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="80" y1="110" x2="390" y2="110" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="8 7"/>
+  <path d="M80,110 L90.5,225 L390,225" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round"/>
+  <foreignObject x="26" y="86" width="40" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:40px">$1$</div></foreignObject>
+  <foreignObject x="26" y="316" width="40" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:40px">$0$</div></foreignObject>
+  <foreignObject x="345" y="356" width="90" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$90^\circ$</div></foreignObject>
+  <foreignObject x="205" y="356" width="40" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\theta$</div></foreignObject>
+  <foreignObject x="102" y="36" width="140" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px">$I : I_1$</div></foreignObject>
+</svg></li></ol><p class="f"><b>C:</b> slowly at first, then faster. At $90^\circ$ no light gets through ideal films.</p></div></div><aside class="notes"><p>Everyone chooses and justifies before the reveal. In the graphs I is the intensity after the second film.</p></aside></section>
+<section class="slide k-kokeile" id="kokeile-kulma"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Try it</span><h2>Two polarisers, <span class="nw">$\theta_1 = 0^\circ$:</span> turn the analyser</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="0 0 600 340" role="img" aria-label="Graph to scale: the share I over I0 of the intensity of polarised light that passes through a polariser, as a function of the angle theta from zero to 180 degrees. The curve cos squared theta starts at the value 1, first falls gently, is 0.50 at 45 degrees and zero at 90 degrees, and then rises symmetrically back to 1 at 180 degrees. Marked points: 30 degrees 0.75; 45 degrees 0.50; 60 degrees 0.25." style="max-width:100%;font-size:24px">
+  <line x1="160.5" y1="290" x2="160.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="229.5" y1="290" x2="229.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="298" y1="290" x2="298" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="366.5" y1="290" x2="366.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="435.5" y1="290" x2="435.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="504" y1="290" x2="504" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="92" y1="232.5" x2="504" y2="232.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="92" y1="175" x2="504" y2="175" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="92" y1="117.5" x2="504" y2="117.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="92" y1="60" x2="504" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="91" y1="290" x2="518" y2="290" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M530,290 L517,296 L517,284 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="92" y1="291" x2="92" y2="46" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M92,34 L98,47 L86,47 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="160.5" y1="290" x2="160.5" y2="297" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="144" y="299.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$30$</div></foreignObject>
+  <line x1="229.5" y1="290" x2="229.5" y2="297" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="213" y="299.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$60$</div></foreignObject>
+  <line x1="298" y1="290" x2="298" y2="297" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="281.5" y="299.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$90$</div></foreignObject>
+  <line x1="366.5" y1="290" x2="366.5" y2="297" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="344" y="299.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$120$</div></foreignObject>
+  <line x1="435.5" y1="290" x2="435.5" y2="297" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="413" y="299.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$150$</div></foreignObject>
+  <line x1="504" y1="290" x2="504" y2="297" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="481.5" y="299.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$180$</div></foreignObject>
+  <line x1="85" y1="232.5" x2="92" y2="232.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="22" y="218" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0.25$</div></foreignObject>
+  <line x1="85" y1="175" x2="92" y2="175" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="22" y="160.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0.50$</div></foreignObject>
+  <line x1="85" y1="117.5" x2="92" y2="117.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="22" y="103" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0.75$</div></foreignObject>
+  <line x1="85" y1="60" x2="92" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="22" y="45.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$1.00$</div></foreignObject>
+  <foreignObject x="62" y="295.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <foreignObject x="536" y="275.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\theta\ (^\circ)$</div></foreignObject>
+  <foreignObject x="82" y="3.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$I : I_0$</div></foreignObject>
+  <polyline points="92,60 95.5,60 99,60.5 102.5,61.5 105.5,62.5 109,64 112.5,65.5 116,67.5 119.5,70 123,72.5 126.5,75.5 130,78.5 133,82 136.5,85.5 140,89.5 143.5,93.5 147,98 150.5,102.5 154,107.5 157,112.5 160.5,117.5 164,123 167.5,128 171,134 174.5,139.5 178,145 181.5,151 184.5,157 188,163 191.5,169 195,175 198.5,181 202,187 205.5,193 208.5,199 212,205 215.5,210.5 219,216 222.5,222 226,227 229.5,232.5 233,237.5 236,242.5 239.5,247.5 243,252 246.5,256.5 250,260.5 253.5,264.5 257,268 260,271.5 263.5,274.5 267,277.5 270.5,280 274,282.5 277.5,284.5 281,286 284.5,287.5 287.5,288.5 291,289.5 294.5,290 298,290 301.5,290 305,289.5 308.5,288.5 311.5,287.5 315,286 318.5,284.5 322,282.5 325.5,280 329,277.5 332.5,274.5 336,271.5 339,268 342.5,264.5 346,260.5 349.5,256.5 353,252 356.5,247.5 360,242.5 363,237.5 366.5,232.5 370,227 373.5,222 377,216 380.5,210.5 384,205 387.5,199 390.5,193 394,187 397.5,181 401,175 404.5,169 408,163 411.5,157 414.5,151 418,145 421.5,139.5 425,134 428.5,128 432,123 435.5,117.5 439,112.5 442,107.5 445.5,102.5 449,98 452.5,93.5 456,89.5 459.5,85.5 463,82 466,78.5 469.5,75.5 473,72.5 476.5,70 480,67.5 483.5,65.5 487,64 490.5,62.5 493.5,61.5 497,60.5 500.5,60 504,60" fill="none" stroke="#e64980" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="160.5" y1="117.5" x2="160.5" y2="290" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="92" y1="117.5" x2="160.5" y2="117.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="160.5" cy="117.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <line x1="195" y1="175" x2="195" y2="290" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="92" y1="175" x2="195" y2="175" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="195" cy="175" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <line x1="229.5" y1="232.5" x2="229.5" y2="290" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="92" y1="232.5" x2="229.5" y2="232.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="229.5" cy="232.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+</svg></figure><iframe data-src="fy7-15-en-sim.html" title="Two polarisers, $\theta_1 = 0^\circ$: turn the analyser"></iframe></div><aside class="notes"><p>Polarisers: two. Set θ1 = 0° and set the analyser (θ3) to 0°, 30°, 45°, 60°, 90°. Finally turn P1: does the reading I1 change?</p></aside></section>
+<section class="slide k-muisti haspen" id="polarisaatio"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Light is a transverse wave</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols "><div class="stack"><p>The <b>direction of polarisation</b> is the direction in which the <b>electric field</b> of light oscillates.</p><p class="f"><b>Unpolarised</b> light: the direction of oscillation changes randomly. For example light of the Sun and of an incandescent bulb.</p><p class="f"><b>Linearly polarised</b> light: oscillation in the same direction all the time.</p><p class="f">Sound is a longitudinal wave, so it cannot be polarised.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 580 560" role="img" aria-label="Seen along the direction of the ray: in unpolarised light the electric field oscillates in many directions, in linearly polarised light in only one direction." style="max-width:100%;font-size:36px">
+  <circle cx="130" cy="135" r="105" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
+  <line x1="130" y1="207" x2="130" y2="63" stroke="#8a5f22" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M130,49 L137.5,64 L122.5,64 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M130,221 L137.5,206 L122.5,206 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="94" y1="197.5" x2="166" y2="72.5" stroke="#8a5f22" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M173,60.5 L172,77.5 L159,70 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M87,209.5 L101,200 L88,192.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="67.5" y1="171" x2="192.5" y2="99" stroke="#8a5f22" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M204.5,92 L195,106 L187.5,93 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M55.5,178 L72.5,177 L65,164 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="58" y1="135" x2="202" y2="135" stroke="#8a5f22" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M216,135 L201,142.5 L201,127.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M44,135 L59,142.5 L59,127.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="67.5" y1="99" x2="192.5" y2="171" stroke="#8a5f22" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M204.5,178 L187.5,177 L195,164 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M55.5,92 L65,106 L72.5,93 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="94" y1="72.5" x2="166" y2="197.5" stroke="#8a5f22" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M173,209.5 L159,200 L172,192.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M87,60.5 L88,77.5 L101,70 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <circle cx="130" cy="135" r="6" fill="#1f2933"/>
+  <circle cx="130" cy="415" r="105" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
+  <line x1="130" y1="487" x2="130" y2="343" stroke="#8a5f22" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M130,329 L137.5,344 L122.5,344 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M130,501 L137.5,486 L122.5,486 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <circle cx="130" cy="415" r="6" fill="#1f2933"/>
+  <foreignObject x="270" y="113.5" width="300" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$\text{unpolarised}$</div></foreignObject>
+  <foreignObject x="270" y="393.5" width="300" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$\text{polarised}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>The electric field always oscillates perpendicular to the direction of travel. The figures are seen along the ray.</p></aside></section>
+<section class="slide k-muisti haspen" id="polarisaattori"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Polariser</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols "><div class="stack"><p>A polariser has a <b>transmission axis</b>. The light that gets through is polarised in that direction.</p><p class="f" data-f="I1">An ideal polariser lets through half of <b>unpolarised</b> light, in any position:</p><div class="math key f" data-f="I1">$$I_1 = \tfrac{1}{2} I_0$$</div><dl class="sym long f" data-f="I1"><div><dt>$I_0$</dt><dd>incident ($\text{W/m}^2$)</dd></div><div><dt>$I_1$</dt><dd>transmitted ($\text{W/m}^2$)</dd></div></dl></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="8 6 584 330" role="img" aria-label="Schematic picture seen obliquely from the side, not to scale: on the left is a lamp that sends unpolarised light to the right. The electric field of the light oscillates perpendicular to the direction of travel in many different directions, shown by brown double arrows in different positions. The light passes through a polarising film, whose hatching and dark line show a vertical transmission axis. After the film the electric field oscillates only in the vertical direction, shown by a brown wave in a vertical plane, and the intensity is half of the original. At the bottom small circles show the directions of oscillation seen along the ray: many directions before the film, only the vertical direction after it." style="max-width:100%;font-size:24px">
+  <defs><clipPath id="fy715p-clip-k8"><ellipse cx="262" cy="140" rx="25" ry="76.5"/></clipPath></defs>
+  <circle cx="46" cy="140" r="30" fill="#ffc078" fill-opacity="0.45"/>
+  <circle cx="46" cy="140" r="18" fill="#ffc078" stroke="#1f2933" stroke-width="2"/>
+  <rect x="36" y="157" width="20" height="16" rx="3" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <line x1="78" y1="140" x2="580" y2="140" stroke="#e64980" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="118" y1="168" x2="118" y2="112" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M118,106 L121.5,113 L114.5,113 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M118,174 L121.5,167 L114.5,167 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="108.5" y1="157" x2="127.5" y2="123" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M130,117.5 L130,125.5 L123.5,122 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M106,162.5 L112.5,158 L106,154.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="112.5" y1="140" x2="123.5" y2="140" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M129.5,140 L122.5,143.5 L122.5,136.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M106.5,140 L113.5,143.5 L113.5,136.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="108.5" y1="123" x2="127.5" y2="157" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M130,162.5 L123.5,158 L130,154.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M106,117.5 L106,125.5 L112.5,122 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="178" y1="168" x2="178" y2="112" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M178,106 L181.5,113 L174.5,113 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M178,174 L181.5,167 L174.5,167 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="168.5" y1="157" x2="187.5" y2="123" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M190,117.5 L190,125.5 L183.5,122 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M166,162.5 L172.5,158 L166,154.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="172.5" y1="140" x2="183.5" y2="140" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M189.5,140 L182.5,143.5 L182.5,136.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M166.5,140 L173.5,143.5 L173.5,136.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="168.5" y1="123" x2="187.5" y2="157" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M190,162.5 L183.5,158 L190,154.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M166,117.5 L166,125.5 L172.5,122 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <ellipse cx="262" cy="140" rx="26.5" ry="78" fill="#9aa0a6" fill-opacity="0.45"/>
+  <g clip-path="url(#fy715p-clip-k8)">
+  <line x1="239.5" y1="218" x2="239.5" y2="62" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="243" y1="218" x2="243" y2="62" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="247" y1="218" x2="247" y2="62" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="250.5" y1="218" x2="250.5" y2="62" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="254.5" y1="218" x2="254.5" y2="62" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="258" y1="218" x2="258" y2="62" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="262" y1="218" x2="262" y2="62" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="266" y1="218" x2="266" y2="62" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="269.5" y1="218" x2="269.5" y2="62" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="273.5" y1="218" x2="273.5" y2="62" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="277" y1="218" x2="277" y2="62" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="281" y1="218" x2="281" y2="62" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="284.5" y1="218" x2="284.5" y2="62" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  </g>
+  <ellipse cx="262" cy="140" rx="26.5" ry="78" fill="none" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="300" y1="140" x2="300" y2="140" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="306" y1="140" x2="306" y2="102" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="312" y1="140" x2="312" y2="88" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="318" y1="140" x2="318" y2="107" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="324" y1="140" x2="324" y2="147" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="330" y1="140" x2="330" y2="182.5" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="336" y1="140" x2="336" y2="191" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="342" y1="140" x2="342" y2="167" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="348" y1="140" x2="348" y2="126" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="354" y1="140" x2="354" y2="94" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="360" y1="140" x2="360" y2="91" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="366" y1="140" x2="366" y2="119.5" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="372" y1="140" x2="372" y2="160.5" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="378" y1="140" x2="378" y2="189" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="384" y1="140" x2="384" y2="186" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="390" y1="140" x2="390" y2="154" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="396" y1="140" x2="396" y2="113" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="402" y1="140" x2="402" y2="89" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="408" y1="140" x2="408" y2="97.5" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="414" y1="140" x2="414" y2="133" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="420" y1="140" x2="420" y2="173" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="426" y1="140" x2="426" y2="192" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="432" y1="140" x2="432" y2="178" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="438" y1="140" x2="438" y2="140" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="444" y1="140" x2="444" y2="102" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="450" y1="140" x2="450" y2="88" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="456" y1="140" x2="456" y2="107" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="462" y1="140" x2="462" y2="147" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="468" y1="140" x2="468" y2="182.5" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="474" y1="140" x2="474" y2="191" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="480" y1="140" x2="480" y2="167" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="486" y1="140" x2="486" y2="126" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="492" y1="140" x2="492" y2="94" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="498" y1="140" x2="498" y2="91" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="504" y1="140" x2="504" y2="119.5" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="510" y1="140" x2="510" y2="160.5" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="516" y1="140" x2="516" y2="189" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="522" y1="140" x2="522" y2="186" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="528" y1="140" x2="528" y2="154" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="534" y1="140" x2="534" y2="113" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="540" y1="140" x2="540" y2="89" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="546" y1="140" x2="546" y2="97.5" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="552" y1="140" x2="552" y2="133" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="558" y1="140" x2="558" y2="173" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="564" y1="140" x2="564" y2="192" stroke="#8a5f22" stroke-width="1.2" stroke-linecap="butt"/>
+  <path d="M300,140 L302,126 L304,113 L306,102 L308,94 L310,89 L312,88 L314,91 L316,97.5 L318,107 L320,119.5 L322,133 L324,147 L326,160.5 L328,173 L330,182.5 L332,189 L334,192 L336,191 L338,186 L340,178 L342,167 L344,154 L346,140 L348,126 L350,113 L352,102 L354,94 L356,89 L358,88 L360,91 L362,97.5 L364,107 L366,119.5 L368,133 L370,147 L372,160.5 L374,173 L376,182.5 L378,189 L380,192 L382,191 L384,186 L386,178 L388,167 L390,154 L392,140 L394,126 L396,113 L398,102 L400,94 L402,89 L404,88 L406,91 L408,97.5 L410,107 L412,119.5 L414,133 L416,147 L418,160.5 L420,173 L422,182.5 L424,189 L426,192 L428,191 L430,186 L432,178 L434,167 L436,154 L438,140 L440,126 L442,113 L444,102 L446,94 L448,89 L450,88 L452,91 L454,97.5 L456,107 L458,119.5 L460,133 L462,147 L464,160.5 L466,173 L468,182.5 L470,189 L472,192 L474,191 L476,186 L478,178 L480,167 L482,154 L484,140 L486,126 L488,113 L490,102 L492,94 L494,89 L496,88 L498,91 L500,97.5 L502,107 L504,119.5 L506,133 L508,147 L510,160.5 L512,173 L514,182.5 L516,189 L518,192 L520,191 L522,186 L524,178 L526,167 L528,154 L530,140 L532,126 L534,113 L536,102 L538,94 L540,89 L542,88 L544,91 L546,97.5 L548,107 L550,119.5 L552,133 L554,147 L556,160.5 L558,173 L560,182.5 L562,189 L564,192 L566,191" fill="none" stroke="#8a5f22" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M580,140 L567,134 L567,146 Z" fill="#e64980" stroke-linejoin="round"/>
+  <foreignObject x="20" y="21.5" width="208" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="white-space:nowrap;display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{unpolarised light}$</div></foreignObject>
+  <foreignObject x="397" y="21.5" width="183" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="white-space:nowrap;display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{polarised light}$</div></foreignObject>
+  <foreignObject x="202" y="229.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="white-space:nowrap;display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{polariser}$</div></foreignObject>
+  <circle cx="120" cy="304" r="30" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
+  <line x1="120" y1="321" x2="120" y2="287" stroke="#8a5f22" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M120,280 L124,288 L116,288 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M120,328 L124,320 L116,320 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="108" y1="316" x2="132" y2="292" stroke="#8a5f22" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M137,287 L134,295.5 L128.5,290 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M103,321 L111.5,318 L106,312.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="103" y1="304" x2="137" y2="304" stroke="#8a5f22" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M144,304 L136,308 L136,300 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M96,304 L104,308 L104,300 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="108" y1="292" x2="132" y2="316" stroke="#8a5f22" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M137,321 L128.5,318 L134,312.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M103,287 L106,295.5 L111.5,290 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <foreignObject x="164" y="289.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="white-space:nowrap;display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$I_0$</div></foreignObject>
+  <circle cx="430" cy="304" r="30" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
+  <line x1="430" y1="321" x2="430" y2="287" stroke="#8a5f22" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M430,280 L434,288 L426,288 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M430,328 L434,320 L426,320 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <foreignObject x="474" y="289.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="white-space:nowrap;display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\tfrac{1}{2} I_0$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Reason: every oscillation can be split into a component along the transmission axis and one perpendicular to it; on average half falls on each. A real film lets through slightly less than half.</p></aside></section>
+<section class="slide k-muisti k-teoria" id="analysaattori"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Theory</span><h2>Two polarisers</h2></header><div class="cols c46"><div class="stack"><p>A second polariser in the path of polarised light is called an <b>analyser</b>.</p><p class="f"><span class="nw">$\theta = 0^\circ$:</span> all the light reaching it gets through.</p><p class="f">$\theta = 90^\circ$ (<b>crossed</b>): no light gets through.</p><p class="f">If the brightness changes as a film is turned, the light is polarised.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="6 6 588 306" role="img" aria-label="Schematic picture: two pairs of round polarising films on a light table. The hatching of the films shows the transmission axis. On the left the transmission axes of the films are the same, the angle is 0 degrees, and the overlapping part is only a little darker than a single film. On the right the transmission axis of one film is vertical and that of the other horizontal, the angle is 90 degrees, and the overlapping part is almost black." style="max-width:100%;font-size:24px">
+  <defs><clipPath id="fy715s-a-k9"><circle cx="112" cy="132" r="72.5"/></clipPath><clipPath id="fy715s-b-k9"><circle cx="190" cy="132" r="72.5"/></clipPath><clipPath id="fy715s-c-k9"><circle cx="410" cy="132" r="72.5"/></clipPath><clipPath id="fy715s-d-k9"><circle cx="488" cy="132" r="72.5"/></clipPath></defs>
+  <rect x="14" y="14" width="572" height="236" rx="10" fill="none" stroke="#c9c2b2" stroke-width="2"/>
+  <line x1="300" y1="24" x2="300" y2="240" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="112" cy="132" r="74" fill="#9aa0a6" fill-opacity="0.42"/>
+  <circle cx="190" cy="132" r="74" fill="#9aa0a6" fill-opacity="0.42"/>
+  <circle cx="410" cy="132" r="74" fill="#9aa0a6" fill-opacity="0.42"/>
+  <circle cx="488" cy="132" r="74" fill="#9aa0a6" fill-opacity="0.42"/>
+  <g clip-path="url(#fy715s-c-k9)"><circle cx="488" cy="132" r="74" fill="#1f2933" fill-opacity="0.88"/></g>
+  <g clip-path="url(#fy715s-a-k9)">
+  <line x1="40" y1="58" x2="40" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="49" y1="58" x2="49" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="58" y1="58" x2="58" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="67" y1="58" x2="67" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="76" y1="58" x2="76" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="85" y1="58" x2="85" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="94" y1="58" x2="94" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="103" y1="58" x2="103" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="112" y1="58" x2="112" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="121" y1="58" x2="121" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="130" y1="58" x2="130" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="139" y1="58" x2="139" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="148" y1="58" x2="148" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="157" y1="58" x2="157" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="166" y1="58" x2="166" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="175" y1="58" x2="175" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="184" y1="58" x2="184" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  </g>
+  <circle cx="112" cy="132" r="74" fill="none" stroke="#1f2933" stroke-width="2.5"/>
+  <g clip-path="url(#fy715s-b-k9)">
+  <line x1="118" y1="58" x2="118" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="127" y1="58" x2="127" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="136" y1="58" x2="136" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="145" y1="58" x2="145" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="154" y1="58" x2="154" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="163" y1="58" x2="163" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="172" y1="58" x2="172" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="181" y1="58" x2="181" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="190" y1="58" x2="190" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="199" y1="58" x2="199" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="208" y1="58" x2="208" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="217" y1="58" x2="217" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="226" y1="58" x2="226" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="235" y1="58" x2="235" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="244" y1="58" x2="244" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="253" y1="58" x2="253" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="262" y1="58" x2="262" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  </g>
+  <circle cx="190" cy="132" r="74" fill="none" stroke="#1f2933" stroke-width="2.5"/>
+  <g clip-path="url(#fy715s-c-k9)">
+  <line x1="338" y1="58" x2="338" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="347" y1="58" x2="347" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="356" y1="58" x2="356" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="365" y1="58" x2="365" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="374" y1="58" x2="374" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="383" y1="58" x2="383" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="392" y1="58" x2="392" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="401" y1="58" x2="401" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="410" y1="58" x2="410" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="419" y1="58" x2="419" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="428" y1="58" x2="428" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="437" y1="58" x2="437" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="446" y1="58" x2="446" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="455" y1="58" x2="455" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="464" y1="58" x2="464" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="473" y1="58" x2="473" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="482" y1="58" x2="482" y2="206" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  </g>
+  <circle cx="410" cy="132" r="74" fill="none" stroke="#1f2933" stroke-width="2.5"/>
+  <g clip-path="url(#fy715s-d-k9)">
+  <line x1="414" y1="60" x2="562" y2="60" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="414" y1="69" x2="562" y2="69" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="414" y1="78" x2="562" y2="78" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="414" y1="87" x2="562" y2="87" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="414" y1="96" x2="562" y2="96" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="414" y1="105" x2="562" y2="105" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="414" y1="114" x2="562" y2="114" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="414" y1="123" x2="562" y2="123" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="414" y1="132" x2="562" y2="132" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="414" y1="141" x2="562" y2="141" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="414" y1="150" x2="562" y2="150" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="414" y1="159" x2="562" y2="159" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="414" y1="168" x2="562" y2="168" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="414" y1="177" x2="562" y2="177" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="414" y1="186" x2="562" y2="186" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="414" y1="195" x2="562" y2="195" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <line x1="414" y1="204" x2="562" y2="204" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  </g>
+  <circle cx="488" cy="132" r="74" fill="none" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="122" y="265.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="white-space:nowrap;display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\theta = 0^\circ$</div></foreignObject>
+  <foreignObject x="414" y="265.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="white-space:nowrap;display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\theta = 90^\circ$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>The angle θ is between the direction of polarisation of the light and the transmission axis of the analyser. The statements concern ideal films.</p></aside></section>
+<section class="slide k-ennusta" id="kolme"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>A third film is added between crossed films. What happens?</h2></header><div class="cols c46"><div class="stack"><p>Films $\text{P}_1$ and $\text{P}_3$ are crossed. $\text{P}_2$ is pushed between them at <span class="nw">$45^\circ$.</span></p><p class="f" data-f="a"><b>Light gets through again.</b> Why?</p><p class="f">After $\text{P}_2$ the light is polarised at <span class="nw">$45^\circ$.</span></p><p class="f">It has a component also along the transmission axis of <span class="nw">$\text{P}_3$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="8 60 570 392" role="img" aria-label="At an angle from the side: the light of a lamp and three polarisers in a row. The transmission axis of the first is vertical, that of the middle one at an angle of 45 degrees and that of the last horizontal." style="max-width:100%;font-size:40px">
+  <defs><clipPath id="kal715t-0-k10"><ellipse cx="180" cy="250" rx="37.5" ry="113.5"/></clipPath><clipPath id="kal715t-1-k10"><ellipse cx="330" cy="250" rx="37.5" ry="113.5"/></clipPath><clipPath id="kal715t-2-k10"><ellipse cx="480" cy="250" rx="37.5" ry="113.5"/></clipPath></defs>
+  <circle cx="46" cy="250" r="30" fill="#ffc078" fill-opacity="0.45"/>
+  <circle cx="46" cy="250" r="18" fill="#ffc078" stroke="#1f2933" stroke-width="2"/>
+  <rect x="36" y="267" width="20" height="16" rx="3" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <line x1="78" y1="250" x2="180" y2="250" stroke="#e64980" stroke-width="6" stroke-linecap="butt"/>
+  <g class="f" data-f="a">
+  <line x1="180" y1="250" x2="330" y2="250" stroke="#e64980" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="330" y1="250" x2="480" y2="250" stroke="#e64980" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="480" y1="250" x2="560" y2="250" stroke="#e64980" stroke-width="1.2" stroke-linecap="butt"/>
+  </g>
+  <ellipse cx="180" cy="250" rx="39" ry="115" fill="#9aa0a6" fill-opacity="0.45"/>
+  <g clip-path="url(#kal715t-0-k10)">
+  <line x1="146.5" y1="365" x2="146.5" y2="135" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="152" y1="365" x2="152" y2="135" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="157.5" y1="365" x2="157.5" y2="135" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="163" y1="365" x2="163" y2="135" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="169" y1="365" x2="169" y2="135" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="174.5" y1="365" x2="174.5" y2="135" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="180" y1="365" x2="180" y2="135" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="185.5" y1="365" x2="185.5" y2="135" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="191" y1="365" x2="191" y2="135" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="197" y1="365" x2="197" y2="135" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="202.5" y1="365" x2="202.5" y2="135" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="208" y1="365" x2="208" y2="135" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="213.5" y1="365" x2="213.5" y2="135" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  </g>
+  <ellipse cx="180" cy="250" rx="39" ry="115" fill="none" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="180" y1="365" x2="180" y2="135" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="140" y="66" width="80" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{P}_1$</div></foreignObject>
+  <foreignObject x="135" y="396" width="90" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$0^\circ$</div></foreignObject>
+  <ellipse cx="330" cy="250" rx="39" ry="115" fill="#9aa0a6" fill-opacity="0.45"/>
+  <g clip-path="url(#kal715t-1-k10)">
+  <line x1="278.5" y1="261.5" x2="334" y2="99" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="282.5" y1="273" x2="338" y2="110.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="286.5" y1="285" x2="342" y2="122" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="290.5" y1="296.5" x2="346" y2="134" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="294.5" y1="308" x2="349.5" y2="145.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="298.5" y1="319.5" x2="353.5" y2="157" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="302.5" y1="331.5" x2="357.5" y2="168.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="306.5" y1="343" x2="361.5" y2="180.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="310.5" y1="354.5" x2="365.5" y2="192" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="314" y1="366" x2="369.5" y2="203.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="318" y1="378" x2="373.5" y2="215" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="322" y1="389.5" x2="377.5" y2="227" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="326" y1="401" x2="381.5" y2="238.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  </g>
+  <ellipse cx="330" cy="250" rx="39" ry="115" fill="none" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="302.5" y1="331.5" x2="357.5" y2="168.5" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="290" y="66" width="80" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{P}_2$</div></foreignObject>
+  <foreignObject x="285" y="396" width="90" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$45^\circ$</div></foreignObject>
+  <ellipse cx="480" cy="250" rx="39" ry="115" fill="#9aa0a6" fill-opacity="0.45"/>
+  <g clip-path="url(#kal715t-2-k10)">
+  <line x1="441" y1="151.5" x2="519" y2="151.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="441" y1="168" x2="519" y2="168" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="441" y1="184.5" x2="519" y2="184.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="441" y1="200.5" x2="519" y2="200.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="441" y1="217" x2="519" y2="217" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="441" y1="233.5" x2="519" y2="233.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="441" y1="250" x2="519" y2="250" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="441" y1="266.5" x2="519" y2="266.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="441" y1="283" x2="519" y2="283" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="441" y1="299.5" x2="519" y2="299.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="441" y1="315.5" x2="519" y2="315.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="441" y1="332" x2="519" y2="332" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="441" y1="348.5" x2="519" y2="348.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  </g>
+  <ellipse cx="480" cy="250" rx="39" ry="115" fill="none" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="441" y1="250" x2="519" y2="250" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="440" y="66" width="80" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{P}_3$</div></foreignObject>
+  <foreignObject x="435" y="396" width="90" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$90^\circ$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Have students predict before the reveal. Then test: return to the simulation, choose three polarisers, θ1 = 0°, θ2 = 45°, θ3 = 90°. 12.5 % of the lamp's light reaches the screen.</p></aside></section>
+<section class="slide k-muisti haspen" id="malus"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Malus's law (extension)</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols "><div class="stack"><p>The component $E_0\cos\theta$ of the electric field gets through.</p><p class="f">Intensity is proportional to the square of the amplitude:</p><div class="math key f">$$I = I_0 \cos^2\theta$$</div><p class="f" data-f="s"><span class="nw">$I_0$:</span> incident <b>polarised</b> light</p><p class="f" data-f="s"><span class="nw">$I$:</span> transmitted light</p><p class="f" data-f="s"><span class="nw">$\theta$:</span> angle between polarisation and transmission axis</p><p class="f"><span class="nw">$30^\circ \to 75\,\%$,</span> <span class="nw">$\ 45^\circ \to 50\,\%$,</span> $\ 60^\circ \to 25\,\%$</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="30 34 540 320" role="img" aria-label="Diagram seen along the ray: the amplitude E0 of the electric field of polarised light points vertically upwards, so the light is polarised in the vertical direction. The transmission axis of the analyser is at an angle theta from the vertical. The component E0 cos theta of the electric field along the transmission axis passes through, and the perpendicular component E0 sin theta is absorbed. In the picture the angle theta is 35 degrees." style="max-width:100%;font-size:24px">
+  <line x1="240" y1="324" x2="240" y2="50" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="223" y1="324.5" x2="385.5" y2="92" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="240" y1="80" x2="343.5" y2="152.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
+  <line x1="240" y1="300" x2="240" y2="95" stroke="#8a5f22" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M240,80 L247,96 L233,96 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="240" y1="300" x2="335" y2="164.5" stroke="#8a5f22" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M343.5,152.5 L340,169.5 L328.5,161.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="240" y1="300" x2="148" y2="235.5" stroke="#8a5f22" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="7 5"/>
+  <path d="M136.5,227.5 L144.5,240.5 L151.5,230.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M240,236 A64,64 0 0,1 276.5,247.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="240" cy="300" r="4" fill="#1f2933"/>
+  <foreignObject x="262" y="197.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\theta$</div></foreignObject>
+  <foreignObject x="176" y="73.5" width="50" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$E_0$</div></foreignObject>
+  <foreignObject x="359.5" y="160" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E_0 \cos\theta$</div></foreignObject>
+  <foreignObject x="72.5" y="235" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$E_0 \sin\theta$</div></foreignObject>
+  <foreignObject x="356.5" y="39.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{axis}$</div></foreignObject>
+  <foreignObject x="252" y="315.5" width="295" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{direction of polarisation}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Unpolarised light is halved first; Malus's law applies only to the polarisers after that.</p></aside></section>
+<section class="slide k-esim" id="esim1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Example 1</span><h2>Two films in a row</h2></header><div class="cols c46"><div class="stack"><p>Unpolarised light has an intensity of <span class="nw">$720\,\text{W/m}^2$.</span> It passes through two ideal polarisers. The angle between the transmission axes is <span class="nw">$30^\circ$.</span></p><p><b>a)</b> What is the intensity after the first polariser?</p><p><b>b)</b> And after the second?</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="10 40 580 410" role="img" aria-label="At an angle from the side: unpolarised light, intensity 720 watts per square metre, passes through two polarisers. The angle between the transmission axes is 30 degrees." style="max-width:100%;font-size:36px">
+  <defs><clipPath id="kal715e-0-k12"><ellipse cx="210" cy="250" rx="34" ry="103.5"/></clipPath><clipPath id="kal715e-1-k12"><ellipse cx="420" cy="250" rx="34" ry="103.5"/></clipPath></defs>
+  <circle cx="46" cy="250" r="30" fill="#ffc078" fill-opacity="0.45"/>
+  <circle cx="46" cy="250" r="18" fill="#ffc078" stroke="#1f2933" stroke-width="2"/>
+  <rect x="36" y="267" width="20" height="16" rx="3" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <line x1="78" y1="250" x2="590" y2="250" stroke="#e64980" stroke-width="3" stroke-linecap="butt"/>
+  <ellipse cx="210" cy="250" rx="35.5" ry="105" fill="#9aa0a6" fill-opacity="0.45"/>
+  <g clip-path="url(#kal715e-0-k12)">
+  <line x1="179.5" y1="355" x2="179.5" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="184.5" y1="355" x2="184.5" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="189.5" y1="355" x2="189.5" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="194.5" y1="355" x2="194.5" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="200" y1="355" x2="200" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="205" y1="355" x2="205" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="210" y1="355" x2="210" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="215" y1="355" x2="215" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="220" y1="355" x2="220" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="225.5" y1="355" x2="225.5" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="230.5" y1="355" x2="230.5" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="235.5" y1="355" x2="235.5" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="240.5" y1="355" x2="240.5" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  </g>
+  <ellipse cx="210" cy="250" rx="35.5" ry="105" fill="none" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="210" y1="355" x2="210" y2="145" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <ellipse cx="420" cy="250" rx="35.5" ry="105" fill="#9aa0a6" fill-opacity="0.45"/>
+  <g clip-path="url(#kal715e-1-k12)">
+  <line x1="375.5" y1="296" x2="411.5" y2="114" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="380" y1="303.5" x2="416" y2="121.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="384.5" y1="311" x2="420" y2="129" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="389" y1="318.5" x2="424.5" y2="136.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="393.5" y1="326" x2="429" y2="144" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="397.5" y1="333.5" x2="433.5" y2="151.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="402" y1="341" x2="438" y2="159" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="406.5" y1="348.5" x2="442.5" y2="166.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="411" y1="356" x2="446.5" y2="174" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="415.5" y1="363.5" x2="451" y2="181.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="420" y1="371" x2="455.5" y2="189" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="424" y1="378.5" x2="460" y2="196.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="428.5" y1="386" x2="464.5" y2="204" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  </g>
+  <ellipse cx="420" cy="250" rx="35.5" ry="105" fill="none" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="402" y1="341" x2="438" y2="159" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="20" y="48.5" width="300" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$I_0 = 720\,\text{W/m}^2$</div></foreignObject>
+  <foreignObject x="235" y="398.5" width="160" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$I_1 = \,?$</div></foreignObject>
+  <foreignObject x="440" y="398.5" width="160" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$I_2 = \,?$</div></foreignObject>
+  <foreignObject x="320" y="78.5" width="200" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\theta = 30^\circ$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ratk haspen" id="ratk1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Solution 1</span><h2>Solution: two films</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><p><span class="nw">$I_0 = 720\,\text{W/m}^2$,</span> <span class="nw">$\ \theta = 30^\circ$.</span> Find $I_1$ and <span class="nw">$I_2$.</span></p><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">Unpolarised light is halved</p><div class="math f">$$I_1 = \tfrac{1}{2} I_0 = \tfrac{1}{2}\cdot 720\,\text{W/m}^2 = 360\,\text{W/m}^2$$</div></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f">Malus's law for polarised light</p><div class="math key f">$$I_2 = I_1\cos^2\theta = \tfrac{1}{2} I_0 \cos^2\theta$$</div><div class="math f">$$I_2 = 360\,\text{W/m}^2\cdot \cos^2 30^\circ = 270\,\text{W/m}^2$$</div></div><div class="ans f"><span class="ans-l">Answer</span> <span class="ul2">$I_1 = 360\,\text{W/m}^2$ and $I_2 = 270\,\text{W/m}^2$</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="10 40 580 410" role="img" aria-label="At an angle from the side: unpolarised light, intensity 720 watts per square metre, passes through two polarisers. The angle between the transmission axes is 30 degrees." style="max-width:100%;font-size:36px">
+  <defs><clipPath id="kal715r-0-k13"><ellipse cx="210" cy="250" rx="34" ry="103.5"/></clipPath><clipPath id="kal715r-1-k13"><ellipse cx="420" cy="250" rx="34" ry="103.5"/></clipPath></defs>
+  <circle cx="46" cy="250" r="30" fill="#ffc078" fill-opacity="0.45"/>
+  <circle cx="46" cy="250" r="18" fill="#ffc078" stroke="#1f2933" stroke-width="2"/>
+  <rect x="36" y="267" width="20" height="16" rx="3" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <line x1="78" y1="250" x2="590" y2="250" stroke="#e64980" stroke-width="3" stroke-linecap="butt"/>
+  <ellipse cx="210" cy="250" rx="35.5" ry="105" fill="#9aa0a6" fill-opacity="0.45"/>
+  <g clip-path="url(#kal715r-0-k13)">
+  <line x1="179.5" y1="355" x2="179.5" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="184.5" y1="355" x2="184.5" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="189.5" y1="355" x2="189.5" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="194.5" y1="355" x2="194.5" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="200" y1="355" x2="200" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="205" y1="355" x2="205" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="210" y1="355" x2="210" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="215" y1="355" x2="215" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="220" y1="355" x2="220" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="225.5" y1="355" x2="225.5" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="230.5" y1="355" x2="230.5" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="235.5" y1="355" x2="235.5" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="240.5" y1="355" x2="240.5" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  </g>
+  <ellipse cx="210" cy="250" rx="35.5" ry="105" fill="none" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="210" y1="355" x2="210" y2="145" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <ellipse cx="420" cy="250" rx="35.5" ry="105" fill="#9aa0a6" fill-opacity="0.45"/>
+  <g clip-path="url(#kal715r-1-k13)">
+  <line x1="375.5" y1="296" x2="411.5" y2="114" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="380" y1="303.5" x2="416" y2="121.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="384.5" y1="311" x2="420" y2="129" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="389" y1="318.5" x2="424.5" y2="136.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="393.5" y1="326" x2="429" y2="144" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="397.5" y1="333.5" x2="433.5" y2="151.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="402" y1="341" x2="438" y2="159" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="406.5" y1="348.5" x2="442.5" y2="166.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="411" y1="356" x2="446.5" y2="174" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="415.5" y1="363.5" x2="451" y2="181.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="420" y1="371" x2="455.5" y2="189" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="424" y1="378.5" x2="460" y2="196.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="428.5" y1="386" x2="464.5" y2="204" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  </g>
+  <ellipse cx="420" cy="250" rx="35.5" ry="105" fill="none" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="402" y1="341" x2="438" y2="159" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="20" y="48.5" width="300" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$I_0 = 720\,\text{W/m}^2$</div></foreignObject>
+  <foreignObject x="235" y="398.5" width="160" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$I_1 = \,?$</div></foreignObject>
+  <foreignObject x="440" y="398.5" width="160" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$I_2 = \,?$</div></foreignObject>
+  <foreignObject x="320" y="78.5" width="200" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\theta = 30^\circ$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Reasonableness: I2 is smaller than I1 but more than half of it, because the angle is below 45°. No unit conversions needed. The incident light in Malus's law is I1 here.</p></aside></section>
+<section class="slide k-tilanne" id="haikaisy"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Situation</span><h2>Glare from the surface of a lake</h2></header><div class="cols c64"><div class="stack"><figure class="fig"><svg class="sfig" viewBox="10 10 580 330" role="img" aria-label="Schematic picture from the side, not to scale: sunlight arrives from the upper left at the surface of a lake. The incoming ray has both dots, which mean oscillation perpendicular to the plane of the paper, that is, parallel to the water surface, and double arrows in the plane of the paper: the light is unpolarised. The ray reflected from the surface has mostly dots: the glare is partially polarised in the horizontal direction. On the right the reflected light meets polarised sunglasses whose transmission axis is vertical, so only a weak ray continues to the eye after the glasses. Part of the light is refracted into the water." style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy715g-water-k14" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><radialGradient id="fy715g-sun-k14" cx="0.4" cy="0.4" r="0.7"><stop offset="0" stop-color="#ffc078"/><stop offset="1" stop-color="#e8590c"/></radialGradient></defs>
+  <rect x="12" y="236" width="576" height="100" fill="url(#fy715g-water-k14)"/>
+  <line x1="12" y1="236" x2="588" y2="236" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="62" cy="70" r="48" fill="#ffffff" fill-opacity="0.5"/>
+  <circle cx="62" cy="70" r="30" fill="url(#fy715g-sun-k14)"/>
+  <path d="M101.5,123.5 L262,236" fill="none" stroke="#e64980" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M186.5,183 L172.5,180.5 L179.5,171 Z" fill="#e64980"/>
+  <path d="M262,236 L417.5,127" fill="none" stroke="#e64980" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M344.5,178 L337.5,190.5 L330.5,180.5 Z" fill="#e64980"/>
+  <path d="M262,236 L315,304" fill="none" stroke="#e64980" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.6"/>
+  <line x1="262" y1="116" x2="262" y2="276" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="130" y1="158" x2="143.5" y2="138.5" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M147,133.5 L146,141.5 L140,137.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M126.5,163 L133.5,159.5 L127.5,155.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <circle cx="165.5" cy="168.5" r="5.5" fill="#8a5f22"/>
+  <line x1="187.5" y1="198.5" x2="201.5" y2="179" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M205,174 L203.5,182 L198,178 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M184,203.5 L191,200 L185.5,196 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <circle cx="223.5" cy="209" r="5.5" fill="#8a5f22"/>
+  <circle cx="293" cy="214" r="5.5" fill="#8a5f22"/>
+  <circle cx="318" cy="197" r="5.5" fill="#8a5f22"/>
+  <circle cx="343" cy="179.5" r="5.5" fill="#8a5f22"/>
+  <circle cx="368" cy="162" r="5.5" fill="#8a5f22"/>
+  <line x1="390" y1="140.5" x2="395.5" y2="148.5" stroke="#8a5f22" stroke-width="1.8" stroke-linecap="butt"/>
+  <path d="M398,152 L393,149 L397,146.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M387.5,137 L388.5,142.5 L392.5,139.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <g transform="rotate(-35 432.5 116.5)">
+  <ellipse cx="432.5" cy="116.5" rx="12" ry="52" fill="#9aa0a6" fill-opacity="0.55" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="426.5" y1="84.5" x2="426.5" y2="148.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="432.5" y1="72.5" x2="432.5" y2="160.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="438.5" y1="84.5" x2="438.5" y2="148.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  </g>
+  <path d="M444,108.5 L478.5,84.5" fill="none" stroke="#e64980" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.35"/>
+  <path d="M469.5,75.5 Q491.5,59.5 513.5,75.5 Q491.5,91.5 469.5,75.5 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="487.5" cy="75.5" r="6" fill="#1f2933"/>
+  <foreignObject x="89.5" y="181.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{air}$</div></foreignObject>
+  <foreignObject x="514" y="291.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#ffffff">$\text{water}$</div></foreignObject>
+  <foreignObject x="360" y="191.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{glare}$</div></foreignObject>
+  <foreignObject x="376" y="19.5" width="208" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{polarised glasses}$</div></foreignObject>
+  <line x1="462" y1="50" x2="444" y2="82" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+</svg></figure></div><div class="stack side"><figure class="fig f"><svg class="sfig" viewBox="20 0 480 440" role="img" aria-label="Seen along the direction of the ray: the oscillation of the glare is horizontal, and the transmission axis of the glass is vertical." style="max-width:100%;font-size:36px">
+  <circle cx="260" cy="210" r="150" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
+  <line x1="260" y1="70" x2="260" y2="350" stroke="#1f2933" stroke-width="5" stroke-linecap="butt" stroke-dasharray="14 10"/>
+  <line x1="154" y1="210" x2="366" y2="210" stroke="#8a5f22" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M385,210 L365,220 L365,200 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M135,210 L155,220 L155,200 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <foreignObject x="110" y="8.5" width="300" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{axis}$</div></foreignObject>
+  <foreignObject x="50" y="388.5" width="420" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px;color:#8a5f22">$\text{glare oscillation}$</div></foreignObject>
+</svg></figure><p class="f">The reflected light is <b>partially polarised</b> parallel to the surface. The glasses absorb this oscillation.</p></div></div></div><aside class="notes"><p>Dot = oscillation perpendicular to the paper, that is, parallel to the water surface. Light reflected from metal is not polarised in the same way.</p></aside></section>
+<section class="slide k-muisti haspen" id="brewster"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Brewster's law (extension)</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols "><div class="stack"><p>At <b>Brewster's angle</b> the reflected light is <b>completely</b> polarised, and <span class="nw">$\alpha_2 = 90^\circ - \alpha_\text{B}$.</span></p><div class="math f">$$n_1\sin\alpha_\text{B} = n_2\sin\alpha_2 = n_2\cos\alpha_\text{B}$$</div><div class="math key f" data-f="b">$$\tan\alpha_\text{B} = \frac{n_2}{n_1}$$</div><p class="f" data-f="b"><span class="nw">$n_1$:</span> substance the light comes from</p><p class="f" data-f="b"><span class="nw">$n_2$:</span> substance the light refracts into</p><p class="f">From air into water <span class="nw">$\alpha_\text{B} = 53.1^\circ$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="12 6 576 340" role="img" aria-label="Diagram with the angles to scale: light arrives from air at the water surface at Brewster&#x27;s angle alpha B = 53.1 degrees from the normal. The incoming ray has both dots, meaning oscillation perpendicular to the plane of the paper, and double arrows in the plane of the paper. The reflected ray leaves at the same angle and is completely polarised: it has only dots, so the electric field oscillates parallel to the water surface. The refracted ray continues into the water at an angle alpha 2 = 36.9 degrees and has mostly double arrows. There is a right angle between the reflected and the refracted ray." style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy715b-water-k16" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient></defs>
+  <rect x="12" y="172" width="576" height="164" fill="url(#fy715b-water-k16)"/>
+  <line x1="12" y1="172" x2="588" y2="172" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="300" y1="58" x2="300" y2="330" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <path d="M151.5,60 L300,172" fill="none" stroke="#e64980" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M230.5,119.5 L216.5,116.5 L223.5,107 Z" fill="#e64980"/>
+  <path d="M300,172 L448.5,60" fill="none" stroke="#e64980" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M379,112.5 L372.5,125 L365,115.5 Z" fill="#e64980"/>
+  <path d="M300,172 L402,308" fill="none" stroke="#e64980" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M354.5,244.5 L342,238 L351.5,230.5 Z" fill="#e64980"/>
+  <line x1="171.5" y1="89" x2="184.5" y2="71.5" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M188.5,67 L187,74.5 L181.5,70 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M168,94 L175,90.5 L169.5,86 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <circle cx="202" cy="98" r="5.5" fill="#8a5f22"/>
+  <line x1="243" y1="143" x2="256" y2="125" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M259.5,120.5 L258.5,128 L252.5,124 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M239,147.5 L246,144 L240.5,140 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <circle cx="270.5" cy="149.5" r="5.5" fill="#8a5f22"/>
+  <circle cx="344.5" cy="138.5" r="5.5" fill="#8a5f22"/>
+  <circle cx="371.5" cy="118.5" r="5.5" fill="#8a5f22"/>
+  <circle cx="398" cy="98" r="5.5" fill="#8a5f22"/>
+  <circle cx="425" cy="78" r="5.5" fill="#8a5f22"/>
+  <line x1="329" y1="227" x2="345" y2="215" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M349.5,211.5 L346,218.5 L342,212.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M324,230.5 L331.5,229 L327.5,223.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <circle cx="357" cy="248" r="5.5" fill="#8a5f22"/>
+  <line x1="371.5" y1="284" x2="387.5" y2="272" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M392.5,268.5 L389,275.5 L385,270 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M367,287.5 L374.5,286 L370.5,280.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M261.5,143 A48,48 0 0,1 300,124" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M300,116 A56,56 0 0,1 345,138.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M331,213.5 A52,52 0 0,1 300,224" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M316,160 L328,176 L312,188" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <foreignObject x="212" y="75.5" width="50" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="white-space:nowrap;display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\alpha_\text{B}$</div></foreignObject>
+  <foreignObject x="340" y="67.5" width="50" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="white-space:nowrap;display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\alpha_\text{B}$</div></foreignObject>
+  <foreignObject x="312" y="239.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="white-space:nowrap;display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\alpha_2$</div></foreignObject>
+  <foreignObject x="346" y="179.5" width="50" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="white-space:nowrap;display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$90^\circ$</div></foreignObject>
+  <foreignObject x="24" y="22" width="149" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="white-space:nowrap;display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{air},\ n_1 = 1.00$</div></foreignObject>
+  <foreignObject x="24" y="301.5" width="174" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="white-space:nowrap;display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#ffffff">$\text{water},\ n_2 = 1.33$</div></foreignObject>
+  <foreignObject x="401" y="15.5" width="183" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="white-space:nowrap;display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{fully polarised}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>The reflected and refracted rays are perpendicular to each other. Angles are measured from the normal.</p></aside></section>
+<section class="slide k-esim" id="esim2"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Example 2</span><h2>Unknown plate</h2></header><div class="cols c46"><div class="stack"><p>Light goes from air into a transparent plate, and the reflected light is completely polarised. The refracted ray travels in the plate at $30.0^\circ$ to the normal. The refractive index of air is <span class="nw">$1.00$.</span></p><p><b>a)</b> What is the angle of incidence?</p><p><b>b)</b> What is the refractive index of the plate?</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="5 40 590 430" role="img" aria-label="From the side: light passes from air to the surface of a plate, part is reflected and part is refracted into the plate. The angles are measured from the normal." style="max-width:100%;font-size:36px">
+  <rect x="10" y="250" width="580" height="240" fill="#d0e6fb"/>
+  <line x1="10" y1="250" x2="590" y2="250" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="260" y1="30" x2="260" y2="405" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <path d="M61,135 L260,250" fill="none" stroke="#e64980" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M165.5,195.5 L151.5,194 L157.5,184 Z" fill="#e64980"/>
+  <path d="M260,250 L459,135" fill="none" stroke="#e64980" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M365,189.5 L356.5,201 L350.5,191 Z" fill="#e64980"/>
+  <path d="M260,250 L375,449" fill="none" stroke="#e64980" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M320.5,355 L309,346.5 L319,340.5 Z" fill="#e64980"/>
+  <path d="M203.5,217.5 A65,65 0 0,1 260,185" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M310,336.5 A100,100 0 0,1 260,350" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="40" y="113.5" width="180" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="white-space:nowrap;display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$\alpha_\text{B} = \,?$</div></foreignObject>
+  <foreignObject x="20" y="188.5" width="90" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="white-space:nowrap;display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$\text{air}$</div></foreignObject>
+  <foreignObject x="20" y="428.5" width="240" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="white-space:nowrap;display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$\text{plate},\ n_2 = \,?$</div></foreignObject>
+  <foreignObject x="400" y="358.5" width="180" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="white-space:nowrap;display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$\alpha_2 = 30.0^\circ$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ratk" id="ratk2"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Solution 2</span><h2>Solution: unknown plate</h2></header><div class="cols c64"><div class="stack"><p><span class="nw">$\alpha_2 = 30.0^\circ$,</span> <span class="nw">$\ n_1 = 1.00$.</span> Find $\alpha_\text{B}$ and <span class="nw">$n_2$.</span></p><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">Reflected and refracted rays are perpendicular</p><div class="math f">$$\alpha_\text{B} = 90^\circ - \alpha_2 = 90^\circ - 30.0^\circ = 60.0^\circ$$</div></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f">Solve the refractive index from Brewster's law</p><div class="math key f">$$\tan\alpha_\text{B} = \frac{n_2}{n_1} \;\Rightarrow\; n_2 = n_1\tan\alpha_\text{B}$$</div><div class="math f">$$n_2 = 1.00\cdot\tan 60.0^\circ \approx 1.73$$</div></div><div class="ans f"><span class="ans-l">Answer</span> <span class="ul2">$\alpha_\text{B} = 60.0^\circ$ and $n_2 \approx 1.73$</span></div></div><div class="stack side"><figure class="fig f"><svg class="sfig" viewBox="5 40 590 430" role="img" aria-label="From the side: light passes from air to the surface of a plate, part is reflected and part is refracted into the plate. The angles are measured from the normal." style="max-width:100%;font-size:36px">
+  <rect x="10" y="250" width="580" height="240" fill="#d0e6fb"/>
+  <line x1="10" y1="250" x2="590" y2="250" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="260" y1="30" x2="260" y2="405" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <path d="M61,135 L260,250" fill="none" stroke="#e64980" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M165.5,195.5 L151.5,194 L157.5,184 Z" fill="#e64980"/>
+  <path d="M260,250 L459,135" fill="none" stroke="#e64980" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M365,189.5 L356.5,201 L350.5,191 Z" fill="#e64980"/>
+  <path d="M260,250 L375,449" fill="none" stroke="#e64980" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M320.5,355 L309,346.5 L319,340.5 Z" fill="#e64980"/>
+  <path d="M203.5,217.5 A65,65 0 0,1 260,185" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M310,336.5 A100,100 0 0,1 260,350" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="40" y="113.5" width="180" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="white-space:nowrap;display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$60.0^\circ$</div></foreignObject>
+  <foreignObject x="20" y="188.5" width="90" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="white-space:nowrap;display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$\text{air}$</div></foreignObject>
+  <foreignObject x="20" y="428.5" width="240" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="white-space:nowrap;display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$\text{plate},\ n_2 \approx 1.73$</div></foreignObject>
+  <path d="M287.5,234 L303.5,261.5 L276,277.5" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="312" y="262.5" width="90" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="white-space:nowrap;display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$90^\circ$</div></foreignObject>
+  <foreignObject x="400" y="358.5" width="180" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="white-space:nowrap;display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$\alpha_2 = 30.0^\circ$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Check with the law of refraction: 1.00 · sin 60.0° ≈ 1.73 · sin 30.0°. No unit conversions needed.</p></aside></section>
+<section class="slide k-ennusta" id="lasit"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>A fisher tilts their head. What happens to the glare?</h2></header><div class="cols c46"><div class="stack"><p>The transmission axis of polarised sunglasses is vertical. The fisher tilts their head sideways by <span class="nw">$90^\circ$.</span></p><p class="f" data-f="k"><b>The glare returns.</b></p><p class="f">The transmission axis is now horizontal, so the horizontal oscillation of the reflected light gets through.</p><p class="f">An ordinary dark lens dims all light in the same proportion.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="5 20 510 460" role="img" aria-label="Polarised glasses in two positions: head upright and head tilted by 90 degrees. The oscillation of the reflected light is horizontal." style="max-width:100%;font-size:36px">
+  <circle cx="73" cy="150" r="52" fill="#eef5f9" stroke="#1f2933" stroke-width="7"/>
+  <circle cx="197" cy="150" r="52" fill="#eef5f9" stroke="#1f2933" stroke-width="7"/>
+  <g class="f" data-f="k">
+  <line x1="73" y1="105" x2="73" y2="195" stroke="#1f2933" stroke-width="5" stroke-linecap="butt" stroke-dasharray="12 8"/>
+  <line x1="197" y1="105" x2="197" y2="195" stroke="#1f2933" stroke-width="5" stroke-linecap="butt" stroke-dasharray="12 8"/>
+  </g>
+  <circle cx="390" cy="88" r="52" fill="#eef5f9" stroke="#1f2933" stroke-width="7"/>
+  <circle cx="390" cy="212" r="52" fill="#eef5f9" stroke="#1f2933" stroke-width="7"/>
+  <g class="f" data-f="k">
+  <line x1="345" y1="88" x2="435" y2="88" stroke="#1f2933" stroke-width="5" stroke-linecap="butt" stroke-dasharray="12 8"/>
+  <line x1="345" y1="212" x2="435" y2="212" stroke="#1f2933" stroke-width="5" stroke-linecap="butt" stroke-dasharray="12 8"/>
+  </g>
+  <foreignObject x="10" y="283.5" width="250" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{head upright}$</div></foreignObject>
+  <foreignObject x="265" y="283.5" width="250" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$90^\circ\ \text{tilted}$</div></foreignObject>
+  <line x1="149" y1="390" x2="371" y2="390" stroke="#8a5f22" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M390,390 L370,400 L370,380 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M130,390 L150,400 L150,380 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <foreignObject x="50" y="428.5" width="420" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px;color:#8a5f22">$\text{glare oscillation}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Return to the opening question. Dashed line = transmission axis.</p></aside></section>
+</main></div></div>
+<noscript><p>The simulations and formulas need JavaScript.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+</body></html>

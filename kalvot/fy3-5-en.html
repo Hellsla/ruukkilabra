@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | Internal energy, heat and conservation of energy (lesson slides)</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+<section class="slide dark k-title" id="otsikko"><div class="title-grid"><div><p class="eyebrow">FY3 · chapter 5</p><h1>Internal energy, heat and conservation of energy</h1><ul class="keys"><li><b>Internal energy</b> is a property of a system</li><li><b>Heat</b> and <b>work</b> transfer energy</li><li>Why does a bicycle pump get hot?</li></ul><p class="penline"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg><span>= write it down</span></p></div><figure class="fig"><svg style="--ar:0.6977" class="sfig" viewBox="120 90 300 430" role="img" aria-label="A pump cylinder: the piston compresses air whose particles are moving." style="max-width:100%;font-size:46px">
+  <rect x="165" y="252" width="210" height="248" fill="#f2a69c"/>
+  <path d="M165,130 V500 H375 V130" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="261" y="140" width="18" height="90" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="208" y="118" width="124" height="24" rx="12" fill="#1f2933"/>
+  <rect x="168" y="230" width="204" height="22" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="215" y1="300" x2="238.5" y2="286" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M248,280 L240.5,291 L235,281.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="215" cy="300" r="11" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="320" y1="320" x2="299.5" y2="339" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M291.5,346.5 L296.5,334.5 L304,342 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="320" cy="320" r="11" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="250" y1="390" x2="277" y2="401" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M287.5,405.5 L274,406 L278.5,396 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="250" cy="390" r="11" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="335" y1="440" x2="327" y2="413" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M324,402.5 L332.5,412.5 L322,415.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="335" cy="440" r="11" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="205" y1="455" x2="227" y2="437.5" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M236,431 L229.5,442.5 L223,434 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="205" cy="455" r="11" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="285" y1="280" x2="288" y2="306.5" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M289.5,317.5 L282.5,306 L293.5,305 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="285" cy="280" r="11" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+</svg></figure></div></section>
+<section class="slide k-ennusta" id="ennuste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Predict</span><h2>Why does the air in the pump get hot?</h2></header><div class="stack one"><p>The outlet of the pump is blocked, and the piston is pushed down <b>quickly</b>.</p><ol class="opts"><li><span class="opt-k">A</span><svg class="sfig" viewBox="0 0 300 340" role="img" aria-label="Particles hitting the walls: the pressure increases." style="max-width:100%;font-size:36px">
+  <rect x="90" y="142" width="120" height="78" fill="#f2a69c"/>
+  <path d="M90,40 V220 H210 V40" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="141" y="30" width="18" height="90" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="88" y="8" width="124" height="24" rx="12" fill="#1f2933"/>
+  <rect x="93" y="120" width="114" height="22" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="132" y1="170" x2="121" y2="170" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M110,170 L122,164.5 L122,175.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="168" y1="185" x2="179" y2="185" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M190,185 L178,190.5 L178,179.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="132" y1="200" x2="121" y2="200" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M110,200 L122,194.5 L122,205.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="168" y1="155" x2="179" y2="155" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M190,155 L178,160.5 L178,149.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="0" y="242.5" width="300" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{pressure rises,}$</div></foreignObject>
+  <foreignObject x="0" y="286.5" width="300" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{so it heats up}$</div></foreignObject>
+</svg></li><li data-right="1"><span class="opt-k">B</span><svg class="sfig" viewBox="0 0 300 340" role="img" aria-label="The piston does work on the air." style="max-width:100%;font-size:36px">
+  <rect x="90" y="142" width="120" height="78" fill="#f2a69c"/>
+  <path d="M90,40 V220 H210 V40" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="141" y="30" width="18" height="90" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="88" y="8" width="124" height="24" rx="12" fill="#1f2933"/>
+  <rect x="93" y="120" width="114" height="22" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M262,40 L262,146 L250,146 L272,180 L294,146 L282,146 L282,40 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="214" y="44.5" width="44" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$W$</div></foreignObject>
+  <line x1="120" y1="175" x2="130.5" y2="168.5" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M140,163 L132.5,174 L127,164.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="120" cy="175" r="7" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="180" y1="180" x2="170" y2="188.5" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M162,196 L167.5,184 L174.5,192 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="180" cy="180" r="7" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="140" y1="205" x2="153" y2="205" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M164,205 L152,210.5 L152,199.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="140" cy="205" r="7" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="0" y="242.5" width="300" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{piston does}$</div></foreignObject>
+  <foreignObject x="0" y="286.5" width="300" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{work on air}$</div></foreignObject>
+</svg></li><li><span class="opt-k">C</span><svg class="sfig" viewBox="0 0 300 340" role="img" aria-label="The same heat is packed into a smaller space." style="max-width:100%;font-size:36px">
+  <rect x="90" y="142" width="120" height="78" fill="#f2a69c"/>
+  <path d="M90,40 V220 H210 V40" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="141" y="30" width="18" height="90" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="88" y="8" width="124" height="24" rx="12" fill="#1f2933"/>
+  <rect x="93" y="120" width="114" height="22" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="125" cy="170" r="13" fill="#ffc078" stroke="#e8590c" stroke-width="3"/>
+  <circle cx="150" cy="195" r="13" fill="#ffc078" stroke="#e8590c" stroke-width="3"/>
+  <circle cx="175" cy="168" r="13" fill="#ffc078" stroke="#e8590c" stroke-width="3"/>
+  <circle cx="130" cy="205" r="13" fill="#ffc078" stroke="#e8590c" stroke-width="3"/>
+  <circle cx="170" cy="203" r="13" fill="#ffc078" stroke="#e8590c" stroke-width="3"/>
+  <foreignObject x="0" y="242.5" width="300" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{same heat}$</div></foreignObject>
+  <foreignObject x="0" y="286.5" width="300" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{gets denser}$</div></foreignObject>
+</svg></li><li><span class="opt-k">D</span><svg class="sfig" viewBox="0 0 300 340" role="img" aria-label="Heat is transferred from the surroundings to the air." style="max-width:100%;font-size:36px">
+  <rect x="90" y="142" width="120" height="78" fill="#f2a69c"/>
+  <path d="M90,40 V220 H210 V40" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="141" y="30" width="18" height="90" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="88" y="8" width="124" height="24" rx="12" fill="#1f2933"/>
+  <rect x="93" y="120" width="114" height="22" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M30,189 L56,189 L56,200 L86,180 L56,160 L56,171 L30,171 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <path d="M270,171 L244,171 L244,160 L214,180 L244,200 L244,189 L270,189 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="0" y="242.5" width="300" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{heat comes in}$</div></foreignObject>
+  <foreignObject x="0" y="286.5" width="300" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{from outside}$</div></foreignObject>
+</svg></li></ol><p class="f"><b>B:</b> work transfers energy into the air.</p></div></div><aside class="notes"><p>Everyone chooses and gives a reason before the reveal. Return to the reasons after the first law.</p></aside></section>
+<section class="slide k-muisti haspen" id="sisaenergia"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Internal energy</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p>The <b>internal energy</b> $U$ of a system is</p><ul><li class="f">the sum of the kinetic energy of its particles and</li><li class="f">the energy of the interactions between the particles.</li></ul><p class="f">It also depends on the <b>amount of substance</b>.</p><p class="f">Temperature is <b>not</b> the same thing as internal energy.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 500" role="img" aria-label="Gas particles in a container: each has kinetic energy, and neighbours can interact." style="max-width:100%;font-size:40px">
+  <rect x="70" y="30" width="460" height="360" rx="14" fill="#eef5f9" stroke="#1f2933" stroke-width="5"/>
+  <line x1="140" y1="100" x2="180" y2="116" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M190,120 L177,120.5 L181,110.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="140" cy="100" r="16" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="300" y1="90" x2="273" y2="121.5" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M266,130 L269.5,117.5 L278,124.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="300" cy="90" r="16" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="450" y1="120" x2="426" y2="85" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M420,76 L431,83 L422.5,89 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="450" cy="120" r="16" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="190" y1="220" x2="222" y2="191.5" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M230,184 L224.5,196 L217.5,188 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="190" cy="220" r="16" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="350" y1="210" x2="387" y2="234" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M396,240 L383,238 L389,229 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="350" cy="210" r="16" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="130" y1="330" x2="163.5" y2="318" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M174,314 L164.5,323 L161,313 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="130" cy="330" r="16" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="280" y1="320" x2="243" y2="312" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M232,310 L245,307 L242.5,317.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="280" cy="320" r="16" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="440" y1="310" x2="449.5" y2="268.5" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M452,258 L454.5,271 L444,268.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="440" cy="310" r="16" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="20" y="415" width="560" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$\text{motion + interactions}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-tilanne" id="jaa"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Consider</span><h2>Ice melts</h2></header><div class="cols c46"><div class="stack"><p>Pure ice melts at normal pressure.</p><p>What happens to the internal energy and the temperature?</p><p class="f" data-f="vastaus">The internal energy <b>increases</b>.</p><p class="f" data-f="vastaus">The temperature <b>stays</b> at <span class="nw">$0\,{}^\circ\text{C}$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 500" role="img" aria-label="Two containers at 0 degrees Celsius: first ice and then melted water, after heat has been transferred into the ice." style="max-width:100%;font-size:42px">
+  <path d="M20,140 V370 H230 V140" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M370,140 V370 H580 V140" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="40" y="290" width="66" height="66" rx="8" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <rect x="112" y="296" width="66" height="66" rx="8" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <rect x="78" y="222" width="66" height="66" rx="8" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <rect x="150" y="228" width="66" height="66" rx="8" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <rect x="373" y="290" width="204" height="78" fill="#a9d1f0"/>
+  <line x1="373" y1="290" x2="577" y2="290" stroke="#2f74b5" stroke-width="4" stroke-linecap="butt"/>
+  <rect x="177" y="188" width="18" height="130" rx="9" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="186" cy="328" r="18" fill="#c92a2a" stroke="#1f2933" stroke-width="3"/>
+  <rect x="531" y="188" width="18" height="130" rx="9" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="540" cy="328" r="18" fill="#c92a2a" stroke="#1f2933" stroke-width="3"/>
+  <path d="M250,271 L314,271 L314,286 L350,260 L314,234 L314,249 L250,249 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="270" y="177.5" width="60" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$Q$</div></foreignObject>
+  <foreignObject x="-5" y="388" width="260" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{ice}$</div></foreignObject>
+  <foreignObject x="345" y="388" width="260" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{water}$</div></foreignObject>
+  <g class="f" data-f="vastaus">
+  <rect x="182" y="278" width="8" height="44" fill="#c92a2a"/>
+  <rect x="536" y="278" width="8" height="44" fill="#c92a2a"/>
+  <foreignObject x="25" y="442" width="200" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="375" y="442" width="200" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$0\,{}^\circ\text{C}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div><aside class="notes"><p>Vote before the reveal. Internal energy and temperature do not always change together.</p></aside></section>
+<section class="slide k-ennusta" id="kipina"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>Which is hotter, which has more energy?</h2></header><div class="cols c46"><div class="stack"><p>Which has the <b>higher temperature</b>?</p><p>Which has <b>more internal energy</b>?</p><p class="f" data-f="vastaus">The spark is <b>hotter</b>.</p><p class="f" data-f="vastaus">The lake has <b>much more</b> internal energy: it contains vastly more matter.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="-50 0 650 500" role="img" aria-label="The glowing spark of a sparkler and a cool lake." style="max-width:100%;font-size:40px">
+  <line x1="40" y1="320" x2="130" y2="190" stroke="#6c757d" stroke-width="9" stroke-linecap="butt"/>
+  <line x1="150" y1="170" x2="150" y2="90" stroke="#e8590c" stroke-width="5" stroke-linecap="butt"/>
+  <line x1="150" y1="170" x2="210" y2="120" stroke="#e8590c" stroke-width="5" stroke-linecap="butt"/>
+  <line x1="150" y1="170" x2="230" y2="180" stroke="#e8590c" stroke-width="5" stroke-linecap="butt"/>
+  <line x1="150" y1="170" x2="195" y2="235" stroke="#e8590c" stroke-width="5" stroke-linecap="butt"/>
+  <line x1="150" y1="170" x2="90" y2="115" stroke="#e8590c" stroke-width="5" stroke-linecap="butt"/>
+  <line x1="150" y1="170" x2="75" y2="170" stroke="#e8590c" stroke-width="5" stroke-linecap="butt"/>
+  <line x1="150" y1="170" x2="165" y2="250" stroke="#e8590c" stroke-width="5" stroke-linecap="butt"/>
+  <circle cx="150" cy="170" r="14" fill="#c92a2a" stroke="#e8590c" stroke-width="4"/>
+  <path d="M290,250 Q340,225 440,235 T590,250 V370 H290 Z" fill="#a9d1f0" stroke="#2f74b5" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M330,290 q25,-12 50,0 t50,0 t50,0 t50,0" fill="none" stroke="#2f74b5" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M330,330 q25,-12 50,0 t50,0 t50,0 t50,0" fill="none" stroke="#2f74b5" stroke-width="4" stroke-linejoin="round"/>
+  <foreignObject x="40" y="375" width="220" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$\text{spark}$</div></foreignObject>
+  <foreignObject x="335" y="375" width="220" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$\text{lake}$</div></foreignObject>
+  <g class="f" data-f="vastaus">
+  <foreignObject x="-10" y="431" width="320" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{thousands of degrees}$</div></foreignObject>
+  <foreignObject x="335" y="431" width="220" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{cool}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div><aside class="notes"><p>Ask for the reason: what makes the internal energy large?</p></aside></section>
+<section class="slide k-tilanne" id="kaksi-tapaa"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Explanation</span><h2>Internal energy is changed in two ways</h2></header><div class="cols c46"><div class="stack"><p class="f"><b>Work:</b> the compressing piston hits the particles, and they bounce off faster.</p><p class="f"><b>Heat:</b> energy transfers by itself from hotter to colder.</p><p class="f">The amount of energy transferred <b>as heat</b> is the <b>quantity of heat</b> <span class="nw">$Q$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 316" role="img" aria-label="Two ways to change internal energy (schematic, not to scale). On the left, a piston is pushed into the cylinder and does work W on the air, and the air particles move faster. On the right, a hot and a cold object touch, and a quantity of heat Q is transferred from the hot one to the cold one." style="max-width:100%;font-size:24px">
+  <foreignObject x="131" y="13.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{work}$</div></foreignObject>
+  <foreignObject x="421" y="13.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{heat}$</div></foreignObject>
+  <rect x="128" y="112" width="152" height="124" fill="#f2a69c"/>
+  <path d="M70,112 H280 V236 H70" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="112" y="113.5" width="16" height="121" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <path d="M22,181 L86,181 L86,189 L108,174 L86,159 L86,167 L22,167 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="50" y="113.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$W$</div></foreignObject>
+  <line x1="160" y1="142" x2="174.5" y2="136.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M182,134 L175,141 L172,133.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="216" y1="140" x2="232.5" y2="145.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M240,148 L230,149 L232.5,141.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="254" y1="188" x2="239" y2="196" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M232,200 L238,192 L242,199 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="176" y1="196" x2="190" y2="183.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M196,178 L192,187 L186.5,181 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="150" y1="176" x2="164.5" y2="169.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M172,166 L165.5,173.5 L162,166 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="222" y1="214" x2="206" y2="211.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M198,210 L207.5,207.5 L206,215.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="160" cy="142" r="6" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="216" cy="140" r="6" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="254" cy="188" r="6" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="176" cy="196" r="6" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="150" cy="176" r="6" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="222" cy="214" r="6" fill="#c92a2a" stroke="#ffffff" stroke-width="1.5"/>
+  <foreignObject x="108.5" y="261.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{air heats up}$</div></foreignObject>
+  <line x1="300" y1="20" x2="300" y2="292" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <rect x="322" y="112" width="120" height="124" fill="#f2a69c" stroke="#1f2933" stroke-width="3"/>
+  <rect x="442" y="112" width="120" height="124" fill="#d0e6fb" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="359.5" y="159.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{hot}$</div></foreignObject>
+  <foreignObject x="473" y="159.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{cold}$</div></foreignObject>
+  <path d="M352,100 L504,100 L504,109 L532,92 L504,75 L504,84 L352,84 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="432" y="43.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$Q$</div></foreignObject>
+  <foreignObject x="357" y="261.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{from hot to cold}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ennusta" id="teekuppi"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>“Hot tea contains a lot of heat”</h2></header><div class="cols c46"><div class="stack"><p>Is the claim correct in physics?</p><p class="f"><b>No, it is not.</b> The cup has <b>internal energy</b>.</p><p class="f">Heat is the <b>transfer</b> of energy, not a property of matter.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 480" role="img" aria-label="A hot cup of tea with steam rising from it." style="max-width:100%;font-size:40px">
+  <path d="M230,150 q-30,-32 0,-64 t0,-64" fill="none" stroke="#6b7480" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M300,150 q-30,-32 0,-64 t0,-64" fill="none" stroke="#6b7480" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M370,150 q-30,-32 0,-64 t0,-64" fill="none" stroke="#6b7480" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M160,200 H440 L410,390 Q405,420 370,420 H230 Q195,420 190,390 Z" fill="#c4ccd4" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M436,235 C530,225 530,350 420,345" fill="none" stroke="#1f2933" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M175,230 H425 L399,385 Q395,405 368,405 H232 Q205,405 201,385 Z" fill="#d9b26a" stroke-linejoin="round"/>
+  <line x1="175" y1="230" x2="425" y2="230" stroke="#c92a2a" stroke-width="8" stroke-linecap="butt"/>
+  <rect x="120" y="420" width="360" height="20" rx="8" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+</svg></figure></div></div></div><aside class="notes"><p>Ask students to correct the claim in their own words.</p></aside></section>
+<section class="slide k-muisti haspen" id="paasaanto"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>The first law of thermodynamics</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p>When the kinetic and potential energy of the system do not change:</p><div class="math key f">$$\Delta U = Q + W$$</div><dl class="sym long f"><div><dt>$\Delta U$</dt><dd>change in internal energy (J)</dd></div><div><dt>$Q$</dt><dd>quantity of heat transferred into the system (J)</dd></div><div><dt>$W$</dt><dd>work done on the system by the surroundings (J)</dd></div></dl><p class="f">It is <b>conservation of energy</b> for heat and work.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 500" role="img" aria-label="Heat Q and work W enter the system, and the internal energy changes by their sum." style="max-width:100%;font-size:42px">
+  <rect x="330" y="110" width="250" height="270" rx="20" fill="#eef5f9" stroke="#1f2933" stroke-width="5"/>
+  <foreignObject x="335" y="175" width="240" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$\text{system}$</div></foreignObject>
+  <foreignObject x="335" y="254" width="240" height="72" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:60px">$\Delta U$</div></foreignObject>
+  <path d="M40,184 L276,184 L276,201 L322,170 L276,139 L276,156 L40,156 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="30" y="87.5" width="260" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$\text{heat }Q$</div></foreignObject>
+  <path d="M40,334 L276,334 L276,351 L322,320 L276,289 L276,306 L40,306 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="30" y="360.5" width="260" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$\text{work }W$</div></foreignObject>
+  <foreignObject x="20" y="16" width="560" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{in}\ (+),\quad\text{out}\ (-)$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-muisti haspen" id="merkit"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>The signs tell the direction</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p>Energy transferred <b>into the system</b> is <b>positive</b>:</p><ul><li class="f"><span class="nw">$Q &gt; 0$:</span> heat comes in</li><li class="f"><span class="nw">$W &gt; 0$:</span> the surroundings do work (compression)</li></ul><p class="f">Energy transferred <b>out</b> is <b>negative</b>:</p><ul><li class="f"><span class="nw">$Q &lt; 0$:</span> heat goes out</li><li class="f"><span class="nw">$W &lt; 0$:</span> the system does work (expansion)</li></ul></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 520" role="img" aria-label="In compression the surroundings do work on the gas and W is positive; in expansion W is negative." style="max-width:100%;font-size:42px">
+  <rect x="252" y="70" width="118" height="130" fill="#f2a69c"/>
+  <path d="M60,70 H370 V200 H60" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="230" y="73" width="22" height="124" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <path d="M60,147 L172,147 L172,161 L210,135 L172,109 L172,123 L60,123 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="55" y="10" width="320" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$\text{compression}$</div></foreignObject>
+  <foreignObject x="390" y="104" width="200" height="62" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:52px">$W > 0$</div></foreignObject>
+  <rect x="252" y="330" width="118" height="130" fill="#f2a69c"/>
+  <path d="M60,330 H370 V460 H60" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="230" y="333" width="22" height="124" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <path d="M210,383 L98,383 L98,369 L60,395 L98,421 L98,407 L210,407 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="55" y="270" width="320" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$\text{expansion}$</div></foreignObject>
+  <foreignObject x="390" y="364" width="200" height="62" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:52px">$W < 0$</div></foreignObject>
+  <circle cx="290" cy="105" r="10" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="345" cy="165" r="10" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="285" cy="170" r="10" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="335" cy="115" r="10" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="290" cy="365" r="10" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="345" cy="425" r="10" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="285" cy="430" r="10" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="335" cy="375" r="10" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="20" y1="248" x2="580" y2="248" stroke="#6b7480" stroke-width="3" stroke-linecap="butt" stroke-dasharray="10 8"/>
+</svg></figure></div></div></div></section>
+<section class="slide k-ennusta" id="laajenee"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>A gas expands</h2></header><div class="cols c46"><div class="stack"><p>A gas pushes a piston and does work of <span class="nw">$30\,\text{J}$.</span> No heat is transferred.</p><p>By how much does the internal energy change?</p><div class="math f">$$Q = 0,\quad W = -30\,\text{J}$$</div><div class="math key f">$$\Delta U = Q + W = -30\,\text{J}$$</div><p class="f">The internal energy <b>decreases</b> by <span class="nw">$30\,\text{J}$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 420" role="img" aria-label="The gas in a cylinder expands and pushes the piston out; no heat is transferred into or out of the gas." style="max-width:100%;font-size:42px">
+  <rect x="60" y="110" width="280" height="200" fill="#f2a69c"/>
+  <path d="M520,110 H60 V310 H520" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="340" y="114" width="26" height="192" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <rect x="366" y="198" width="130" height="24" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <line x1="120" y1="160" x2="145.5" y2="170" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M156,174 L143,174.5 L147,164.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="120" cy="160" r="12" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="240" y1="190" x2="261.5" y2="173" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M270,166 L264,177.5 L257.5,169.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="240" cy="190" r="12" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="150" y1="260" x2="131" y2="246.5" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M122,240 L135,242.5 L128.5,251.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="150" cy="260" r="12" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="270" y1="265" x2="293" y2="269" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M304,271 L291,274 L293,263.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="270" cy="265" r="12" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <path d="M385,173 L523,173 L523,188 L565,160 L523,132 L523,147 L385,147 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="20" y="30" width="560" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$\text{gas does work }30\,\text{J}$</div></foreignObject>
+  <foreignObject x="100" y="342.5" width="200" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$Q = 0$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Common mistake: the sign. Who does work on whom?</p></aside></section>
+<section class="slide k-kokeile" id="simulaatio"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Try it</span><h2>Try the simulation</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="120 90 300 430" role="img" aria-label="A pump cylinder: the piston compresses air whose particles are moving." style="max-width:100%;font-size:46px">
+  <rect x="165" y="252" width="210" height="248" fill="#f2a69c"/>
+  <path d="M165,130 V500 H375 V130" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="261" y="140" width="18" height="90" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="208" y="118" width="124" height="24" rx="12" fill="#1f2933"/>
+  <rect x="168" y="230" width="204" height="22" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="215" y1="300" x2="238.5" y2="286" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M248,280 L240.5,291 L235,281.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="215" cy="300" r="11" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="320" y1="320" x2="299.5" y2="339" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M291.5,346.5 L296.5,334.5 L304,342 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="320" cy="320" r="11" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="250" y1="390" x2="277" y2="401" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M287.5,405.5 L274,406 L278.5,396 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="250" cy="390" r="11" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="335" y1="440" x2="327" y2="413" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M324,402.5 L332.5,412.5 L322,415.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="335" cy="440" r="11" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="205" y1="455" x2="227" y2="437.5" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M236,431 L229.5,442.5 L223,434 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="205" cy="455" r="11" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="285" y1="280" x2="288" y2="306.5" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M289.5,317.5 L282.5,306 L293.5,305 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="285" cy="280" r="11" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+</svg></figure><iframe data-src="fy3-5-en-sim.html" title="Try the simulation"></iframe></div><aside class="notes"><p>Ask for a prediction before you adjust.</p></aside></section>
+<section class="slide k-tilanne" id="eristetty"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Explanation</span><h2>An isolated system</h2></header><div class="cols c46"><div class="stack"><p>A closed system into which, or out of which, no energy is transferred as <b>heat</b> or as <b>work</b>.</p><p class="f">Its total energy <b>stays constant</b>.</p><p class="f">Inside, energy can still be transferred and change form.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 500" role="img" aria-label="An insulated container in which heat is transferred from a hot object to a cold one; no energy crosses the boundary." style="max-width:100%;font-size:42px">
+  <rect x="30" y="40" width="540" height="360" rx="26" fill="#d9b26a" stroke="#1f2933" stroke-width="5"/>
+  <rect x="70" y="80" width="460" height="280" rx="14" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
+  <rect x="100" y="160" width="150" height="150" rx="8" fill="#f2a69c" stroke="#1f2933" stroke-width="4"/>
+  <rect x="350" y="160" width="150" height="150" rx="8" fill="#d0e6fb" stroke="#1f2933" stroke-width="4"/>
+  <foreignObject x="100" y="211" width="150" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{hot}$</div></foreignObject>
+  <foreignObject x="350" y="211" width="150" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{cold}$</div></foreignObject>
+  <path d="M262,245 L306,245 L306,259 L340,235 L306,211 L306,225 L262,225 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="270" y="148.5" width="60" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$Q$</div></foreignObject>
+  <foreignObject x="10" y="431" width="580" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{insulation: no heat, no work}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Ask: is any real container perfectly isolated?</p></aside></section>
+<section class="slide k-esim" id="esim1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Example</span><h2>The air in the pump</h2></header><div class="cols c64"><div class="stack"><p>The piston of a pump is pushed down, and the surroundings do $150\,\text{J}$ of work on the air. At the same time, a quantity of heat of $40\,\text{J}$ is transferred from the air through the cylinder walls to the surroundings.</p><p><b>a)</b> By how much does the internal energy of the air change?</p><p><b>b)</b> The pumping is done so slowly that the internal energy does not change. The work is still <span class="nw">$150\,\text{J}$.</span> What is <span class="nw">$Q$?</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 540" role="img" aria-label="A pump cylinder: the piston does 150 joules of work on the air, and 40 joules of heat is transferred out of the air through the walls." style="max-width:100%;font-size:42px">
+  <rect x="215" y="282" width="170" height="218" fill="#f2a69c"/>
+  <path d="M215,150 V500 H385 V150" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="291" y="170" width="18" height="90" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="238" y="148" width="124" height="24" rx="12" fill="#1f2933"/>
+  <rect x="218" y="260" width="164" height="22" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="260" y1="330" x2="278.5" y2="319.5" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M288,314 L280.5,324.5 L275,315.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="260" cy="330" r="11" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="345" y1="360" x2="330.5" y2="376" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M323,384 L327,371.5 L335,379 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="345" cy="360" r="11" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="265" y1="430" x2="285" y2="438" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M295,442 L282,442.5 L286,432.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="265" cy="430" r="11" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="345" y1="450" x2="337" y2="428.5" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M333,418 L342.5,427.5 L332,431 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="345" cy="450" r="11" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <path d="M75,70 L75,214 L59,214 L90,260 L121,214 L105,214 L105,70 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="5" y="284.5" width="170" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$150\,\text{J}$</div></foreignObject>
+  <foreignObject x="10" y="342" width="160" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{as work}$</div></foreignObject>
+  <path d="M392,390 L536,390 L536,403 L570,380 L536,357 L536,370 L392,370 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="410" y="282.5" width="160" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$40\,\text{J}$</div></foreignObject>
+  <foreignObject x="390" y="421" width="200" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{as heat}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ratk haspen" id="ratk1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Solution</span><h2>Solution: the air in the pump</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><p>System: the air. <span class="nw">$W = +150\,\text{J}$,</span> $\ Q = -40\,\text{J}$</p><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">The first law</p><div class="math key f">$$\Delta U = Q + W$$</div><div class="math f">$$\Delta U = -40\,\text{J} + 150\,\text{J} = 110\,\text{J}$$</div></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f">Now $\Delta U = 0$</p><div class="math f">$$0 = Q + W \;\Rightarrow\; Q = -W = -150\,\text{J}$$</div><p class="f">$150\,\text{J}$ is transferred out of the air as heat.</p></div><div class="ans f"><span class="ans-l">Answer</span> <span class="ul2">a) <span class="nw">$110\,\text{J}$,</span> b) $-150\,\text{J}$</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 540" role="img" aria-label="A pump cylinder: the piston does 150 joules of work on the air, and 40 joules of heat is transferred out of the air through the walls." style="max-width:100%;font-size:42px">
+  <rect x="215" y="282" width="170" height="218" fill="#f2a69c"/>
+  <path d="M215,150 V500 H385 V150" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="291" y="170" width="18" height="90" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="238" y="148" width="124" height="24" rx="12" fill="#1f2933"/>
+  <rect x="218" y="260" width="164" height="22" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="260" y1="330" x2="278.5" y2="319.5" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M288,314 L280.5,324.5 L275,315.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="260" cy="330" r="11" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="345" y1="360" x2="330.5" y2="376" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M323,384 L327,371.5 L335,379 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="345" cy="360" r="11" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="265" y1="430" x2="285" y2="438" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M295,442 L282,442.5 L286,432.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="265" cy="430" r="11" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="345" y1="450" x2="337" y2="428.5" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M333,418 L342.5,427.5 L332,431 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="345" cy="450" r="11" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <path d="M75,70 L75,214 L59,214 L90,260 L121,214 L105,214 L105,70 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="5" y="284.5" width="170" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$150\,\text{J}$</div></foreignObject>
+  <foreignObject x="10" y="342" width="160" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{as work}$</div></foreignObject>
+  <path d="M392,390 L536,390 L536,403 L570,380 L536,357 L536,370 L392,370 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="410" y="282.5" width="160" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$40\,\text{J}$</div></foreignObject>
+  <foreignObject x="390" y="421" width="200" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{as heat}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Reasonableness: the work brought in more than left as heat, so the internal energy increases and the temperature rises.</p></aside></section>
+<section class="slide k-tilanne" id="kooste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Summary</span><h2>Take these with you</h2></header><div class="cols c64"><div class="stack"><ul><li class="f"><b>Internal energy</b> <span class="nw">$U$:</span> the sum of the kinetic energy of the particles and the energy of their interactions.</li><li class="f"><b>Heat:</b> the transfer of energy due to a temperature difference; the amount transferred is the quantity of heat <span class="nw">$Q$.</span></li><li class="f"><span class="nw">$\Delta U = Q + W$,</span> signs according to the direction.</li><li class="f">In an isolated system, the total energy is conserved.</li></ul><p class="f">Where does the extra energy of the air in the pump come from?</p><p class="f"><b>From the work done by the piston.</b></p></div><div class="stack side"><figure class="fig photo credited"><img src="../pics/fy3/glowing-metal-furnace.webp" alt="A piece of metal glowing orange seen through the opening of an industrial furnace."><figcaption>Photo: Nino Rocha, Pexels License</figcaption></figure></div></div></div><aside class="notes"><p>Answer: from the work done by the piston. As the pump cools, the energy is transferred to the surroundings as heat.</p></aside></section>
+</main></div></div>
+<noscript><p>The simulations and formulas need JavaScript.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+</body></html>

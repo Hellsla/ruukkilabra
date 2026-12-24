@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | Position, velocity and uniform motion as graphs (lesson slides)</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+<section class="slide dark k-title" id="otsikko"><div class="title-grid"><div><p class="eyebrow">FY4 · Chapter 1</p><h1>Position, velocity and uniform motion as graphs</h1><ul class="keys"><li>Position $x$ and displacement $\Delta x$</li><li>Velocity $v$ and its sign</li><li>A straight line in the $(t, x)$ graph</li></ul><p class="penline"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg><span>= write it down</span></p></div><figure class="fig"><svg style="--ar:1.1538" class="sfig" viewBox="0 0 600 520" role="img" aria-label="A cart on the x-axis and its position–time graph: a straight line whose slope is the velocity." style="max-width:100%;font-size:32px">
+  <line x1="30" y1="96" x2="530" y2="96" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="70" y1="96" x2="70" y2="108" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="158" y1="96" x2="158" y2="108" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="246" y1="96" x2="246" y2="108" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="334" y1="96" x2="334" y2="108" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="422" y1="96" x2="422" y2="108" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="510" y1="96" x2="510" y2="108" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <foreignObject x="515" y="107" width="25" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:32px">$x$</div></foreignObject>
+  <rect x="128" y="48" width="100" height="32" rx="8" fill="#e8590c" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="150" cy="82" r="13" fill="#1f2933"/>
+  <circle cx="150" cy="82" r="5" fill="#c4ccd4"/>
+  <circle cx="206" cy="82" r="13" fill="#1f2933"/>
+  <circle cx="206" cy="82" r="5" fill="#c4ccd4"/>
+  <line x1="79" y1="470" x2="514" y2="470" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,470 L513,476 L513,464 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="80" y1="471" x2="80" y2="176" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M80,164 L86,177 L74,177 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="532" y="451" width="25" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$t$</div></foreignObject>
+  <foreignObject x="70" y="129" width="25" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$x$</div></foreignObject>
+  <polyline points="80,414 500,218" fill="none" stroke="#1971c2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <g class="f" data-f="d">
+  <polyline points="206,355 416,355 416,257" fill="none" stroke="#6b7480" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 8"/>
+  <circle cx="206" cy="355" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="416" cy="257" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="290.5" y="366" width="41" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$\Delta t$</div></foreignObject>
+  <foreignObject x="432" y="288.5" width="41" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$\Delta x$</div></foreignObject>
+  </g>
+  <g class="f" data-f="v">
+  <line x1="236" y1="56" x2="371" y2="56" stroke="#1971c2" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M396,56 L370,67.5 L370,44.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="414" y="16" width="50" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  </g>
+</svg></figure></div><aside class="notes"><p>First reveal the change in position in the picture, then the velocity. Ask: what should be measured from the cart so that the graph can be drawn?</p></aside></section>
+<section class="slide k-ennusta" id="ennuste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Predict</span><h2>B is faster than A. What are the graphs like?</h2></header><div class="stack one"><p>Both carts start at the same time from the position $x = 0$ and move uniformly in the positive direction.</p><ol class="opts"><li><span class="opt-k">A</span><svg class="sfig" viewBox="0 0 360 430" role="img" aria-label="Two lines from the origin: B&#x27;s line rises less steeply than A&#x27;s." style="max-width:100%;font-size:34px">
+  <line x1="79" y1="380" x2="314" y2="380" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M326,380 L313,386 L313,374 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="80" y1="381" x2="80" y2="76" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M80,64 L86,77 L74,77 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="332" y="359.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$t$</div></foreignObject>
+  <foreignObject x="70" y="27.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$x$</div></foreignObject>
+  <polyline points="80,380 278,148" fill="none" stroke="#e8590c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="80,380 278,264" fill="none" stroke="#1971c2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="14 10"/>
+  <foreignObject x="286" y="127.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{A}$</div></foreignObject>
+  <foreignObject x="286" y="243.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{B}$</div></foreignObject>
+</svg></li><li data-right="1"><span class="opt-k">B</span><svg class="sfig" viewBox="0 0 360 430" role="img" aria-label="Two lines from the origin: B&#x27;s line rises more steeply than A&#x27;s." style="max-width:100%;font-size:34px">
+  <line x1="79" y1="380" x2="314" y2="380" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M326,380 L313,386 L313,374 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="80" y1="381" x2="80" y2="76" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M80,64 L86,77 L74,77 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="332" y="359.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$t$</div></foreignObject>
+  <foreignObject x="70" y="27.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$x$</div></foreignObject>
+  <polyline points="80,380 278,264" fill="none" stroke="#e8590c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="80,380 278,148" fill="none" stroke="#1971c2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="14 10"/>
+  <foreignObject x="286" y="243.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{A}$</div></foreignObject>
+  <foreignObject x="286" y="127.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{B}$</div></foreignObject>
+</svg></li><li><span class="opt-k">C</span><svg class="sfig" viewBox="0 0 360 430" role="img" aria-label="The lines of A and B coincide." style="max-width:100%;font-size:34px">
+  <line x1="79" y1="380" x2="314" y2="380" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M326,380 L313,386 L313,374 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="80" y1="381" x2="80" y2="76" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M80,64 L86,77 L74,77 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="332" y="359.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$t$</div></foreignObject>
+  <foreignObject x="70" y="27.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$x$</div></foreignObject>
+  <polyline points="80,380 256,206" fill="none" stroke="#e8590c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="80,380 256,206" fill="none" stroke="#1971c2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="14 10"/>
+  <foreignObject x="163" y="121.5" width="61" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{A, B}$</div></foreignObject>
+</svg></li><li><span class="opt-k">D</span><svg class="sfig" viewBox="0 0 360 430" role="img" aria-label="Two equally steep lines from the origin: B&#x27;s line reaches higher than A&#x27;s." style="max-width:100%;font-size:34px">
+  <line x1="79" y1="380" x2="314" y2="380" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M326,380 L313,386 L313,374 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="80" y1="381" x2="80" y2="76" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M80,64 L86,77 L74,77 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="332" y="359.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$t$</div></foreignObject>
+  <foreignObject x="70" y="27.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$x$</div></foreignObject>
+  <polyline points="80,380 190,264" fill="none" stroke="#e8590c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="80,380 278,171" fill="none" stroke="#1971c2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="14 10"/>
+  <foreignObject x="198" y="265.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{A}$</div></foreignObject>
+  <foreignObject x="286" y="150.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{B}$</div></foreignObject>
+</svg></li></ol><p class="f"><b>B:</b> the position of the faster cart increases faster, so its line is steeper.</p></div></div><aside class="notes"><p>Everyone chooses and gives a reason before the reveal.</p></aside></section>
+<section class="slide k-kokeile" id="karryt"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Try it</span><h2>Two carts and their graph</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="0 0 600 460" role="img" aria-label="(t,x) graph of two uniform motions: A and B start from the origin, and B&#x27;s line rises more steeply than A&#x27;s." style="max-width:100%;font-size:30px">
+  <line x1="170" y1="400" x2="170" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="250" y1="400" x2="250" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="330" y1="400" x2="330" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="410" y1="400" x2="410" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="490" y1="400" x2="490" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="315" x2="490" y2="315" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="230" x2="490" y2="230" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="145" x2="490" y2="145" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="60" x2="490" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="89" y1="400" x2="504" y2="400" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M516,400 L503,406 L503,394 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="90" y1="401" x2="90" y2="46" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M90,34 L96,47 L84,47 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="170" y1="400" x2="170" y2="407" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="158" y="406" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$2$</div></foreignObject>
+  <line x1="250" y1="400" x2="250" y2="407" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="238" y="406" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$4$</div></foreignObject>
+  <line x1="330" y1="400" x2="330" y2="407" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="318" y="406" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$6$</div></foreignObject>
+  <line x1="410" y1="400" x2="410" y2="407" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="398" y="406" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$8$</div></foreignObject>
+  <line x1="490" y1="400" x2="490" y2="407" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="470.5" y="406" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$10$</div></foreignObject>
+  <line x1="83" y1="315" x2="90" y2="315" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="297" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$10$</div></foreignObject>
+  <line x1="83" y1="230" x2="90" y2="230" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="212" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$20$</div></foreignObject>
+  <line x1="83" y1="145" x2="90" y2="145" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="127" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$30$</div></foreignObject>
+  <line x1="83" y1="60" x2="90" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="42" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$40$</div></foreignObject>
+  <foreignObject x="56" y="402" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$0$</div></foreignObject>
+  <foreignObject x="522" y="382" width="75" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px">$t\ (\text{s})$</div></foreignObject>
+  <foreignObject x="80" y="0" width="75" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px">$x\ (\text{m})$</div></foreignObject>
+  <polyline points="90,400 490,230" fill="none" stroke="#e8590c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="90,400 490,60" fill="none" stroke="#1971c2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="504" y="212" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#e8590c">$\text{A}$</div></foreignObject>
+  <foreignObject x="504" y="42" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#1971c2">$\text{B}$</div></foreignObject>
+</svg></figure><iframe data-src="fy4-1-en-sim.html" title="Two carts and their graph"></iframe></div><aside class="notes"><p>Check the prediction: case 1. Start and pause in between. Ask: how does the difference in the carts' velocities show in the graph? The velocities are not shown as numbers.</p></aside></section>
+<section class="slide k-muisti haspen" id="paikka"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Position and displacement</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p><b>Position</b> $x$ tells where the object is relative to the origin.</p><p class="f"><b>Displacement</b> is the change in position:</p><div class="math key f" data-f="dx">$$\Delta x = x_2 - x_1$$</div><p class="f" data-f="dx">Displacement $\Delta\overline{x}$ is a vector quantity. On a line the sign tells the direction.</p><p class="f"><b>Distance</b> $s$ is the length of the route. It cannot be negative.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 392" role="img" aria-label="Schematic picture of two displacements on the x-axis, with the axis drawn to scale. At the top an object moves from the position x1 = 2 m to the position x2 = 8 m, so the displacement is +6 m and points to the right. At the bottom an object moves from the position x1 = 8 m to the position x2 = 3 m, so the displacement is −5 m and points to the left." style="max-width:100%;font-size:24px">
+  <line x1="50" y1="104" x2="482" y2="104" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M494,104 L481,110 L481,98 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="70" y1="100" x2="70" y2="110" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="50" y="115.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0$</div></foreignObject>
+  <line x1="150" y1="100" x2="150" y2="110" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="130" y="115.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2$</div></foreignObject>
+  <line x1="230" y1="100" x2="230" y2="110" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="210" y="115.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$4$</div></foreignObject>
+  <line x1="310" y1="100" x2="310" y2="110" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="290" y="115.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$6$</div></foreignObject>
+  <line x1="390" y1="100" x2="390" y2="110" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="370" y="115.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$8$</div></foreignObject>
+  <line x1="470" y1="100" x2="470" y2="110" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="437" y="115.5" width="66" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$10$</div></foreignObject>
+  <foreignObject x="502" y="89.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$x\ (\text{m})$</div></foreignObject>
+  <foreignObject x="175" y="11.5" width="190" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\Delta x = +6\,\text{m}$</div></foreignObject>
+  <line x1="150" y1="62" x2="371" y2="62" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M390,62 L370,71 L370,53 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="150" cy="104" r="9" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="390" cy="104" r="9" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="117" y="147.5" width="66" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$x_1$</div></foreignObject>
+  <foreignObject x="357" y="147.5" width="66" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$x_2$</div></foreignObject>
+  <line x1="24" y1="198" x2="576" y2="198" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="8 6"/>
+  <line x1="50" y1="304" x2="482" y2="304" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M494,304 L481,310 L481,298 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="70" y1="300" x2="70" y2="310" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="50" y="315.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0$</div></foreignObject>
+  <line x1="150" y1="300" x2="150" y2="310" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="130" y="315.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2$</div></foreignObject>
+  <line x1="230" y1="300" x2="230" y2="310" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="210" y="315.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$4$</div></foreignObject>
+  <line x1="310" y1="300" x2="310" y2="310" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="290" y="315.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$6$</div></foreignObject>
+  <line x1="390" y1="300" x2="390" y2="310" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="370" y="315.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$8$</div></foreignObject>
+  <line x1="470" y1="300" x2="470" y2="310" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="437" y="315.5" width="66" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$10$</div></foreignObject>
+  <foreignObject x="502" y="289.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$x\ (\text{m})$</div></foreignObject>
+  <foreignObject x="195" y="211.5" width="190" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\Delta x = -5\,\text{m}$</div></foreignObject>
+  <line x1="390" y1="262" x2="209" y2="262" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M190,262 L210,253 L210,271 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="390" cy="304" r="9" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="190" cy="304" r="9" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="357" y="347.5" width="66" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$x_1$</div></foreignObject>
+  <foreignObject x="157" y="347.5" width="66" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$x_2$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ennusta" id="kauppa"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think about it</span><h2>To the shop and back: why is the displacement zero?</h2></header><div class="cols c46"><div class="stack"><p>A cyclist rides $2.0\,\text{km}$ from home to the shop and straight back.</p><p>How far does she travel? Why is the displacement still zero?</p><div class="math f">$$s = 2.0\,\text{km} + 2.0\,\text{km} = 4.0\,\text{km}$$</div><div class="math f">$$\Delta x = x_2 - x_1 = 0$$</div><p class="f">The initial and final positions are <b>the same place</b>.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="20 0 560 232" role="img" aria-label="Schematic picture, not to scale: a cyclist rides from home to the shop, two kilometres, and back home, another two kilometres. The distance travelled is s = 2 km + 2 km = 4 km, but the final position is the same as the initial position, so the displacement is zero." style="max-width:100%;font-size:24px">
+  <line x1="50" y1="120" x2="468" y2="120" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M480,120 L467,126 L467,114 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="110" y1="116" x2="110" y2="126" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="90" y="131.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0$</div></foreignObject>
+  <line x1="260" y1="116" x2="260" y2="126" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="240" y="131.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1$</div></foreignObject>
+  <line x1="410" y1="116" x2="410" y2="126" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="390" y="131.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2$</div></foreignObject>
+  <foreignObject x="488" y="105.5" width="148" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$x\ (\text{km})$</div></foreignObject>
+  <rect x="90" y="96" width="40" height="24" fill="#f1dfb5" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M84,96 L110,76 L136,96 Z" fill="#b8622d" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="386" y="90" width="48" height="30" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="382" y="90" width="56" height="10" fill="#ffc078" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="110" y1="64" x2="391" y2="64" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M410,64 L390,73 L390,55 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="65" y="15.5" width="390" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\text{outward trip } 2.0\,\text{km}$</div></foreignObject>
+  <line x1="410" y1="184" x2="129" y2="184" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M110,184 L130,175 L130,193 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="77" y="199.5" width="366" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{return trip } 2.0\,\text{km}$</div></foreignObject>
+  </svg></figure></div></div></div><aside class="notes"><p>Ask what the odometer shows and what position an app that measures from home shows.</p></aside></section>
+<section class="slide k-muisti haspen" id="nopeus"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Velocity and average velocity</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c55"><div class="stack"><p><b>Velocity</b> $\qv{\overline{v}}$ tells how fast and in which direction the position changes.</p><div class="math key f" data-f="vk">$$\qv{v_\text{k}} = \frac{\Delta x}{\Delta t} = \frac{x_2 - x_1}{t_2 - t_1}$$</div><dl class="sym long f" data-f="vk"><div><dt>$\qv{v_\text{k}}$</dt><dd>average velocity ($\text{m/s}$)</dd></div><div><dt>$\Delta x$</dt><dd>displacement ($\text{m}$)</dd></div><div><dt>$\Delta t$</dt><dd>elapsed time ($\text{s}$)</dd></div><div><dt>$x_1, x_2$</dt><dd>positions ($\text{m}$)</dd></div></dl><p class="f">In <b>uniform motion</b> the velocity $v$ stays constant.</p><p class="f">The absolute value of the velocity $|v|$ is the <b>speed</b>.</p></div><div class="stack side"><figure class="fig photo credited"><img src="../pics/fy4/highway-light-trails.webp" alt="A night photo of a motorway where vehicle lights draw streaks."><figcaption>Photo: Viorel Horia Surdu, Pexels License</figcaption></figure></div></div></div></section>
+<section class="slide k-tilanne" id="etumerkki"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Situation</span><h2>The sign tells the direction</h2></header><div class="cols c46"><div class="stack"><p>Which car has the greater speed?</p><p class="f">The velocity $-3\,\text{m/s}$ is greater in magnitude than <span class="nw">$+2\,\text{m/s}$.</span></p><p class="f">A minus sign does not mean slow, but motion <b>in the negative direction</b>.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="Two cars on the same x-axis: one drives in the positive direction at 2 metres per second, the other in the negative direction at 3 metres per second. The velocity arrow of the second is longer." style="max-width:100%;font-size:32px">
+  <line x1="20" y1="170" x2="580" y2="170" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M96,134 L106,110 L146,110 L164,134 Z" fill="#d0e6fb" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="78" y="132" width="104" height="24" rx="9" fill="#e8590c" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="100" cy="157" r="11" fill="#1f2933"/>
+  <circle cx="100" cy="157" r="4" fill="#c4ccd4"/>
+  <circle cx="160" cy="157" r="11" fill="#1f2933"/>
+  <circle cx="160" cy="157" r="4" fill="#c4ccd4"/>
+  <line x1="192" y1="134" x2="307" y2="134" stroke="#1971c2" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M332,134 L306,145.5 L306,122.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="90" y="47" width="420" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px;color:#1971c2">$v_\text{A} = +2\,\text{m/s}$</div></foreignObject>
+  <line x1="20" y1="350" x2="580" y2="350" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M436,314 L454,290 L494,290 L504,314 Z" fill="#d0e6fb" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="418" y="312" width="104" height="24" rx="9" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="440" cy="337" r="11" fill="#1f2933"/>
+  <circle cx="440" cy="337" r="4" fill="#c4ccd4"/>
+  <circle cx="500" cy="337" r="11" fill="#1f2933"/>
+  <circle cx="500" cy="337" r="4" fill="#c4ccd4"/>
+  <line x1="408" y1="314" x2="223" y2="314" stroke="#1971c2" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M198,314 L224,302.5 L224,325.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="90" y="227" width="420" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px;color:#1971c2">$v_\text{B} = -3\,\text{m/s}$</div></foreignObject>
+  <line x1="200" y1="410" x2="385" y2="410" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M400,410 L384,417 L384,403 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="414" y="391" width="25" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$x$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Ask first for the speeds, then for the velocities with their signs.</p></aside></section>
+<section class="slide k-muisti haspen" id="kuvaaja"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>The slope is the velocity</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p>The $(t, x)$ graph of uniform motion is a <b>straight line</b>.</p><p class="f">The <b>slope</b> of the line is the velocity. The sign tells the direction.</p><div class="math key f" data-f="x">$$x = x_0 + \qv{v}\,t$$</div><p class="f" data-f="x">$x_0$ is the initial position, that is, where the line crosses the position axis.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 330" role="img" aria-label="Schematic picture of two (t,x) graphs, without numerical values. On the left a straight line rises from the initial position x0, and two points have been chosen on the line: the time interval Δt and the change in position Δx form a triangle, with the help of which the velocity v is Δx divided by Δt. On the right three lines from the same initial position: the rising line is the velocity v greater than zero, the horizontal line is the velocity zero and the falling line is the velocity less than zero." style="max-width:100%;font-size:24px">
+  <line x1="49" y1="290" x2="264" y2="290" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M276,290 L263,296 L263,284 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="50" y1="291" x2="50" y2="56" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M50,44 L56,57 L44,57 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="282" y="275.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t$</div></foreignObject>
+  <foreignObject x="40" y="13.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$x$</div></foreignObject>
+  <polyline points="50,246 250,114" fill="none" stroke="#1971c2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="110,206.5 210,206.5 210,140.5" fill="none" stroke="#6b7480" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
+  <circle cx="50" cy="246" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="110" cy="206.5" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="210" cy="140.5" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="127" y="216" width="66" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\Delta t$</div></foreignObject>
+  <foreignObject x="222" y="159" width="66" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\Delta x$</div></foreignObject>
+  <foreignObject x="-26" y="231.5" width="66" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$x_0$</div></foreignObject>
+  <foreignObject x="62" y="76" width="116" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$v = \dfrac{\Delta x}{\Delta t}$</div></foreignObject>
+  <line x1="339" y1="290" x2="504" y2="290" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M516,290 L503,296 L503,284 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="340" y1="291" x2="340" y2="56" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M340,44 L346,57 L334,57 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="522" y="275.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t$</div></foreignObject>
+  <foreignObject x="330" y="13.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$x$</div></foreignObject>
+  <polyline points="340,180 490,114" fill="none" stroke="#1971c2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="500" y="99.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$v > 0$</div></foreignObject>
+  <polyline points="340,180 490,180" fill="none" stroke="#6b7480" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="500" y="165.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$v = 0$</div></foreignObject>
+  <polyline points="340,180 490,246" fill="none" stroke="#1971c2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="500" y="231.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$v < 0$</div></foreignObject>
+  <circle cx="340" cy="180" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="264" y="165.5" width="66" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$x_0$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>To calculate the slope, choose two points on the line that are far apart.</p></aside></section>
+<section class="slide k-kokeile" id="edestakaisin"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Try it</span><h2>Case 4: what are the displacement and distance of cart E?</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="0 0 600 460" role="img" aria-label="(t,x) graph: the position of cart A increases uniformly to 20 metres, cart E drives to 8 metres, stands still and returns to the starting point." style="max-width:100%;font-size:30px">
+  <line x1="250" y1="400" x2="250" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="330" y1="400" x2="330" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="490" y1="400" x2="490" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="276.5" x2="490" y2="276.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="91" x2="490" y2="91" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="89" y1="400" x2="504" y2="400" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M516,400 L503,406 L503,394 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="90" y1="401" x2="90" y2="46" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M90,34 L96,47 L84,47 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="250" y1="400" x2="250" y2="407" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="238" y="406" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$4$</div></foreignObject>
+  <line x1="330" y1="400" x2="330" y2="407" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="318" y="406" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$6$</div></foreignObject>
+  <line x1="490" y1="400" x2="490" y2="407" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="470.5" y="406" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$10$</div></foreignObject>
+  <line x1="83" y1="276.5" x2="90" y2="276.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="54" y="258.5" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$8$</div></foreignObject>
+  <line x1="83" y1="91" x2="90" y2="91" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="73" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$20$</div></foreignObject>
+  <foreignObject x="56" y="402" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$0$</div></foreignObject>
+  <foreignObject x="522" y="382" width="75" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px">$t\ (\text{s})$</div></foreignObject>
+  <foreignObject x="80" y="0" width="75" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px">$x\ (\text{m})$</div></foreignObject>
+  <polyline points="90,400 490,91" fill="none" stroke="#e8590c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="90,400 250,276.5 330,276.5 490,400" fill="none" stroke="#1971c2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="502" y="73" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#e8590c">$\text{A}$</div></foreignObject>
+  <foreignObject x="398" y="350" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;color:#1971c2">$\text{E}$</div></foreignObject>
+</svg></figure><iframe data-src="fy4-1-en-sim.html" title="Case 4: what are the displacement and distance of cart E?"></iframe></div><aside class="notes"><p>Choose case 4. Ask for a prediction before starting: what kind of graph appears when the cart stops and returns?</p></aside></section>
+<section class="slide k-ennusta" id="koira"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think about it</span><h2>What did the dog do? Read it from the graph.</h2></header><div class="cols c46"><div class="stack"><p>A dog moves along a straight path. Describe the motion and calculate the velocities.</p><div class="math f">$$0\text{–}5\,\text{s:}\quad \qv{v} = 2.0\,\text{m/s}$$</div><div class="math f">$$5\text{–}8\,\text{s:}\quad \qv{v} = 0$$</div><div class="math f">$$8\text{–}12\,\text{s:}\quad \qv{v} = -2.0\,\text{m/s}$$</div><p class="f">The distance is <span class="nw">$18\,\text{m}$,</span> but the displacement only <span class="nw">$+2.0\,\text{m}$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="(t,x) graph of the dog&#x27;s motion: the position increases from 2 metres to 12 metres between 0 and 5 seconds, stays at 12 metres until 8 seconds and decreases to 4 metres by 12 seconds." style="max-width:100%;font-size:30px">
+  <line x1="240" y1="380" x2="240" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="330" y1="380" x2="330" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="450" y1="380" x2="450" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="335.5" x2="480" y2="335.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="291.5" x2="480" y2="291.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="114.5" x2="480" y2="114.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="89" y1="380" x2="494" y2="380" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M506,380 L493,386 L493,374 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="90" y1="381" x2="90" y2="56" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M90,44 L96,57 L84,57 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="240" y1="380" x2="240" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="228" y="386" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$5$</div></foreignObject>
+  <line x1="330" y1="380" x2="330" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="318" y="386" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$8$</div></foreignObject>
+  <line x1="450" y1="380" x2="450" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="430.5" y="386" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$12$</div></foreignObject>
+  <line x1="83" y1="335.5" x2="90" y2="335.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="54" y="317.5" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$2$</div></foreignObject>
+  <line x1="83" y1="291.5" x2="90" y2="291.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="54" y="273.5" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$4$</div></foreignObject>
+  <line x1="83" y1="114.5" x2="90" y2="114.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="96.5" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$12$</div></foreignObject>
+  <foreignObject x="56" y="382" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$0$</div></foreignObject>
+  <foreignObject x="512" y="362" width="75" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px">$t\ (\text{s})$</div></foreignObject>
+  <foreignObject x="80" y="10" width="75" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px">$x\ (\text{m})$</div></foreignObject>
+  <polyline points="90,335.5 240,114.5 330,114.5 450,291.5" fill="none" stroke="#1971c2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="90" cy="335.5" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="240" cy="114.5" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="330" cy="114.5" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="450" cy="291.5" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+</svg></figure></div></div></div><aside class="notes"><p>The values read from the graph are taken as exact. Ask how you can see from the graph that the dog returns.</p></aside></section>
+<section class="slide k-tilanne" id="alamaki"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Situation</span><h2>A falling line: is the car driving downhill?</h2></header><div class="cols c46"><div class="stack"><p>The line of the position–time graph slopes downwards to the right.</p><p class="f" data-f="road"><b>A graph is not a picture of the path.</b></p><p class="f" data-f="road">The position $x$ decreases: the car moves in the negative direction, although the road is level.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 500" role="img" aria-label="At the top a falling position–time graph. At the bottom a car drives along a level road in the negative direction." style="max-width:100%;font-size:32px">
+  <line x1="89" y1="260" x2="514" y2="260" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,260 L513,266 L513,254 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="90" y1="261" x2="90" y2="46" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M90,34 L96,47 L84,47 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="532" y="241" width="25" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$t$</div></foreignObject>
+  <foreignObject x="80" y="-1" width="25" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$x$</div></foreignObject>
+  <polyline points="90,100 459,220" fill="none" stroke="#1971c2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <g class="f" data-f="road">
+  <line x1="20" y1="440" x2="580" y2="440" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M336,404 L354,380 L394,380 L404,404 Z" fill="#d0e6fb" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="318" y="402" width="104" height="24" rx="9" fill="#e8590c" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="340" cy="427" r="11" fill="#1f2933"/>
+  <circle cx="340" cy="427" r="4" fill="#c4ccd4"/>
+  <circle cx="400" cy="427" r="11" fill="#1f2933"/>
+  <circle cx="400" cy="427" r="4" fill="#c4ccd4"/>
+  <line x1="308" y1="404" x2="195" y2="404" stroke="#1971c2" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M170,404 L196,392.5 L196,415.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="195" y="338" width="50" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <line x1="200" y1="476" x2="385" y2="476" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M400,476 L384,483 L384,469 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="414" y="457" width="25" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$x$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div><aside class="notes"><p>First ask what the road is like. Then reveal the car.</p></aside></section>
+<section class="slide k-esim" id="esim1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Worked example</span><h2>The jogger</h2></header><div class="cols c46"><div class="stack"><p>A jogger moves uniformly. At the moment $t = 0$ she is at the position $20\,\text{m}$ and at the moment $t = 40\,\text{s}$ at the position <span class="nw">$120\,\text{m}$.</span></p><p><b>a)</b> What is the jogger's velocity?</p><p><b>b)</b> Where is she at the moment <span class="nw">$t = 60\,\text{s}$?</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="(t,x) graph of the jogger&#x27;s motion: a straight line from the position 20 metres at time 0 to the position 120 metres at 40 seconds." style="max-width:100%;font-size:30px">
+  <line x1="214.5" y1="380" x2="214.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="328.5" y1="380" x2="328.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="443" y1="380" x2="443" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="348" x2="500" y2="348" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="188" x2="500" y2="188" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="99" y1="380" x2="514" y2="380" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,380 L513,386 L513,374 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="100" y1="381" x2="100" y2="46" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M100,34 L106,47 L94,47 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="214.5" y1="380" x2="214.5" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="195" y="386" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$20$</div></foreignObject>
+  <line x1="328.5" y1="380" x2="328.5" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="309" y="386" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$40$</div></foreignObject>
+  <line x1="443" y1="380" x2="443" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="423.5" y="386" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$60$</div></foreignObject>
+  <line x1="93" y1="348" x2="100" y2="348" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="49" y="330" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$20$</div></foreignObject>
+  <line x1="93" y1="188" x2="100" y2="188" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="33" y="170" width="55" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$120$</div></foreignObject>
+  <foreignObject x="66" y="382" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$0$</div></foreignObject>
+  <foreignObject x="532" y="362" width="75" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px">$t\ (\text{s})$</div></foreignObject>
+  <foreignObject x="90" y="0" width="75" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px">$x\ (\text{m})$</div></foreignObject>
+  <polyline points="100,348 328.5,188" fill="none" stroke="#1971c2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="328.5" y1="188" x2="328.5" y2="380" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="100" y1="188" x2="328.5" y2="188" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="100" cy="348" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="328.5" cy="188" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+</svg></figure></div></div></div></section>
+<section class="slide k-ratk haspen" id="ratk1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Solution</span><h2>Solution: the jogger</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><p>Uniform motion: the $(t, x)$ graph is a straight line, and the velocity is its slope.</p><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">Velocity</p><div class="math f">$$\qv{v} = \frac{x_2 - x_1}{t_2 - t_1}$$</div><div class="math f">$$\qv{v} = \frac{120\,\text{m} - 20\,\text{m}}{40\,\text{s} - 0\,\text{s}} = 2.5\,\text{m/s}$$</div></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f">Position at the moment $60\,\text{s}$</p><div class="math f">$$x = x_1 + \qv{v}\,t \quad (t_1 = 0)$$</div><div class="math f" data-f="x60">$$x = 20\,\text{m} + 2.5\,\text{m/s} \cdot 60\,\text{s} = 170\,\text{m}$$</div></div><div class="ans f"><span class="ans-l">Answer</span> <span class="ul2">$\qv{v} = 2.5\,\text{m/s}$ and $x = 170\,\text{m}$</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 520 520" role="img" aria-label="(t,x) graph: a straight line from the position 20 metres at time 0 to the position 120 metres at time 40 seconds." style="max-width:100%;font-size:34px">
+  <line x1="282" y1="450" x2="282" y2="80" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="370.5" y1="450" x2="370.5" y2="80" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="105" y1="411" x2="415" y2="411" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="105" y1="216.5" x2="415" y2="216.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="104" y1="450" x2="429" y2="450" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M441,450 L428,456 L428,444 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="105" y1="451" x2="105" y2="66" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M105,54 L111,67 L99,67 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="282" y1="450" x2="282" y2="457" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="260.5" y="453.5" width="43" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$40$</div></foreignObject>
+  <line x1="370.5" y1="450" x2="370.5" y2="457" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="349" y="453.5" width="43" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$60$</div></foreignObject>
+  <line x1="98" y1="411" x2="105" y2="411" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="50" y="390.5" width="43" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:34px">$20$</div></foreignObject>
+  <line x1="98" y1="216.5" x2="105" y2="216.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="32" y="196" width="61" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:34px">$120$</div></foreignObject>
+  <foreignObject x="69" y="449.5" width="26" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:34px">$0$</div></foreignObject>
+  <foreignObject x="447" y="429.5" width="84" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$t\ (\text{s})$</div></foreignObject>
+  <foreignObject x="95" y="17.5" width="84" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$x\ (\text{m})$</div></foreignObject>
+  <polyline points="105,411 282,216.5" fill="none" stroke="#1971c2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="282" y1="216.5" x2="282" y2="450" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="105" y1="216.5" x2="282" y2="216.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="105" cy="411" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="282" cy="216.5" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <g class="f" data-f="x60">
+  <polyline points="282,216.5 370.5,119" fill="none" stroke="#1971c2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="14 10"/>
+  <line x1="370.5" y1="119" x2="370.5" y2="450" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="105" y1="119" x2="370.5" y2="119" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="98" y1="119" x2="105" y2="119" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="32" y="98.5" width="61" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:34px">$170$</div></foreignObject>
+  <circle cx="370.5" cy="119" r="10" fill="#ffffff" stroke="#1971c2" stroke-width="5"/>
+  </g>
+</svg></figure></div></div></div><aside class="notes"><p>The whole numbers read from the graph are taken as exact. Reasonableness: $2.5\,\text{m/s}$ is about <span class="nw">$9\,\text{km/h}$.</span></p></aside></section>
+<section class="slide k-ennusta" id="edella"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think about it</span><h2>Which is ahead, which is faster?</h2></header><div class="cols c46"><div class="stack"><p>Both move in the positive direction. Look at the moment <span class="nw">$t = 2.0\,\text{s}$.</span></p><p class="f"><b>Ahead</b> is A: $x_\text{A} = 14\,\text{m}$ and <span class="nw">$x_\text{B} = 6.0\,\text{m}$.</span></p><p class="f"><b>Faster</b> is B, because its line is steeper.</p><p class="f">They are at the same position at the moment <span class="nw">$t = 6.0\,\text{s}$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 460" role="img" aria-label="(t,x) graph of two uniform motions: A starts at the position 12 metres and rises gently, B starts at the origin and rises more steeply. The lines cross." style="max-width:100%;font-size:30px">
+  <line x1="190" y1="400" x2="190" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="290" y1="400" x2="290" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="390" y1="400" x2="390" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="490" y1="400" x2="490" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="315" x2="490" y2="315" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="230" x2="490" y2="230" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="145" x2="490" y2="145" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="60" x2="490" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="89" y1="400" x2="504" y2="400" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M516,400 L503,406 L503,394 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="90" y1="401" x2="90" y2="46" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M90,34 L96,47 L84,47 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="190" y1="400" x2="190" y2="407" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="178" y="406" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$2$</div></foreignObject>
+  <line x1="290" y1="400" x2="290" y2="407" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="278" y="406" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$4$</div></foreignObject>
+  <line x1="390" y1="400" x2="390" y2="407" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="378" y="406" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$6$</div></foreignObject>
+  <line x1="490" y1="400" x2="490" y2="407" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="478" y="406" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$8$</div></foreignObject>
+  <line x1="83" y1="315" x2="90" y2="315" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="54" y="297" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$6$</div></foreignObject>
+  <line x1="83" y1="230" x2="90" y2="230" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="212" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$12$</div></foreignObject>
+  <line x1="83" y1="145" x2="90" y2="145" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="127" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$18$</div></foreignObject>
+  <line x1="83" y1="60" x2="90" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="42" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$24$</div></foreignObject>
+  <foreignObject x="56" y="402" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$0$</div></foreignObject>
+  <foreignObject x="522" y="382" width="75" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px">$t\ (\text{s})$</div></foreignObject>
+  <foreignObject x="80" y="0" width="75" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px">$x\ (\text{m})$</div></foreignObject>
+  <polyline points="90,230 490,116.5" fill="none" stroke="#e8590c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="90,400 490,60" fill="none" stroke="#1971c2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="504" y="98.5" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#e8590c">$\text{A}$</div></foreignObject>
+  <foreignObject x="504" y="42" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#1971c2">$\text{B}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>You cannot infer the velocity from the position: the one that is ahead can move more slowly. When moving in the negative direction, the one with the smaller position is ahead.</p></aside></section>
+<section class="slide k-ennusta" id="kertaus"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think about it</span><h2>A lap around the lake: distance, displacement and average velocity?</h2></header><div class="cols c46"><div class="stack"><p>A cyclist rides once around the path and returns to the starting line.</p><p class="f">The <b>distance</b> $s$ is the whole length of the path.</p><p class="f">The <b>displacement</b> is <span class="nw">$\Delta x = 0$.</span></p><p class="f">So the <b>average velocity</b> is zero, but the average speed is not.</p></div><div class="stack side"><figure class="fig photo"><img src="../pics/fy4/fy4-1-hero.webp" alt="A cyclist rides along a path around a lake towards the starting point."></figure></div></div></div><aside class="notes"><p>Ask the students to say in their own words how displacement differs from distance.</p></aside></section>
+</main></div></div>
+<noscript><p>The simulations and formulas need JavaScript.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+</body></html>

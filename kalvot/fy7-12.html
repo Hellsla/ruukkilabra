@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="fi" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | Kokonais­heijastuminen ja valokuitu (oppituntikalvot)</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+<section class="slide dark k-title" id="otsikko"><div class="title-grid"><div><p class="eyebrow">FY7 · luku 12</p><h1>Kokonais­heijastuminen ja valokuitu</h1><ul class="keys"><li><b>Rajakulma</b> $\alpha_\text{r}$</li><li><b>Kokonaisheijastuminen</b></li><li><b>Valokuitu</b> ja valopulssit</li></ul><p class="penline"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg><span>= kirjoita vihkoon</span></p></div><figure class="fig"><svg style="--ar:0.9767" class="sfig" viewBox="7 0 586 600" role="img" aria-label="Valonsäde etenee valokuidun ytimessä siksakkia kokonaisheijastuen ytimen ja kuoren rajapinnasta." style="max-width:100%;font-size:44px">
+  <defs><clipPath id="kal-title-box-k1"><rect x="0" y="0" width="600" height="600" rx="18"/></clipPath></defs>
+  <rect x="0" y="0" width="600" height="600" rx="18" fill="#101a2b"/>
+  <g clip-path="url(#kal-title-box-k1)"><g transform="translate(300 300) rotate(-38)">
+  <rect x="-460" y="-150" width="920" height="300" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <rect x="-460" y="-124" width="920" height="248" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
+  <rect x="-460" y="-64" width="920" height="128" fill="#d0e6fb" stroke="#1f2933" stroke-width="2"/>
+  <path d="M-460,13.5 L-385,64 L-195,-64 L-5,64 L185,-64 L375,64 L460,6.5" fill="none" stroke="#e64980" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M-285,-3.5 L-292.5,9 L-299,-1 Z" fill="#e64980"/>
+  <path d="M-95,3.5 L-109,1 L-102.5,-9 Z" fill="#e64980"/>
+  <path d="M95,-3.5 L87.5,9 L81,-1 Z" fill="#e64980"/>
+  <path d="M285,3.5 L271,1 L277.5,-9 Z" fill="#e64980"/>
+  </g></g>
+</svg></figure></div><aside class="notes"><p>Herätä: Itämeren pohjassa kulkee merikaapeli Helsingistä Rostockiin. Mikä pitää valon läpinäkyvän lasikuidun sisällä?</p></aside></section>
+<section class="slide k-kokeile" id="laser"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Kokeile</span><h2><span class="nw">$n_2 = 1{,}46$:</span> kasvata kulmaa <span class="nw">$\theta$.</span> Milloin valoa vuotaa?</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="0 0 600 340" role="img" aria-label="Periaatekuva valokuidusta, ei mittakaavassa. Ylhäällä kuitu pituussuunnassa leikattuna: keskellä ydin, jonka taitekerroin on n1, sen ympärillä kuori, jonka taitekerroin n2 on vähän pienempi, ja uloimpana muovinen suojapäällyste. Valonsäde etenee ytimessä siksakkia: se osuu ytimen ja kuoren rajapintaan tulokulmassa, joka on suurempi kuin rajakulma, ja kokonaisheijastuu joka kerta takaisin ytimeen. Alhaalla oikealla sama kuitu poikkileikkauksena: ydin, kuori ja päällyste sisäkkäisinä ympyröinä." style="max-width:100%;font-size:24px">
+  <rect x="24" y="40" width="552" height="160" rx="6" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="24" y="56" width="552" height="128" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
+  <rect x="24" y="100" width="552" height="40" fill="#d0e6fb" stroke="#1f2933" stroke-width="2"/>
+  <path d="M24,120 L79,140 L189,100 L298.5,140 L408.5,100 L518.5,140 L576,119" fill="none" stroke="#e64980" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M139.5,118 L129.5,128 L125.5,117 Z" fill="#e64980"/>
+  <path d="M359.5,118 L349,128 L345,117 Z" fill="#e64980"/>
+  <line x1="408.5" y1="64" x2="408.5" y2="176" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <path d="M408.5,130 A30,30 0 0,1 380.5,110.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <foreignObject x="333.5" y="63.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\alpha$</div></foreignObject>
+  <line x1="356.5" y1="86" x2="388.5" y2="110" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="422.5" y="63.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\alpha > \alpha_\text{r}$</div></foreignObject>
+  <foreignObject x="132" y="147.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{kuori}\ n_2$</div></foreignObject>
+  <line x1="110" y1="136" x2="110" y2="246" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="60" y="247.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{ydin}\ n_1$</div></foreignObject>
+  <line x1="260" y1="192" x2="260" y2="290" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="210" y="291.5" width="183" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{suojapäällyste}$</div></foreignObject>
+  <circle cx="506" cy="270" r="54" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="506" cy="270" r="42" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="506" cy="270" r="14" fill="#d0e6fb" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="506" cy="270" r="4" fill="#e64980"/>
+  <foreignObject x="330" y="255.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$n_1 > n_2$</div></foreignObject>
+</svg></figure><iframe data-src="fy7-12-sim.html" title="$n_2 = 1{,}46$: kasvata kulmaa $\theta$. Milloin valoa vuotaa?"></iframe></div><aside class="notes"><p>Pidä $n_2 = 1{,}46$ (kuorilasi). Kysy ennuste ennen kuin liikutat kulman $\theta$ säädintä. Raja on <span class="nw">$14^\circ$:n</span> ja <span class="nw">$15^\circ$:n</span> välissä.</p></aside></section>
+<section class="slide k-tilanne" id="vedesta"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Tilanne</span><h2>Vedestä ilmaan</h2></header><div class="cols c46"><div class="stack"><p>Lamppu on veden alla. Säde osuu pintaan <span class="nw">$30^\circ$:n</span> tulokulmassa.</p><div class="math f">$$n_1 \sin\alpha_1 = n_2 \sin\alpha_2$$</div><p class="f">Säde taittuu <b>normaalista poispäin</b>: <span class="nw">$41{,}7^\circ$.</span></p><p class="f">Osa valosta heijastuu takaisin veteen.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 500" role="img" aria-label="Lamppu veden alla: säde osuu pintaan 30 asteen tulokulmassa ja taittuu ilmaan 41,7 asteen kulmassa normaalista poispäin." style="max-width:100%;font-size:36px">
+  <rect x="10" y="240" width="580" height="250" fill="#a9d1f0"/>
+  <line x1="10" y1="240" x2="590" y2="240" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="280" y1="30" x2="280" y2="450" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <path d="M170,430.5 L280,240" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M228,330 L226.5,344.5 L216.5,338.5 Z" fill="#e64980"/>
+  <path d="M280,240 L426.5,75.5" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M357,153.5 L353,167 L344,159 Z" fill="#e64980"/>
+  <path d="M280,240 L335,335.5" fill="none" stroke="#e64980" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.45"/>
+  <path d="M235,318 A90,90 0 0,0 280,330" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M280,170 A70,70 0 0,1 326.5,187.5" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="201" y="354.5" width="90" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$30^\circ$</div></foreignObject>
+  <foreignObject x="264" y="110.5" width="130" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$41{,}7^\circ$</div></foreignObject>
+  <foreignObject x="40" y="168.5" width="83" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$\text{ilma}$</div></foreignObject>
+  <foreignObject x="40" y="428.5" width="83" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$\text{vesi}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Kysy: mitä taitekulmalle käy, kun tulokulmaa kasvatetaan?</p></aside></section>
+<section class="slide k-muisti haspen" id="rajakulma"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Rajakulma ja kokonaisheijastuminen</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p class="f" data-f="r1"><span class="nw">$\alpha &lt; \alpha_\text{r}$:</span> säde taittuu, ja osa heijastuu.</p><p class="f" data-f="r2"><b>Rajakulma</b> <span class="nw">$\alpha_\text{r}$:</span> tulokulma, jolla taitekulma on <span class="nw">$90^\circ$.</span></p><p class="f" data-f="r3"><span class="nw">$\alpha &gt; \alpha_\text{r}$:</span> <b>kokonaisheijastuminen</b>.</p><p class="f" data-f="r3">Valo heijastuu takaisin heijastumislain mukaan. Taittunutta sädettä ei ole.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 500" role="img" aria-label="Kolme sädettä vedestä ilmaan: rajakulmaa pienemmällä tulokulmalla säde taittuu ilmaan, rajakulmassa se kulkee pitkin pintaa ja sitä suuremmalla kulmalla se heijastuu kokonaan takaisin veteen." style="max-width:100%;font-size:40px">
+  <rect x="10" y="200" width="580" height="290" fill="#a9d1f0"/>
+  <line x1="10" y1="200" x2="590" y2="200" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="208.5" y1="90" x2="208.5" y2="300" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="343.5" y1="90" x2="343.5" y2="300" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="521.5" y1="90" x2="521.5" y2="300" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <path d="M70,440 L208.5,200" fill="none" stroke="#e64980" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M142.5,315 L141,329 L130.5,323 Z" fill="#e64980"/>
+  <path d="M70,440 L343.5,200" fill="none" stroke="#e64980" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M211.5,316 L205.5,329 L197.5,320 Z" fill="#e64980"/>
+  <path d="M70,440 L521.5,200" fill="none" stroke="#e64980" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M301,317 L292.5,328.5 L286.5,318 Z" fill="#e64980"/>
+  <g class="f" data-f="r1">
+  <path d="M208.5,200 L308.5,88" fill="none" stroke="#e64980" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M262.5,139.5 L258.5,153 L249.5,145 Z" fill="#e64980"/>
+  <path d="M208.5,200 L238.5,252" fill="none" stroke="#e64980" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.45"/>
+  <foreignObject x="98.5" y="26" width="130" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\alpha < \alpha_\text{r}$</div></foreignObject>
+  </g>
+  <g class="f" data-f="r2">
+  <path d="M343.5,196 L463.5,196" fill="none" stroke="#e64980" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M409.5,196 L396.5,202 L396.5,190 Z" fill="#e64980"/>
+  <path d="M343.5,200 L396.5,246" fill="none" stroke="#e64980" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.7"/>
+  <foreignObject x="308.5" y="26" width="80" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\alpha_\text{r}$</div></foreignObject>
+  </g>
+  <g class="f" data-f="r3">
+  <path d="M521.5,200 L580,231" fill="none" stroke="#e64980" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M556,218.5 L541.5,217.5 L547.5,207 Z" fill="#e64980"/>
+  <foreignObject x="431.5" y="26" width="130" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\alpha > \alpha_\text{r}$</div></foreignObject>
+  </g>
+  <circle cx="70" cy="444" r="18" fill="#ffc078" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="30" y="126" width="91" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px">$\text{ilma}$</div></foreignObject>
+  <foreignObject x="484" y="426" width="91" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:40px">$\text{vesi}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Veden ja ilman rajakulma on <span class="nw">$48{,}8^\circ$.</span> Siksi sukeltaja näkee pinnan vinosti alhaalta peilinä.</p></aside></section>
+<section class="slide k-muisti haspen" id="kaava"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Rajakulman kaava</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p>Taittumislaki rajakulmassa, <span class="nw">$\sin 90^\circ = 1$:</span></p><div class="math f">$$n_1 \sin\alpha_\text{r} = n_2 \sin 90^\circ$$</div><div class="math key f">$$\sin\alpha_\text{r} = \frac{n_2}{n_1}$$</div><p class="f">Vain kun <span class="nw">$n_1 &gt; n_2$:</span> valo tulee <b>suuremman</b> taitekertoimen aineesta.</p><p class="f"><span class="nw">$n_1$:</span> mistä valo tulee. <span class="nw">$n_2$:</span> minne se on menossa.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 500" role="img" aria-label="Rajakulmassa vedestä tuleva säde taittuu 90 asteen kulmaan eli kulkee pitkin rajapintaa." style="max-width:100%;font-size:40px">
+  <rect x="10" y="230" width="580" height="260" fill="#a9d1f0"/>
+  <line x1="10" y1="230" x2="590" y2="230" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="300" y1="40" x2="300" y2="470" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <path d="M112,395 L300,230" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M210.5,308.5 L204.5,321.5 L197,312.5 Z" fill="#e64980"/>
+  <path d="M300,226 L560,226" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M436,226 L423,232 L423,220 Z" fill="#e64980"/>
+  <path d="M240,282.5 A80,80 0 0,0 300,310" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M300,170 A60,60 0 0,1 360,230" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="220" y="323" width="80" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$\alpha_\text{r}$</div></foreignObject>
+  <foreignObject x="326" y="124" width="100" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$90^\circ$</div></foreignObject>
+  <foreignObject x="40" y="82.5" width="80" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:46px">$n_2$</div></foreignObject>
+  <foreignObject x="480" y="412.5" width="80" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:46px">$n_1$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ennusta" id="ilmasta"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Voiko valo kokonaisheijastua ilmasta veteen?</h2></header><div class="cols c46"><div class="stack"><p>Veden ja ilman rajakulma on <span class="nw">$48{,}8^\circ$.</span> Valo tulee <b>ilmasta veteen</b> <span class="nw">$60^\circ$:n</span> tulokulmassa.</p><p class="f" data-f="v"><b>Ei voi.</b> Säde taittuu normaalia kohti, <span class="nw">$40{,}6^\circ$.</span></p><p class="f" data-f="v">Taittunut säde on olemassa kaikilla tulokulmilla.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 500" role="img" aria-label="Valo tulee ilmasta veteen 60 asteen tulokulmassa." style="max-width:100%;font-size:40px">
+  <rect x="10" y="250" width="580" height="240" fill="#a9d1f0"/>
+  <line x1="10" y1="250" x2="590" y2="250" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="300" y1="50" x2="300" y2="460" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <path d="M101,135 L300,250" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M205.5,195.5 L191.5,194 L197.5,184 Z" fill="#e64980"/>
+  <path d="M230.5,210 A80,80 0 0,1 300,170" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="186" y="113" width="100" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$60^\circ$</div></foreignObject>
+  <g class="f" data-f="v">
+  <path d="M300,250 L446.5,421" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M377,340 L364,334 L373,326 Z" fill="#e64980"/>
+  <path d="M300,250 L430,175" fill="none" stroke="#e64980" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.45"/>
+  <path d="M358.5,318.5 A90,90 0 0,1 300,340" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="425" y="351" width="130" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$40{,}6^\circ$</div></foreignObject>
+  </g>
+  <foreignObject x="469" y="56" width="91" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:40px">$\text{ilma}$</div></foreignObject>
+  <foreignObject x="40" y="426" width="91" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px">$\text{vesi}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Yleinen virhe: rajakulmaa käytetään väärään suuntaan.</p></aside></section>
+<section class="slide k-esim" id="esim1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Esimerkki 1</span><h2>Pysyykö säde ytimessä?</h2></header><div class="cols c46"><div class="stack"><p>Valokuidun ytimen taitekerroin on $1{,}48$ ja kuoren <span class="nw">$1{,}46$.</span></p><p><b>a)</b> Kuinka suuri on rajakulma ytimen ja kuoren rajapinnassa?</p><p><b>b)</b> Säde osuu rajapintaan <span class="nw">$83^\circ$:n</span> tulokulmassa. Pysyykö se ytimessä?</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 50 600 380" role="img" aria-label="Kuidun ytimessä etenevä säde osuu ytimen ja kuoren rajapintaan 83 asteen tulokulmassa." style="max-width:100%;font-size:40px">
+  <rect x="8" y="60" width="584" height="310" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="8" y="180" width="584" height="70" fill="#d0e6fb" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="400" y1="90" x2="400" y2="340" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <path d="M8,228 L400,180" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M210,203.5 L198,211 L196.5,199 Z" fill="#e64980"/>
+  <path d="M400,236 A56,56 0 0,1 344.5,187" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="358" y1="212" x2="300" y2="310" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="185" y="310" width="210" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\alpha = 83^\circ$</div></foreignObject>
+  <foreignObject x="24" y="84" width="380" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px">$\text{kuori } n_2 = 1{,}46$</div></foreignObject>
+  <foreignObject x="24" y="380" width="380" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px">$\text{ydin } n_1 = 1{,}48$</div></foreignObject>
+  <line x1="120" y1="378" x2="120" y2="244" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+</svg></figure></div></div></div></section>
+<section class="slide k-ratk haspen" id="ratk1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Ratkaisu 1</span><h2>Ratkaisu: säde ytimessä</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols "><div class="stack"><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">Valo tulee suuremmasta taitekertoimesta pienempään</p><div class="math f">$$n_1 \sin\alpha_\text{r} = n_2 \sin 90^\circ \;\Rightarrow\; \sin\alpha_\text{r} = \frac{n_2}{n_1}$$</div><div class="math f" data-f="s1">$$\sin\alpha_\text{r} = \frac{1{,}46}{1{,}48} = 0{,}9865, \quad \alpha_\text{r} \approx 80{,}6^\circ$$</div></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f" data-f="s2">Verrataan tulokulmaa rajakulmaan</p><div class="math f" data-f="s2">$$\alpha = 83^\circ &gt; \alpha_\text{r}$$</div></div><div class="ans f"><span class="ans-l">Vastaus</span> <span class="ul2"><span class="nw">$\alpha_\text{r} \approx 80{,}6^\circ$.</span> Säde kokonaisheijastuu ja pysyy ytimessä.</span></div></div><div class="stack side"><figure class="fig f" data-f="s2"><svg class="sfig" viewBox="0 50 600 380" role="img" aria-label="Säde kokonaisheijastuu ytimen ja kuoren rajapinnasta ja pysyy ytimessä." style="max-width:100%;font-size:40px">
+  <rect x="8" y="60" width="584" height="310" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="8" y="180" width="584" height="70" fill="#d0e6fb" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="400" y1="90" x2="400" y2="340" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <path d="M8,228 L400,180" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M210,203.5 L198,211 L196.5,199 Z" fill="#e64980"/>
+  <path d="M400,180 L592,203.5" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M502,192.5 L488.5,197 L490,185 Z" fill="#e64980"/>
+  <path d="M400,236 A56,56 0 0,1 344.5,187" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="358" y1="212" x2="300" y2="310" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="185" y="310" width="210" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\alpha = 83^\circ$</div></foreignObject>
+  <foreignObject x="24" y="84" width="380" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px">$\text{kuori } n_2 = 1{,}46$</div></foreignObject>
+  <foreignObject x="24" y="380" width="380" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px">$\text{ydin } n_1 = 1{,}48$</div></foreignObject>
+  <line x1="120" y1="378" x2="120" y2="244" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+</svg></figure></div></div></div><aside class="notes"><p>Järkevyys: taitekertoimet ovat lähes samat, joten säde taittuisi vain vähän ja rajakulma on lähellä <span class="nw">$90^\circ$:ta.</span></p></aside></section>
+<section class="slide k-muisti haspen" id="valokuitu"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Valokuitu</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p>Hiuksen paksuinen lasikuitu: <b>ydin</b> ja <b>kuori</b>.</p><div class="math f">$$n_\text{ydin} &gt; n_\text{kuori}$$</div><p class="f">Loivasti seinään osuva säde <b>kokonaisheijastuu</b> joka kerta.</p><p class="f">Liian jyrkästi tuleva valo tai jyrkkä mutka: valoa <b>vuotaa</b> kuoreen.</p><p class="f">Kuidussa <b>ei ole peilipintaa</b>.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 515" role="img" aria-label="Valokuidun pituusleikkaus: ydin, sen ympärillä kuori ja uloimpana suojapäällyste. Säde etenee ytimessä kokonaisheijastuen." style="max-width:100%;font-size:38px">
+  <rect x="8" y="80" width="584" height="270" rx="8" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <rect x="8" y="108" width="584" height="214" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
+  <rect x="8" y="170" width="584" height="90" fill="#d0e6fb" stroke="#1f2933" stroke-width="2"/>
+  <path d="M8,213.5 L70,260 L190,170 L310,260 L430,170 L550,260 L592,228.5" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M135,211.5 L128,224 L121,214.5 Z" fill="#e64980"/>
+  <path d="M255,218.5 L241,215.5 L248,206 Z" fill="#e64980"/>
+  <path d="M375,211.5 L368,224 L361,214.5 Z" fill="#e64980"/>
+  <path d="M495,218.5 L481,215.5 L488,206 Z" fill="#e64980"/>
+  <foreignObject x="20" y="13" width="220" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px">$\text{kuori } n_2$</div></foreignObject>
+  <line x1="130" y1="62" x2="130" y2="140" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="360" y="13" width="220" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px">$\text{ydin } n_1$</div></foreignObject>
+  <line x1="490" y1="62" x2="490" y2="200" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="120" y="402" width="360" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px">$\text{suojapäällyste}$</div></foreignObject>
+  <line x1="300" y1="340" x2="300" y2="398" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="90" y="464.5" width="420" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#6b7480">$\text{(ei mittakaavassa)}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ennusta" id="ennuste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Ennusta</span><h2>Ilma vai kuori: milloin valo pysyy ytimessä?</h2></header><div class="stack one"><p>Valo tulee ytimeen ($n_1 = 1{,}48$) <span class="nw">$30^\circ$:n</span> kulmassa akseliin nähden. Ympärillä on ilmaa ($1{,}00$) tai kuorilasia ($1{,}46$).</p><ol class="opts"><li><span class="opt-k">A</span><svg class="sfig" viewBox="0 -34 400 514" role="img" aria-label="Kuitu ilmassa (ylempi) ja kuorilasin ympäröimänä (alempi)." style="max-width:100%;font-size:40px">
+  <rect x="8" y="6" width="384" height="230" fill="none" stroke="#c9c2b2" stroke-width="2"/>
+  <rect x="66" y="96" width="325" height="76" fill="#d0e6fb"/>
+  <line x1="66" y1="96" x2="391" y2="96" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="66" y1="172" x2="391" y2="172" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="66" y1="96" x2="66" y2="172" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="222" y="12" width="160" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:40px">$\text{ilma}$</div></foreignObject>
+  <path d="M16,105 L66,134" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M46,122.5 L32,121 L38,111 Z" fill="#e64980"/>
+  <path d="M66,134 L172,172 L388,210" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M124.5,155 L110.5,156.5 L114.5,145 Z" fill="#e64980"/>
+  <path d="M286,192 L272,195.5 L274,184 Z" fill="#e64980"/>
+  <rect x="8" y="244" width="384" height="230" fill="none" stroke="#c9c2b2" stroke-width="2"/>
+  <rect x="66" y="245" width="325" height="228" fill="#e9e4d8"/>
+  <rect x="66" y="334" width="325" height="76" fill="#d0e6fb"/>
+  <line x1="66" y1="334" x2="391" y2="334" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="66" y1="410" x2="391" y2="410" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="66" y1="334" x2="66" y2="410" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="222" y="250" width="160" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:40px">$\text{kuori}$</div></foreignObject>
+  <path d="M16,343 L66,372" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M46,360.5 L32,359 L38,349 Z" fill="#e64980"/>
+  <path d="M66,372 L172,410 L383.5,334 L390,336.5" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M124.5,393 L110.5,394.5 L114.5,383 Z" fill="#e64980"/>
+  <path d="M283.5,370 L273,380 L269,368.5 Z" fill="#e64980"/>
+</svg></li><li><span class="opt-k">B</span><svg class="sfig" viewBox="0 -34 400 514" role="img" aria-label="Kuitu ilmassa (ylempi) ja kuorilasin ympäröimänä (alempi)." style="max-width:100%;font-size:40px">
+  <rect x="8" y="6" width="384" height="230" fill="none" stroke="#c9c2b2" stroke-width="2"/>
+  <rect x="66" y="96" width="325" height="76" fill="#d0e6fb"/>
+  <line x1="66" y1="96" x2="391" y2="96" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="66" y1="172" x2="391" y2="172" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="66" y1="96" x2="66" y2="172" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="222" y="12" width="160" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:40px">$\text{ilma}$</div></foreignObject>
+  <path d="M16,105 L66,134" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M46,122.5 L32,121 L38,111 Z" fill="#e64980"/>
+  <path d="M66,134 L172,172 L383.5,96 L390,98.5" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M124.5,155 L110.5,156.5 L114.5,145 Z" fill="#e64980"/>
+  <path d="M283.5,132 L273,142 L269,130.5 Z" fill="#e64980"/>
+  <rect x="8" y="244" width="384" height="230" fill="none" stroke="#c9c2b2" stroke-width="2"/>
+  <rect x="66" y="245" width="325" height="228" fill="#e9e4d8"/>
+  <rect x="66" y="334" width="325" height="76" fill="#d0e6fb"/>
+  <line x1="66" y1="334" x2="391" y2="334" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="66" y1="410" x2="391" y2="410" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="66" y1="334" x2="66" y2="410" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="222" y="250" width="160" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:40px">$\text{kuori}$</div></foreignObject>
+  <path d="M16,343 L66,372" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M46,360.5 L32,359 L38,349 Z" fill="#e64980"/>
+  <path d="M66,372 L172,410 L383.5,334 L390,336.5" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M124.5,393 L110.5,394.5 L114.5,383 Z" fill="#e64980"/>
+  <path d="M283.5,370 L273,380 L269,368.5 Z" fill="#e64980"/>
+</svg></li><li data-right="1"><span class="opt-k">C</span><svg class="sfig" viewBox="0 -34 400 514" role="img" aria-label="Kuitu ilmassa (ylempi) ja kuorilasin ympäröimänä (alempi)." style="max-width:100%;font-size:40px">
+  <rect x="8" y="6" width="384" height="230" fill="none" stroke="#c9c2b2" stroke-width="2"/>
+  <rect x="66" y="96" width="325" height="76" fill="#d0e6fb"/>
+  <line x1="66" y1="96" x2="391" y2="96" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="66" y1="172" x2="391" y2="172" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="66" y1="96" x2="66" y2="172" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="222" y="12" width="160" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:40px">$\text{ilma}$</div></foreignObject>
+  <path d="M16,105 L66,134" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M46,122.5 L32,121 L38,111 Z" fill="#e64980"/>
+  <path d="M66,134 L172,172 L383.5,96 L390,98.5" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M124.5,155 L110.5,156.5 L114.5,145 Z" fill="#e64980"/>
+  <path d="M283.5,132 L273,142 L269,130.5 Z" fill="#e64980"/>
+  <rect x="8" y="244" width="384" height="230" fill="none" stroke="#c9c2b2" stroke-width="2"/>
+  <rect x="66" y="245" width="325" height="228" fill="#e9e4d8"/>
+  <rect x="66" y="334" width="325" height="76" fill="#d0e6fb"/>
+  <line x1="66" y1="334" x2="391" y2="334" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="66" y1="410" x2="391" y2="410" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="66" y1="334" x2="66" y2="410" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="222" y="250" width="160" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:40px">$\text{kuori}$</div></foreignObject>
+  <path d="M16,343 L66,372" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M46,360.5 L32,359 L38,349 Z" fill="#e64980"/>
+  <path d="M66,372 L172,410 L349.5,466" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M124.5,393 L110.5,394.5 L114.5,383 Z" fill="#e64980"/>
+  <path d="M266.5,440 L252,441.5 L256,430 Z" fill="#e64980"/>
+</svg></li><li><span class="opt-k">D</span><svg class="sfig" viewBox="0 -34 400 514" role="img" aria-label="Kuitu ilmassa (ylempi) ja kuorilasin ympäröimänä (alempi)." style="max-width:100%;font-size:40px">
+  <rect x="8" y="6" width="384" height="230" fill="none" stroke="#c9c2b2" stroke-width="2"/>
+  <rect x="66" y="96" width="325" height="76" fill="#d0e6fb"/>
+  <line x1="66" y1="96" x2="391" y2="96" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="66" y1="172" x2="391" y2="172" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="66" y1="96" x2="66" y2="172" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="222" y="12" width="160" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:40px">$\text{ilma}$</div></foreignObject>
+  <path d="M16,105 L66,134" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M46,122.5 L32,121 L38,111 Z" fill="#e64980"/>
+  <path d="M66,134 L172,172 L388,210" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M124.5,155 L110.5,156.5 L114.5,145 Z" fill="#e64980"/>
+  <path d="M286,192 L272,195.5 L274,184 Z" fill="#e64980"/>
+  <rect x="8" y="244" width="384" height="230" fill="none" stroke="#c9c2b2" stroke-width="2"/>
+  <rect x="66" y="245" width="325" height="228" fill="#e9e4d8"/>
+  <rect x="66" y="334" width="325" height="76" fill="#d0e6fb"/>
+  <line x1="66" y1="334" x2="391" y2="334" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="66" y1="410" x2="391" y2="410" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="66" y1="334" x2="66" y2="410" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="222" y="250" width="160" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:40px">$\text{kuori}$</div></foreignObject>
+  <path d="M16,343 L66,372" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M46,360.5 L32,359 L38,349 Z" fill="#e64980"/>
+  <path d="M66,372 L172,410 L349.5,466" fill="none" stroke="#e64980" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M124.5,393 L110.5,394.5 L114.5,383 Z" fill="#e64980"/>
+  <path d="M266.5,440 L252,441.5 L256,430 Z" fill="#e64980"/>
+</svg></li></ol><p class="f"><b>C:</b> ilmaa vasten <span class="nw">$\alpha_\text{r} = 42{,}5^\circ$,</span> kuorta vasten <span class="nw">$80{,}6^\circ$.</span> Seinään säde osuu <span class="nw">$70{,}3^\circ$:n</span> kulmassa.</p></div></div><aside class="notes"><p>Jokainen valitsee ja perustelee ennen paljastusta. Testataan seuraavaksi simulaatiolla.</p></aside></section>
+<section class="slide k-kokeile" id="aine"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Kokeile</span><h2><span class="nw">$\theta = 30^\circ$:</span> <span class="nw">$n_2 = 1{,}00$,</span> $1{,}33$ ja <span class="nw">$1{,}46$.</span> Milloin valoa vuotaa?</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="0 0 600 340" role="img" aria-label="Periaatekuva valokuidusta, ei mittakaavassa. Ylhäällä kuitu pituussuunnassa leikattuna: keskellä ydin, jonka taitekerroin on n1, sen ympärillä kuori, jonka taitekerroin n2 on vähän pienempi, ja uloimpana muovinen suojapäällyste. Valonsäde etenee ytimessä siksakkia: se osuu ytimen ja kuoren rajapintaan tulokulmassa, joka on suurempi kuin rajakulma, ja kokonaisheijastuu joka kerta takaisin ytimeen. Alhaalla oikealla sama kuitu poikkileikkauksena: ydin, kuori ja päällyste sisäkkäisinä ympyröinä." style="max-width:100%;font-size:24px">
+  <rect x="24" y="40" width="552" height="160" rx="6" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="24" y="56" width="552" height="128" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
+  <rect x="24" y="100" width="552" height="40" fill="#d0e6fb" stroke="#1f2933" stroke-width="2"/>
+  <path d="M24,120 L79,140 L189,100 L298.5,140 L408.5,100 L518.5,140 L576,119" fill="none" stroke="#e64980" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M139.5,118 L129.5,128 L125.5,117 Z" fill="#e64980"/>
+  <path d="M359.5,118 L349,128 L345,117 Z" fill="#e64980"/>
+  <line x1="408.5" y1="64" x2="408.5" y2="176" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <path d="M408.5,130 A30,30 0 0,1 380.5,110.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <foreignObject x="333.5" y="63.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\alpha$</div></foreignObject>
+  <line x1="356.5" y1="86" x2="388.5" y2="110" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="422.5" y="63.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\alpha > \alpha_\text{r}$</div></foreignObject>
+  <foreignObject x="132" y="147.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{kuori}\ n_2$</div></foreignObject>
+  <line x1="110" y1="136" x2="110" y2="246" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="60" y="247.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{ydin}\ n_1$</div></foreignObject>
+  <line x1="260" y1="192" x2="260" y2="290" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="210" y="291.5" width="183" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{suojapäällyste}$</div></foreignObject>
+  <circle cx="506" cy="270" r="54" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="506" cy="270" r="42" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="506" cy="270" r="14" fill="#d0e6fb" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="506" cy="270" r="4" fill="#e64980"/>
+  <foreignObject x="330" y="255.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$n_1 > n_2$</div></foreignObject>
+</svg></figure><iframe data-src="fy7-12-sim.html" title="$\theta = 30^\circ$: $n_2 = 1{,}00$, $1{,}33$ ja $1{,}46$. Milloin valoa vuotaa?"></iframe></div><aside class="notes"><p>Aseta <span class="nw">$\theta = 30^\circ$.</span> Muuta <span class="nw">$n_2$:</span> $1{,}00$ (ilma), $1{,}33$ (vesi), $1{,}46$ (kuorilasi). Milloin valoa alkaa vuotaa?</p></aside></section>
+<section class="slide k-muisti k-teoria" id="kulkuaika"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Teoria</span><h2>Valopulssin kulkuaika</h2></header><div class="cols c46"><div class="stack"><p>Aineessa valo etenee nopeudella <span class="nw">$v = c : n$.</span></p><div class="math key f">$$t = \frac{s}{v} = \frac{ns}{c}$$</div><dl class="sym long f"><div><dt>$s$</dt><dd>kuidun pituus</dd></div><div><dt>$n$</dt><dd>taitekerroin</dd></div><div><dt>$c$</dt><dd>$3{,}00 \cdot 10^8\,\text{m/s}$</dd></div></dl><p class="f">Kaava koskee akselin suuntaista sädettä. Siksakkia kulkeva tulee hieman myöhemmin.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 50 600 350" role="img" aria-label="Valopulssi etenee kuidun akselin suuntaisesti matkan s nopeudella v." style="max-width:100%;font-size:44px">
+  <rect x="8" y="140" width="584" height="130" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
+  <rect x="8" y="180" width="584" height="50" fill="#d0e6fb" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="200" cy="205" r="34" fill="#e6498033"/>
+  <circle cx="200" cy="205" r="18" fill="#e64980"/>
+  <line x1="226" y1="205" x2="357" y2="205" stroke="#e64980" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M380,205 L356,216 L356,194 Z" fill="#e64980" stroke-linejoin="round"/>
+  <foreignObject x="153" y="62.5" width="300" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$v = c : n$</div></foreignObject>
+  <line x1="40" y1="300" x2="40" y2="340" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="560" y1="300" x2="560" y2="340" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="40" y1="320" x2="560" y2="320" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="270" y="337" width="60" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:48px">$s$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Valona käytetään yleensä infrapunavaloa (noin $1550\,\text{nm}$), jota kuidun lasi vaimentaa vähiten.</p></aside></section>
+<section class="slide k-esim" id="esim2"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Esimerkki 2</span><h2>Kuitu rakennusten välillä</h2></header><div class="cols c46"><div class="stack"><p>Kahden rakennuksen välinen valokuitu on $18{,}0\,\text{km}$ pitkä. Ytimen taitekerroin on <span class="nw">$1{,}48$.</span></p><p><b>a)</b> Mikä on valon nopeus kuidussa?</p><p><b>b)</b> Kauanko akselin suuntaisesti kulkeva pulssi on matkalla?</p></div><div class="stack side"><figure class="fig photo credited"><img src="../pics/fy7/optical-fibres.webp" alt="Kiepille kierretty valokaapeli, jonka kummastakin päästä loistaa punaista valoa."><figcaption>Kuva: Hustvedt, CC BY-SA 3.0</figcaption></figure></div></div></div></section>
+<section class="slide k-ratk" id="ratk2"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Ratkaisu 2</span><h2>Ratkaisu: kuitu rakennusten välillä</h2></header><div class="cols c64"><div class="stack"><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">Nopeus aineessa</p><div class="math f">$$v = \frac{c}{n} = \frac{3{,}00 \cdot 10^8\,\text{m/s}}{1{,}48} \approx 2{,}03 \cdot 10^8\,\text{m/s}$$</div></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f" data-f="s2">Tasaisella nopeudella $t = s : v$</p><div class="math f" data-f="s2">$$t = \frac{ns}{c} = \frac{1{,}48 \cdot 18\,000\,\text{m}}{3{,}00 \cdot 10^8\,\text{m/s}}$$</div><div class="math f" data-f="s3">$$t = 88{,}8 \cdot 10^{-6}\,\text{s} = 88{,}8\,\mu\text{s}$$</div></div><div class="ans f"><span class="ans-l">Vastaus</span> <span class="ul2">$v \approx 2{,}03 \cdot 10^8\,\text{m/s}$ ja $t \approx 88{,}8\,\mu\text{s}$</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 70 600 350" role="img" aria-label="Kahden rakennuksen välillä kulkee 18,0 kilometrin pituinen valokuitu, jonka ytimen taitekerroin on 1,48." style="max-width:100%;font-size:44px">
+  <rect x="20" y="120" width="120" height="180" fill="#ffc078" stroke="#1f2933" stroke-width="3"/>
+  <rect x="40" y="140" width="28" height="26" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <rect x="92" y="140" width="28" height="26" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <rect x="40" y="188" width="28" height="26" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <rect x="92" y="188" width="28" height="26" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <rect x="40" y="236" width="28" height="26" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <rect x="92" y="236" width="28" height="26" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <rect x="460" y="80" width="120" height="220" fill="#ffc078" stroke="#1f2933" stroke-width="3"/>
+  <rect x="480" y="100" width="28" height="26" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <rect x="532" y="100" width="28" height="26" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <rect x="480" y="148" width="28" height="26" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <rect x="532" y="148" width="28" height="26" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <rect x="480" y="196" width="28" height="26" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <rect x="532" y="196" width="28" height="26" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <line x1="140" y1="270" x2="460" y2="270" stroke="#6c757d" stroke-width="14" stroke-linecap="butt"/>
+  <line x1="140" y1="270" x2="460" y2="270" stroke="#e64980" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="8" y1="300" x2="592" y2="300" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="140" y1="325" x2="140" y2="355" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="460" y1="325" x2="460" y2="355" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="140" y1="340" x2="460" y2="340" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="150" y="360.5" width="300" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$s = 18{,}0\,\text{km}$</div></foreignObject>
+  <foreignObject x="160" y="122.5" width="280" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$n = 1{,}48$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Järkevyys: valo kulkee lasissa noin $200\,\text{km}$ millisekunnissa, joten <span class="nw">$18{,}0\,\text{km}$:iin</span> kuluu alle $0{,}1$ millisekuntia.</p></aside></section>
+<section class="slide k-tilanne" id="timantti"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Tilanne</span><h2>Miksi timantti säihkyy?</h2></header><div class="cols c46"><div class="stack"><p>Sama hionta, sama säde, eri aine.</p><p class="f"><b>Timantti</b> ($n = 2{,}42$): pieni rajakulma. Valo kokonaisheijastuu ja palaa ylös.</p><p class="f"><b>Lasi</b> ($n = 1{,}50$): tulokulma <span class="nw">$38^\circ &lt; \alpha_\text{r}$.</span> Suurin osa valosta taittuu ulos alapuolelta.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 380" role="img" aria-label="Sama pystysäde timantissa ja lasikivessä: timantissa se kokonaisheijastuu takaisin ylös, lasissa se taittuu ulos alapuolelta." style="max-width:100%;font-size:36px">
+  <path d="M88,60 L212,60 L276,102 L276,110 L150,208.5 L24,110 L24,102 Z" fill="#d0e6fb" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="24" y1="110" x2="276" y2="110" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="142" y1="156.5" x2="91.5" y2="221.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <path d="M120,155 A30,30 0 0,1 138.5,161.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M120,20 L120,60 L120,185 L208,163 L249.5,85" fill="none" stroke="#e64980" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M120,46 L114,33 L126,33 Z" fill="#e64980"/>
+  <path d="M170,172.5 L158.5,181.5 L156,170 Z" fill="#e64980"/>
+  <path d="M249.5,85 L269.5,32.5" fill="none" stroke="#e64980" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M261.5,53 L262.5,67 L251.5,63 Z" fill="#e64980"/>
+  <path d="M388,60 L512,60 L576,102 L576,110 L450,208.5 L324,110 L324,102 Z" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="324" y1="110" x2="576" y2="110" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="442" y1="156.5" x2="391.5" y2="221.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <path d="M420,155 A30,30 0 0,1 438.5,161.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M420,20 L420,60 L420,185" fill="none" stroke="#e64980" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M420,46 L414,33 L426,33 Z" fill="#e64980"/>
+  <path d="M420,185 L447.5,234" fill="none" stroke="#e64980" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M436.5,214.5 L425,206 L435.5,200.5 Z" fill="#e64980"/>
+  <path d="M420,185 L468.5,173" fill="none" stroke="#e64980" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.45"/>
+  <line x1="300" y1="20" x2="300" y2="370" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <foreignObject x="30" y="278.5" width="240" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{timantti}$</div></foreignObject>
+  <foreignObject x="20" y="328.5" width="260" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\alpha_\text{r} = 24{,}4^\circ$</div></foreignObject>
+  <foreignObject x="330" y="278.5" width="240" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{lasi}$</div></foreignObject>
+  <foreignObject x="320" y="328.5" width="260" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\alpha_\text{r} = 41{,}8^\circ$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ennusta" id="kuori"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Miksi kuidussa on kuori?</h2></header><div class="cols c46"><div class="stack"><p>Paljas lasi pitää valon sisällään ilmassa vielä jyrkemmässäkin kulmassa. Miksi ydin silti päällystetään?</p><p class="f">Pintaan tarttuva vesi, rasva tai toinen kuitu muuttaa rajapintaa, ja kosketuskohdasta <b>vuotaa valoa</b>.</p><p class="f">Kuori pitää heijastavan rajapinnan <b>puhtaana</b> kuidun sisällä.</p></div><div class="stack side"><figure class="fig photo credited"><img src="../pics/fy7/tir-wine-glass.webp" alt="Vihreä lasersäde kulkee viinilasin jalassa ja pohjassa."><figcaption>Kuva: Keerthi, CC BY 4.0</figcaption></figure></div></div></div><aside class="notes"><p>Kuvassa säde kokonaisheijastuu lasin pinnasta takaisin lasiin. Palaa alun kysymykseen merikaapelista.</p></aside></section>
+</main></div></div>
+<noscript><p>Simulaatiot ja kaavat vaativat JavaScriptin.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+</body></html>

@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | Thermal balance during a change of state (lesson slides)</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+<section class="slide dark k-title" id="otsikko"><div class="title-grid"><div><p class="eyebrow">FY3 · chapter 14</p><h1>Thermal balance during a change of state</h1><ul class="keys"><li>Thermal equilibrium and <b>conservation of energy</b></li><li>The <b>specific latent heat of fusion</b> of ice</li><li>Does <b>all</b> the ice melt?</li></ul><p class="penline"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg><span>= write it down</span></p></div><figure class="fig"><svg style="--ar:1.2913" class="sfig" viewBox="395 50 665 515" role="img" aria-label="Illustration: a tall glass of a cold drink stands on a table, with ice cubes and a straw floating in it. Water droplets have condensed on the outside of the glass, and a box of ice cubes stands next to the glass." class="fig-hero" style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy314h-wall-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f6f1e6"/></linearGradient><linearGradient id="fy314h-drink-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d0e6fb"/><stop offset="1" stop-color="#a9d1f0"/></linearGradient></defs>
+  
+  
+  <rect x="0" y="520" width="1200" height="80" fill="#c9c2b2"/>
+  <line x1="0" y1="520" x2="1200" y2="520" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <g transform="matrix(1.2 0 0 1.2 -180 -46)">
+  <path d="M500,110 L520,460 Q522,474 536,474 H664 Q678,474 680,460 L700,110 Z" fill="#eef5f9" stroke-linejoin="round"/>
+  <path d="M506,190 L521,458 Q523,470 536,470 H664 Q677,470 679,458 L694,190 Z" fill="url(#fy314h-drink-k1)" stroke-linejoin="round"/>
+  <path d="M640,60 L600,440" fill="none" stroke="#1971c2" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="540" y="170" width="52" height="46" rx="8" transform="rotate(-12 566 193)" fill="#a5d8ff" fill-opacity="0.9" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="600" y="184" width="52" height="46" rx="8" transform="rotate(10 626 207)" fill="#a5d8ff" fill-opacity="0.9" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="560" y="240" width="52" height="46" rx="8" transform="rotate(24 586 263)" fill="#a5d8ff" fill-opacity="0.9" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="628" y="250" width="52" height="46" rx="8" transform="rotate(-8 654 273)" fill="#a5d8ff" fill-opacity="0.9" stroke="#4f8fbf" stroke-width="2.5"/>
+  <path d="M506,190 Q560,182 600,190 T694,190" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M500,110 L520,460 Q522,474 536,474 H664 Q678,474 680,460 L700,110" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="522" cy="290.5" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="539.5" cy="443.5" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="531.5" cy="258.5" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="654.5" cy="265.5" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="547" cy="214" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="545" cy="226.5" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="631.5" cy="350.5" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="676" cy="419.5" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="630" cy="343" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="683.5" cy="228.5" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="665.5" cy="357" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="605" cy="266" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="674" cy="328.5" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="604.5" cy="240" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="568.5" cy="261.5" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="632.5" cy="366" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <rect x="760" y="430" width="260" height="40" rx="6" fill="#d0e6fb" stroke="#1f2933" stroke-width="3"/>
+  <rect x="776" y="420" width="42" height="30" rx="5" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2"/>
+  <rect x="832" y="420" width="42" height="30" rx="5" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2"/>
+  <rect x="888" y="420" width="42" height="30" rx="5" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2"/>
+  <rect x="944" y="420" width="42" height="30" rx="5" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2"/>
+  <path d="M430,200 c-14,30 14,60 0,90 s14,60 0,90" fill="none" stroke="#d0e6fb" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M730,200 c-14,30 14,60 0,90 s14,60 0,90" fill="none" stroke="#d0e6fb" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg></figure></div><aside class="notes"><p>Ask: why does an ice cube cool a drink so effectively?</p></aside></section>
+<section class="slide k-ennusta" id="ennuste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Predict</span><h2>Does all the ice melt?</h2></header><div class="stack one"><p>$0.10\,\text{kg}$ of ice ($0\,{}^\circ\text{C}$) is dropped into an insulated container holding $0.30\,\text{kg}$ of water ($20\,{}^\circ\text{C}$). What is the end state?</p><ol class="opts"><li><span class="opt-k">A</span><svg class="sfig" viewBox="0 0 300 330" role="img" aria-label="Option: the glass in the final state, ice or not, and the temperature." style="max-width:100%;font-size:40px">
+  <path d="M55.0,20 H245.0 L224.10000000000002,250 H75.89999999999999 Z" fill="#eef5f9" stroke-linejoin="round"/>
+  <path d="M61.269999999999996,89.00000000000001 H238.73000000000002 L224.10000000000002,250 H75.89999999999999 Z" fill="#a9d1f0" stroke-linejoin="round"/>
+  <path d="M55.0,20 L75.89999999999999,250 H224.10000000000002 L245.0,20" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <foreignObject x="5" y="270" width="290" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$15\,{}^\circ\text{C}$</div></foreignObject>
+</svg></li><li><span class="opt-k">B</span><svg class="sfig" viewBox="0 0 300 330" role="img" aria-label="Option: the glass in the final state, ice or not, and the temperature." style="max-width:100%;font-size:40px">
+  <path d="M55.0,20 H245.0 L224.10000000000002,250 H75.89999999999999 Z" fill="#eef5f9" stroke-linejoin="round"/>
+  <path d="M61.269999999999996,89.00000000000001 H238.73000000000002 L224.10000000000002,250 H75.89999999999999 Z" fill="#a9d1f0" stroke-linejoin="round"/>
+  <path d="M55.0,20 L75.89999999999999,250 H224.10000000000002 L245.0,20" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <foreignObject x="5" y="253" width="290" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$\text{above }0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="1" y="294.5" width="298" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{but below }15\,{}^\circ\text{C}$</div></foreignObject>
+</svg></li><li data-right="1"><span class="opt-k">C</span><svg class="sfig" viewBox="0 0 300 330" role="img" aria-label="Option: the glass in the final state, ice or not, and the temperature." style="max-width:100%;font-size:40px">
+  <path d="M55.0,20 H245.0 L224.10000000000002,250 H75.89999999999999 Z" fill="#eef5f9" stroke-linejoin="round"/>
+  <path d="M61.269999999999996,89.00000000000001 H238.73000000000002 L224.10000000000002,250 H75.89999999999999 Z" fill="#a9d1f0" stroke-linejoin="round"/>
+  <rect x="110" y="79" width="34" height="34" rx="6.12" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M116.8,94.30000000000001 V85.80000000000001 H125.3" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="158" y="75" width="32" height="32" rx="5.76" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M164.4,89.40000000000002 V81.40000000000002 H172.4" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M55.0,20 L75.89999999999999,250 H224.10000000000002 L245.0,20" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <foreignObject x="5" y="270" width="290" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$0\,{}^\circ\text{C}$</div></foreignObject>
+</svg></li><li><span class="opt-k">D</span><svg class="sfig" viewBox="0 0 300 330" role="img" aria-label="Option: the glass in the final state, ice or not, and the temperature." style="max-width:100%;font-size:40px">
+  <path d="M55.0,20 H245.0 L224.10000000000002,250 H75.89999999999999 Z" fill="#eef5f9" stroke-linejoin="round"/>
+  <path d="M61.269999999999996,89.00000000000001 H238.73000000000002 L224.10000000000002,250 H75.89999999999999 Z" fill="#a9d1f0" stroke-linejoin="round"/>
+  <rect x="88" y="71" width="46" height="46" rx="8.28" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M97.2,91.70000000000002 V80.20000000000002 H108.7" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="138" y="81" width="46" height="46" rx="8.28" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M147.2,101.70000000000002 V90.20000000000002 H158.7" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="180" y="67" width="42" height="42" rx="7.56" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M188.4,85.90000000000002 V75.40000000000002 H198.9" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M55.0,20 L75.89999999999999,250 H224.10000000000002 L245.0,20" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <foreignObject x="5" y="270" width="290" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$\text{below }0\,{}^\circ\text{C}$</div></foreignObject>
+</svg></li></ol><p class="f"><b>C:</b> some ice is left. We will justify this shortly by calculation.</p></div></div><aside class="notes"><p>Everyone chooses and justifies before the reveal. We return to the values later.</p></aside></section>
+<section class="slide k-ennusta" id="jaa-vai-vesi"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>Which cools a drink more?</h2></header><div class="cols c46"><div class="stack"><p>Ice or the same amount of water at $0$ degrees? Why?</p><p class="f"><b>Ice.</b> Melting takes $334\,\text{kJ}$ of energy per kilogram, and the temperature does not change.</p><p class="f">The same energy would raise the temperature of a kilogram of water by almost <span class="nw">$80\,\text{K}$.</span></p><p class="f">Water at $0$ degrees takes in heat only as it warms up.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="20 15 580 470" role="img" aria-label="Two identical glasses of juice: ice at zero degrees is added to one, the same amount of water at zero degrees to the other." style="max-width:100%;font-size:38px">
+  <path d="M50.0,170 H250.0 L228.0,420 H72.0 Z" fill="#eef5f9" stroke-linejoin="round"/>
+  <path d="M59.900000000000006,282.5 H240.1 L228.0,420 H72.0 Z" fill="#ffc078" stroke-linejoin="round"/>
+  <path d="M50.0,170 L72.0,420 H228.0 L250.0,170" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M350.0,170 H550.0 L528.0,420 H372.0 Z" fill="#eef5f9" stroke-linejoin="round"/>
+  <path d="M359.9,282.5 H540.1 L528.0,420 H372.0 Z" fill="#ffc078" stroke-linejoin="round"/>
+  <path d="M350.0,170 L372.0,420 H528.0 L550.0,170" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="100" y="60" width="58" height="58" rx="10.44" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M111.6,86.1 V71.6 H126.1" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="170" y="40" width="58" height="58" rx="10.44" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M181.6,66.1 V51.6 H196.1" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="160" y1="120" x2="160" y2="201" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M160,220 L151,200 L169,200 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <path d="M462,92 Q448,120 450,286" fill="none" stroke="#2f74b5" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M462,92 L545,35 L580,88 L497,145 Z" fill="#eef5f9" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M462,92 L520,95 L551,108 L497,145 Z" fill="#a9d1f0" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="20" y="432" width="260" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px">$\text{ice }0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="320" y="432" width="260" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px">$\text{water }0\,{}^\circ\text{C}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Recap from the chapter on changes of state: where does the energy go in melting?</p></aside></section>
+<section class="slide k-muisti haspen" id="tasapaino"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Thermal equilibrium</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p><b>Thermal equilibrium:</b> the temperatures are equal, and heat is no longer transferred.</p><p class="f">Energy is conserved. <b>In an insulated container:</b></p><div class="math key f">$$Q_\text{released} = Q_\text{absorbed}$$</div><p class="f"><b>Specific latent heat of fusion</b> <span class="nw">$s$:</span> the energy needed to melt a substance per unit mass, <span class="nw">$Q = sm$.</span> For water <span class="nw">$s = 334\,\text{kJ/kg}$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="45 45 510 450" role="img" aria-label="An insulated container with warm water and ice: heat Q is transferred from the water to the ice." style="max-width:100%;font-size:40px">
+  <rect x="70" y="70" width="460" height="360" rx="34" fill="#c4ccd4" stroke="#1f2933" stroke-width="5"/>
+  <rect x="105" y="70" width="390" height="325" rx="16" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
+  <rect x="108" y="190" width="384" height="202" rx="12" fill="#ffc078"/>
+  <line x1="108" y1="190" x2="492" y2="190" stroke="#e8590c" stroke-width="5" stroke-linecap="butt"/>
+  <rect x="320" y="160" width="90" height="90" rx="16.2" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M338.0,200.5 V178.0 H360.5" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="400" y="205" width="66" height="66" rx="11.88" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M413.2,234.7 V218.2 H429.7" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M181,314 L273.5,275 L279.5,289.5 L308,244 L255.5,232.5 L261.5,247 L169,286 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="185" y="204.5" width="60" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$Q$</div></foreignObject>
+  <foreignObject x="165" y="333.5" width="270" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{warm water}$</div></foreignObject>
+  <foreignObject x="335" y="107" width="100" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px">$\text{ice}$</div></foreignObject>
+  <foreignObject x="140" y="442" width="320" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px">$\text{insulated container}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-tilanne" id="vaiheet"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Consider</span><h2>Where does the heat taken in by the ice go?</h2></header><div class="cols c46"><div class="stack"><p><b>1.</b> The ice warms to <span class="nw">$0\,{}^\circ\text{C}$.</span></p><p class="f" data-f="melt"><b>2.</b> The ice melts. The temperature stays constant.</p><p class="f" data-f="warm"><b>3.</b> The meltwater warms to the final temperature <span class="nw">$T$.</span></p><p class="f">Stage 3 happens only if <b>all</b> the ice melts.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="-12 10 612 485" role="img" aria-label="Schematic: the temperature of ice as a function of the heat transferred. The ice warms to zero degrees, melts at constant temperature and the meltwater warms." style="max-width:100%;font-size:36px">
+  <line x1="80" y1="440" x2="80" y2="47" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M80,30 L88,48 L72,48 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="80" y1="440" x2="573" y2="440" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M590,440 L572,448 L572,432 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="100" y="16" width="40" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px">$T$</div></foreignObject>
+  <foreignObject x="540" y="446" width="50" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$Q$</div></foreignObject>
+  <line x1="80" y1="270" x2="560" y2="270" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="8 7"/>
+  <foreignObject x="-12" y="251" width="80" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:32px">$0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="8" y="368.5" width="60" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$T_\text{i}$</div></foreignObject>
+  <foreignObject x="18" y="128.5" width="50" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$T$</div></foreignObject>
+  <line x1="80" y1="390" x2="160" y2="270" stroke="#1971c2" stroke-width="8" stroke-linecap="butt"/>
+  <line x1="160" y1="270" x2="440" y2="270" stroke="#4f8fbf" stroke-width="8" stroke-linecap="butt"/>
+  <line x1="440" y1="270" x2="540" y2="150" stroke="#e8590c" stroke-width="8" stroke-linecap="butt"/>
+  <line x1="80" y1="150" x2="540" y2="150" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="4 8"/>
+  <circle cx="80" cy="390" r="8" fill="#1f2933"/>
+  <circle cx="160" cy="270" r="8" fill="#1f2933"/>
+  <circle cx="440" cy="270" r="8" fill="#1f2933"/>
+  <circle cx="540" cy="150" r="8" fill="#1f2933"/>
+  <foreignObject x="150" y="344.5" width="260" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{ice warms}$</div></foreignObject>
+  <g class="f" data-f="melt">
+  <foreignObject x="180" y="213.5" width="240" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{ice melts}$</div></foreignObject>
+  </g><g class="f" data-f="warm">
+  <foreignObject x="180" y="79.5" width="370" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:34px">$\text{meltwater warms}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div><aside class="notes"><p>Schematic diagram: the lengths of the bars are not to scale. Ask for each stage: which formula?</p></aside></section>
+<section class="slide k-muisti haspen" id="kaava"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Thermal equilibrium and melting</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><p><b>An insulated container</b>, ice initially at <span class="nw">$T_\text{i} \le 0\,{}^\circ\text{C}$:</span></p><p>The water cools to <span class="nw">$0\,{}^\circ\text{C}$;</span> the ice warms to $0\,{}^\circ\text{C}$ and melts:</p><div class="math">$$Q_\text{w} = c_\text{w} m_\text{w} \Delta T_\text{w}$$</div><div class="math">$$Q_\text{i} = c_\text{i} m_\text{i} \Delta T_\text{i} + s m_\text{i}$$</div><p class="f" data-f="T">If all the ice melts:</p><div class="math key f" data-f="T">$$T = \frac{Q_\text{w} - Q_\text{i}}{c_\text{w} (m_\text{w} + m_\text{i})}$$</div><p class="f">$c_\text{w} = 4190$ and <span class="nw">$c_\text{i} = 2100\,\text{J/(kg}\cdot\text{K)}$;</span> w = water, i = ice</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="30 20 540 440" role="img" aria-label="Schematic: the heat given out by the water as one bar and the heat needed by the ice in two parts, warming and melting." style="max-width:100%;font-size:40px">
+  <line x1="40" y1="390" x2="560" y2="390" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <rect x="90" y="110" width="150" height="280" fill="#ffc078" stroke="#1f2933" stroke-width="4"/>
+  <rect x="360" y="300" width="150" height="90" fill="#d0e6fb" stroke="#1f2933" stroke-width="4"/>
+  <rect x="360" y="110" width="150" height="190" fill="#a5d8ff" stroke="#1f2933" stroke-width="4"/>
+  <foreignObject x="110" y="222.5" width="110" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$Q_\text{w}$</div></foreignObject>
+  <foreignObject x="370" y="178.5" width="130" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$s\,m_\text{i}$</div></foreignObject>
+  <foreignObject x="365" y="321" width="140" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$Q_\text{i,warm}$</div></foreignObject>
+  <foreignObject x="30" y="408.5" width="270" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{water gives out}$</div></foreignObject>
+  <foreignObject x="300" y="408.5" width="270" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{ice needs}$</div></foreignObject>
+  <foreignObject x="50" y="33.5" width="500" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$Q_\text{w} = Q_\text{i}\text{: ice just melts}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>$\Delta T_\text{w}$ is the fall in the temperature of the water to $0$ degrees and $\Delta T_\text{i}$ the rise in the temperature of the ice to $0$ degrees. In the picture, $Q_\text{i,warm} = c_\text{i} m_\text{i} \Delta T_\text{i}$ is the heat needed to warm the ice. Letters: $m$ mass, $c$ specific heat capacity, $s$ specific latent heat of fusion.</p></aside></section>
+<section class="slide k-muisti haspen" id="saanto"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Compare the quantities of heat first</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><p>$Q_\text{i,warm} = c_\text{i} m_\text{i} \Delta T_\text{i}$ is the warming of the ice to <span class="nw">$0\,{}^\circ\text{C}$.</span></p><p class="f"><span class="nw">$Q_\text{w} &gt; Q_\text{i}$:</span> <b>all the ice melts</b>, <span class="nw">$T &gt; 0\,{}^\circ\text{C}$.</span></p><p class="f"><span class="nw">$Q_\text{i,warm} \le Q_\text{w} \le Q_\text{i}$:</span> <span class="nw">$T = 0\,{}^\circ\text{C}$.</span> Some ice may be left (at the upper limit it only just melts).</p><p class="f"><span class="nw">$Q_\text{w} &lt; Q_\text{i,warm}$:</span> water <b>freezes</b>. If some water is left, <span class="nw">$T = 0\,{}^\circ\text{C}$;</span> if it all freezes, <span class="nw">$T &lt; 0\,{}^\circ\text{C}$.</span></p><p class="f">If ice and water are present together in <b>equilibrium</b> (at normal pressure), <span class="nw">$T = 0\,{}^\circ\text{C}$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="10 15 450 630" role="img" aria-label="Three final states according to the heat given out by the water: only warm water, ice and water at zero degrees, or part of the water has frozen." style="max-width:100%;font-size:38px">
+  <path d="M20.0,25 H160.0 L144.6,195 H35.4 Z" fill="#eef5f9" stroke-linejoin="round"/>
+  <path d="M24.620000000000005,76.0 H155.38 L144.6,195 H35.4 Z" fill="#a9d1f0" stroke-linejoin="round"/>
+  <path d="M20.0,25 L35.4,195 H144.6 L160.0,25" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <foreignObject x="190" y="60" width="260" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px">$T > 0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="190" y="116.5" width="270" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$\text{only water}$</div></foreignObject>
+  <path d="M20.0,235 H160.0 L144.6,405 H35.4 Z" fill="#eef5f9" stroke-linejoin="round"/>
+  <path d="M24.620000000000005,286.0 H155.38 L144.6,405 H35.4 Z" fill="#a9d1f0" stroke-linejoin="round"/>
+  <rect x="50" y="274" width="38" height="38" rx="6.84" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M57.6,291.1 V281.6 H67.1" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="98" y="278" width="36" height="36" rx="6.48" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M105.2,294.2 V285.2 H114.2" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M20.0,235 L35.4,405 H144.6 L160.0,235" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <foreignObject x="190" y="270" width="260" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px">$T = 0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="190" y="326.5" width="270" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$\text{ice and water}$</div></foreignObject>
+  <path d="M20.0,445 H160.0 L144.6,615 H35.4 Z" fill="#eef5f9" stroke-linejoin="round"/>
+  <path d="M24.620000000000005,496.0 H155.38 L144.6,615 H35.4 Z" fill="#a9d1f0" stroke-linejoin="round"/>
+  <rect x="42" y="482" width="46" height="46" rx="8.28" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M51.2,502.7 V491.2 H62.7" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="90" y="486" width="48" height="48" rx="8.64" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M99.6,507.6 V495.6 H111.6" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="60" y="530" width="48" height="48" rx="8.64" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M69.6,551.6 V539.6 H81.6" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="104" y="534" width="34" height="34" rx="6.12" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M110.8,549.3 V540.8 H119.3" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M20.0,445 L35.4,615 H144.6 L160.0,445" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <foreignObject x="190" y="480" width="260" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px">$T = 0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="190" y="536.5" width="270" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$\text{some water}$</div></foreignObject>
+  <foreignObject x="190" y="578.5" width="270" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$\text{freezes}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>If all the water freezes, only ice is left at the end, at a temperature below zero.</p></aside></section>
+<section class="slide k-ennusta" id="keskiarvo"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>Why is the answer $15\,{}^\circ\text{C}$ wrong?</h2></header><div class="cols c46"><div class="stack"><p>Someone calculates this for the prediction situation:</p><div class="math">$$T = \frac{0.30 \cdot 20\,{}^\circ\text{C}}{0.40} = 15\,{}^\circ\text{C}$$</div><p class="f">The calculation treats the ice like cold water: <b>the latent heat was forgotten</b>.</p><p class="f" data-f="c">Melting would need more than the water can give out, so <span class="nw">$T = 0\,{}^\circ\text{C}$.</span></p></div><div class="stack side"><figure class="fig f" data-f="c"><svg class="sfig" viewBox="30 50 540 410" role="img" aria-label="Bar chart to scale: the water can give out 25.1 kJ, but melting all the ice would require 33.4 kJ." style="max-width:100%;font-size:38px">
+  <line x1="40" y1="390" x2="560" y2="390" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <rect x="90" y="176.5" width="150" height="213.5" fill="#ffc078" stroke="#1f2933" stroke-width="4"/>
+  <foreignObject x="55" y="117.5" width="220" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$25.1\,\text{kJ}$</div></foreignObject>
+  <foreignObject x="30" y="408.5" width="270" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{water gives out}$</div></foreignObject>
+  <rect x="360" y="106" width="150" height="284" fill="#a5d8ff" stroke="#1f2933" stroke-width="4"/>
+  <foreignObject x="325" y="47" width="220" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$33.4\,\text{kJ}$</div></foreignObject>
+  <foreignObject x="300" y="408.5" width="270" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{melting needs}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Ask first: what has the calculation assumed about the ice?</p></aside></section>
+<section class="slide k-esim" id="esim"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Example</span><h2>Does all the ice melt?</h2></header><div class="cols c64"><div class="stack"><p>A calorimeter contains $0.250\,\text{kg}$ of water at <span class="nw">$24.0\,{}^\circ\text{C}$.</span> $0.040\,\text{kg}$ of ice at $-8.0\,{}^\circ\text{C}$ is dropped into the water. The calorimeter and the surroundings take in no heat.</p><p><b>a)</b> Does all the ice melt?</p><p><b>b)</b> What is the temperature at thermal equilibrium?</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="50 40 540 460" role="img" aria-label="A calorimeter: 0.250 kg of water at 24.0 °C, into which 0.040 kg of ice at −8.0 °C is dropped." style="max-width:100%;font-size:38px">
+  <rect x="70" y="190" width="300" height="290" rx="26" fill="#c4ccd4" stroke="#1f2933" stroke-width="5"/>
+  <rect x="98" y="190" width="244" height="262" rx="12" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
+  <rect x="101" y="270" width="238" height="179" rx="10" fill="#ffc078"/>
+  <line x1="101" y1="270" x2="339" y2="270" stroke="#e8590c" stroke-width="5" stroke-linecap="butt"/>
+  <rect x="180" y="60" width="80" height="80" rx="14.4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M196.0,96.0 V76.0 H216.0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="220" y1="155" x2="220" y2="226" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M220,245 L211,225 L229,225 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="285" y="47" width="230" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:38px">$0.040\,\text{kg}$</div></foreignObject>
+  <foreignObject x="285" y="102" width="230" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:38px">$-8.0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="390" y="297" width="210" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:38px">$0.250\,\text{kg}$</div></foreignObject>
+  <foreignObject x="390" y="352" width="210" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:38px">$24.0\,{}^\circ\text{C}$</div></foreignObject>
+  <line x1="382" y1="345" x2="325" y2="345" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+</svg></figure></div></div></div></section>
+<section class="slide k-ratk haspen" id="ratk"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Solution</span><h2>Solution: does all the ice melt?</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c73"><div class="stack"><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">Compare the quantities of heat</p><div class="math f" data-f="a1">$$Q_\text{w} = c_\text{w} m_\text{w} \Delta T_\text{w} = 4.19\,\tfrac{\text{kJ}}{\text{kg}\cdot\text{K}} \cdot 0.250\,\text{kg} \cdot 24.0\,\text{K} \approx 25.1\,\text{kJ}$$</div><div class="math f" data-f="a2">$$\begin{aligned} Q_\text{i} &amp;= c_\text{i} m_\text{i} \Delta T_\text{i} + s m_\text{i} \\ &amp;= 2.10\,\tfrac{\text{kJ}}{\text{kg}\cdot\text{K}} \cdot 0.040\,\text{kg} \cdot 8.0\,\text{K} + 334\,\tfrac{\text{kJ}}{\text{kg}} \cdot 0.040\,\text{kg} \\ &amp;\approx 0.67\,\text{kJ} + 13.36\,\text{kJ} = 14.03\,\text{kJ} \end{aligned}$$</div><p class="f" data-f="a2"><span class="nw">$Q_\text{w} &gt; Q_\text{i}$:</span> all the ice melts.</p></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f" data-f="b1">Energy is conserved</p><div class="math f" data-f="b1">$$c_\text{w} m_\text{w} (T_\text{w} - T) = Q_\text{i} + c_\text{w} m_\text{i} T$$</div><div class="math f" data-f="b3">$$T = \frac{Q_\text{w} - Q_\text{i}}{c_\text{w} (m_\text{w} + m_\text{i})} = \frac{ 25.14\,\text{kJ} - 14.03\,\text{kJ}}{4.19\,\tfrac{\text{kJ}}{\text{kg}\cdot\text{K}} \cdot 0.290\,\text{kg}} \approx 9.1\,{}^\circ\text{C}$$</div></div><div class="ans f" data-f="b3"><span class="ans-l">Answer</span> <span class="ul2">All the ice melts, and <span class="nw">$T \approx 9.1\,{}^\circ\text{C}$.</span></span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="50 40 540 460" role="img" aria-label="A calorimeter: 0.250 kg of water at 24.0 °C, into which 0.040 kg of ice at −8.0 °C is dropped." style="max-width:100%;font-size:38px">
+  <rect x="70" y="190" width="300" height="290" rx="26" fill="#c4ccd4" stroke="#1f2933" stroke-width="5"/>
+  <rect x="98" y="190" width="244" height="262" rx="12" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
+  <rect x="101" y="270" width="238" height="179" rx="10" fill="#ffc078"/>
+  <line x1="101" y1="270" x2="339" y2="270" stroke="#e8590c" stroke-width="5" stroke-linecap="butt"/>
+  <rect x="180" y="60" width="80" height="80" rx="14.4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M196.0,96.0 V76.0 H216.0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="220" y1="155" x2="220" y2="226" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M220,245 L211,225 L229,225 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="285" y="47" width="230" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:38px">$0.040\,\text{kg}$</div></foreignObject>
+  <foreignObject x="285" y="102" width="230" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:38px">$-8.0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="390" y="297" width="210" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:38px">$0.250\,\text{kg}$</div></foreignObject>
+  <foreignObject x="390" y="352" width="210" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:38px">$24.0\,{}^\circ\text{C}$</div></foreignObject>
+  <line x1="382" y1="345" x2="325" y2="345" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+</svg></figure></div></div></div><aside class="notes"><p>Substitution: <span class="nw">$Q_\text{i} = 2.10 \cdot 0.040 \cdot 8.0\,\text{kJ} + 334 \cdot 0.040\,\text{kJ}$.</span> Reasonableness: the result lies between the initial temperatures and clearly below the initial temperature of the water, because part of the heat goes into melting. Two significant figures, according to the mass of the ice.</p></aside></section>
+<section class="slide k-tilanne" id="sovellus"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Application</span><h2>How much ice melts in the prediction situation?</h2></header><div class="cols c46"><div class="stack"><p>The water can give out <span class="nw">$Q_\text{w} \approx 25.1\,\text{kJ}$,</span> and melting all the ice would need <span class="nw">$33.4\,\text{kJ}$.</span></p><p class="f" data-f="end">All the heat goes into melting:</p><div class="math f" data-f="end">$$m_\text{melt} = \frac{Q_\text{w}}{s} \approx 75.3\,\text{g}$$</div><p class="f" data-f="end">$24.7\,\text{g}$ of ice is left over, and <span class="nw">$T = 0\,{}^\circ\text{C}$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 10 600 465" role="img" aria-label="Before and after: at first the glass holds 0.30 kg of water at 20 degrees and 0.10 kg of ice at 0 degrees; at the end the temperature is 0 °C and 24.7 g of ice is left." style="max-width:100%;font-size:36px">
+  <path d="M20.0,90 H240.0 L215.8,350 H44.2 Z" fill="#eef5f9" stroke-linejoin="round"/>
+  <path d="M29.195999999999998,188.8 H230.804 L215.8,350 H44.2 Z" fill="#ffc078" stroke-linejoin="round"/>
+  <rect x="50" y="159" width="62" height="62" rx="11.16" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M62.4,186.70000000000002 V171.20000000000002 H77.9" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="118" y="167" width="62" height="62" rx="11.16" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M130.4,194.70000000000002 V179.20000000000002 H145.9" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="180" y="153" width="52" height="52" rx="9.36" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M190.4,176.20000000000002 V163.20000000000002 H203.4" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M20.0,90 L44.2,350 H215.8 L240.0,90" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <foreignObject x="30" y="17" width="200" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px">$\text{initially}$</div></foreignObject>
+  <foreignObject x="-5" y="376" width="270" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$0.30\,\text{kg},\ 20\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="-5" y="429" width="270" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$\text{ice }0.10\,\text{kg}$</div></foreignObject>
+  <g class="f" data-f="end">
+  <line x1="262" y1="215" x2="315" y2="215" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M338,215 L314,226 L314,204 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <path d="M360.0,90 H580.0 L555.8,350 H384.2 Z" fill="#eef5f9" stroke-linejoin="round"/>
+  <path d="M369.196,188.8 H570.804 L555.8,350 H384.2 Z" fill="#a9d1f0" stroke-linejoin="round"/>
+  <rect x="445" y="171" width="51" height="51" rx="9.18" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M455.2,193.75 V181.0 H467.95" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M360.0,90 L384.2,350 H555.8 L580.0,90" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <foreignObject x="370" y="17" width="200" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px">$\text{at end}$</div></foreignObject>
+  <foreignObject x="370" y="373.5" width="200" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="335" y="427.5" width="270" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{ice }24.7\,\text{g}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div><aside class="notes"><p>The ice is already at $0$ degrees, so no warming is needed. If the ice were colder, $Q_\text{i,warm}$ would be used first.</p></aside></section>
+<section class="slide k-kokeile" id="simulaatio"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Try it</span><h2>Try the simulation</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="395 50 665 515" role="img" aria-label="Illustration: a tall glass of a cold drink stands on a table, with ice cubes and a straw floating in it. Water droplets have condensed on the outside of the glass, and a box of ice cubes stands next to the glass." class="fig-hero" style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy314h-wall-k15" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f6f1e6"/></linearGradient><linearGradient id="fy314h-drink-k15" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d0e6fb"/><stop offset="1" stop-color="#a9d1f0"/></linearGradient></defs>
+  
+  
+  <rect x="0" y="520" width="1200" height="80" fill="#c9c2b2"/>
+  <line x1="0" y1="520" x2="1200" y2="520" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <g transform="matrix(1.2 0 0 1.2 -180 -46)">
+  <path d="M500,110 L520,460 Q522,474 536,474 H664 Q678,474 680,460 L700,110 Z" fill="#eef5f9" stroke-linejoin="round"/>
+  <path d="M506,190 L521,458 Q523,470 536,470 H664 Q677,470 679,458 L694,190 Z" fill="url(#fy314h-drink-k15)" stroke-linejoin="round"/>
+  <path d="M640,60 L600,440" fill="none" stroke="#1971c2" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="540" y="170" width="52" height="46" rx="8" transform="rotate(-12 566 193)" fill="#a5d8ff" fill-opacity="0.9" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="600" y="184" width="52" height="46" rx="8" transform="rotate(10 626 207)" fill="#a5d8ff" fill-opacity="0.9" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="560" y="240" width="52" height="46" rx="8" transform="rotate(24 586 263)" fill="#a5d8ff" fill-opacity="0.9" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="628" y="250" width="52" height="46" rx="8" transform="rotate(-8 654 273)" fill="#a5d8ff" fill-opacity="0.9" stroke="#4f8fbf" stroke-width="2.5"/>
+  <path d="M506,190 Q560,182 600,190 T694,190" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M500,110 L520,460 Q522,474 536,474 H664 Q678,474 680,460 L700,110" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="522" cy="290.5" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="539.5" cy="443.5" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="531.5" cy="258.5" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="654.5" cy="265.5" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="547" cy="214" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="545" cy="226.5" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="631.5" cy="350.5" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="676" cy="419.5" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="630" cy="343" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="683.5" cy="228.5" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="665.5" cy="357" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="605" cy="266" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="674" cy="328.5" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="604.5" cy="240" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="568.5" cy="261.5" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <ellipse cx="632.5" cy="366" rx="4" ry="6" fill="#ffffff" stroke="#4f8fbf" stroke-width="1.5"/>
+  <rect x="760" y="430" width="260" height="40" rx="6" fill="#d0e6fb" stroke="#1f2933" stroke-width="3"/>
+  <rect x="776" y="420" width="42" height="30" rx="5" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2"/>
+  <rect x="832" y="420" width="42" height="30" rx="5" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2"/>
+  <rect x="888" y="420" width="42" height="30" rx="5" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2"/>
+  <rect x="944" y="420" width="42" height="30" rx="5" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2"/>
+  <path d="M430,200 c-14,30 14,60 0,90 s14,60 0,90" fill="none" stroke="#d0e6fb" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M730,200 c-14,30 14,60 0,90 s14,60 0,90" fill="none" stroke="#d0e6fb" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg></figure><iframe data-src="fy3-14-en-sim.html" title="Try the simulation"></iframe></div><aside class="notes"><p>Ask for a prediction before adjusting anything.</p></aside></section>
+<section class="slide k-ennusta" id="jaatyy"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>Can the water in a glass freeze when ice is added to it?</h2></header><div class="cols c46"><div class="stack"><p>Think of very cold ice and only a little water.</p><p class="f"><b>Yes.</b> If the water cooling down is not enough to warm the ice to <span class="nw">$0\,{}^\circ\text{C}$,</span> some water freezes.</p><p class="f">As it freezes, water gives out energy to the ice.</p><p class="f">If <b>all</b> the water freezes, the end state is below <span class="nw">$0\,{}^\circ\text{C}$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="60 55 570 390" role="img" aria-label="A glass with a little water and a lot of very cold ice." style="max-width:100%;font-size:38px">
+  <path d="M80.0,80 H380.0 L347.0,420 H113.0 Z" fill="#eef5f9" stroke-linejoin="round"/>
+  <path d="M103.1,318.0 H356.9 L347.0,420 H113.0 Z" fill="#a9d1f0" stroke-linejoin="round"/>
+  <rect x="125" y="203" width="100" height="100" rx="18" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M145.0,248.0 V223.0 H170.0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="238" y="210" width="100" height="100" rx="18" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M258.0,255.0 V230.0 H283.0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="130" y="308" width="100" height="100" rx="18" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M150.0,353.0 V328.0 H175.0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="236" y="314" width="96" height="96" rx="17.28" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M255.2,357.2 V333.2 H279.2" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M80.0,80 L113.0,420 H347.0 L380.0,80" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <foreignObject x="410" y="107" width="180" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px">$\text{lots of}$</div></foreignObject>
+  <foreignObject x="400" y="158.5" width="200" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{cold ice}$</div></foreignObject>
+  <foreignObject x="410" y="307" width="180" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px">$\text{a little}$</div></foreignObject>
+  <foreignObject x="410" y="357" width="180" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px">$\text{water}$</div></foreignObject>
+  <line x1="398" y1="196" x2="325" y2="232" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="450" y1="360" x2="340" y2="390" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+</svg></figure></div></div></div><aside class="notes"><p>Follow-up question: what is the temperature as long as both phases are present? Zero degrees.</p></aside></section>
+<section class="slide k-tilanne" id="kooste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Summary</span><h2>Back to the drink glass</h2></header><div class="cols c64"><div class="stack"><ul><li class="f">In an insulated container, heat released = heat absorbed.</li><li class="f">The ice first warms, then melts; during melting the temperature does not change.</li><li class="f"><b>Compare the quantities of heat</b> before you calculate the temperature.</li><li class="f">The final temperature is generally not the mean of the initial temperatures.</li></ul><p class="f">Why can there still be ice in the glass even though the drink was at room temperature?</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="60 10 520 460" role="img" aria-label="A glass of juice with ice floating in it although the temperatures have evened out." style="max-width:100%;font-size:40px">
+  <path d="M80.0,60 H360.0 L329.2,450 H110.8 Z" fill="#eef5f9" stroke-linejoin="round"/>
+  <path d="M87.69999999999999,157.5 H352.3 L329.2,450 H110.8 Z" fill="#ffc078" stroke-linejoin="round"/>
+  <rect x="130" y="127.5" width="76" height="76" rx="13.68" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M145.2,161.7 V142.7 H164.2" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="220" y="139.5" width="74" height="74" rx="13.32" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="3"/>
+  <path d="M234.8,172.8 V154.3 H253.3" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M80.0,60 L110.8,450 H329.2 L360.0,60" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M290,20 L235,400" fill="none" stroke="#1971c2" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="395" y="115" width="170" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$\text{ice}$</div></foreignObject>
+  <line x1="425" y1="145" x2="298" y2="148" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <foreignObject x="395" y="272.5" width="170" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$0\,{}^\circ\text{C}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Answer: the heat given out by the drink was not enough to melt all the ice. Then the contents of the glass are at zero degrees.</p></aside></section>
+</main></div></div>
+<noscript><p>The simulations and formulas need JavaScript.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+</body></html>

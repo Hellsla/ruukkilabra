@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="fi" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | Ideaali­kaasun tilan­yhtälö (oppituntikalvot)</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+<section class="slide dark k-title" id="otsikko"><div class="title-grid"><div><p class="eyebrow">FY3 · luku 10</p><h1>Ideaali­kaasun tilan­yhtälö</h1><ul class="keys"><li>Ainemäärä $n$ ja <b>mooli</b></li><li>Tilanyhtälö $pV = nRT$</li><li>Paine <b>hiukkasten törmäyksinä</b></li></ul><p class="penline"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg><span>= kirjoita vihkoon</span></p></div><figure class="fig"><svg style="--ar:1.0000" class="sfig" viewBox="0 0 600 600" role="img" aria-label="Heliumpallo nousee ylös, samankokoinen ilmapallo lepää lattialla." style="max-width:100%;font-size:40px">
+  <rect x="0" y="0" width="600" height="600" rx="24" fill="#f6f1e3"/>
+  <rect x="0" y="510" width="600" height="90" fill="#f1dfb5"/>
+  <line x1="0" y1="510" x2="600" y2="510" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M185,319 Q59,265 65,160 Q74,37 185,34 Q296,37 305,160 Q311,265 185,319 Z" fill="#1971c2" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M170,337 L185,316 L200,337 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M110,130 Q119,76 167,61" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M185,337 C160,390 215,420 182,465" fill="none" stroke="#1f2933" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M418,492 Q292,438 298,333 Q307,210 418,207 Q529,210 538,333 Q544,438 418,492 Z" fill="#e9c98a" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M403,510 L418,489 L433,510 Z" fill="#e9c98a" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M343,303 Q352,249 400,234" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M418,510 C460,540 510,520 560,545" fill="none" stroke="#1f2933" stroke-width="3.5" stroke-linejoin="round"/>
+</svg></figure></div><aside class="notes"><p>Miksi heliumpallo on kevyempi kuin samankokoinen ilmapallo? Palataan tähän tunnin lopussa.</p></aside></section>
+<section class="slide k-ennusta" id="ennuste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Ennusta</span><h2>Kummassa pallossa on enemmän hiukkasia?</h2></header><div class="cols c46"><div class="stack"><p>Pallot ovat yhtä suuret, ja paine ja lämpötila ovat samat.</p><p><b>A</b> Heliumpallossa</p><p><b>B</b> Ilmapallossa</p><p><b>C</b> Yhtä monta</p><p><b>D</b> Ei voi tietää laskematta hiukkasia</p><p class="f"><b>C.</b> Hiukkasia on yhtä monta. Tämä voidaan päätellä punnitsemalla.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 520" role="img" aria-label="Kaksi yhtä suurta palloa, toisessa heliumia ja toisessa ilmaa. Tilavuus, paine ja lämpötila ovat samat." style="max-width:100%;font-size:40px">
+  <path d="M150,324 Q24,270 30,165 Q39,42 150,39 Q261,42 270,165 Q276,270 150,324 Z" fill="#1971c2" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M135,342 L150,321 L165,342 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M75,135 Q84,81 132,66" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M150,342 q -14,14 0,24 t 0,20" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="30" y="395" width="240" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$\text{helium}$</div></foreignObject>
+  <path d="M450,324 Q324,270 330,165 Q339,42 450,39 Q561,42 570,165 Q576,270 450,324 Z" fill="#e9c98a" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M435,342 L450,321 L465,342 Z" fill="#e9c98a" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M375,135 Q384,81 432,66" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M450,342 q -14,14 0,24 t 0,20" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="330" y="395" width="240" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$\text{ilma}$</div></foreignObject>
+  <foreignObject x="50" y="463" width="500" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px;color:#6b7480">$\text{sama }V,\ p \text{ ja } T$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Jokainen valitsee ja perustelee parille ennen paljastusta. B on tavallinen: raskaampi tuntuu sisältävän enemmän.</p></aside></section>
+<section class="slide k-tilanne" id="punnitus"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Tutki</span><h2>Punnitaan sama pallo neljällä kaasulla</h2></header><div class="cols c64"><div class="stack"><p>Moolimassa $M$ on yhden moolin massa. Laske $m/M$ (keksityt esimerkkiarvot).</p><ul><li>helium: <span class="nw">$0{,}83\,\text{g}$,</span> $4{,}00\,\text{g/mol}$</li><li>typpi: <span class="nw">$5{,}78\,\text{g}$,</span> $28{,}0\,\text{g/mol}$</li><li>ilma: <span class="nw">$6{,}02\,\text{g}$,</span> $29{,}0\,\text{g/mol}$</li><li>hiilidioksidi: <span class="nw">$9{,}10\,\text{g}$,</span> $44{,}0\,\text{g/mol}$</li></ul><p class="f"><span class="nw">$\dfrac{m}{M}$:</span> <span class="nw">$0{,}2075$,</span> <span class="nw">$0{,}2064$,</span> $0{,}2076$ ja $0{,}2068\,\text{mol}$</p><p class="f">Sama <span class="nw">$p$,</span> $V$ ja <span class="nw">$T$:</span> <b>yhtä monta moolia</b>, kaasusta riippumatta.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 560" role="img" aria-label="5,00 litran lasipallo vaa&#x27;alla. Pallossa on kaasua 101 kilopascalin paineessa ja 20 asteen lämpötilassa." style="max-width:100%;font-size:40px">
+  <foreignObject x="90" y="9" width="420" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$V = 5{,}00\,\textsf{l}$</div></foreignObject>
+  <foreignObject x="20" y="68" width="560" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$p = 101\,\text{kPa},\ \theta = 20\,{}^\circ\text{C}$</div></foreignObject>
+  <rect x="280" y="122" width="40" height="40" rx="4" fill="#c4ccd4" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="300" cy="290" r="135" fill="#eef5f9" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="319" cy="290" r="10" fill="#1971c2"/>
+  <circle cx="276" cy="312" r="10" fill="#1971c2"/>
+  <circle cx="303.5" cy="248" r="10" fill="#1971c2"/>
+  <circle cx="330.5" cy="329.5" r="10" fill="#1971c2"/>
+  <circle cx="244" cy="280.5" r="10" fill="#1971c2"/>
+  <circle cx="352.5" cy="256" r="10" fill="#1971c2"/>
+  <circle cx="282.5" cy="356" r="10" fill="#1971c2"/>
+  <circle cx="266" cy="225.5" r="10" fill="#1971c2"/>
+  <circle cx="373.5" cy="316" r="10" fill="#1971c2"/>
+  <circle cx="224.5" cy="322" r="10" fill="#1971c2"/>
+  <circle cx="336" cy="211.5" r="10" fill="#1971c2"/>
+  <circle cx="328" cy="376" r="10" fill="#1971c2"/>
+  <circle cx="218" cy="243.5" r="10" fill="#1971c2"/>
+  <circle cx="395.5" cy="268" r="10" fill="#1971c2"/>
+  <circle cx="242.5" cy="374" r="10" fill="#1971c2"/>
+  <circle cx="285" cy="186" r="10" fill="#1971c2"/>
+  <circle cx="384" cy="358.5" r="10" fill="#1971c2"/>
+  <rect x="170" y="424" width="260" height="16" rx="4" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <rect x="120" y="440" width="360" height="100" rx="14" fill="#c4ccd4" stroke="#1f2933" stroke-width="4"/>
+  <rect x="200" y="462" width="200" height="56" rx="8" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="205" y="466" width="190" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$m = \,?$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Massat ovat keksittyjä esimerkkiarvoja, joissa on punnituksen hajontaa (noin ±0,02 g). Pallo on punnittu ensin tyhjäksi pumpattuna.</p></aside></section>
+<section class="slide k-muisti haspen" id="ainemaara"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Ainemäärä $n$</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p><b>Ainemäärä</b> $n$ kertoo, montako <b>moolia</b> hiukkasia on.</p><p class="f">$1\,\text{mol}$ on $6{,}022 \cdot 10^{23}$ hiukkasta.</p><div class="math key f">$$n = \frac{N}{N_\text{A}} = \frac{m}{M}$$</div><dl class="sym long f"><div><dt>$N$</dt><dd>hiukkasten lukumäärä</dd></div><div><dt>$N_\text{A}$</dt><dd>Avogadron vakio $6{,}022 \cdot 10^{23}\,\tfrac{1}{\text{mol}}$</dd></div><div><dt>$m$</dt><dd>massa</dd></div><div><dt>$M$</dt><dd>moolimassa (g/mol)</dd></div></dl></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 660" role="img" aria-label="Kolme yhtä suurta astiaa, kussakin 1,00 mol kaasua. Massa on heliumilla 4,00 g, ilmalla 29,0 g ja hiilidioksidilla 44,0 g." style="max-width:100%;font-size:40px">
+  <rect x="20" y="10" width="170" height="170" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="60" cy="44" r="10" fill="#1971c2"/>
+  <circle cx="120" cy="38" r="10" fill="#1971c2"/>
+  <circle cx="162" cy="68" r="10" fill="#1971c2"/>
+  <circle cx="90" cy="92" r="10" fill="#1971c2"/>
+  <circle cx="146" cy="114" r="10" fill="#1971c2"/>
+  <circle cx="54" cy="136" r="10" fill="#1971c2"/>
+  <circle cx="114" cy="150" r="10" fill="#1971c2"/>
+  <circle cx="164" cy="152" r="10" fill="#1971c2"/>
+  <foreignObject x="230" y="31.5" width="360" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:44px">$\text{helium}$</div></foreignObject>
+  <foreignObject x="230" y="105" width="360" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:42px">$M = 4{,}00\,\text{g/mol}$</div></foreignObject>
+  <rect x="20" y="210" width="170" height="170" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="60" cy="244" r="13" fill="#6c757d"/>
+  <circle cx="120" cy="238" r="13" fill="#6c757d"/>
+  <circle cx="162" cy="268" r="13" fill="#6c757d"/>
+  <circle cx="90" cy="292" r="13" fill="#6c757d"/>
+  <circle cx="146" cy="314" r="13" fill="#6c757d"/>
+  <circle cx="54" cy="336" r="13" fill="#6c757d"/>
+  <circle cx="114" cy="350" r="13" fill="#6c757d"/>
+  <circle cx="164" cy="352" r="13" fill="#6c757d"/>
+  <foreignObject x="230" y="231.5" width="360" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:44px">$\text{ilma}$</div></foreignObject>
+  <foreignObject x="230" y="305" width="360" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:42px">$M = 29{,}0\,\text{g/mol}$</div></foreignObject>
+  <rect x="20" y="410" width="170" height="170" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="60" cy="444" r="15" fill="#b5652f"/>
+  <circle cx="120" cy="438" r="15" fill="#b5652f"/>
+  <circle cx="162" cy="468" r="15" fill="#b5652f"/>
+  <circle cx="90" cy="492" r="15" fill="#b5652f"/>
+  <circle cx="146" cy="514" r="15" fill="#b5652f"/>
+  <circle cx="54" cy="536" r="15" fill="#b5652f"/>
+  <circle cx="114" cy="550" r="15" fill="#b5652f"/>
+  <circle cx="164" cy="552" r="15" fill="#b5652f"/>
+  <foreignObject x="230" y="431.5" width="360" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:44px">$\text{hiilidioksidi}$</div></foreignObject>
+  <foreignObject x="230" y="505" width="360" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:42px">$M = 44{,}0\,\text{g/mol}$</div></foreignObject>
+  <foreignObject x="5" y="607" width="590" height="46" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:38px;color:#6b7480">$\text{kussakin }1{,}00\,\text{mol},\ \text{sama }p, T$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ennusta" id="vakio"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Mikä luku saadaan esimerkkiarvoista?</h2></header><div class="cols c64"><div class="stack"><p>Keskimääräinen ainemäärä oli <span class="nw">$n = 0{,}2071\,\text{mol}$.</span> Laske osamäärä <span class="nw">$pV/(nT)$.</span></p><div class="math f">$$\frac{pV}{nT} = \frac{101\,000\,\text{Pa} \cdot 0{,}00500\,\text{m}^3}{0{,}2071\,\text{mol} \cdot 293{,}15\,\text{K}}$$</div><div class="math f">$$\frac{pV}{nT} \approx 8{,}3\,\tfrac{\text{J}}{\text{mol}\cdot\text{K}}$$</div><p class="f">$n$ oli kaikilla kaasuilla lähes sama, joten myös tämä luku on <b>sama kaikille</b>.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 520" role="img" aria-label="Sama 5,00 litran lasipallo: paine 101 000 pascalia, tilavuus 0,00500 kuutiometriä, lämpötila 293,15 kelviniä." style="max-width:100%;font-size:42px">
+  <rect x="280" y="20" width="40" height="40" rx="4" fill="#c4ccd4" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="300" cy="190" r="138" fill="#eef5f9" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="319" cy="190" r="10" fill="#6c757d"/>
+  <circle cx="275.5" cy="212.5" r="10" fill="#6c757d"/>
+  <circle cx="303.5" cy="147" r="10" fill="#6c757d"/>
+  <circle cx="331" cy="230" r="10" fill="#6c757d"/>
+  <circle cx="243" cy="180" r="10" fill="#6c757d"/>
+  <circle cx="353.5" cy="155.5" r="10" fill="#6c757d"/>
+  <circle cx="282.5" cy="257" r="10" fill="#6c757d"/>
+  <circle cx="265.5" cy="124" r="10" fill="#6c757d"/>
+  <circle cx="374.5" cy="216.5" r="10" fill="#6c757d"/>
+  <circle cx="223" cy="222.5" r="10" fill="#6c757d"/>
+  <circle cx="336.5" cy="110" r="10" fill="#6c757d"/>
+  <circle cx="328.5" cy="277.5" r="10" fill="#6c757d"/>
+  <circle cx="216.5" cy="143" r="10" fill="#6c757d"/>
+  <circle cx="397" cy="167.5" r="10" fill="#6c757d"/>
+  <circle cx="241.5" cy="275.5" r="10" fill="#6c757d"/>
+  <circle cx="284.5" cy="84" r="10" fill="#6c757d"/>
+  <circle cx="385.5" cy="260" r="10" fill="#6c757d"/>
+  <foreignObject x="40" y="343" width="520" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$p = 101\,000\,\text{Pa}$</div></foreignObject>
+  <foreignObject x="40" y="403" width="520" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$V = 0{,}00500\,\text{m}^3$</div></foreignObject>
+  <foreignObject x="40" y="463" width="520" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$T = 293{,}15\,\text{K}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Yksikkö: Pa · m³ = J. Tarkat mittaukset antavat arvon 8,31.</p></aside></section>
+<section class="slide k-muisti haspen" id="tilanyhtalo"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Ideaalikaasun tilanyhtälö</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><div class="math key">$$pV = nRT$$</div><dl class="sym f"><div><dt>$p$</dt><dd>absoluuttinen paine (Pa)</dd></div><div><dt>$V$</dt><dd>tilavuus ($\text{m}^3$)</dd></div><div><dt>$n$</dt><dd>ainemäärä (mol)</dd></div><div><dt>$T$</dt><dd>kelvinlämpötila (K)</dd></div></dl><p class="f">Moolinen kaasuvakio $R = 8{,}31\,\tfrac{\text{J}}{\text{mol}\cdot\text{K}}$</p><p class="f">$T$ aina kelvineinä: lukuarvoon $\theta$ lisätään <span class="nw">$273{,}15$.</span></p><p class="f">Toimii, kun paine ei ole kovin suuri eikä lämpötila kovin matala.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 540" role="img" aria-label="Lämpömittari, jossa on rinnakkain celsius- ja kelvinasteikko: 0 astetta on 273,15 kelviniä ja 20 astetta 293,15 kelviniä." style="max-width:100%;font-size:40px">
+  <rect x="278" y="40" width="44" height="400" rx="22" fill="#ffffff" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="300" cy="460" r="48" fill="#c92a2a" stroke="#1f2933" stroke-width="4"/>
+  <rect x="290" y="260" width="20" height="170" fill="#c92a2a"/>
+  <foreignObject x="50" y="3.5" width="200" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">${}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="350" y="3.5" width="200" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\text{K}$</div></foreignObject>
+  <line x1="250" y1="100" x2="350" y2="100" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="60" y="75" width="180" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$100$</div></foreignObject>
+  <foreignObject x="360" y="75" width="200" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$373{,}15$</div></foreignObject>
+  <line x1="250" y1="260" x2="350" y2="260" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="60" y="235" width="180" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$20$</div></foreignObject>
+  <foreignObject x="360" y="235" width="200" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$293{,}15$</div></foreignObject>
+  <line x1="250" y1="300" x2="350" y2="300" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="60" y="275" width="180" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$0$</div></foreignObject>
+  <foreignObject x="360" y="275" width="200" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$273{,}15$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Kaasun laatu ei näy yhtälössä.</p></aside></section>
+<section class="slide k-tilanne" id="malli"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Ajattele</span><h2>Mistä kaasun paine syntyy?</h2></header><div class="cols c46"><div class="stack"><p><b>Ideaalikaasu</b> on malli: hiukkaset ovat pistemäisiä ja vuorovaikuttavat vain törmätessään.</p><p class="f" data-f="g1">Paine syntyy <b>törmäyksistä seinämiin</b>.</p><p class="f">Kelvinlämpötila on verrannollinen hiukkasten <b>keskimääräiseen liike-energiaan</b>.</p><p class="f">Malli pettää suurissa paineissa ja matalissa lämpötiloissa: kaasu alkaa tiivistyä nesteeksi.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 480" role="img" aria-label="Hiukkasia suljetussa astiassa, suurennettuina. Hiukkaset liikkuvat ja törmäävät seinämiin." style="max-width:100%;font-size:40px">
+  <rect x="70" y="30" width="460" height="360" rx="8" fill="#eef5f9" stroke="#1f2933" stroke-width="6"/>
+  <circle cx="150" cy="110" r="19" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="129.5" y1="99.5" x2="110" y2="90" stroke="#1971c2" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M94.5,82.5 L114.5,83 L107,97.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="300" cy="90" r="19" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="306.5" y1="68" x2="313" y2="47" stroke="#1971c2" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M318,30.5 L320.5,50 L305,45.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="430" cy="150" r="19" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="452.5" y1="145.5" x2="474" y2="141" stroke="#1971c2" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M491,138 L474.5,149.5 L471.5,133.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="210" cy="220" r="19" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="228.5" y1="234" x2="246" y2="247" stroke="#1971c2" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M259.5,257 L240.5,253 L250,240 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="360" cy="250" r="19" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="343.5" y1="266.5" x2="328" y2="282" stroke="#1971c2" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M316,294 L323,275.5 L334.5,287 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="130" cy="320" r="19" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="107.5" y1="323.5" x2="85.5" y2="326.5" stroke="#1971c2" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M68.5,329 L85.5,318.5 L87.5,334.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="270" cy="330" r="19" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="272.5" y1="353" x2="274.5" y2="375" stroke="#1971c2" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M276,391.5 L266.5,374.5 L282.5,373 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="450" cy="310" r="19" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="470.5" y1="320.5" x2="490" y2="330" stroke="#1971c2" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M505.5,337.5 L485.5,337 L493,322.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="78" y1="54" x2="94" y2="44" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="78" y1="66" x2="94" y2="66" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="78" y1="78" x2="94" y2="88" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="324" y1="38" x2="334" y2="54" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="312" y1="38" x2="312" y2="54" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="300" y1="38" x2="290" y2="54" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="522" y1="142" x2="506" y2="152" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="522" y1="130" x2="506" y2="130" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="522" y1="118" x2="506" y2="108" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="78" y1="318" x2="94" y2="308" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="78" y1="330" x2="94" y2="330" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="78" y1="342" x2="94" y2="352" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="260" y1="382" x2="250" y2="366" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="272" y1="382" x2="272" y2="366" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="284" y1="382" x2="294" y2="366" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="522" y1="364" x2="506" y2="374" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="522" y1="352" x2="506" y2="352" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="522" y1="340" x2="506" y2="330" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <g class="f" data-f="g1">
+  <foreignObject x="20" y="415" width="560" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$\text{törmäykset} \rightarrow \text{paine}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div></section>
+<section class="slide k-ennusta" id="ennuste-paine"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Ennusta</span><h2>Mikä muutos ei kaksinkertaista painetta?</h2></header><div class="cols c64"><div class="stack"><p>Muut suureet pysyvät samoina.</p><p><b>A</b> Hiukkasmäärä kaksinkertaistetaan.</p><p><b>B</b> Kelvinlämpötila kaksinkertaistetaan.</p><p><b>C</b> Tilavuus puolitetaan.</p><p><b>D</b> Lämpötila nostetaan <span class="nw">$20\,{}^\circ\text{C} \rightarrow 40\,{}^\circ\text{C}$.</span></p><p class="f"><b>D.</b> Kelvineinä <span class="nw">$293\,\text{K} \rightarrow 313\,\text{K}$:</span> paine kasvaa vain noin <span class="nw">$7\,\%$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 580" role="img" aria-label="Männällä suljettu kaasusylinteri: hiukkasmäärä N, kelvinlämpötila T, tilavuus V ja paine p." style="max-width:100%;font-size:44px">
+  <rect x="180" y="210" width="240" height="210" fill="#d0e6fb"/>
+  <path d="M180,90 V420 H420 V90" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="185" y="190" width="230" height="20" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="292" y="140" width="16" height="50" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="212" cy="244" r="13" fill="#6c757d"/>
+  <circle cx="292" cy="244" r="13" fill="#6c757d"/>
+  <circle cx="372" cy="244" r="13" fill="#6c757d"/>
+  <circle cx="228" cy="315" r="13" fill="#6c757d"/>
+  <circle cx="308" cy="315" r="13" fill="#6c757d"/>
+  <circle cx="388" cy="315" r="13" fill="#6c757d"/>
+  <circle cx="212" cy="386" r="13" fill="#6c757d"/>
+  <circle cx="292" cy="386" r="13" fill="#6c757d"/>
+  <circle cx="372" cy="386" r="13" fill="#6c757d"/>
+  <foreignObject x="120" y="442.5" width="360" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$N,\ T,\ V$</div></foreignObject>
+  <foreignObject x="120" y="492.5" width="360" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px">$\text{paine } p$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Anna parien perustella hiukkasten törmäysten avulla ja vasta sitten yhtälöllä.</p></aside></section>
+<section class="slide k-muisti haspen" id="verrannollisuus"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Mistä paine riippuu?</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols "><div class="stack"><div class="math key">$$p = \frac{nRT}{V}, \quad p \propto \frac{NT}{V}$$</div><p class="f">Paine kaksinkertaistuu, kun $N$ tai $T$ kaksinkertaistuu tai $V$ puolittuu (muut samoina).</p><p class="f">Kun <b>kaasun määrä ei muutu</b>:</p><div class="math f">$$\frac{p_1V_1}{T_1} = \frac{p_2V_2}{T_2}$$</div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 620" role="img" aria-label="Neljä sylinteriä: lähtötilassa paine p. Paine on 2p, kun hiukkasia on kaksinkertainen määrä, kun kelvinlämpötila on kaksinkertainen tai kun tilavuus puolittuu." style="max-width:100%;font-size:40px">
+  <rect x="60" y="40" width="180" height="180" fill="#d0e6fb"/>
+  <path d="M60,10 V220 H240 V10" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="65" y="22" width="170" height="18" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="91" cy="68" r="10" fill="#6c757d"/>
+  <circle cx="146" cy="68" r="10" fill="#6c757d"/>
+  <circle cx="201" cy="68" r="10" fill="#6c757d"/>
+  <circle cx="103" cy="192" r="10" fill="#6c757d"/>
+  <circle cx="158" cy="192" r="10" fill="#6c757d"/>
+  <circle cx="213" cy="192" r="10" fill="#6c757d"/>
+  <foreignObject x="5" y="235.5" width="290" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$N,\ T,\ V:\ p$</div></foreignObject>
+  <rect x="360" y="40" width="180" height="180" fill="#d0e6fb"/>
+  <path d="M360,10 V220 H540 V10" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="365" y="22" width="170" height="18" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="391" cy="68" r="10" fill="#6c757d"/>
+  <circle cx="446" cy="68" r="10" fill="#6c757d"/>
+  <circle cx="501" cy="68" r="10" fill="#6c757d"/>
+  <circle cx="403" cy="109.5" r="10" fill="#6c757d"/>
+  <circle cx="458" cy="109.5" r="10" fill="#6c757d"/>
+  <circle cx="513" cy="109.5" r="10" fill="#6c757d"/>
+  <circle cx="391" cy="150.5" r="10" fill="#6c757d"/>
+  <circle cx="446" cy="150.5" r="10" fill="#6c757d"/>
+  <circle cx="501" cy="150.5" r="10" fill="#6c757d"/>
+  <circle cx="403" cy="192" r="10" fill="#6c757d"/>
+  <circle cx="458" cy="192" r="10" fill="#6c757d"/>
+  <circle cx="513" cy="192" r="10" fill="#6c757d"/>
+  <foreignObject x="305" y="235.5" width="290" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$2N:\ 2p$</div></foreignObject>
+  <rect x="60" y="350" width="180" height="180" fill="#f2a69c"/>
+  <path d="M60,320 V530 H240 V320" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="65" y="332" width="170" height="18" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="91" cy="378" r="10" fill="#6c757d"/>
+  <line x1="76" y1="373" x2="64" y2="373" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="76" y1="383" x2="64" y2="383" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="146" cy="378" r="10" fill="#6c757d"/>
+  <line x1="131" y1="373" x2="119" y2="373" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="131" y1="383" x2="119" y2="383" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="201" cy="378" r="10" fill="#6c757d"/>
+  <line x1="186" y1="373" x2="174" y2="373" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="186" y1="383" x2="174" y2="383" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="103" cy="502" r="10" fill="#6c757d"/>
+  <line x1="88" y1="497" x2="76" y2="497" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="88" y1="507" x2="76" y2="507" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="158" cy="502" r="10" fill="#6c757d"/>
+  <line x1="143" y1="497" x2="131" y2="497" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="143" y1="507" x2="131" y2="507" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="213" cy="502" r="10" fill="#6c757d"/>
+  <line x1="198" y1="497" x2="186" y2="497" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="198" y1="507" x2="186" y2="507" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="5" y="545.5" width="290" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$2T:\ 2p$</div></foreignObject>
+  <rect x="360" y="440" width="180" height="90" fill="#d0e6fb"/>
+  <path d="M360,320 V530 H540 V320" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="365" y="422" width="170" height="18" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="391" cy="468" r="10" fill="#6c757d"/>
+  <circle cx="446" cy="468" r="10" fill="#6c757d"/>
+  <circle cx="501" cy="468" r="10" fill="#6c757d"/>
+  <circle cx="403" cy="502" r="10" fill="#6c757d"/>
+  <circle cx="458" cy="502" r="10" fill="#6c757d"/>
+  <circle cx="513" cy="502" r="10" fill="#6c757d"/>
+  <foreignObject x="305" y="545.5" width="290" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$V/2:\ 2p$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Vakioimalla yksi suure saadaan edellisen luvun kaasulait.</p></aside></section>
+<section class="slide k-ennusta" id="kaksi-muutosta"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>$T$ ja $V$ kaksinkertaistuvat. Entä paine?</h2></header><div class="cols c46"><div class="stack"><p>Kaasun määrä pysyy samana.</p><div class="math f">$$p_2 = p_1 \cdot \frac{V_1}{V_2} \cdot \frac{T_2}{T_1}$$</div><div class="math f">$$p_2 = p_1 \cdot \frac{1}{2} \cdot 2 = p_1$$</div><p class="f"><b>Paine ei muutu.</b> Hiukkaset osuvat kovempaa, mutta seinämään osutaan harvemmin.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 580" role="img" aria-label="Sama kaasumäärä ennen ja jälkeen: kelvinlämpötila ja tilavuus kaksinkertaistuvat. Painetta kysytään." style="max-width:100%;font-size:42px">
+  <rect x="60" y="300" width="200" height="120" fill="#d0e6fb"/>
+  <path d="M60,90 V420 H260 V90" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="65" y="280" width="190" height="20" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="152" y="230" width="16" height="50" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="92" cy="334" r="13" fill="#6c757d"/>
+  <circle cx="152" cy="334" r="13" fill="#6c757d"/>
+  <circle cx="212" cy="334" r="13" fill="#6c757d"/>
+  <circle cx="108" cy="386" r="13" fill="#6c757d"/>
+  <circle cx="168" cy="386" r="13" fill="#6c757d"/>
+  <circle cx="228" cy="386" r="13" fill="#6c757d"/>
+  <rect x="340" y="180" width="200" height="240" fill="#f2a69c"/>
+  <path d="M340,90 V420 H540 V90" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="345" y="160" width="190" height="20" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="432" y="110" width="16" height="50" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="372" cy="214" r="13" fill="#6c757d"/>
+  <line x1="354" y1="208" x2="340" y2="208" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="354" y1="220" x2="340" y2="220" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="432" cy="214" r="13" fill="#6c757d"/>
+  <line x1="414" y1="208" x2="400" y2="208" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="414" y1="220" x2="400" y2="220" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="492" cy="214" r="13" fill="#6c757d"/>
+  <line x1="474" y1="208" x2="460" y2="208" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="474" y1="220" x2="460" y2="220" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="388" cy="386" r="13" fill="#6c757d"/>
+  <line x1="370" y1="380" x2="356" y2="380" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="370" y1="392" x2="356" y2="392" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="448" cy="386" r="13" fill="#6c757d"/>
+  <line x1="430" y1="380" x2="416" y2="380" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="430" y1="392" x2="416" y2="392" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="508" cy="386" r="13" fill="#6c757d"/>
+  <line x1="490" y1="380" x2="476" y2="380" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="490" y1="392" x2="476" y2="392" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="30" y="441.5" width="260" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$T,\ V$</div></foreignObject>
+  <foreignObject x="30" y="491.5" width="260" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\text{paine }p$</div></foreignObject>
+  <foreignObject x="310" y="441.5" width="260" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$2T,\ 2V$</div></foreignObject>
+  <foreignObject x="310" y="491.5" width="260" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\text{paine }?$</div></foreignObject>
+  <line x1="275" y1="300" x2="304" y2="300" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M325,300 L303,310 L303,290 Z" fill="#1f2933" stroke-linejoin="round"/>
+</svg></figure></div></div></div><aside class="notes"><p>Ensin oma vastaus, sitten paljastus vaihe kerrallaan.</p></aside></section>
+<section class="slide k-kokeile" id="simulaatio"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Kokeile</span><h2>Kokeile simulaatiota</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="0 0 600 600" role="img" aria-label="Heliumpallo nousee ylös, samankokoinen ilmapallo lepää lattialla." style="max-width:100%;font-size:40px">
+  <rect x="0" y="0" width="600" height="600" rx="24" fill="#f6f1e3"/>
+  <rect x="0" y="510" width="600" height="90" fill="#f1dfb5"/>
+  <line x1="0" y1="510" x2="600" y2="510" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M185,319 Q59,265 65,160 Q74,37 185,34 Q296,37 305,160 Q311,265 185,319 Z" fill="#1971c2" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M170,337 L185,316 L200,337 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M110,130 Q119,76 167,61" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M185,337 C160,390 215,420 182,465" fill="none" stroke="#1f2933" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M418,492 Q292,438 298,333 Q307,210 418,207 Q529,210 538,333 Q544,438 418,492 Z" fill="#e9c98a" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M403,510 L418,489 L433,510 Z" fill="#e9c98a" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M343,303 Q352,249 400,234" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M418,510 C460,540 510,520 560,545" fill="none" stroke="#1f2933" stroke-width="3.5" stroke-linejoin="round"/>
+</svg></figure><iframe data-src="fy3-10-sim.html" title="Kokeile simulaatiota"></iframe></div><aside class="notes"><p>Muuta hiukkasten määrää, lämpötilaa ja tilavuutta.</p></aside></section>
+<section class="slide k-esim" id="esim"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Esimerkki</span><h2>Juhlapallo</h2></header><div class="cols c64"><div class="stack"><p>Juhlapallo täytetään heliumilla, kunnes sen tilavuus on <span class="nw">$5{,}0\,\textsf{l}$.</span> Paine on $101\,\text{kPa}$ ja lämpötila <span class="nw">$20\,{}^\circ\text{C}$.</span></p><p><b>a)</b> Kuinka monta moolia heliumia pallossa on?</p><p><b>b)</b> Mikä on heliumin massa? ${M = 4{,}0\,\text{g/mol}}$</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 540" role="img" aria-label="Heliumilla täytetty juhlapallo: tilavuus 5,0 litraa, paine 101 kilopascalia ja lämpötila 20 celsiusastetta." style="max-width:100%;font-size:42px">
+  <path d="M300,338.4 Q161.4,279 168,163.5 Q177.9,28.2 300,24.9 Q422.1,28.2 432,163.5 Q438.6,279 300,338.4 Z" fill="#1971c2" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M283.5,358.2 L300,335.1 L316.5,358.2 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M217.5,130.5 Q227.4,71.1 280.2,54.6" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M300,358.2 q -14,14 0,24 t 0,20" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="10" y="405" width="580" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$V = 5{,}0\,\textsf{l},\ \theta = 20\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="90" y="465" width="420" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$p = 101\,\text{kPa}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Oppilaat yrittävät ensin itse. Muistuta yksikkömuunnoksista vasta, jos joku kysyy.</p></aside></section>
+<section class="slide k-ratk haspen" id="ratk"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Ratkaisu</span><h2>Ratkaisu: juhlapallo</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><p><span class="nw">$V = 0{,}0050\,\text{m}^3$,</span> <span class="nw">$p = 101\,000\,\text{Pa}$,</span> $T = 293{,}15\,\text{K}$</p><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">Helium käyttäytyy kuin ideaalikaasu: $pV = nRT$</p><div class="math f">$$n = \frac{pV}{RT} = \frac{101\,000\,\text{Pa} \cdot 0{,}0050\,\text{m}^3}{8{,}31\,\tfrac{\text{J}}{\text{mol}\cdot\text{K}} \cdot 293{,}15\,\text{K}}$$</div><div class="math f">$$n = 0{,}2073\,\text{mol}$$</div></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f">Massa ainemäärästä: $n = m/M$</p><div class="math f">$$m = nM = 0{,}2073\,\text{mol} \cdot 4{,}0\,\tfrac{\text{g}}{\text{mol}}$$</div></div><div class="ans f"><span class="ans-l">Vastaus</span> <span class="ul2">$n \approx 0{,}21\,\text{mol}$ ja $m \approx 0{,}83\,\text{g}$</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 540" role="img" aria-label="Heliumilla täytetty juhlapallo: tilavuus 5,0 litraa, paine 101 kilopascalia ja lämpötila 20 celsiusastetta." style="max-width:100%;font-size:42px">
+  <path d="M300,338.4 Q161.4,279 168,163.5 Q177.9,28.2 300,24.9 Q422.1,28.2 432,163.5 Q438.6,279 300,338.4 Z" fill="#1971c2" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M283.5,358.2 L300,335.1 L316.5,358.2 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M217.5,130.5 Q227.4,71.1 280.2,54.6" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M300,358.2 q -14,14 0,24 t 0,20" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="10" y="405" width="580" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$V = 5{,}0\,\textsf{l},\ \theta = 20\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="90" y="465" width="420" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$p = 101\,\text{kPa}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Järkevyys: huoneenlämmössä ja normaalipaineessa mooli vie noin 24 l, joten 5,0 l on noin 0,21 mol. Kaksi merkitsevää numeroa (V ja M).</p></aside></section>
+<section class="slide k-tilanne" id="virheet"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Varo</span><h2>Kolme tavallista virhettä</h2></header><div class="cols c64"><div class="stack"><p class="f" data-f="a"><b>Celsiusasteet.</b> $0\,{}^\circ\text{C}$ antaisi paineeksi nollan, vaikka kaasulla on painetta.</p><p class="f" data-f="b"><b>Sekayksiköt.</b> kPa ja <span class="nw">$\text{m}^3$,</span> tai Pa ja litrat: tulos on tuhatkertaisesti väärä.</p><p class="f" data-f="c"><b>”Raskasta kaasua mahtuu vähemmän.”</b> $n$ riippuu vain paineesta, tilavuudesta ja lämpötilasta.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 580" role="img" aria-label="Heliumpallossa on 0,21 mol kaasua ja massa 0,83 g, ilmapallossa 0,21 mol ja massa 6,0 g." style="max-width:100%;font-size:40px">
+  <path d="M150,324 Q24,270 30,165 Q39,42 150,39 Q261,42 270,165 Q276,270 150,324 Z" fill="#1971c2" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M135,342 L150,321 L165,342 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M75,135 Q84,81 132,66" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M150,342 q -14,14 0,24 t 0,20" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="30" y="395" width="240" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$\text{helium}$</div></foreignObject>
+  <foreignObject x="5" y="458" width="290" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$n = 0{,}21\,\text{mol}$</div></foreignObject>
+  <foreignObject x="5" y="518" width="290" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$m = 0{,}83\,\text{g}$</div></foreignObject>
+  <path d="M450,324 Q324,270 330,165 Q339,42 450,39 Q561,42 570,165 Q576,270 450,324 Z" fill="#e9c98a" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M435,342 L450,321 L465,342 Z" fill="#e9c98a" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M375,135 Q384,81 432,66" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M450,342 q -14,14 0,24 t 0,20" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="330" y="395" width="240" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$\text{ilma}$</div></foreignObject>
+  <foreignObject x="305" y="458" width="290" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$n = 0{,}21\,\text{mol}$</div></foreignObject>
+  <foreignObject x="305" y="518" width="290" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$m = 6{,}0\,\text{g}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Varminta: Pa, m³ ja K. Myös kPa ja litra yhdessä antavat jouleja.</p></aside></section>
+<section class="slide k-ennusta" id="kuumailma"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Sovellus</span><h2>Poltin lämmittää ilmaa. Mitä kuvun sisällä tapahtuu?</h2></header><div class="cols "><div class="stack"><p>Pallon suu on auki: paine pysyy lähes ulkoilman paineena. Kuvun tilavuus ei juuri muutu.</p><div class="math f">$$n = \frac{pV}{RT}$$</div><p class="f">$T$ kasvaa, joten $n$ <b>pienenee</b>: ilmaa virtaa ulos, ja kuvussa on vähemmän ilmaa.</p></div><div class="stack side"><figure class="fig photo credited"><img src="../pics/fy3/hot-air-balloon-burner.webp" alt="Kuumailmapallon poltin lämmittää kuvun sisällä olevaa ilmaa."><figcaption>Kuva: Sunridin, CC BY 3.0</figcaption></figure></div></div></div><aside class="notes"><p>Kysy ensin, mitkä suureista p, V, n ja T pysyvät samoina.</p></aside></section>
+<section class="slide k-tilanne" id="yhteenveto"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Yhteenveto</span><h2>Miksi heliumpallo on kevyempi?</h2></header><div class="cols c46"><div class="stack"><div class="math key f">$$pV = nRT$$</div><p class="f">Sama <span class="nw">$p$,</span> $V$ ja <span class="nw">$T$:</span> <b>sama ainemäärä</b> <span class="nw">$n$.</span></p><p class="f"><span class="nw">$m = nM$:</span> heliumhiukkaset ovat <b>kevyempiä</b>, niitä ei ole vähemmän.</p><p class="f">Paine tulee törmäyksistä: <span class="nw">$p \propto NT/V$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 600" role="img" aria-label="Heliumpallo nousee ylös, samankokoinen ilmapallo lepää lattialla." style="max-width:100%;font-size:40px">
+  <rect x="0" y="0" width="600" height="600" rx="24" fill="#f6f1e3"/>
+  <rect x="0" y="510" width="600" height="90" fill="#f1dfb5"/>
+  <line x1="0" y1="510" x2="600" y2="510" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M185,319 Q59,265 65,160 Q74,37 185,34 Q296,37 305,160 Q311,265 185,319 Z" fill="#1971c2" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M170,337 L185,316 L200,337 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M110,130 Q119,76 167,61" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M185,337 C160,390 215,420 182,465" fill="none" stroke="#1f2933" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M418,492 Q292,438 298,333 Q307,210 418,207 Q529,210 538,333 Q544,438 418,492 Z" fill="#e9c98a" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M403,510 L418,489 L433,510 Z" fill="#e9c98a" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M343,303 Q352,249 400,234" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M418,510 C460,540 510,520 560,545" fill="none" stroke="#1f2933" stroke-width="3.5" stroke-linejoin="round"/>
+</svg></figure></div></div></div><aside class="notes"><p>Lopuksi: jokainen vastaa otsikon kysymykseen parille ennen paljastusta.</p></aside></section>
+</main></div></div>
+<noscript><p>Simulaatiot ja kaavat vaativat JavaScriptin.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+</body></html>

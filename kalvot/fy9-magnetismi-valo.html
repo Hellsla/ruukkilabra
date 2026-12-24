@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="fi" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | Magnetismi, induktio ja valo (oppituntikalvot)</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+<section class="slide dark k-title" id="otsikko"><div class="title-grid"><div><p class="eyebrow">FY9 · kertaus</p><h1>Magnetismi, induktio ja valo</h1><ul class="keys"><li>Kenttä kohdistaa voiman liikkuvaan varaukseen</li><li>Muuttuva vuo synnyttää jännitteen</li><li>Valo on sähkömagneettinen aalto</li></ul><p class="penline"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg><span>= kirjoita vihkoon</span></p></div><figure class="fig"><svg style="--ar:2.0000" class="sfig" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: saaristomaisema poikkileikkauksena iltahämärässä. Vasemmalla mantereen rannalla voimajohdon pylväs ja harmaa muuntamo. Muuntamosta lähtee tumma merikaapeli, joka laskeutuu kalliorantaa pitkin meren pohjaan, kulkee hiekkapohjaa pitkin veden alla ja nousee oikealla saareen. Saaressa on toinen pieni muuntamo ja punainen mökki, jonka ikkunasta loistaa valo. Mökin takana koivu ja kuusi, taivaanrannassa kaukaisia saaria." class="fig-hero" style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy9mv-sky-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a5c8e8"/><stop offset="1" stop-color="#f6e3c8"/></linearGradient><radialGradient id="fy9mv-sun-k1" cx="0.4" cy="0.4" r="0.7"><stop offset="0" stop-color="#ffc078"/><stop offset="1" stop-color="#e8590c"/></radialGradient><linearGradient id="fy9mv-sea-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#1d4f7f"/></linearGradient><linearGradient id="fy9mv-bed-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9b26a"/><stop offset="1" stop-color="#b08a4a"/></linearGradient><linearGradient id="fy9mv-rockl-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9aa3a8"/><stop offset="1" stop-color="#6c757d"/></linearGradient><linearGradient id="fy9mv-rockr-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9aa3a8"/><stop offset="1" stop-color="#6c757d"/></linearGradient></defs>
+  <rect x="0" y="0" width="1200" height="360" fill="url(#fy9mv-sky-k1)"/>
+  <circle cx="640" cy="300" r="64" fill="#ffffff" fill-opacity="0.5"/>
+  <circle cx="640" cy="300" r="40" fill="url(#fy9mv-sun-k1)"/>
+  <path d="M330,362 Q378.0,336 410.0,336 Q442.0,336 490,362 Z" fill="#4c7a5a" stroke-linejoin="round"/>
+  <path d="M362.0,343.8 L367,332.5 L372.5,343.8 L380.5,324 L388.5,343.8 L395.5,326.5 L402.5,343.8 L409.5,328 L416,343.8 L421.5,331 L427,343.8 L433,329.5 L439.5,343.8 L446.5,326.5 L453.5,343.8 L460.5,326 L468,343.8 V361.8 H362.0 Z" fill="#3d6b4c" stroke-linejoin="round"/>
+  <path d="M520,362 Q547.0,344 565.0,344 Q583.0,344 610,362 Z" fill="#4c7a5a" stroke-linejoin="round"/>
+  <path d="M538.0,349.4 L544.5,338.5 L551,349.4 L560,334 L568.5,349.4 L574.5,340.5 L580,349.4 L589,334 L598,349.4 V361.4 H538.0 Z" fill="#3d6b4c" stroke-linejoin="round"/>
+  <path d="M720,362 Q765.0,338 795.0,338 Q825.0,338 870,362 Z" fill="#4c7a5a" stroke-linejoin="round"/>
+  <path d="M750.0,345.2 L758,327.5 L765.5,345.2 L773,328.5 L780.5,345.2 L789,325 L798,345.2 L806,326.5 L814,345.2 L820,333 L825.5,345.2 L833,328 L840.5,345.2 V361.2 H750.0 Z" fill="#3d6b4c" stroke-linejoin="round"/>
+  <rect x="0" y="362" width="1200" height="238" fill="url(#fy9mv-sea-k1)"/>
+  <path d="M300,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M346,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M392,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M438,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M484,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M530,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M576,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M622,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M668,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M714,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M760,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M806,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M852,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M898,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M0,600 L0,540 Q200,548 300,560 Q600,580 900,558 Q1000,548 1200,540 V600 Z" fill="url(#fy9mv-bed-k1)" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <ellipse cx="420" cy="574" rx="13.5" ry="9" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <ellipse cx="455" cy="578" rx="9.0" ry="6" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <ellipse cx="760" cy="572" rx="16.5" ry="11" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <ellipse cx="800" cy="575" rx="10.5" ry="7" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <path d="M0,330 L230,330 Q262,334 290,362 Q330,420 340,470 Q350,520 300,560 L0,560 Z" fill="url(#fy9mv-rockl-k1)" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M0,330 L230,330 Q246,331 256,338 L0,338 Z" fill="#5c9a5c" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M1200,326 L960,326 Q930,330 905,362 Q868,420 862,470 Q856,520 900,558 L1200,558 Z" fill="url(#fy9mv-rockr-k1)" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M1200,326 L960,326 Q944,327 932,336 L1200,336 Z" fill="#5c9a5c" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M29.5,330 L54.5,160 H65.5 L90.5,330" fill="none" stroke="#6c757d" stroke-width="2.7" stroke-linejoin="round"/>
+  <line x1="29.5" y1="330" x2="85.5" y2="296" stroke="#6c757d" stroke-width="1.35" stroke-linecap="butt"/>
+  <line x1="90.5" y1="330" x2="34.5" y2="296" stroke="#6c757d" stroke-width="1.35" stroke-linecap="butt"/>
+  <line x1="34.5" y1="296" x2="80.5" y2="262" stroke="#6c757d" stroke-width="1.35" stroke-linecap="butt"/>
+  <line x1="85.5" y1="296" x2="39.5" y2="262" stroke="#6c757d" stroke-width="1.35" stroke-linecap="butt"/>
+  <line x1="39.5" y1="262" x2="75.5" y2="228" stroke="#6c757d" stroke-width="1.35" stroke-linecap="butt"/>
+  <line x1="80.5" y1="262" x2="44.5" y2="228" stroke="#6c757d" stroke-width="1.35" stroke-linecap="butt"/>
+  <line x1="44.5" y1="228" x2="70.5" y2="194" stroke="#6c757d" stroke-width="1.35" stroke-linecap="butt"/>
+  <line x1="75.5" y1="228" x2="49.5" y2="194" stroke="#6c757d" stroke-width="1.35" stroke-linecap="butt"/>
+  <line x1="13" y1="194" x2="107" y2="194" stroke="#6c757d" stroke-width="2.7" stroke-linecap="butt"/>
+  <line x1="13" y1="194" x2="13" y2="206.5" stroke="#1f2933" stroke-width="1.8" stroke-linecap="butt"/>
+  <line x1="107" y1="194" x2="107" y2="206.5" stroke="#1f2933" stroke-width="1.8" stroke-linecap="butt"/>
+  <line x1="29.5" y1="160" x2="90.5" y2="160" stroke="#6c757d" stroke-width="2.7" stroke-linecap="butt"/>
+  <line x1="29.5" y1="160" x2="29.5" y2="172.5" stroke="#1f2933" stroke-width="1.8" stroke-linecap="butt"/>
+  <line x1="90.5" y1="160" x2="90.5" y2="172.5" stroke="#1f2933" stroke-width="1.8" stroke-linecap="butt"/>
+  <rect x="150" y="260" width="70" height="70" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <path d="M144,260 L185,242 L226,260 Z" fill="#6c757d" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="162" y="276" width="22" height="54" fill="#8a96a3" stroke="#1f2933" stroke-width="2"/>
+  <line x1="192" y1="278" x2="212" y2="278" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="192" y1="288" x2="212" y2="288" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="192" y1="298" x2="212" y2="298" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M29.5,172.5 Q107,221.5 185,242" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M90.5,172.5 Q138,221.5 185,242" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="975" y="274" width="52" height="52" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <path d="M970,274 L1001,260 L1032,274 Z" fill="#6c757d" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="987" y1="286" x2="1015" y2="286" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="987" y1="295" x2="1015" y2="295" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="987" y1="304" x2="1015" y2="304" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="1145" y="310.5" width="10.5" height="15.5" fill="#b8622d"/>
+  <path d="M1103,313 L1150,261 L1197,313 Z" fill="#2b8a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M1150,261 L1197,313 H1150 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M1113.5,284.5 L1150,232.5 L1186.5,284.5 Z" fill="#2b8a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M1150,232.5 L1186.5,284.5 H1150 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M1124,256 L1150,196 L1176,256 Z" fill="#2b8a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M1150,196 L1176,256 H1150 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <rect x="1056.5" y="206" width="7" height="120" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <rect x="1056.5" y="311.5" width="3.5" height="2" fill="#1f2933"/>
+  <rect x="1060" y="297" width="3.5" height="2" fill="#1f2933"/>
+  <rect x="1056.5" y="283" width="3.5" height="2" fill="#1f2933"/>
+  <rect x="1060" y="268.5" width="3.5" height="2" fill="#1f2933"/>
+  <rect x="1056.5" y="254" width="3.5" height="2" fill="#1f2933"/>
+  <rect x="1060" y="239.5" width="3.5" height="2" fill="#1f2933"/>
+  <rect x="1056.5" y="225" width="3.5" height="2" fill="#1f2933"/>
+  <line x1="1060" y1="251.5" x2="1038.5" y2="237" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
+  <line x1="1060" y1="236" x2="1081.5" y2="221.5" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
+  <line x1="1060" y1="224" x2="1038.5" y2="209.5" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="1060" cy="212" r="24" fill="#2b8a3e" fill-opacity="0.85"/>
+  <circle cx="1042" cy="230" r="19" fill="#2b8a3e" fill-opacity="0.85"/>
+  <circle cx="1078" cy="227.5" r="20.5" fill="#2b8a3e" fill-opacity="0.85"/>
+  <circle cx="1060" cy="239.5" r="18" fill="#2b8a3e" fill-opacity="0.85"/>
+  <rect x="1040" y="256" width="110" height="70" fill="#c92a2a" stroke="#1f2933" stroke-width="3"/>
+  <line x1="1054" y1="259" x2="1054" y2="323" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="1068" y1="259" x2="1068" y2="323" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="1082" y1="259" x2="1082" y2="323" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="1096" y1="259" x2="1096" y2="323" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="1110" y1="259" x2="1110" y2="323" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="1124" y1="259" x2="1124" y2="323" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <rect x="1040" y="256" width="10" height="70" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <rect x="1140" y="256" width="10" height="70" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M1020,256 L1095,217.5 L1170,256 Z" fill="#6c757d" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="1070" y="275.5" width="40" height="28" fill="#eef5f9" stroke="#ffffff" stroke-width="5"/>
+  <rect x="1070" y="275.5" width="40" height="28" fill="none" stroke="#1f2933" stroke-width="2"/>
+  <line x1="1090" y1="275.5" x2="1090" y2="303.5" stroke="#ffffff" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="1070" y="275.5" width="40" height="28" fill="#ffd43b" stroke="#1f2933" stroke-width="2"/>
+  <line x1="1090" y1="275.5" x2="1090" y2="303.5" stroke="#ffffff" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M185,330 L185,344 Q210,350 250,350 Q305,400 318,470 Q330,535 380,552 Q600,570 820,552 Q880,540 885,470 Q890,400 930,350 Q960,340 1001,340 L1001,326" fill="none" stroke="#1f2933" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M185,330 L185,344 Q210,350 250,350 Q305,400 318,470 Q330,535 380,552 Q600,570 820,552 Q880,540 885,470 Q890,400 930,350 Q960,340 1001,340 L1001,326" fill="none" stroke="#b8622d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 10"/>
+  <path d="M520,470 q18.0,-10.0 36.0,0 q-18.0,10.0 -36.0,0 Z" fill="#8fb0c8" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M556.0,470 l10.0,-7.0 v14.0 Z" fill="#8fb0c8" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M580,500 q14.4,-8.0 28.8,0 q-14.4,8.0 -28.8,0 Z" fill="#8fb0c8" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M608.8,500 l8.0,-5.6000000000000005 v11.200000000000001 Z" fill="#8fb0c8" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M690,450 q16.2,-9.0 32.4,0 q-16.2,9.0 -32.4,0 Z" fill="#8fb0c8" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M722.4,450 l9.0,-6.3 v12.6 Z" fill="#8fb0c8" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+</svg></figure></div><aside class="notes"><p>Kertaustunti: ennuste, tiivistys, tunnistaminen, yleiset virheet, yksi laskettu esimerkki ja pohdinta.</p></aside></section>
+<section class="slide k-ennusta" id="ennuste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Ennusta</span><h2>Milloin mittari näyttää eniten?</h2></header><div class="cols c46"><div class="stack"><p>Käämin päät on kytketty jännitemittariin. Mitä voimakkaalle magneetille kannattaa tehdä?</p><ol class="opts text"><li><span class="opt-k">A</span><span class="opt-t">Magneetti lepää käämissä</span></li><li><span class="opt-k">B</span><span class="opt-t">Työnnetään hitaasti</span></li><li data-right="1"><span class="opt-k">C</span><span class="opt-t">Työnnetään nopeasti</span></li></ol><p class="f"><b>C.</b> Jännite riippuu vuon <b>muutosnopeudesta</b>. Paikallaan olevan magneetin vuo ei muutu, joten A:ssa jännite on nolla.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 360" role="img" aria-label="Käämi, jonka päät on kytketty jännitemittariin, ja sen vieressä sauvamagneetti." style="max-width:100%;font-size:36px">
+  <path d="M90,80 Q126,160 90,240" fill="none" stroke="#b8622d" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M130,80 Q166,160 130,240" fill="none" stroke="#b8622d" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M170,80 Q206,160 170,240" fill="none" stroke="#b8622d" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M210,80 Q246,160 210,240" fill="none" stroke="#b8622d" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M250,80 Q286,160 250,240" fill="none" stroke="#b8622d" stroke-width="9" stroke-linejoin="round"/>
+  <line x1="90" y1="240" x2="90" y2="300" stroke="#b8622d" stroke-width="6" stroke-linecap="butt"/>
+  <line x1="250" y1="240" x2="250" y2="300" stroke="#b8622d" stroke-width="6" stroke-linecap="butt"/>
+  <line x1="90" y1="300" x2="134" y2="300" stroke="#b8622d" stroke-width="6" stroke-linecap="butt"/>
+  <line x1="206" y1="300" x2="250" y2="300" stroke="#b8622d" stroke-width="6" stroke-linecap="butt"/>
+  <circle cx="170" cy="300" r="36" fill="#ffffff" stroke="#1f2933" stroke-width="4"/>
+  <foreignObject x="156.5" y="278.5" width="27" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$V$</div></foreignObject>
+  <rect x="390" y="130" width="80" height="60" rx="4" fill="#ffd8d8" stroke="#1f2933" stroke-width="3"/>
+  <rect x="470" y="130" width="80" height="60" rx="4" fill="#d8e6ff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="416.5" y="138.5" width="27" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$N$</div></foreignObject>
+  <foreignObject x="496.5" y="138.5" width="27" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$S$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Jokainen valitsee ja perustelee ennen paljastusta.</p></aside></section>
+<section class="slide k-muisti haspen" id="kentta"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Kenttä kohdistaa voiman</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><div class="math key">$$F_\text{M} = QvB_\perp$$</div><div class="math key f">$$F_\text{M} = I\ell B_\perp$$</div><p class="f">Voima on <b>kohtisuorassa</b> nopeutta (tai virtaa) ja kenttää vastaan.</p><div class="math f" data-f="r">$$r = \frac{mv}{QB}$$</div><p class="f" data-f="r">Kun <span class="nw">$\overline{v} \perp \overline{B}$,</span> rata on ympyrä ja vauhti ei muutu. $Q$ on varauksen itseisarvo.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 420" role="img" aria-label="Kaavakuva: positiivinen hiukkanen homogeenisessa magneettikentässä, joka osoittaa paperiin sisään (vihreät ristit). Hiukkasen rata on katkoviivalla piirretty ympyrä, jota se kiertää vastapäivään. Neljässä radan kohdassa sininen nopeusnuoli on radan suuntainen ja punainen magneettisen voiman nuoli osoittaa ympyrän keskipisteeseen, kohtisuoraan nopeutta vastaan. Säde r on merkitty keskipisteestä rataan." style="max-width:100%;font-size:24px">
+  <line x1="33" y1="27" x2="47" y2="41" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="33" y1="41" x2="47" y2="27" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="33" y1="99" x2="47" y2="113" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="33" y1="113" x2="47" y2="99" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="33" y1="171" x2="47" y2="185" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="33" y1="185" x2="47" y2="171" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="33" y1="243" x2="47" y2="257" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="33" y1="257" x2="47" y2="243" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="33" y1="315" x2="47" y2="329" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="33" y1="329" x2="47" y2="315" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="33" y1="387" x2="47" y2="401" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="33" y1="401" x2="47" y2="387" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="95" y1="27" x2="109" y2="41" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="95" y1="41" x2="109" y2="27" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="95" y1="99" x2="109" y2="113" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="95" y1="113" x2="109" y2="99" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="95" y1="315" x2="109" y2="329" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="95" y1="329" x2="109" y2="315" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="95" y1="387" x2="109" y2="401" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="95" y1="401" x2="109" y2="387" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="157" y1="27" x2="171" y2="41" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="157" y1="41" x2="171" y2="27" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="157" y1="171" x2="171" y2="185" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="157" y1="185" x2="171" y2="171" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="157" y1="243" x2="171" y2="257" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="157" y1="257" x2="171" y2="243" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="157" y1="387" x2="171" y2="401" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="157" y1="401" x2="171" y2="387" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="219" y1="27" x2="233" y2="41" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="219" y1="41" x2="233" y2="27" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="219" y1="171" x2="233" y2="185" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="219" y1="185" x2="233" y2="171" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="219" y1="243" x2="233" y2="257" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="219" y1="257" x2="233" y2="243" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="219" y1="387" x2="233" y2="401" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="219" y1="401" x2="233" y2="387" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="281" y1="27" x2="295" y2="41" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="281" y1="41" x2="295" y2="27" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="281" y1="171" x2="295" y2="185" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="281" y1="185" x2="295" y2="171" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="281" y1="243" x2="295" y2="257" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="281" y1="257" x2="295" y2="243" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="281" y1="387" x2="295" y2="401" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="281" y1="401" x2="295" y2="387" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="343" y1="27" x2="357" y2="41" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="343" y1="41" x2="357" y2="27" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="343" y1="387" x2="357" y2="401" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="343" y1="401" x2="357" y2="387" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="405" y1="27" x2="419" y2="41" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="405" y1="41" x2="419" y2="27" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="405" y1="99" x2="419" y2="113" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="405" y1="113" x2="419" y2="99" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="405" y1="315" x2="419" y2="329" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="405" y1="329" x2="419" y2="315" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="405" y1="387" x2="419" y2="401" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <line x1="405" y1="401" x2="419" y2="387" stroke="#2b8a3e" stroke-width="2.4" stroke-linecap="butt"/>
+  <circle cx="250" cy="214" r="140" fill="none" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="250" cy="214" r="140" fill="none" stroke="#eef5f9" stroke-width="2.5" stroke-dasharray="10 8"/>
+  <circle cx="250" cy="214" r="5" fill="#1f2933"/>
+  <line x1="250" y1="214" x2="357" y2="124" stroke="#1f2933" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <foreignObject x="302" y="169.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$r$</div></foreignObject>
+  <line x1="250" y1="354" x2="314" y2="354" stroke="#1971c2" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M328,354 L313,361 L313,347 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="250" y1="354" x2="250" y2="306" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M250,292 L257,307 L243,307 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="250" cy="354" r="12" fill="#f2a69c" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="241" y="342" width="18" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:20px">$+$</div></foreignObject>
+  <line x1="390" y1="214" x2="390" y2="150" stroke="#1971c2" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M390,136 L397,151 L383,151 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="390" y1="214" x2="342" y2="214" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M328,214 L343,207 L343,221 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="390" cy="214" r="12" fill="#f2a69c" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="381" y="202" width="18" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:20px">$+$</div></foreignObject>
+  <line x1="250" y1="74" x2="186" y2="74" stroke="#1971c2" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M172,74 L187,67.5 L187,81 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="250" y1="74" x2="250" y2="122" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M250,136 L243,121 L257,121 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="250" cy="74" r="12" fill="#f2a69c" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="241" y="62" width="18" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:20px">$+$</div></foreignObject>
+  <line x1="110" y1="214" x2="110" y2="278" stroke="#1971c2" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M110,292 L103.5,277 L117,277 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="110" y1="214" x2="158" y2="214" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M172,214 L157,221 L157,207.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="110" cy="214" r="12" fill="#f2a69c" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="101" y="202" width="18" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:20px">$+$</div></foreignObject>
+  <foreignObject x="334" y="343.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <foreignObject x="264" y="299.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{M}$</div></foreignObject>
+  <foreignObject x="453" y="387.5" width="137" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#2b8a3e"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{B}\ \text{paperiin}$</span></div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-muisti haspen" id="induktio"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Muuttuva vuo synnyttää jännitteen</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><div class="math key">$$\Phi = BA, \quad e = -N\frac{\Delta\Phi}{\Delta t}$$</div><p class="f">Miinusmerkki on <b>Lenzin laki</b>: induktiovirta vastustaa vuon muutosta.</p><div class="math f">$$u_0 = NAB \cdot 2\pi f, \quad U_\text{eff} = \frac{u_0}{\sqrt{2}}$$</div><div class="math f">$$\frac{N_1}{N_2} = \frac{U_1}{U_2}$$</div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="Silmukka homogeenisessa magneettikentässä kahdessa asennossa: kun silmukan taso on kohtisuorassa kenttää vastaan, vuo on suurin, ja kun taso on kentän suuntainen, vuo on nolla." style="max-width:100%;font-size:38px">
+  <line x1="20" y1="90" x2="265" y2="90" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M280,90 L264,97 L264,83 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="138" x2="265" y2="138" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M280,138 L264,145 L264,131 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="186" x2="265" y2="186" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M280,186 L264,193 L264,179 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="234" x2="265" y2="234" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M280,234 L264,241 L264,227 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="282" x2="265" y2="282" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M280,282 L264,289 L264,275 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="330" x2="265" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M280,330 L264,337 L264,323 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <ellipse cx="150" cy="210" rx="30" ry="130" fill="none" stroke="#b8622d" stroke-width="10"/>
+  <line x1="320" y1="90" x2="565" y2="90" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M580,90 L564,97 L564,83 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="320" y1="138" x2="565" y2="138" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M580,138 L564,145 L564,131 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="320" y1="186" x2="565" y2="186" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M580,186 L564,193 L564,179 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="320" y1="234" x2="565" y2="234" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M580,234 L564,241 L564,227 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="320" y1="282" x2="565" y2="282" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M580,282 L564,289 L564,275 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="320" y1="330" x2="565" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M580,330 L564,337 L564,323 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <ellipse cx="450" cy="210" rx="110" ry="16" fill="none" stroke="#b8622d" stroke-width="10"/>
+  <foreignObject x="20" y="367.5" width="260" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\Phi = BA$</div></foreignObject>
+  <foreignObject x="320" y="367.5" width="260" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\Phi = 0$</div></foreignObject>
+  <foreignObject x="110" y="9.5" width="80" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px;color:#2b8a3e">$\overline{B}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-kokeile" id="simulaatio"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Kokeile</span><h2>Milloin käämiin indusoituu jännite?</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: saaristomaisema poikkileikkauksena iltahämärässä. Vasemmalla mantereen rannalla voimajohdon pylväs ja harmaa muuntamo. Muuntamosta lähtee tumma merikaapeli, joka laskeutuu kalliorantaa pitkin meren pohjaan, kulkee hiekkapohjaa pitkin veden alla ja nousee oikealla saareen. Saaressa on toinen pieni muuntamo ja punainen mökki, jonka ikkunasta loistaa valo. Mökin takana koivu ja kuusi, taivaanrannassa kaukaisia saaria." class="fig-hero" style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy9mv-sky-k5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a5c8e8"/><stop offset="1" stop-color="#f6e3c8"/></linearGradient><radialGradient id="fy9mv-sun-k5" cx="0.4" cy="0.4" r="0.7"><stop offset="0" stop-color="#ffc078"/><stop offset="1" stop-color="#e8590c"/></radialGradient><linearGradient id="fy9mv-sea-k5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#1d4f7f"/></linearGradient><linearGradient id="fy9mv-bed-k5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9b26a"/><stop offset="1" stop-color="#b08a4a"/></linearGradient><linearGradient id="fy9mv-rockl-k5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9aa3a8"/><stop offset="1" stop-color="#6c757d"/></linearGradient><linearGradient id="fy9mv-rockr-k5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9aa3a8"/><stop offset="1" stop-color="#6c757d"/></linearGradient></defs>
+  <rect x="0" y="0" width="1200" height="360" fill="url(#fy9mv-sky-k5)"/>
+  <circle cx="640" cy="300" r="64" fill="#ffffff" fill-opacity="0.5"/>
+  <circle cx="640" cy="300" r="40" fill="url(#fy9mv-sun-k5)"/>
+  <path d="M330,362 Q378.0,336 410.0,336 Q442.0,336 490,362 Z" fill="#4c7a5a" stroke-linejoin="round"/>
+  <path d="M362.0,343.8 L367,332.5 L372.5,343.8 L380.5,324 L388.5,343.8 L395.5,326.5 L402.5,343.8 L409.5,328 L416,343.8 L421.5,331 L427,343.8 L433,329.5 L439.5,343.8 L446.5,326.5 L453.5,343.8 L460.5,326 L468,343.8 V361.8 H362.0 Z" fill="#3d6b4c" stroke-linejoin="round"/>
+  <path d="M520,362 Q547.0,344 565.0,344 Q583.0,344 610,362 Z" fill="#4c7a5a" stroke-linejoin="round"/>
+  <path d="M538.0,349.4 L544.5,338.5 L551,349.4 L560,334 L568.5,349.4 L574.5,340.5 L580,349.4 L589,334 L598,349.4 V361.4 H538.0 Z" fill="#3d6b4c" stroke-linejoin="round"/>
+  <path d="M720,362 Q765.0,338 795.0,338 Q825.0,338 870,362 Z" fill="#4c7a5a" stroke-linejoin="round"/>
+  <path d="M750.0,345.2 L758,327.5 L765.5,345.2 L773,328.5 L780.5,345.2 L789,325 L798,345.2 L806,326.5 L814,345.2 L820,333 L825.5,345.2 L833,328 L840.5,345.2 V361.2 H750.0 Z" fill="#3d6b4c" stroke-linejoin="round"/>
+  <rect x="0" y="362" width="1200" height="238" fill="url(#fy9mv-sea-k5)"/>
+  <path d="M300,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M346,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M392,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M438,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M484,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M530,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M576,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M622,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M668,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M714,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M760,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M806,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M852,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M898,370 q12,-6 24,0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M0,600 L0,540 Q200,548 300,560 Q600,580 900,558 Q1000,548 1200,540 V600 Z" fill="url(#fy9mv-bed-k5)" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <ellipse cx="420" cy="574" rx="13.5" ry="9" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <ellipse cx="455" cy="578" rx="9.0" ry="6" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <ellipse cx="760" cy="572" rx="16.5" ry="11" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <ellipse cx="800" cy="575" rx="10.5" ry="7" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <path d="M0,330 L230,330 Q262,334 290,362 Q330,420 340,470 Q350,520 300,560 L0,560 Z" fill="url(#fy9mv-rockl-k5)" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M0,330 L230,330 Q246,331 256,338 L0,338 Z" fill="#5c9a5c" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M1200,326 L960,326 Q930,330 905,362 Q868,420 862,470 Q856,520 900,558 L1200,558 Z" fill="url(#fy9mv-rockr-k5)" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M1200,326 L960,326 Q944,327 932,336 L1200,336 Z" fill="#5c9a5c" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M29.5,330 L54.5,160 H65.5 L90.5,330" fill="none" stroke="#6c757d" stroke-width="2.7" stroke-linejoin="round"/>
+  <line x1="29.5" y1="330" x2="85.5" y2="296" stroke="#6c757d" stroke-width="1.35" stroke-linecap="butt"/>
+  <line x1="90.5" y1="330" x2="34.5" y2="296" stroke="#6c757d" stroke-width="1.35" stroke-linecap="butt"/>
+  <line x1="34.5" y1="296" x2="80.5" y2="262" stroke="#6c757d" stroke-width="1.35" stroke-linecap="butt"/>
+  <line x1="85.5" y1="296" x2="39.5" y2="262" stroke="#6c757d" stroke-width="1.35" stroke-linecap="butt"/>
+  <line x1="39.5" y1="262" x2="75.5" y2="228" stroke="#6c757d" stroke-width="1.35" stroke-linecap="butt"/>
+  <line x1="80.5" y1="262" x2="44.5" y2="228" stroke="#6c757d" stroke-width="1.35" stroke-linecap="butt"/>
+  <line x1="44.5" y1="228" x2="70.5" y2="194" stroke="#6c757d" stroke-width="1.35" stroke-linecap="butt"/>
+  <line x1="75.5" y1="228" x2="49.5" y2="194" stroke="#6c757d" stroke-width="1.35" stroke-linecap="butt"/>
+  <line x1="13" y1="194" x2="107" y2="194" stroke="#6c757d" stroke-width="2.7" stroke-linecap="butt"/>
+  <line x1="13" y1="194" x2="13" y2="206.5" stroke="#1f2933" stroke-width="1.8" stroke-linecap="butt"/>
+  <line x1="107" y1="194" x2="107" y2="206.5" stroke="#1f2933" stroke-width="1.8" stroke-linecap="butt"/>
+  <line x1="29.5" y1="160" x2="90.5" y2="160" stroke="#6c757d" stroke-width="2.7" stroke-linecap="butt"/>
+  <line x1="29.5" y1="160" x2="29.5" y2="172.5" stroke="#1f2933" stroke-width="1.8" stroke-linecap="butt"/>
+  <line x1="90.5" y1="160" x2="90.5" y2="172.5" stroke="#1f2933" stroke-width="1.8" stroke-linecap="butt"/>
+  <rect x="150" y="260" width="70" height="70" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <path d="M144,260 L185,242 L226,260 Z" fill="#6c757d" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="162" y="276" width="22" height="54" fill="#8a96a3" stroke="#1f2933" stroke-width="2"/>
+  <line x1="192" y1="278" x2="212" y2="278" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="192" y1="288" x2="212" y2="288" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="192" y1="298" x2="212" y2="298" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M29.5,172.5 Q107,221.5 185,242" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M90.5,172.5 Q138,221.5 185,242" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="975" y="274" width="52" height="52" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <path d="M970,274 L1001,260 L1032,274 Z" fill="#6c757d" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="987" y1="286" x2="1015" y2="286" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="987" y1="295" x2="1015" y2="295" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="987" y1="304" x2="1015" y2="304" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="1145" y="310.5" width="10.5" height="15.5" fill="#b8622d"/>
+  <path d="M1103,313 L1150,261 L1197,313 Z" fill="#2b8a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M1150,261 L1197,313 H1150 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M1113.5,284.5 L1150,232.5 L1186.5,284.5 Z" fill="#2b8a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M1150,232.5 L1186.5,284.5 H1150 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <path d="M1124,256 L1150,196 L1176,256 Z" fill="#2b8a3e" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M1150,196 L1176,256 H1150 Z" fill="#1f2933" fill-opacity="0.18"/>
+  <rect x="1056.5" y="206" width="7" height="120" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <rect x="1056.5" y="311.5" width="3.5" height="2" fill="#1f2933"/>
+  <rect x="1060" y="297" width="3.5" height="2" fill="#1f2933"/>
+  <rect x="1056.5" y="283" width="3.5" height="2" fill="#1f2933"/>
+  <rect x="1060" y="268.5" width="3.5" height="2" fill="#1f2933"/>
+  <rect x="1056.5" y="254" width="3.5" height="2" fill="#1f2933"/>
+  <rect x="1060" y="239.5" width="3.5" height="2" fill="#1f2933"/>
+  <rect x="1056.5" y="225" width="3.5" height="2" fill="#1f2933"/>
+  <line x1="1060" y1="251.5" x2="1038.5" y2="237" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
+  <line x1="1060" y1="236" x2="1081.5" y2="221.5" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
+  <line x1="1060" y1="224" x2="1038.5" y2="209.5" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="1060" cy="212" r="24" fill="#2b8a3e" fill-opacity="0.85"/>
+  <circle cx="1042" cy="230" r="19" fill="#2b8a3e" fill-opacity="0.85"/>
+  <circle cx="1078" cy="227.5" r="20.5" fill="#2b8a3e" fill-opacity="0.85"/>
+  <circle cx="1060" cy="239.5" r="18" fill="#2b8a3e" fill-opacity="0.85"/>
+  <rect x="1040" y="256" width="110" height="70" fill="#c92a2a" stroke="#1f2933" stroke-width="3"/>
+  <line x1="1054" y1="259" x2="1054" y2="323" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="1068" y1="259" x2="1068" y2="323" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="1082" y1="259" x2="1082" y2="323" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="1096" y1="259" x2="1096" y2="323" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="1110" y1="259" x2="1110" y2="323" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="1124" y1="259" x2="1124" y2="323" stroke="#f2a69c" stroke-width="1" stroke-linecap="butt"/>
+  <rect x="1040" y="256" width="10" height="70" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <rect x="1140" y="256" width="10" height="70" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M1020,256 L1095,217.5 L1170,256 Z" fill="#6c757d" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="1070" y="275.5" width="40" height="28" fill="#eef5f9" stroke="#ffffff" stroke-width="5"/>
+  <rect x="1070" y="275.5" width="40" height="28" fill="none" stroke="#1f2933" stroke-width="2"/>
+  <line x1="1090" y1="275.5" x2="1090" y2="303.5" stroke="#ffffff" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="1070" y="275.5" width="40" height="28" fill="#ffd43b" stroke="#1f2933" stroke-width="2"/>
+  <line x1="1090" y1="275.5" x2="1090" y2="303.5" stroke="#ffffff" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M185,330 L185,344 Q210,350 250,350 Q305,400 318,470 Q330,535 380,552 Q600,570 820,552 Q880,540 885,470 Q890,400 930,350 Q960,340 1001,340 L1001,326" fill="none" stroke="#1f2933" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M185,330 L185,344 Q210,350 250,350 Q305,400 318,470 Q330,535 380,552 Q600,570 820,552 Q880,540 885,470 Q890,400 930,350 Q960,340 1001,340 L1001,326" fill="none" stroke="#b8622d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 10"/>
+  <path d="M520,470 q18.0,-10.0 36.0,0 q-18.0,10.0 -36.0,0 Z" fill="#8fb0c8" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M556.0,470 l10.0,-7.0 v14.0 Z" fill="#8fb0c8" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M580,500 q14.4,-8.0 28.8,0 q-14.4,8.0 -28.8,0 Z" fill="#8fb0c8" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M608.8,500 l8.0,-5.6000000000000005 v11.200000000000001 Z" fill="#8fb0c8" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M690,450 q16.2,-9.0 32.4,0 q-16.2,9.0 -32.4,0 Z" fill="#8fb0c8" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M722.4,450 l9.0,-6.3 v12.6 Z" fill="#8fb0c8" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+</svg></figure><iframe data-src="fy9-magnetismi-valo-sim-fy7-5.html" title="Milloin käämiin indusoituu jännite?"></iframe></div><aside class="notes"><p>Aja käämi kentän läpi. Kysy ensin, missä kohdissa jännite on nolla. Muuta vauhtia, magneettivuon tiheyttä ja kierrosten määrää.</p></aside></section>
+<section class="slide k-muisti k-teoria" id="valo"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Teoria</span><h2>Valo on aaltoliikettä</h2></header><div class="cols c46"><div class="stack"><div class="math">$$c = f\lambda$$</div><div class="math key f">$$\frac{\sin\alpha_1}{\sin\alpha_2} = \frac{n_2}{n_1}$$</div><div class="math f">$$\sin\alpha_\text{r} = \frac{n_2}{n_1} \quad (n_2 &lt; n_1)$$</div><div class="math f">$$d\sin\theta = k\lambda$$</div><p class="f">Rajapinnassa <b>taajuus säilyy</b>, nopeus ja aallonpituus muuttuvat.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="Valo tiheämmästä aineesta: rajakulmalla taittunut säde kulkee pitkin rajapintaa, ja suuremmalla tulokulmalla valo heijastuu kokonaan." style="max-width:100%;font-size:38px">
+  <rect x="10" y="200" width="580" height="220" fill="#d0e6fb"/>
+  <line x1="10" y1="200" x2="590" y2="200" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="170" y1="110" x2="170" y2="320" stroke="#6b7480" stroke-width="3" stroke-linecap="butt" stroke-dasharray="8 6"/>
+  <line x1="42" y1="312" x2="152.5" y2="215" stroke="#e64980" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M170,200 L159,224 L145,207.5 Z" fill="#e64980" stroke-linejoin="round"/>
+  <line x1="170" y1="196" x2="297" y2="196" stroke="#e64980" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M320,196 L296,207 L296,185 Z" fill="#e64980" stroke-linejoin="round"/>
+  <line x1="410" y1="110" x2="410" y2="320" stroke="#6b7480" stroke-width="3" stroke-linecap="butt" stroke-dasharray="8 6"/>
+  <line x1="257" y1="274.5" x2="389.5" y2="210" stroke="#e64980" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M410,200 L393,220 L383.5,201 Z" fill="#e64980" stroke-linejoin="round"/>
+  <line x1="410" y1="200" x2="542" y2="264.5" stroke="#e64980" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M563,274.5 L536.5,273.5 L546,254.5 Z" fill="#e64980" stroke-linejoin="round"/>
+  <foreignObject x="90" y="273.5" width="80" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\alpha_\text{r}$</div></foreignObject>
+  <foreignObject x="280" y="43.5" width="260" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\alpha > \alpha_\text{r}$</div></foreignObject>
+  <foreignObject x="30" y="133.5" width="80" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:44px">$n_2$</div></foreignObject>
+  <foreignObject x="480" y="363.5" width="80" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:44px">$n_1$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Kulmat mitataan aina pinnan normaalista.</p></aside></section>
+<section class="slide k-muisti k-teoria" id="tunnista"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Teoria</span><h2>Mistä tunnistan, mitä tarvitsen?</h2></header><div class="stack one"><figure class="fig"><svg class="sfig" viewBox="0 0 1200 688" role="img" aria-label="Tunnistuskaavio: mitä tehtävä kertoo ja mitä käytetään." style="max-width:100%;font-size:34px">
+  <rect x="8" y="12" width="560" height="80" rx="14" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <foreignObject x="28" y="31.5" width="530" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{hiukkanen tai johdin kentässä}$</div></foreignObject>
+  <line x1="580" y1="52" x2="617" y2="52" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M636,52 L616,61 L616,43 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="646" y="12" width="540" height="80" rx="14" fill="#b2f2bb" stroke="#2b8a3e" stroke-width="3"/>
+  <foreignObject x="668" y="31.5" width="510" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$F_\text{M} = QvB_\perp,\ \ F_\text{M} = I\ell B_\perp$</div></foreignObject>
+  <rect x="8" y="108" width="560" height="80" rx="14" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <foreignObject x="28" y="127.5" width="530" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{hiukkanen kiertää ympyrää}$</div></foreignObject>
+  <line x1="580" y1="148" x2="617" y2="148" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M636,148 L616,157 L616,139 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="646" y="108" width="540" height="80" rx="14" fill="#b2f2bb" stroke="#2b8a3e" stroke-width="3"/>
+  <foreignObject x="668" y="107" width="510" height="82" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$QvB = m\frac{v^2}{r}$</div></foreignObject>
+  <rect x="8" y="204" width="560" height="80" rx="14" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <foreignObject x="28" y="223.5" width="530" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{magneettivuo muuttuu}$</div></foreignObject>
+  <line x1="580" y1="244" x2="617" y2="244" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M636,244 L616,253 L616,235 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="646" y="204" width="540" height="80" rx="14" fill="#b2f2bb" stroke="#2b8a3e" stroke-width="3"/>
+  <foreignObject x="668" y="203" width="510" height="82" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$e = -N\frac{\Delta\Phi}{\Delta t}$</div></foreignObject>
+  <rect x="8" y="300" width="560" height="80" rx="14" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <foreignObject x="28" y="319.5" width="530" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{muuntaja tai siirtojohto}$</div></foreignObject>
+  <line x1="580" y1="340" x2="617" y2="340" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M636,340 L616,349 L616,331 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="646" y="300" width="540" height="80" rx="14" fill="#b2f2bb" stroke="#2b8a3e" stroke-width="3"/>
+  <foreignObject x="668" y="299" width="510" height="82" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\frac{N_1}{N_2} = \frac{U_1}{U_2},\ \ P_\text{h} = RI^2$</div></foreignObject>
+  <rect x="8" y="396" width="560" height="80" rx="14" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <foreignObject x="28" y="415.5" width="530" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{valo aineesta toiseen}$</div></foreignObject>
+  <line x1="580" y1="436" x2="617" y2="436" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M636,436 L616,445 L616,427 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="646" y="396" width="540" height="80" rx="14" fill="#b2f2bb" stroke="#2b8a3e" stroke-width="3"/>
+  <foreignObject x="668" y="415.5" width="510" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{Snellin laki}$</div></foreignObject>
+  <rect x="8" y="492" width="560" height="80" rx="14" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <foreignObject x="28" y="511.5" width="530" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{valo ei pääse ulos aineesta}$</div></foreignObject>
+  <line x1="580" y1="532" x2="617" y2="532" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M636,532 L616,541 L616,523 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="646" y="492" width="540" height="80" rx="14" fill="#b2f2bb" stroke="#2b8a3e" stroke-width="3"/>
+  <foreignObject x="668" y="511.5" width="510" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{kokonaisheijastus}$</div></foreignObject>
+  <rect x="8" y="588" width="560" height="80" rx="14" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <foreignObject x="28" y="607.5" width="530" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{hila tai ohut kalvo}$</div></foreignObject>
+  <line x1="580" y1="628" x2="617" y2="628" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M636,628 L616,637 L616,619 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="646" y="588" width="540" height="80" rx="14" fill="#b2f2bb" stroke="#2b8a3e" stroke-width="3"/>
+  <foreignObject x="668" y="607.5" width="510" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px">$\text{interferenssi}$</div></foreignObject>
+</svg></figure></div></div><aside class="notes"><p>Kysy ensin: mikä muuttuu? Jos vuo ei muutu, jännitettä ei synny.</p></aside></section>
+<section class="slide k-ennusta" id="virhe-voima"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Virhe 1: mihin suuntaan voima osoittaa?</h2></header><div class="cols c46"><div class="stack"><p>Elektroni tulee kenttään, joka osoittaa paperiin sisään. Mihin suuntaan voima osoittaa?</p><p class="f"><b>Alaspäin.</b> Positiiviseen varaukseen voima osoittaisi ylöspäin, ja elektronin varaus on negatiivinen.</p><p class="f">Voima ei koskaan osoita kentän suuntaan.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 420" role="img" aria-label="Elektroni liikkuu oikealle magneettikentässä, joka osoittaa paperiin sisään." style="max-width:100%;font-size:38px">
+  <line x1="51" y1="51" x2="69" y2="69" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="51" y1="69" x2="69" y2="51" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="151" y1="51" x2="169" y2="69" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="151" y1="69" x2="169" y2="51" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="251" y1="51" x2="269" y2="69" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="251" y1="69" x2="269" y2="51" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="351" y1="51" x2="369" y2="69" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="351" y1="69" x2="369" y2="51" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="451" y1="51" x2="469" y2="69" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="451" y1="69" x2="469" y2="51" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="51" y1="151" x2="69" y2="169" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="51" y1="169" x2="69" y2="151" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="51" y1="251" x2="69" y2="269" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="51" y1="269" x2="69" y2="251" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="51" y1="351" x2="69" y2="369" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="51" y1="369" x2="69" y2="351" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="151" y1="351" x2="169" y2="369" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="151" y1="369" x2="169" y2="351" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="251" y1="351" x2="269" y2="369" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="251" y1="369" x2="269" y2="351" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="351" y1="351" x2="369" y2="369" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="351" y1="369" x2="369" y2="351" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="451" y1="351" x2="469" y2="369" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="451" y1="369" x2="469" y2="351" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <circle cx="180" cy="210" r="34" fill="#d0e6fb" stroke="#1f2933" stroke-width="3"/>
+  <line x1="164" y1="210" x2="196" y2="210" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <line x1="218" y1="210" x2="383" y2="210" stroke="#1971c2" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M410,210 L382,222.5 L382,197.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="430" y="182.5" width="56" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:46px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <foreignObject x="80" y="135.5" width="200" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{elektroni}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ennusta" id="virhe-lenz"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Virhe 2: Lenz ei vastusta kenttää</h2></header><div class="cols c46"><div class="stack"><p>”Induktiovirta vastustaa aina magneetin kenttää, joten rengas työntyy pois.” Miten rengas liikkuu?</p><p class="f"><b>Rengas seuraa magneettia.</b> Vuo pienenee, ja induktiovirta vastustaa <b>muutosta</b>.</p><p class="f">Lähestyvää magneettia rengas hylkii.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 360" role="img" aria-label="Alumiinirengas roikkuu langassa, ja sauvamagneetti vedetään nopeasti poispäin siitä." style="max-width:100%;font-size:36px">
+  <line x1="160" y1="10" x2="160" y2="90" stroke="#6b7480" stroke-width="4" stroke-linecap="butt"/>
+  <ellipse cx="160" cy="190" rx="45" ry="100" fill="none" stroke="#8a96a3" stroke-width="18"/>
+  <rect x="260" y="160" width="80" height="60" rx="4" fill="#ffd8d8" stroke="#1f2933" stroke-width="3"/>
+  <rect x="340" y="160" width="80" height="60" rx="4" fill="#d8e6ff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="286.5" y="168.5" width="27" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$N$</div></foreignObject>
+  <foreignObject x="366.5" y="168.5" width="27" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$S$</div></foreignObject>
+  <line x1="320" y1="110" x2="473" y2="110" stroke="#1971c2" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M500,110 L472,122.5 L472,97.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="382" y="42.5" width="56" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px;color:#1971c2">$\overline{v}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ennusta" id="virhe-haviö"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Virhe 3: häviö ei ole $U^2/R$</h2></header><div class="cols c46"><div class="stack"><p>Siirtojohdon häviöteho lasketaan kaavalla <span class="nw">$P_\text{h} = \frac{U^2}{R}$,</span> missä $U$ on siirtojännite. Mikä on vikana?</p><p class="f"><b>Siirtojännite ei ole johdon yli.</b> Johdon päiden välillä on vain jännitehäviö <span class="nw">$RI$.</span></p><div class="math key f">$$I = \frac{P}{U}, \quad P_\text{h} = RI^2$$</div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 360" role="img" aria-label="Siirtojohto voimalasta kylään: johdon resistanssi on R, johdossa kulkee virta I ja siirtojännite on U." style="max-width:100%;font-size:38px">
+  <rect x="20" y="100" width="110" height="160" rx="8" fill="#f1dfb5" stroke="#1f2933" stroke-width="3"/>
+  <rect x="470" y="100" width="110" height="160" rx="8" fill="#f1dfb5" stroke="#1f2933" stroke-width="3"/>
+  <line x1="130" y1="130" x2="470" y2="130" stroke="#1f2933" stroke-width="6" stroke-linecap="butt"/>
+  <line x1="130" y1="230" x2="470" y2="230" stroke="#1f2933" stroke-width="6" stroke-linecap="butt"/>
+  <rect x="240" y="108" width="120" height="44" rx="6" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="284.5" y="39.5" width="31" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$R$</div></foreignObject>
+  <line x1="150" y1="130" x2="197" y2="130" stroke="#7048e8" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M220,130 L196,141 L196,119 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="169.5" y="65.5" width="31" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px;color:#7048e8">$I$</div></foreignObject>
+  <line x1="156" y1="180" x2="156" y2="211" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M156,224 L149.5,210 L162.5,210 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="156" y1="180" x2="156" y2="149" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M156,136 L162.5,150 L149.5,150 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="176" y="155.5" width="31" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:44px">$U$</div></foreignObject>
+  <foreignObject x="0" y="278.5" width="200" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{voimala}$</div></foreignObject>
+  <foreignObject x="445" y="278.5" width="160" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{kylä}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-esim" id="esim"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Esimerkki</span><h2>Tanko kiskoilla</h2></header><div class="cols c46"><div class="stack"><p>Tanko liukuu kiskoilla vakionopeudella <span class="nw">$2{,}5\,\text{m/s}$.</span> Kiskojen väli on <span class="nw">$0{,}40\,\text{m}$,</span> kohtisuoran magneettikentän vuontiheys $0{,}30\,\text{T}$ ja piirin resistanssi <span class="nw">$0{,}60\,\Omega$.</span> Kitka on häviävän pieni.</p><p><b>a)</b> Kuinka suuri induktiojännite ja virta syntyvät?</p><p><b>b)</b> Kuinka suurella voimalla tankoa täytyy vetää?</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 420" role="img" aria-label="Metallitanko liukuu kiskoilla oikealle. Kiskojen vasemmat päät yhdistää vastus R, ja magneettikenttä osoittaa paperiin sisään." style="max-width:100%;font-size:38px">
+  <line x1="141" y1="101" x2="159" y2="119" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="141" y1="119" x2="159" y2="101" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="221" y1="101" x2="239" y2="119" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="221" y1="119" x2="239" y2="101" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="301" y1="101" x2="319" y2="119" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="301" y1="119" x2="319" y2="101" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="461" y1="101" x2="479" y2="119" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="461" y1="119" x2="479" y2="101" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="141" y1="181" x2="159" y2="199" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="141" y1="199" x2="159" y2="181" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="221" y1="181" x2="239" y2="199" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="221" y1="199" x2="239" y2="181" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="301" y1="181" x2="319" y2="199" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="301" y1="199" x2="319" y2="181" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="461" y1="181" x2="479" y2="199" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="461" y1="199" x2="479" y2="181" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="141" y1="261" x2="159" y2="279" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="141" y1="279" x2="159" y2="261" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="221" y1="261" x2="239" y2="279" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="221" y1="279" x2="239" y2="261" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="301" y1="261" x2="319" y2="279" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="301" y1="279" x2="319" y2="261" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="461" y1="261" x2="479" y2="279" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="461" y1="279" x2="479" y2="261" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="90" y1="60" x2="540" y2="60" stroke="#8a96a3" stroke-width="12" stroke-linecap="butt"/>
+  <line x1="90" y1="360" x2="540" y2="360" stroke="#8a96a3" stroke-width="12" stroke-linecap="butt"/>
+  <line x1="90" y1="60" x2="90" y2="360" stroke="#8a96a3" stroke-width="8" stroke-linecap="butt"/>
+  <rect x="66" y="160" width="48" height="100" rx="4" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="24.5" y="183.5" width="31" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$R$</div></foreignObject>
+  <rect x="348" y="40" width="26" height="340" rx="6" fill="#b8622d" stroke="#1f2933" stroke-width="3"/>
+  <line x1="378" y1="210" x2="513" y2="210" stroke="#1971c2" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M540,210 L512,222.5 L512,197.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="556" y="182.5" width="56" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:46px;color:#1971c2">$\overline{v}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ratk haspen" id="ratk"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Ratkaisu</span><h2>Ratkaisu: tanko kiskoilla</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">Liikkuva tanko on jännitelähde</p><div class="math f">$$e = vB\ell = 2{,}5\,\text{m/s} \cdot 0{,}30\,\text{T} \cdot 0{,}40\,\text{m} = 0{,}30\,\text{V}$$</div><div class="math f">$$I = \frac{e}{R} = \frac{0{,}30\,\text{V}}{0{,}60\,\Omega} = 0{,}50\,\text{A}$$</div></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f">Vakionopeus: voimat kumoutuvat</p><p class="f">Lenzin lain mukaan magneettinen voima vastustaa liikettä.</p><div class="math f">$$F = I\ell B = 0{,}50\,\text{A} \cdot 0{,}40\,\text{m} \cdot 0{,}30\,\text{T} = 0{,}060\,\text{N}$$</div></div><div class="ans f"><span class="ans-l">Vastaus</span> <span class="ul2"><span class="nw">$e = 0{,}30\,\text{V}$,</span> $I = 0{,}50\,\text{A}$ ja $F = 0{,}060\,\text{N}$</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 420" role="img" aria-label="Tanko kiskoilla: induktiovirta kiertää vastapäivään, ja tankoon kohdistuva magneettinen voima osoittaa vasemmalle, liikettä vastaan." style="max-width:100%;font-size:38px">
+  <line x1="141" y1="101" x2="159" y2="119" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="141" y1="119" x2="159" y2="101" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="221" y1="101" x2="239" y2="119" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="221" y1="119" x2="239" y2="101" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="301" y1="101" x2="319" y2="119" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="301" y1="119" x2="319" y2="101" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="461" y1="101" x2="479" y2="119" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="461" y1="119" x2="479" y2="101" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="141" y1="181" x2="159" y2="199" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="141" y1="199" x2="159" y2="181" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="221" y1="181" x2="239" y2="199" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="221" y1="199" x2="239" y2="181" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="301" y1="181" x2="319" y2="199" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="301" y1="199" x2="319" y2="181" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="461" y1="181" x2="479" y2="199" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="461" y1="199" x2="479" y2="181" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="90" y1="60" x2="540" y2="60" stroke="#8a96a3" stroke-width="12" stroke-linecap="butt"/>
+  <line x1="90" y1="360" x2="540" y2="360" stroke="#8a96a3" stroke-width="12" stroke-linecap="butt"/>
+  <line x1="90" y1="60" x2="90" y2="360" stroke="#8a96a3" stroke-width="8" stroke-linecap="butt"/>
+  <rect x="66" y="160" width="48" height="100" rx="4" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="24.5" y="183.5" width="31" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$R$</div></foreignObject>
+  <rect x="348" y="40" width="26" height="340" rx="6" fill="#b8622d" stroke="#1f2933" stroke-width="3"/>
+  <line x1="378" y1="170" x2="513" y2="170" stroke="#1971c2" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M540,170 L512,182.5 L512,157.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="556" y="142.5" width="56" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:46px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <line x1="361" y1="250" x2="240" y2="250" stroke="#c92a2a" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M213,250 L241,237.5 L241,262.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="220" y="270.5" width="80" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px;color:#c92a2a">$\overline{F}_\text{M}$</div></foreignObject>
+  <line x1="361" y1="250" x2="482" y2="250" stroke="#c92a2a" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M509,250 L481,262.5 L481,237.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="424" y="270.5" width="56" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <line x1="280" y1="30" x2="223" y2="30" stroke="#7048e8" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M200,30 L224,19 L224,41 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="300" y="3.5" width="31" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:44px;color:#7048e8">$I$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Järkevyys: vetoteho F·v = 0,15 W on sama kuin piirin teho e·I = 0,15 W.</p></aside></section>
+<section class="slide k-ennusta" id="siirto"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Miksi merikaapelissa on <span class="nw">$20\,\text{kV}$?</span></h2></header><div class="cols c46"><div class="stack"><p>Saaristoon siirretään $40\,\text{kW}$ kaapelilla, jonka resistanssi on <span class="nw">$0{,}50\,\Omega$.</span> Mitä siirtojännitteen nostaminen muuttaa?</p><p class="f" data-f="x">Sama teho kulkee <b>pienemmällä virralla</b>, ja häviöteho on verrannollinen virran neliöön.</p><div class="math key f" data-f="x">$$P_\text{h} = \frac{RP^2}{U^2}$$</div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 420" role="img" aria-label="Sama 40 kilowatin teho kahdella siirtojännitteellä, 230 volttia ja 20 kilovolttia: virta ja häviöteho kummassakin." style="max-width:100%;font-size:38px">
+  <foreignObject x="20" y="20.5" width="240" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:46px">$230\,\text{V}$</div></foreignObject>
+  <rect x="20" y="82" width="560" height="56" rx="6" fill="#ffffff" stroke="#1f2933" stroke-width="4"/>
+  <foreignObject x="20" y="230.5" width="240" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:46px">$20\,\text{kV}$</div></foreignObject>
+  <rect x="20" y="292" width="560" height="56" rx="6" fill="#ffffff" stroke="#1f2933" stroke-width="4"/>
+  <g class="f" data-f="x">
+  <foreignObject x="260" y="20.5" width="320" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:46px;color:#7048e8">$I \approx 174\,\text{A}$</div></foreignObject>
+  <rect x="367" y="82" width="213" height="56" fill="#8f3b1b"/>
+  <foreignObject x="240" y="145" width="340" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:42px;color:#8f3b1b">$\text{häviö } 15\,\text{kW}$</div></foreignObject>
+  <foreignObject x="260" y="230.5" width="320" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:46px;color:#7048e8">$I = 2{,}0\,\text{A}$</div></foreignObject>
+  <rect x="576" y="292" width="4" height="56" fill="#8f3b1b"/>
+  <foreignObject x="240" y="355" width="340" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:42px;color:#8f3b1b">$\text{häviö } 2{,}0\,\text{W}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div><aside class="notes"><p>Muuntaja nostaa jännitteen mantereella ja laskee sen saaressa.</p></aside></section>
+<section class="slide k-ennusta" id="varit"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Punainen vai violetti poikkeaa enemmän?</h2></header><div class="cols c46"><div class="stack"><p>Valkoinen valo ohjataan ensin prismaan ja sitten hilaan. Mikä väri poikkeaa kummassakin eniten?</p><p class="f" data-f="x"><b>Prismassa violetti</b>: taitekerroin on sille suurin.</p><p class="f" data-f="x"><b>Hilassa punainen</b> (sama kertaluku): $\sin\theta$ on verrannollinen aallonpituuteen.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="Prisma ja hila, joihin kumpaankin tulee valkoista valoa." style="max-width:100%;font-size:38px">
+  <foreignObject x="30" y="12" width="240" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{prisma}$</div></foreignObject>
+  <path d="M150,100 L240,260 L60,260 Z" fill="#d0e6fb" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="10" y1="210" x2="105" y2="180" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <foreignObject x="350" y="12" width="240" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$\text{hila}$</div></foreignObject>
+  <line x1="420" y1="90" x2="420" y2="110" stroke="#1f2933" stroke-width="10" stroke-linecap="butt"/>
+  <line x1="420" y1="124" x2="420" y2="144" stroke="#1f2933" stroke-width="10" stroke-linecap="butt"/>
+  <line x1="420" y1="158" x2="420" y2="178" stroke="#1f2933" stroke-width="10" stroke-linecap="butt"/>
+  <line x1="420" y1="192" x2="420" y2="212" stroke="#1f2933" stroke-width="10" stroke-linecap="butt"/>
+  <line x1="420" y1="226" x2="420" y2="246" stroke="#1f2933" stroke-width="10" stroke-linecap="butt"/>
+  <line x1="420" y1="260" x2="420" y2="280" stroke="#1f2933" stroke-width="10" stroke-linecap="butt"/>
+  <line x1="420" y1="294" x2="420" y2="314" stroke="#1f2933" stroke-width="10" stroke-linecap="butt"/>
+  <line x1="330" y1="190" x2="414" y2="190" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <g class="f" data-f="x">
+  <line x1="195" y1="180" x2="279" y2="220" stroke="#c92a2a" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M300,230 L273.5,229.5 L283,210 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="195" y1="180" x2="271.5" y2="236.5" stroke="#7048e8" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M290,250 L264.5,244.5 L277,227 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="30" y="348.5" width="240" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{violetti}$</div></foreignObject>
+  <foreignObject x="30" y="392.5" width="240" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{eniten}$</div></foreignObject>
+  <line x1="426" y1="190" x2="553.5" y2="241.5" stroke="#7048e8" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M575,250 L548.5,251 L557,231 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <line x1="426" y1="190" x2="522.5" y2="275" stroke="#c92a2a" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M540,290 L515,282.5 L529,266 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="330" y="348.5" width="240" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{punainen}$</div></foreignObject>
+  <foreignObject x="330" y="392.5" width="240" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{eniten}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div><aside class="notes"><p>Kysy: kumpi ilmiö on taittumista, kumpi interferenssiä?</p></aside></section>
+<section class="slide k-muisti k-teoria" id="kooste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Teoria</span><h2>Kooste</h2></header><div class="cols c46"><div class="stack"><ul><li class="f"><b>Kenttä:</b> voima on kohtisuorassa nopeutta ja kenttää vastaan.</li><li class="f"><b>Induktio:</b> jännite syntyy vuon <b>muutoksesta</b>.</li><li class="f"><b>Lenz:</b> induktiovirta vastustaa muutosta.</li><li class="f"><b>Siirto:</b> <span class="nw">$I = \frac{P}{U}$,</span> <span class="nw">$P_\text{h} = RI^2$.</span></li><li class="f"><b>Valo:</b> kulmat mitataan <b>normaalista</b>, taajuus säilyy.</li></ul></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="Silmukka homogeenisessa magneettikentässä kahdessa asennossa: kun silmukan taso on kohtisuorassa kenttää vastaan, vuo on suurin, ja kun taso on kentän suuntainen, vuo on nolla." style="max-width:100%;font-size:38px">
+  <line x1="20" y1="90" x2="265" y2="90" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M280,90 L264,97 L264,83 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="138" x2="265" y2="138" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M280,138 L264,145 L264,131 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="186" x2="265" y2="186" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M280,186 L264,193 L264,179 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="234" x2="265" y2="234" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M280,234 L264,241 L264,227 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="282" x2="265" y2="282" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M280,282 L264,289 L264,275 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="20" y1="330" x2="265" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M280,330 L264,337 L264,323 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <ellipse cx="150" cy="210" rx="30" ry="130" fill="none" stroke="#b8622d" stroke-width="10"/>
+  <line x1="320" y1="90" x2="565" y2="90" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M580,90 L564,97 L564,83 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="320" y1="138" x2="565" y2="138" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M580,138 L564,145 L564,131 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="320" y1="186" x2="565" y2="186" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M580,186 L564,193 L564,179 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="320" y1="234" x2="565" y2="234" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M580,234 L564,241 L564,227 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="320" y1="282" x2="565" y2="282" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M580,282 L564,289 L564,275 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="320" y1="330" x2="565" y2="330" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M580,330 L564,337 L564,323 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <ellipse cx="450" cy="210" rx="110" ry="16" fill="none" stroke="#b8622d" stroke-width="10"/>
+  <foreignObject x="20" y="367.5" width="260" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\Phi = BA$</div></foreignObject>
+  <foreignObject x="320" y="367.5" width="260" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$\Phi = 0$</div></foreignObject>
+  <foreignObject x="110" y="9.5" width="80" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px;color:#2b8a3e">$\overline{B}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+</main></div></div>
+<noscript><p>Simulaatiot ja kaavat vaativat JavaScriptin.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+</body></html>

@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="fi" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | Potentiaali­energia ja potentiaali sähkökentässä (oppituntikalvot)</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+<section class="slide dark k-title" id="otsikko"><div class="title-grid"><div><p class="eyebrow">FY6 · luku 12</p><h1>Potentiaali­energia ja potentiaali sähkökentässä</h1><ul class="keys"><li><b>Potentiaali</b> $V$ ja potentiaaliero</li><li>Kentän tekemä <b>työ</b> $W = qU$</li><li><b>Elektronivoltti</b></li></ul><p class="penline"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg><span>= kirjoita vihkoon</span></p></div><figure class="fig"><svg style="--ar:1.1591" class="sfig" viewBox="30 20 510 440" role="img" aria-label="Kaksi levyä, niiden välissä kenttä E. Positiiviseen varaukseen vaikuttaa voima, ja se lähtee liikkeelle kohti pienempää potentiaalia." style="max-width:100%;font-size:34px">
+  <rect x="110" y="54" width="390" height="12" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="126" y1="60" x2="134" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="130" y1="56" x2="130" y2="64" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="166" y1="60" x2="174" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="170" y1="56" x2="170" y2="64" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="206" y1="60" x2="214" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="210" y1="56" x2="210" y2="64" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="246" y1="60" x2="254" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="250" y1="56" x2="250" y2="64" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="286" y1="60" x2="294" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="290" y1="56" x2="290" y2="64" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="326" y1="60" x2="334" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="330" y1="56" x2="330" y2="64" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="366" y1="60" x2="374" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="370" y1="56" x2="370" y2="64" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="406" y1="60" x2="414" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="410" y1="56" x2="410" y2="64" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="446" y1="60" x2="454" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="450" y1="56" x2="450" y2="64" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="110" y="414" width="390" height="12" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="126" y1="420" x2="134" y2="420" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="166" y1="420" x2="174" y2="420" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="206" y1="420" x2="214" y2="420" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="246" y1="420" x2="254" y2="420" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="286" y1="420" x2="294" y2="420" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="326" y1="420" x2="334" y2="420" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="366" y1="420" x2="374" y2="420" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="406" y1="420" x2="414" y2="420" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="446" y1="420" x2="454" y2="420" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="160" y1="74" x2="160" y2="385" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M160,404 L151,384 L169,384 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="450" y1="74" x2="450" y2="385" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M450,404 L441,384 L459,384 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="60" y="33.5" width="40" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:44px">$+$</div></foreignObject>
+  <foreignObject x="60" y="393.5" width="40" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:44px">$-$</div></foreignObject>
+  <foreignObject x="176" y="212.5" width="56" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:46px;color:#2b8a3e">$\overline{E}$</div></foreignObject>
+  <circle cx="305" cy="130" r="24" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="299" y1="130" x2="311" y2="130" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="305" y1="124" x2="305" y2="136" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <g class="f" data-f="F">
+  <line x1="305" y1="151" x2="305" y2="253" stroke="#c92a2a" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M305,280 L292.5,252 L317.5,252 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="202" y="222.5" width="70" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:46px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  </g>
+  <g class="f" data-f="v">
+  <line x1="328" y1="160" x2="328" y2="313" stroke="#1971c2" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M328,340 L315.5,312 L340.5,312 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="346" y="272.5" width="60" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:46px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  </g>
+</svg></figure></div><aside class="notes"><p>Paljasta nuolet yksi kerrallaan: ensin voima, sitten nopeus. Kysy ensin, mihin suuntaan nuoli osoittaa.</p></aside></section>
+<section class="slide k-tilanne" id="revontulet"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Tilanne</span><h2>Miksi revontulielektronit ovat niin nopeita?</h2></header><div class="stack one"><figure class="fig photo"><img src="../pics/fy6/fy6-12-hero.webp" alt="Kuvitus: revontulet talvisen Lapin yllä."></figure><p class="f">Elektronit kulkevat muutaman kilovoltin potentiaalieron läpi ja törmäävät ilman atomeihin <span class="nw">${100\text{–}300\,\text{km}}$:n</span> korkeudella.</p></div></div><aside class="notes"><p>Kerää oppilaiden selityksiä. Palaa kysymykseen esimerkissä.</p></aside></section>
+<section class="slide k-tilanne" id="painovoima"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Tilanne</span><h2>Sähkökenttä tekee työtä kuten painovoima</h2></header><div class="stack one"><figure class="fig"><svg class="sfig" viewBox="0 0 620 346" role="img" aria-label="Kaksi rinnakkaista kaavakuvaa, ei mittakaavassa. Vasemmalla pallo on korkeudella h maanpinnan yläpuolella, ja siihen vaikuttaa alaspäin punainen painovoima m kertaa g. Kun pallo putoaa maahan, painovoima tekee työn W = mgh. Oikealla kaksi vaakasuoraa metallilevyä: ylempi positiivinen ja alempi negatiivinen, levyjen väli d. Levyjen välissä on homogeeninen sähkökenttä E, jonka kenttäviivat osoittavat alaspäin. Positiiviseen levyyn on kiinni positiivinen varaus q, ja siihen vaikuttaa alaspäin punainen voima q kertaa E. Kun varaus kulkee levystä toiseen, sähköinen voima tekee työn W = qEd." style="max-width:100%;font-size:24px">
+  <rect x="24" y="262" width="250" height="14" fill="#f1dfb5" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="110" cy="92" r="16" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="110" y1="108" x2="110" y2="157" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M110,172 L103,156 L117,156 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="124" y="133.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$m\overline{g}$</div></foreignObject>
+  <line x1="214" y1="92" x2="214" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="207" y1="92" x2="221" y2="92" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="207" y1="262" x2="221" y2="262" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="226" y="162.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$h$</div></foreignObject>
+  <foreignObject x="80" y="291.5" width="140" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$W = mgh$</div></foreignObject>
+  <line x1="300" y1="24" x2="300" y2="316" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="8 6"/>
+  <rect x="340" y="62" width="200" height="12" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="356" y1="68" x2="364" y2="68" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="360" y1="64" x2="360" y2="72" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="396" y1="68" x2="404" y2="68" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="400" y1="64" x2="400" y2="72" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="436" y1="68" x2="444" y2="68" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="440" y1="64" x2="440" y2="72" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="476" y1="68" x2="484" y2="68" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="480" y1="64" x2="480" y2="72" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="516" y1="68" x2="524" y2="68" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="520" y1="64" x2="520" y2="72" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="340" y="262" width="200" height="12" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="356" y1="268" x2="364" y2="268" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="396" y1="268" x2="404" y2="268" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="436" y1="268" x2="444" y2="268" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="476" y1="268" x2="484" y2="268" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="516" y1="268" x2="524" y2="268" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="306" y="53.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$+$</div></foreignObject>
+  <foreignObject x="306" y="253.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$-$</div></foreignObject>
+  <line x1="372" y1="84" x2="372" y2="239" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M372,252 L365.5,238 L378.5,238 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="508" y1="84" x2="508" y2="239" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M508,252 L501.5,238 L514.5,238 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="384" y="181.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{E}$</div></foreignObject>
+  <circle cx="440" cy="90" r="13" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="434" y1="90" x2="446" y2="90" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="440" y1="84" x2="440" y2="96" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="440" y1="103" x2="440" y2="157" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M440,172 L433,156 L447,156 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="452" y="133.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$q\overline{E}$</div></foreignObject>
+  <line x1="562" y1="68" x2="562" y2="268" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="555" y1="68" x2="569" y2="68" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="555" y1="268" x2="569" y2="268" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="574" y="153.5" width="22" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$d$</div></foreignObject>
+  <foreignObject x="380" y="291.5" width="140" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$W = qEd$</div></foreignObject>
+</svg></figure><p class="f">Maan pinnan lähellä paino $m\overline{g}$ ja levyjen välisessä <b>homogeenisessa</b> kentässä voima $\qf{q\overline{E}}$ ovat joka kohdassa samat. Kumpikin tekee työtä.</p></div></div><aside class="notes"><p>Ylempi levy on positiivinen. Voima ja siirtymä ovat samansuuntaiset, joten työ on positiivinen. Kuva ei ole mittakaavassa.</p></aside></section>
+<section class="slide k-muisti haspen" id="potentiaali"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Potentiaalienergia ja potentiaali</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols "><div class="stack"><p>Kentässä varauksella on <b>potentiaalienergiaa</b> <span class="nw">$E_\text{p}$.</span></p><p class="f"><b>Potentiaali</b> $V$ on potentiaalienergia varausyksikköä kohti:</p><div class="math key f">$$V = \frac{E_\text{p}}{q}, \quad E_\text{p} = qV$$</div><p class="f"><span class="nw">$1\,\text{V} = 1\,\text{J/C}$.</span> Kahden kohdan <b>potentiaaliero</b> on niiden välinen jännite.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="70 20 500 360" role="img" aria-label="Levyjen välinen kohta, jonka potentiaali on V, ja siinä varaus q." style="max-width:100%;font-size:36px">
+  <rect x="100" y="44" width="400" height="12" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="116" y1="50" x2="124" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="120" y1="46" x2="120" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="156" y1="50" x2="164" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="160" y1="46" x2="160" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="196" y1="50" x2="204" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="200" y1="46" x2="200" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="236" y1="50" x2="244" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="240" y1="46" x2="240" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="276" y1="50" x2="284" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="280" y1="46" x2="280" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="316" y1="50" x2="324" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="320" y1="46" x2="320" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="356" y1="50" x2="364" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="360" y1="46" x2="360" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="396" y1="50" x2="404" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="400" y1="46" x2="400" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="436" y1="50" x2="444" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="440" y1="46" x2="440" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="476" y1="50" x2="484" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="480" y1="46" x2="480" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="100" y="344" width="400" height="12" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="116" y1="350" x2="124" y2="350" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="156" y1="350" x2="164" y2="350" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="196" y1="350" x2="204" y2="350" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="236" y1="350" x2="244" y2="350" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="276" y1="350" x2="284" y2="350" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="316" y1="350" x2="324" y2="350" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="356" y1="350" x2="364" y2="350" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="396" y1="350" x2="404" y2="350" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="436" y1="350" x2="444" y2="350" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="476" y1="350" x2="484" y2="350" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="150" y1="62" x2="150" y2="321" stroke="#2b8a3e" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M150,336 L143,320 L157,320 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="450" y1="62" x2="450" y2="321" stroke="#2b8a3e" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M450,336 L443,320 L457,320 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="100" y1="200" x2="500" y2="200" stroke="#868e96" stroke-width="3.5" stroke-linecap="butt" stroke-dasharray="12 9"/>
+  <circle cx="300" cy="200" r="24" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="294" y1="200" x2="306" y2="200" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="300" y1="194" x2="300" y2="206" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <foreignObject x="270" y="114" width="60" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$q$</div></foreignObject>
+  <foreignObject x="520" y="173.5" width="50" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:44px">$V$</div></foreignObject>
+  <foreignObject x="166" y="96" width="50" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px;color:#2b8a3e">$\overline{E}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>$q$ etumerkkeineen. Potentiaali on kentän kohdan ominaisuus, eikä se riipu siitä, onko kohdassa varausta. Nollataso valitaan vapaasti.</p></aside></section>
+<section class="slide k-ennusta" id="sama-kohta"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Sama kohta, kaksi hiukkasta</h2></header><div class="cols c46"><div class="stack"><p>Protoni ja elektroni ovat <span class="nw">$150\,\text{V}$:n</span> kohdassa.</p><p>Onko kummankin <b>potentiaalienergia</b> sama?</p><p class="f" data-f="v">Ei. Potentiaali on sama, mutta <span class="nw">$E_\text{p} = qV$:</span></p><div class="math f" data-f="v">$$\text{protoni: } {+}150\,\text{eV}$$</div><div class="math f" data-f="v">$$\text{elektroni: } {-}150\,\text{eV}$$</div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 20 590 400" role="img" aria-label="Levyt 200 V ja 0 V. Katkoviivalla, jonka potentiaali on 150 V, ovat protoni ja elektroni." style="max-width:100%;font-size:34px">
+  <rect x="160" y="44" width="400" height="12" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="176" y1="50" x2="184" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="180" y1="46" x2="180" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="216" y1="50" x2="224" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="220" y1="46" x2="220" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="256" y1="50" x2="264" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="260" y1="46" x2="260" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="296" y1="50" x2="304" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="300" y1="46" x2="300" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="336" y1="50" x2="344" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="340" y1="46" x2="340" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="376" y1="50" x2="384" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="380" y1="46" x2="380" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="416" y1="50" x2="424" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="420" y1="46" x2="420" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="456" y1="50" x2="464" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="460" y1="46" x2="460" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="496" y1="50" x2="504" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="500" y1="46" x2="500" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="536" y1="50" x2="544" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="540" y1="46" x2="540" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="160" y="384" width="400" height="12" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="176" y1="390" x2="184" y2="390" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="216" y1="390" x2="224" y2="390" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="256" y1="390" x2="264" y2="390" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="296" y1="390" x2="304" y2="390" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="336" y1="390" x2="344" y2="390" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="376" y1="390" x2="384" y2="390" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="416" y1="390" x2="424" y2="390" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="456" y1="390" x2="464" y2="390" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="496" y1="390" x2="504" y2="390" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="536" y1="390" x2="544" y2="390" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="160" y1="135" x2="560" y2="135" stroke="#868e96" stroke-width="3.5" stroke-linecap="butt" stroke-dasharray="12 9"/>
+  <foreignObject x="15" y="29.5" width="130" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:34px">$200\,\text{V}$</div></foreignObject>
+  <foreignObject x="15" y="114.5" width="130" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:34px">$150\,\text{V}$</div></foreignObject>
+  <foreignObject x="15" y="369.5" width="130" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:34px">$0\,\text{V}$</div></foreignObject>
+  <circle cx="270" cy="135" r="24" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="264" y1="135" x2="276" y2="135" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="270" y1="129" x2="270" y2="141" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="450" cy="135" r="24" fill="#1971c2" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="444" y1="135" x2="456" y2="135" stroke="#ffffff" stroke-width="2.5" stroke-linecap="butt"/>
+  <foreignObject x="190" y="184.5" width="160" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{protoni}$</div></foreignObject>
+  <foreignObject x="365" y="184.5" width="170" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{elektroni}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Yleinen virhekäsitys: potentiaali ja potentiaalienergia sekoitetaan.</p></aside></section>
+<section class="slide k-tilanne" id="tasaisesti"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Tilanne</span><h2>Potentiaali levyjen välissä</h2></header><div class="cols "><div class="stack"><figure class="fig"><svg class="sfig" viewBox="0 0 600 340" role="img" aria-label="Kuvaaja mittakaavassa: potentiaali V volteissa etäisyyden x funktiona senttimetreinä, kun x mitataan negatiivisesta levystä, jonka potentiaali on nolla. Levyjen väli on 4,0 cm ja jännite 200 V. Kuvaaja on origon kautta kulkeva nouseva suora, joka päättyy positiivisen levyn kohdalle pisteeseen (4,0 cm; 200 V). Kulmakerroinkolmio näyttää, että kahden senttimetrin matkalla potentiaali muuttuu 100 V, joten kentänvoimakkuus on 5000 V/m." style="max-width:100%;font-size:24px">
+  <line x1="186.5" y1="280" x2="186.5" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="272.5" y1="280" x2="272.5" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="359" y1="280" x2="359" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="445.5" y1="280" x2="445.5" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="227.5" x2="480" y2="227.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="175.5" x2="480" y2="175.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="123" x2="480" y2="123" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="71" x2="480" y2="71" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="99" y1="280" x2="494" y2="280" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M506,280 L493,286 L493,274 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="100" y1="281" x2="100" y2="36" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M100,24 L106,37 L94,37 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="186.5" y1="280" x2="186.5" y2="287" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="176.5" y="289.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1$</div></foreignObject>
+  <line x1="272.5" y1="280" x2="272.5" y2="287" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="262.5" y="289.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2$</div></foreignObject>
+  <line x1="359" y1="280" x2="359" y2="287" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="349" y="289.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3$</div></foreignObject>
+  <line x1="445.5" y1="280" x2="445.5" y2="287" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="435.5" y="289.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$4$</div></foreignObject>
+  <line x1="93" y1="227.5" x2="100" y2="227.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="55" y="213" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$50$</div></foreignObject>
+  <line x1="93" y1="175.5" x2="100" y2="175.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="43" y="161" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$100$</div></foreignObject>
+  <line x1="93" y1="123" x2="100" y2="123" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="43" y="108.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$150$</div></foreignObject>
+  <line x1="93" y1="71" x2="100" y2="71" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="43" y="56.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$200$</div></foreignObject>
+  <foreignObject x="70" y="285.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <foreignObject x="512" y="265.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$x\ (\text{cm})$</div></foreignObject>
+  <foreignObject x="114" y="15.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$V\ (\text{V})$</span></div></foreignObject>
+  <polyline points="100,280 445.5,71" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="445.5" cy="71" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <line x1="186.5" y1="227.5" x2="359" y2="227.5" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="359" y1="227.5" x2="359" y2="123" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <foreignObject x="187.5" y="235" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\Delta x = 2{,}0\,\text{cm}$</span></div></foreignObject>
+  <foreignObject x="371" y="161" width="160" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\Delta V = 100\,\text{V}$</span></div></foreignObject>
+  <foreignObject x="233.5" y="32.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{positiivinen levy}$</div></foreignObject>
+</svg></figure><p class="f">Negatiivinen levy on nollakohta: <span class="nw">$V = Ex$,</span> missä $x$ on etäisyys negatiivisesta levystä.</p></div><div class="stack side"><figure class="fig f"><svg class="sfig" viewBox="40 20 570 300" role="img" aria-label="Kaavakuva mittakaavassa: kaksi vaakasuoraa metallilevyä 4,0 senttimetrin päässä toisistaan. Ylempi levy on positiivinen ja sen potentiaali on 200 V, alempi negatiivinen levy on nollakohta 0 V. Levyjen välissä ovat harmaat katkoviivat, joiden potentiaalit ovat 150 V, 100 V ja 50 V; viivat ovat 1,0 senttimetrin välein. Vihreät kenttäviivat E osoittavat ylhäältä alas ja leikkaavat katkoviivat kohtisuorasti. Potentiaali pienenee kentän suuntaan 50 V jokaisella senttimetrillä." style="max-width:100%;font-size:24px">
+  <rect x="170" y="54" width="300" height="12" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="186" y1="60" x2="194" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="190" y1="56" x2="190" y2="64" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="226" y1="60" x2="234" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="230" y1="56" x2="230" y2="64" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="266" y1="60" x2="274" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="270" y1="56" x2="270" y2="64" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="306" y1="60" x2="314" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="310" y1="56" x2="310" y2="64" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="346" y1="60" x2="354" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="350" y1="56" x2="350" y2="64" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="386" y1="60" x2="394" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="390" y1="56" x2="390" y2="64" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="426" y1="60" x2="434" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="430" y1="56" x2="430" y2="64" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="170" y="274" width="300" height="12" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="186" y1="280" x2="194" y2="280" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="226" y1="280" x2="234" y2="280" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="266" y1="280" x2="274" y2="280" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="306" y1="280" x2="314" y2="280" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="346" y1="280" x2="354" y2="280" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="386" y1="280" x2="394" y2="280" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="426" y1="280" x2="434" y2="280" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="170" y1="115" x2="470" y2="115" stroke="#868e96" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="10 7"/>
+  <foreignObject x="70" y="100.5" width="86" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$150\,\text{V}$</div></foreignObject>
+  <line x1="170" y1="170" x2="470" y2="170" stroke="#868e96" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="10 7"/>
+  <foreignObject x="70" y="155.5" width="86" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$100\,\text{V}$</div></foreignObject>
+  <line x1="170" y1="225" x2="470" y2="225" stroke="#868e96" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="10 7"/>
+  <foreignObject x="70" y="210.5" width="86" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$50\,\text{V}$</div></foreignObject>
+  <foreignObject x="70" y="45.5" width="86" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$200\,\text{V}$</div></foreignObject>
+  <foreignObject x="70" y="265.5" width="86" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0\,\text{V}$</div></foreignObject>
+  <line x1="220" y1="72" x2="220" y2="253" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M220,266 L213.5,252 L226.5,252 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="320" y1="72" x2="320" y2="253" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M320,266 L313.5,252 L326.5,252 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="420" y1="72" x2="420" y2="253" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M420,266 L413.5,252 L426.5,252 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="232" y="128" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{E}$</div></foreignObject>
+  <line x1="500" y1="225" x2="500" y2="280" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="493" y1="225" x2="507" y2="225" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="493" y1="280" x2="507" y2="280" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="512" y="238" width="78" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$1{,}0\,\text{cm}$</div></foreignObject>
+  <line x1="500" y1="60" x2="500" y2="115" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="493" y1="60" x2="507" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="493" y1="115" x2="507" y2="115" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="512" y="73" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$50\,\text{V}$</div></foreignObject>
+</svg></figure><p class="f">Kenttä osoittaa suuremmasta potentiaalista pienempään: <span class="nw">$E = 100\,\text{V} : 0{,}020\,\text{m} = 5000\,\text{V/m}$.</span></p></div></div></div><aside class="notes"><p>Katkoviivat ovat tasapotentiaalipintoja: levyjen suuntaisia ja kohtisuorassa kenttäviivoja vastaan.</p></aside></section>
+<section class="slide k-ennusta" id="viivaa-pitkin"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Tekeekö kenttä työtä?</h2></header><div class="cols c46"><div class="stack"><p>Varaus siirretään <b>tasapotentiaalipintaa</b> pitkin.</p><p>Kuinka suuren työn sähköinen voima tekee?</p><p class="f"><b>Ei tee työtä:</b> voima on kohtisuorassa siirtymää vastaan.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="50 10 500 380" role="img" aria-label="Positiivista varausta siirretään tasapotentiaaliviivaa pitkin oikealle. Sähköinen voima osoittaa alaspäin, kohtisuoraan siirtymää vastaan." style="max-width:100%;font-size:28px">
+  <rect x="80" y="34" width="440" height="12" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="96" y1="40" x2="104" y2="40" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="100" y1="36" x2="100" y2="44" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="136" y1="40" x2="144" y2="40" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="140" y1="36" x2="140" y2="44" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="176" y1="40" x2="184" y2="40" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="180" y1="36" x2="180" y2="44" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="216" y1="40" x2="224" y2="40" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="220" y1="36" x2="220" y2="44" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="256" y1="40" x2="264" y2="40" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="260" y1="36" x2="260" y2="44" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="296" y1="40" x2="304" y2="40" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="300" y1="36" x2="300" y2="44" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="336" y1="40" x2="344" y2="40" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="340" y1="36" x2="340" y2="44" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="376" y1="40" x2="384" y2="40" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="380" y1="36" x2="380" y2="44" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="416" y1="40" x2="424" y2="40" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="420" y1="36" x2="420" y2="44" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="456" y1="40" x2="464" y2="40" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="460" y1="36" x2="460" y2="44" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="496" y1="40" x2="504" y2="40" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="500" y1="36" x2="500" y2="44" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="80" y="354" width="440" height="12" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="96" y1="360" x2="104" y2="360" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="136" y1="360" x2="144" y2="360" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="176" y1="360" x2="184" y2="360" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="216" y1="360" x2="224" y2="360" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="256" y1="360" x2="264" y2="360" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="296" y1="360" x2="304" y2="360" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="336" y1="360" x2="344" y2="360" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="376" y1="360" x2="384" y2="360" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="416" y1="360" x2="424" y2="360" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="456" y1="360" x2="464" y2="360" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="496" y1="360" x2="504" y2="360" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="130" y1="52" x2="130" y2="331" stroke="#2b8a3e" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M130,346 L123,330 L137,330 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="470" y1="52" x2="470" y2="331" stroke="#2b8a3e" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M470,346 L463,330 L477,330 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="80" y1="160" x2="520" y2="160" stroke="#868e96" stroke-width="3.5" stroke-linecap="butt" stroke-dasharray="12 9"/>
+  <circle cx="220" cy="160" r="24" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="214" y1="160" x2="226" y2="160" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="220" y1="154" x2="220" y2="166" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="250" y1="160" x2="389" y2="160" stroke="#1f2933" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M410,160 L388,170 L388,150 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="220" y1="182" x2="220" y2="265" stroke="#c92a2a" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M220,290 L208.5,264 L231.5,264 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="238" y="239.5" width="60" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:34px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <foreignObject x="230" y="101" width="200" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$\text{siirtymä}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Sama tulos kaavasta: <span class="nw">$V_A = V_B$,</span> joten <span class="nw">$W = q(V_A - V_B) = 0$.</span></p></aside></section>
+<section class="slide k-ennusta" id="elektroni"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Ennusta</span><h2>Mihin levosta vapautettu elektroni lähtee?</h2></header><div class="stack one"><p>Ylempi levy on positiivinen, alempi negatiivinen.</p><ol class="opts"><li><span class="opt-k">A</span><svg class="sfig" viewBox="0 10 300 340" role="img" aria-label="Elektroni levyjen välissä; ylälevy positiivinen ja alalevy negatiivinen." style="max-width:100%;font-size:40px">
+  <rect x="60" y="42" width="210" height="16" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="60" y="302" width="210" height="16" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="10" y="21" width="36" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:48px">$+$</div></foreignObject>
+  <foreignObject x="10" y="281" width="36" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:48px">$-$</div></foreignObject>
+  <circle cx="165" cy="180" r="24" fill="#1971c2" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="159" y1="180" x2="171" y2="180" stroke="#ffffff" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="165" y1="210" x2="165" y2="263" stroke="#1971c2" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M165,290 L152.5,262 L177.5,262 Z" fill="#1971c2" stroke-linejoin="round"/>
+</svg></li><li data-right="1"><span class="opt-k">B</span><svg class="sfig" viewBox="0 10 300 340" role="img" aria-label="Elektroni levyjen välissä; ylälevy positiivinen ja alalevy negatiivinen." style="max-width:100%;font-size:40px">
+  <rect x="60" y="42" width="210" height="16" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="60" y="302" width="210" height="16" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="10" y="21" width="36" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:48px">$+$</div></foreignObject>
+  <foreignObject x="10" y="281" width="36" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:48px">$-$</div></foreignObject>
+  <circle cx="165" cy="180" r="24" fill="#1971c2" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="159" y1="180" x2="171" y2="180" stroke="#ffffff" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="165" y1="150" x2="165" y2="97" stroke="#1971c2" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M165,70 L177.5,98 L152.5,98 Z" fill="#1971c2" stroke-linejoin="round"/>
+</svg></li><li><span class="opt-k">C</span><svg class="sfig" viewBox="0 10 300 340" role="img" aria-label="Elektroni levyjen välissä; ylälevy positiivinen ja alalevy negatiivinen." style="max-width:100%;font-size:40px">
+  <rect x="60" y="42" width="210" height="16" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="60" y="302" width="210" height="16" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="10" y="21" width="36" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:48px">$+$</div></foreignObject>
+  <foreignObject x="10" y="281" width="36" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:48px">$-$</div></foreignObject>
+  <circle cx="165" cy="180" r="24" fill="#1971c2" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="159" y1="180" x2="171" y2="180" stroke="#ffffff" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="165" cy="180" r="46" fill="none" stroke="#1971c2" stroke-width="5"/>
+</svg></li><li><span class="opt-k">D</span><svg class="sfig" viewBox="0 10 300 340" role="img" aria-label="Elektroni levyjen välissä; ylälevy positiivinen ja alalevy negatiivinen." style="max-width:100%;font-size:40px">
+  <rect x="60" y="42" width="210" height="16" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="60" y="302" width="210" height="16" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="10" y="21" width="36" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:48px">$+$</div></foreignObject>
+  <foreignObject x="10" y="281" width="36" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:48px">$-$</div></foreignObject>
+  <circle cx="165" cy="180" r="24" fill="#1971c2" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="159" y1="180" x2="171" y2="180" stroke="#ffffff" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="195" y1="180" x2="253" y2="180" stroke="#1971c2" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M280,180 L252,192.5 L252,167.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+</svg></li></ol><p class="f"><b>B:</b> kohti suurempaa potentiaalia. Voima osoittaa kenttää vastaan, koska <span class="nw">$q = -e$.</span></p></div></div><aside class="notes"><p>Jokainen valitsee ja perustelee ennen paljastusta. C: levosta lähtevään varaukseen vaikuttaa voima, joten se ei jää paikalleen.</p></aside></section>
+<section class="slide k-muisti haspen" id="saanto"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Mihin varaus lähtee?</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols "><div class="stack"><p><b>Positiivinen</b> varaus lähtee levosta kohti <b>pienempää</b> potentiaalia.</p><p class="f"><b>Negatiivinen</b> varaus lähtee kohti <b>suurempaa</b> potentiaalia.</p><p class="f">Kumpikin lähtee suuntaan, jossa sen <b>potentiaalienergia pienenee</b>.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 20 520 400" role="img" aria-label="Levyt 200 V ja 0 V. Protoni lähtee kohti pienempää potentiaalia ja elektroni kohti suurempaa." style="max-width:100%;font-size:36px">
+  <rect x="150" y="44" width="350" height="12" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="166" y1="50" x2="174" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="170" y1="46" x2="170" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="206" y1="50" x2="214" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="210" y1="46" x2="210" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="246" y1="50" x2="254" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="250" y1="46" x2="250" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="286" y1="50" x2="294" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="290" y1="46" x2="290" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="326" y1="50" x2="334" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="330" y1="46" x2="330" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="366" y1="50" x2="374" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="370" y1="46" x2="370" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="406" y1="50" x2="414" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="410" y1="46" x2="410" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="446" y1="50" x2="454" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="450" y1="46" x2="450" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="150" y="384" width="350" height="12" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="166" y1="390" x2="174" y2="390" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="206" y1="390" x2="214" y2="390" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="246" y1="390" x2="254" y2="390" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="286" y1="390" x2="294" y2="390" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="326" y1="390" x2="334" y2="390" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="366" y1="390" x2="374" y2="390" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="406" y1="390" x2="414" y2="390" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="446" y1="390" x2="454" y2="390" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="5" y="28.5" width="130" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$200\,\text{V}$</div></foreignObject>
+  <foreignObject x="5" y="368.5" width="130" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$0\,\text{V}$</div></foreignObject>
+  <circle cx="240" cy="110" r="24" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="234" y1="110" x2="246" y2="110" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="240" y1="104" x2="240" y2="116" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="410" cy="330" r="24" fill="#1971c2" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="404" y1="330" x2="416" y2="330" stroke="#ffffff" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="240" y1="140" x2="240" y2="223" stroke="#1971c2" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M240,250 L227.5,222 L252.5,222 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="410" y1="300" x2="410" y2="217" stroke="#1971c2" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M410,190 L422.5,218 L397.5,218 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="125" y="88.5" width="80" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$+e$</div></foreignObject>
+  <foreignObject x="445" y="308.5" width="80" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$-e$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Vertaa: pallo putoaa alaspäin.</p></aside></section>
+<section class="slide k-muisti haspen" id="tyo"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Kentän työ ja liike-energia</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><div class="math">$$W_{AB} = q(V_A - V_B) = qU_{AB}$$</div><p class="f">Työ ei riipu reitistä. Jos vain sähköinen voima tekee työtä, levosta lähtenyt hiukkanen saa:</p><div class="math key f">$$\tfrac{1}{2}m\qv{v}^2 = |q|U$$</div><p class="f"><b>Elektronivoltti:</b> $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="10 0 440 430" role="img" aria-label="Protonin energiat: alussa potentiaalienergia 200 eV ja liike-energia nolla, lopussa potentiaalienergia nolla ja liike-energia 200 eV." style="max-width:100%;font-size:34px">
+  <foreignObject x="80" y="13.5" width="300" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{protoni, } 200\,\text{V}$</div></foreignObject>
+  <line x1="20" y1="310" x2="440" y2="310" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="40" y="110" width="70" height="200" fill="#1f2933" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="5" y="63.5" width="140" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$200\,\text{eV}$</div></foreignObject>
+  <foreignObject x="45" y="325.5" width="60" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$E_\text{p}$</div></foreignObject>
+  <line x1="130" y1="310" x2="200" y2="310" stroke="#e8590c" stroke-width="8" stroke-linecap="butt"/>
+  <foreignObject x="135" y="325.5" width="60" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$E_\text{k}$</div></foreignObject>
+  <foreignObject x="35" y="379.5" width="170" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{alussa}$</div></foreignObject>
+  <line x1="260" y1="310" x2="330" y2="310" stroke="#1f2933" stroke-width="8" stroke-linecap="butt"/>
+  <foreignObject x="265" y="325.5" width="60" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$E_\text{p}$</div></foreignObject>
+  <rect x="350" y="110" width="70" height="200" fill="#e8590c" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="315" y="63.5" width="140" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$200\,\text{eV}$</div></foreignObject>
+  <foreignObject x="355" y="325.5" width="60" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$E_\text{k}$</div></foreignObject>
+  <foreignObject x="255" y="379.5" width="170" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{lopussa}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Kuva: protoni. Elektronikin saa $200\,\text{eV}$ <span class="nw">$200\,\text{V}$:ssa,</span> ja $E_\text{k} + E_\text{p}$ pysyy samana.</p></aside></section>
+<section class="slide k-ennusta" id="vali"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Ennusta</span><h2>Levyt kauemmas, jännite sama. Kasvaako loppuliike-energia?</h2></header><div class="cols c64"><div class="stack"><figure class="fig"><svg class="sfig" viewBox="0 10 600 400" role="img" aria-label="Kaksi levyparia, kummankin jännite 500 V. Vasemmalla levyjen väli on 2,5 cm, oikealla 10 cm. Protoni lähtee levosta positiiviselta levyltä." style="max-width:100%;font-size:32px">
+  <rect x="30" y="34" width="210" height="12" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="46" y1="40" x2="54" y2="40" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="50" y1="36" x2="50" y2="44" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="86" y1="40" x2="94" y2="40" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="90" y1="36" x2="90" y2="44" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="126" y1="40" x2="134" y2="40" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="130" y1="36" x2="130" y2="44" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="166" y1="40" x2="174" y2="40" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="170" y1="36" x2="170" y2="44" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="206" y1="40" x2="214" y2="40" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="210" y1="36" x2="210" y2="44" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="30" y="114" width="210" height="12" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="46" y1="120" x2="54" y2="120" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="86" y1="120" x2="94" y2="120" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="126" y1="120" x2="134" y2="120" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="166" y1="120" x2="174" y2="120" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="206" y1="120" x2="214" y2="120" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="50" y1="52" x2="50" y2="91" stroke="#2b8a3e" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M50,106 L43,90 L57,90 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="90" y1="52" x2="90" y2="91" stroke="#2b8a3e" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M90,106 L83,90 L97,90 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="170" y1="52" x2="170" y2="91" stroke="#2b8a3e" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M170,106 L163,90 L177,90 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="210" y1="52" x2="210" y2="91" stroke="#2b8a3e" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M210,106 L203,90 L217,90 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <circle cx="135" cy="60" r="13" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="129" y1="60" x2="141" y2="60" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="135" y1="54" x2="135" y2="66" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="262" y1="40" x2="262" y2="120" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="253" y1="40" x2="271" y2="40" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="253" y1="120" x2="271" y2="120" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="60" y="135" width="150" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$2{,}5\,\text{cm}$</div></foreignObject>
+  <rect x="330" y="34" width="210" height="12" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="346" y1="40" x2="354" y2="40" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="350" y1="36" x2="350" y2="44" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="386" y1="40" x2="394" y2="40" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="390" y1="36" x2="390" y2="44" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="426" y1="40" x2="434" y2="40" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="430" y1="36" x2="430" y2="44" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="466" y1="40" x2="474" y2="40" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="470" y1="36" x2="470" y2="44" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="506" y1="40" x2="514" y2="40" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="510" y1="36" x2="510" y2="44" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="330" y="354" width="210" height="12" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="346" y1="360" x2="354" y2="360" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="386" y1="360" x2="394" y2="360" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="426" y1="360" x2="434" y2="360" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="466" y1="360" x2="474" y2="360" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="506" y1="360" x2="514" y2="360" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="370" y1="52" x2="370" y2="331" stroke="#2b8a3e" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M370,346 L363,330 L377,330 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="500" y1="52" x2="500" y2="331" stroke="#2b8a3e" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M500,346 L493,330 L507,330 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <circle cx="435" cy="60" r="13" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="429" y1="60" x2="441" y2="60" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="435" y1="54" x2="435" y2="66" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="562" y1="40" x2="562" y2="360" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="553" y1="40" x2="571" y2="40" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="553" y1="360" x2="571" y2="360" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="360" y="375" width="150" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$10\,\text{cm}$</div></foreignObject>
+  <foreignObject x="25" y="221" width="220" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$\text{kummassakin}$</div></foreignObject>
+  <foreignObject x="25" y="266" width="220" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$U = 500\,\text{V}$</div></foreignObject>
+</svg></figure></div><div class="stack side"><p>Protoni lähtee levosta positiiviselta levyltä.</p><p class="f" data-f="v"><b>Ei kasva:</b> kummassakin <span class="nw">$500\,\text{eV}$.</span></p><p class="f" data-f="v">Kenttä $E = U : d$ on heikompi, mutta työ $qEd = qU$ on sama.</p></div></div></div><aside class="notes"><p>Kentät: $20\,000\,\text{V/m}$ ja <span class="nw">$5000\,\text{V/m}$.</span> Matka vaikuttaa vain siihen, kuinka kauan kiihdytys kestää.</p></aside></section>
+<section class="slide k-kokeile" id="sim"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Kokeile</span><h2>Muuta väliä, jännitettä ja hiukkasta</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="0 0 600 340" role="img" aria-label="Kaavakuva mittakaavassa: kaksi vaakasuoraa metallilevyä 4,0 senttimetrin päässä toisistaan. Ylempi levy on positiivinen ja sen potentiaali on 200 V, alempi negatiivinen levy on nollakohta 0 V. Levyjen välissä ovat harmaat katkoviivat, joiden potentiaalit ovat 150 V, 100 V ja 50 V; viivat ovat 1,0 senttimetrin välein. Vihreät kenttäviivat E osoittavat ylhäältä alas ja leikkaavat katkoviivat kohtisuorasti. Potentiaali pienenee kentän suuntaan 50 V jokaisella senttimetrillä." style="max-width:100%;font-size:24px">
+  <rect x="170" y="54" width="300" height="12" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="186" y1="60" x2="194" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="190" y1="56" x2="190" y2="64" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="226" y1="60" x2="234" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="230" y1="56" x2="230" y2="64" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="266" y1="60" x2="274" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="270" y1="56" x2="270" y2="64" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="306" y1="60" x2="314" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="310" y1="56" x2="310" y2="64" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="346" y1="60" x2="354" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="350" y1="56" x2="350" y2="64" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="386" y1="60" x2="394" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="390" y1="56" x2="390" y2="64" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="426" y1="60" x2="434" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="430" y1="56" x2="430" y2="64" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="170" y="274" width="300" height="12" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="186" y1="280" x2="194" y2="280" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="226" y1="280" x2="234" y2="280" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="266" y1="280" x2="274" y2="280" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="306" y1="280" x2="314" y2="280" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="346" y1="280" x2="354" y2="280" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="386" y1="280" x2="394" y2="280" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="426" y1="280" x2="434" y2="280" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="170" y1="115" x2="470" y2="115" stroke="#868e96" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="10 7"/>
+  <foreignObject x="70" y="100.5" width="86" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$150\,\text{V}$</div></foreignObject>
+  <line x1="170" y1="170" x2="470" y2="170" stroke="#868e96" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="10 7"/>
+  <foreignObject x="70" y="155.5" width="86" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$100\,\text{V}$</div></foreignObject>
+  <line x1="170" y1="225" x2="470" y2="225" stroke="#868e96" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="10 7"/>
+  <foreignObject x="70" y="210.5" width="86" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$50\,\text{V}$</div></foreignObject>
+  <foreignObject x="70" y="45.5" width="86" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$200\,\text{V}$</div></foreignObject>
+  <foreignObject x="70" y="265.5" width="86" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0\,\text{V}$</div></foreignObject>
+  <line x1="220" y1="72" x2="220" y2="253" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M220,266 L213.5,252 L226.5,252 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="320" y1="72" x2="320" y2="253" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M320,266 L313.5,252 L326.5,252 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="420" y1="72" x2="420" y2="253" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M420,266 L413.5,252 L426.5,252 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="232" y="128" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{E}$</div></foreignObject>
+  <line x1="500" y1="225" x2="500" y2="280" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="493" y1="225" x2="507" y2="225" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="493" y1="280" x2="507" y2="280" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="512" y="238" width="78" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$1{,}0\,\text{cm}$</div></foreignObject>
+  <line x1="500" y1="60" x2="500" y2="115" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="493" y1="60" x2="507" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="493" y1="115" x2="507" y2="115" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="512" y="73" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$50\,\text{V}$</div></foreignObject>
+</svg></figure><iframe data-src="fy6-12-sim.html" title="Muuta väliä, jännitettä ja hiukkasta"></iframe></div><aside class="notes"><p>Jännite <span class="nw">$500\,\text{V}$:</span> vaihda väli <span class="nw">$2{,}5 \to 10\,\text{cm}$.</span> Sitten protoni, elektroni ja alfahiukkanen: vertaa energiaa ja nopeutta.</p></aside></section>
+<section class="slide k-esim" id="esim"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Esimerkki</span><h2>Revontulielektroni</h2></header><div class="cols c64"><div class="stack"><p>Revontulielektroni lähtee lähes levosta ja kulkee kohti suurempaa potentiaalia <span class="nw">$3{,}0\,\text{kV}$:n</span> potentiaalieron läpi.</p><p><b>a)</b> Kuinka suuri on liike-energia elektronivoltteina ja jouleina?</p><p><b>b)</b> Kuinka suuri on nopeus?</p><p>Muut voimat kuin sähköinen voima jätetään huomiotta.</p><p><span class="nw">$e = 1{,}602 \cdot 10^{-19}\,\text{C}$,</span> $m = 9{,}109 \cdot 10^{-31}\,\text{kg}$</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="Revontulielektroni kulkee potentiaalista nolla potentiaaliin 3,0 kV; alempana on ilmakehä, joka hehkuu vihreänä. Alussa elektroni on levossa." style="max-width:100%;font-size:36px">
+  <rect x="0" y="0" width="600" height="440" rx="14" fill="#d0e6fb"/>
+  <rect x="0" y="372" width="600" height="68" rx="14" fill="#b2f2bb"/>
+  <line x1="40" y1="80" x2="560" y2="80" stroke="#868e96" stroke-width="3.5" stroke-linecap="butt" stroke-dasharray="12 9"/>
+  <line x1="40" y1="340" x2="560" y2="340" stroke="#868e96" stroke-width="3.5" stroke-linecap="butt" stroke-dasharray="12 9"/>
+  <foreignObject x="395" y="24.5" width="160" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$V = 0$</div></foreignObject>
+  <foreignObject x="305" y="284.5" width="250" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$V = 3{,}0\,\text{kV}$</div></foreignObject>
+  <circle cx="190" cy="80" r="24" fill="#1971c2" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="184" y1="80" x2="196" y2="80" stroke="#ffffff" stroke-width="2.5" stroke-linecap="butt"/>
+  <foreignObject x="230" y="98.5" width="180" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$v_0 \approx 0$</div></foreignObject>
+  <foreignObject x="230" y="24.5" width="200" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$\text{elektroni}$</div></foreignObject>
+  <foreignObject x="355" y="384.5" width="200" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$\text{ilmakehä}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Luvun tekstin esimerkki. Kuva ei ole mittakaavassa; kiihdytys tapahtuu tuhansien kilometrien korkeudella.</p></aside></section>
+<section class="slide k-ratk haspen" id="ratk"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Ratkaisu</span><h2>Ratkaisu: revontulielektroni</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">Jokainen voltti antaa yhden elektronivoltin</p><div class="math f">$$E_\text{k} = eU = 3{,}0\,\text{keV}$$</div><div class="math f">$$E_\text{k} = 1{,}602 \cdot 10^{-19}\,\text{C} \cdot 3000\,\text{V} = 4{,}806 \cdot 10^{-16}\,\text{J}$$</div></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f">Liike-energiasta nopeus</p><div class="math key f">$$\tfrac{1}{2}m\qv{v}^2 = eU \;\Rightarrow\; \qv{v} = \sqrt{\frac{2eU}{m}}$$</div><div class="math f">$$\qv{v} = \sqrt{\frac{2 \cdot 4{,}806 \cdot 10^{-16}\,\text{J}}{9{,}109 \cdot 10^{-31}\,\text{kg}}} = 3{,}248 \cdot 10^{7}\,\text{m/s}$$</div></div><div class="ans f"><span class="ans-l">Vastaus</span> <span class="ul2">${E_\text{k} = 3{,}0\,\text{keV} = 4{,}8 \cdot 10^{-16}\,\text{J}}$ ja ${\qv{v} = 3{,}2 \cdot 10^{7}\,\text{m/s}}$</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="Revontulielektroni kulkee potentiaalista nolla potentiaaliin 3,0 kV; alempana on ilmakehä, joka hehkuu vihreänä. Nopeus osoittaa alaspäin." style="max-width:100%;font-size:36px">
+  <rect x="0" y="0" width="600" height="440" rx="14" fill="#d0e6fb"/>
+  <rect x="0" y="372" width="600" height="68" rx="14" fill="#b2f2bb"/>
+  <line x1="40" y1="80" x2="560" y2="80" stroke="#868e96" stroke-width="3.5" stroke-linecap="butt" stroke-dasharray="12 9"/>
+  <line x1="40" y1="340" x2="560" y2="340" stroke="#868e96" stroke-width="3.5" stroke-linecap="butt" stroke-dasharray="12 9"/>
+  <foreignObject x="395" y="24.5" width="160" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$V = 0$</div></foreignObject>
+  <foreignObject x="305" y="284.5" width="250" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$V = 3{,}0\,\text{kV}$</div></foreignObject>
+  <circle cx="190" cy="80" r="24" fill="#1971c2" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="184" y1="80" x2="196" y2="80" stroke="#ffffff" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="190" cy="340" r="24" fill="none" stroke="#6b7480" stroke-width="3"/>
+  <line x1="190" y1="110" x2="190" y2="283" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M190,300 L182,282 L198,282 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <line x1="230" y1="300" x2="230" y2="393" stroke="#1971c2" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M230,420 L217.5,392 L242.5,392 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="252" y="360.5" width="70" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:46px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <foreignObject x="230" y="108.5" width="180" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:36px">$v_0 \approx 0$</div></foreignObject>
+  <foreignObject x="355" y="384.5" width="200" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$\text{ilmakehä}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Kuva ei ole mittakaavassa; kiihdytys tapahtuu tuhansien kilometrien korkeudella. Järkevyys: noin $11\,\%$ valon nopeudesta, joten $\tfrac{1}{2}mv^2$ antaa vielä hyvän tuloksen.</p></aside></section>
+<section class="slide k-ennusta" id="salama"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Salama: mihin elektronit kulkevat?</h2></header><div class="cols c64"><div class="stack"><figure class="fig photo credited"><img src="../pics/fy6/lightning-strikes.webp" alt="Haarautuvia salamoita hämärällä taivaalla."><figcaption>Kuva: smial, Free Art License 1.3</figcaption></figure></div><div class="stack side"><p>Ukkospilven alaosa on useimmiten varautunut <b>negatiivisesti</b>.</p><p>Kumpi on suuremmassa potentiaalissa, pilven alaosa vai maa?</p><p class="f"><b>Maa.</b> Elektronit kulkevat kohti suurempaa potentiaalia, ja niiden potentiaalienergia pienenee.</p></div></div></div><aside class="notes"><p>Potentiaaliero voi olla kymmenien tai satojen miljoonien volttien suuruinen. Energia muuttuu valoksi, ääneksi ja ilman sisäenergiaksi.</p></aside></section>
+</main></div></div>
+<noscript><p>Simulaatiot ja kaavat vaativat JavaScriptin.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+</body></html>

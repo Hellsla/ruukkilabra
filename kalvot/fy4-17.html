@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="fi" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | Noste (oppituntikalvot)</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+<section class="slide dark k-title" id="otsikko"><div class="title-grid"><div><p class="eyebrow">FY4 · luku 17</p><h1>Noste</h1><ul class="keys"><li><b>Noste</b> $\qf{\overline{F}_\text{noste}}$ ylöspäin</li><li><b>Arkhimedeen laki</b></li><li><b>Kelluminen</b> ja uppoaminen</li></ul><p class="penline"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg><span>= kirjoita vihkoon</span></p></div><figure class="fig"><svg style="--ar:1.1837" class="sfig" viewBox="20 30 580 490" role="img" aria-label="Puukuutio kelluu vedessä levossa. Erillisessä voimakuviossa paino alas ja noste ylös, yhtä pitkinä." style="max-width:100%;font-size:34px">
+  <defs><linearGradient id="kal-t-w-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient></defs>
+  <rect x="30" y="60" width="320" height="430" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
+  <rect x="31.5" y="200" width="317" height="288.5" fill="url(#kal-t-w-k1)" stroke="none" stroke-width="0"/>
+  <line x1="31.5" y1="200" x2="348.5" y2="200" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M30,60 V490 H350 V60" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="100" y="128" width="180" height="180" fill="#d9b26a" stroke="#1f2933" stroke-width="3"/>
+  <path d="M105,173 q45,-5 90,0 t80,0" fill="none" stroke="#a97a35" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M105,218 q45,-5 90,0 t80,0" fill="none" stroke="#a97a35" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M105,263 q45,-5 90,0 t80,0" fill="none" stroke="#a97a35" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="375" y1="30" x2="375" y2="505" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <rect x="430" y="220" width="120" height="80" fill="#f6f1e6" stroke="#1f2933" stroke-width="3"/>
+  <g class="f" data-f="G">
+  <line x1="490" y1="260" x2="490" y2="393" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M490,410 L482,392 L498,392 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="504.5" y="381.5" width="43" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  </g>
+  <g class="f" data-f="F">
+  <line x1="458" y1="450" x2="458" y2="317" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M458,300 L466,318 L450,318 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="382" y="463.5" width="132" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+  </g>
+</svg></figure></div><aside class="notes"><p>Paljasta ensin paino, sitten noste. Kysy: mikä voima pitää kuution pinnalla?</p></aside></section>
+<section class="slide k-kokeile" id="simu"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Kokeile</span><h2>Uppoaako kuutio vai kelluuko se?</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="0 0 600 450" role="img" aria-label="Kolme tilannetta vedessä, voimat mittakaavassa. Ylhäällä vesiastia ja kappale, alhaalla kappaleen voimakuvio, jossa kappale on suorakulmio. Vasemmalla puukappaletta pienempi alumiinikappale on kokonaan veden alla: sininen nopeusnuoli alas, paino G keskipisteestä alas ja noste F_noste alapinnasta ylös, noin 37 prosenttia painosta, ja oranssi kiihtyvyysnuoli alas. Keskellä puukappale kelluu osittain veden alla levossa: paino alas ja noste ylös yhtä pitkinä, kiihtyvyys on nolla. Oikealla vapautettu puukappale on kokonaan veden alla pohjan lähellä: heti vapautuksen jälkeen noste ylös on painoa pidempi (puun tiheys 600 kg/m³), ja oranssi kiihtyvyysnuoli osoittaa ylös." style="max-width:100%;font-size:30px">
+  <defs><linearGradient id="fy417-t0-k2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy417-t200-k2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy417-t400-k2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient></defs>
+  <line x1="14" y1="190" x2="586" y2="190" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <line x1="200" y1="36" x2="200" y2="440" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="4 6"/>
+  <line x1="400" y1="36" x2="400" y2="440" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="4 6"/>
+  <foreignObject x="54.5" y="7.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{uppoaa}$</div></foreignObject>
+  <rect x="10" y="44" width="130" height="124" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="11" y="78" width="127.5" height="89" fill="url(#fy417-t0-k2)" stroke="none" stroke-width="0"/>
+  <line x1="11" y1="78" x2="139" y2="78" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M10,44 V168 H140 V44" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="57" y="96" width="36" height="36" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="62" y1="102" x2="88" y2="102" stroke="#ffffff" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="148" y1="90" x2="148" y2="138" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M141.5,127 L148,140 L154.5,127" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="156" y="97" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <rect x="64" y="242" width="64" height="40" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="96" y1="262" x2="96" y2="325" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M96,342 L88,324 L104,324 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="122.5" y="324.5" width="35" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="72" y1="311.5" x2="72" y2="299" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M72,282 L80,300 L64,300 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="10.5" y="318" width="103" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+  <line x1="160" y1="236" x2="160" y2="274" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M153.5,263 L160,276 L166.5,263" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="140.5" y="276" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;color:#e8590c">$\overline{a}$</div></foreignObject>
+  <foreignObject x="29.5" y="406" width="133" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$F_\text{noste} < G$</div></foreignObject>
+  <foreignObject x="254.5" y="7.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{kelluu}$</div></foreignObject>
+  <rect x="210" y="44" width="130" height="124" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="211" y="78" width="127.5" height="89" fill="url(#fy417-t200-k2)" stroke="none" stroke-width="0"/>
+  <line x1="211" y1="78" x2="339" y2="78" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M210,44 V168 H340 V44" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="250" y="58" width="50" height="50" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M254,70.5 q12.5,-4 25,0 t17,0" fill="none" stroke="#a97a35" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M254,83 q12.5,-4 25,0 t17,0" fill="none" stroke="#a97a35" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M254,95.5 q12.5,-4 25,0 t17,0" fill="none" stroke="#a97a35" stroke-width="1.5" stroke-linejoin="round"/>
+  <rect x="264" y="242" width="64" height="40" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="296" y1="262" x2="296" y2="293" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M296,310 L288,292 L304,292 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="322.5" y="292.5" width="35" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="272" y1="330" x2="272" y2="299" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M272,282 L280,300 L264,300 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="210.5" y="336.5" width="103" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+  <foreignObject x="332.5" y="196" width="55" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;color:#6b7480">$a = 0$</div></foreignObject>
+  <foreignObject x="229.5" y="406" width="133" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$F_\text{noste} = G$</div></foreignObject>
+  <foreignObject x="454.5" y="7.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{nousee}$</div></foreignObject>
+  <rect x="410" y="44" width="130" height="124" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="411" y="78" width="127.5" height="89" fill="url(#fy417-t400-k2)" stroke="none" stroke-width="0"/>
+  <line x1="411" y1="78" x2="539" y2="78" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M410,44 V168 H540 V44" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="450" y="114" width="50" height="50" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M454,126.5 q12.5,-4 25,0 t17,0" fill="none" stroke="#a97a35" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M454,139 q12.5,-4 25,0 t17,0" fill="none" stroke="#a97a35" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M454,151.5 q12.5,-4 25,0 t17,0" fill="none" stroke="#a97a35" stroke-width="1.5" stroke-linejoin="round"/>
+  <line x1="548" y1="150" x2="548" y2="140" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M554.5,151 L548,138 L541.5,151" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="556" y="126" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <rect x="464" y="242" width="64" height="40" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="496" y1="262" x2="496" y2="293" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M496,310 L488,292 L504,292 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="522.5" y="292.5" width="35" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="472" y1="362" x2="472" y2="299" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M472,282 L480,300 L464,300 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="410.5" y="368.5" width="103" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+  <line x1="560" y1="266" x2="560" y2="232" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M566.5,243 L560,230 L553.5,243" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="540.5" y="186" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;color:#e8590c">$\overline{a}$</div></foreignObject>
+  <foreignObject x="429.5" y="406" width="133" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$F_\text{noste} > G$</div></foreignObject>
+</svg></figure><iframe data-src="fy4-17-sim.html" title="Uppoaako kuutio vai kelluuko se?"></iframe></div><aside class="notes"><p>Käytä tässä koivua, mäntyä ja jäätä. Kysy ennen käynnistystä, mitä kuutiolle käy. Alumiinin voit näyttää kalvon 3 jälkeen.</p></aside></section>
+<section class="slide k-ennusta" id="ennuste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Ennusta</span><h2>Alumiinikappale vapautetaan veden alla. Mikä voimakuvio?</h2></header><div class="stack one"><p>Heti vapautushetkellä: nopeus nolla, vain paino ja noste, ei veden vastusta.</p><ol class="opts"><li><span class="opt-k">A</span><svg class="sfig" viewBox="30 10 260 340" role="img" aria-label="Voimakuvio: vain paino alas." style="max-width:100%;font-size:34px">
+  <rect x="90" y="100" width="100" height="60" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="140" y1="130" x2="140" y2="213" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M140,230 L132,212 L148,212 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="152.5" y="203.5" width="43" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+</svg></li><li><span class="opt-k">B</span><svg class="sfig" viewBox="30 10 260 340" role="img" aria-label="Voimakuvio: paino alas ja yhtä pitkä noste ylös." style="max-width:100%;font-size:34px">
+  <rect x="90" y="100" width="100" height="60" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="140" y1="130" x2="140" y2="213" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M140,230 L132,212 L148,212 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="152.5" y="203.5" width="43" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="110" y1="260" x2="110" y2="177" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M110,160 L118,178 L102,178 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="32" y="273.5" width="132" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+</svg></li><li data-right="1"><span class="opt-k">C</span><svg class="sfig" viewBox="30 10 260 340" role="img" aria-label="Voimakuvio: paino alas ja sitä lyhyempi noste ylös." style="max-width:100%;font-size:34px">
+  <rect x="90" y="100" width="100" height="60" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="140" y1="130" x2="140" y2="213" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M140,230 L132,212 L148,212 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="152.5" y="203.5" width="43" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="110" y1="197" x2="110" y2="177" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M110,160 L118,178 L102,178 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="32" y="210.5" width="132" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+</svg></li><li><span class="opt-k">D</span><svg class="sfig" viewBox="30 10 260 340" role="img" aria-label="Voimakuvio: paino alas ja sitä pidempi noste ylös." style="max-width:100%;font-size:34px">
+  <rect x="90" y="100" width="100" height="60" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="140" y1="130" x2="140" y2="213" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M140,230 L132,212 L148,212 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="152.5" y="203.5" width="43" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="110" y1="285" x2="110" y2="177" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M110,160 L118,178 L102,178 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="32" y="298.5" width="132" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+</svg></li></ol><p class="f"><b>C:</b> vesi työntää kappaletta ylös, mutta noste on painoa pienempi, joten kappale alkaa upota.</p></div></div><aside class="notes"><p>Jokainen valitsee ja perustelee. Kysy erikseen: kohdistuuko uppoavaan kappaleeseen noste?</p></aside></section>
+<section class="slide k-muisti haspen" id="noste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Noste</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p>Nesteessä tai kaasussa aine painaa kappaletta joka puolelta.</p><p class="f">Syvemmällä paine on suurempi: alapinnan voima on suurempi kuin yläpinnan.</p><p class="f">Sivuvoimat kumoavat toisensa.</p><p class="f">Jäljelle jää <b>noste</b> <span class="nw">$\qf{\overline{F}_\text{noste}}$.</span> Levossa olevassa nesteessä se osoittaa <b>pystysuoraan ylös</b>.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 460" role="img" aria-label="Kokonaan veden alla oleva kuutio: veden painevoimat ovat sitä suurempia, mitä syvemmällä pinta on. Sivuvoimat kumoavat toisensa." style="max-width:100%;font-size:32px">
+  <defs><linearGradient id="kal-p-w-k7" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient></defs>
+  <rect x="40" y="20" width="520" height="420" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
+  <rect x="41.5" y="50" width="517" height="388.5" fill="url(#kal-p-w-k7)" stroke="none" stroke-width="0"/>
+  <line x1="41.5" y1="50" x2="558.5" y2="50" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M40,20 V440 H560 V20" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="220" y="150" width="160" height="160" fill="#d9b26a" stroke="#1f2933" stroke-width="3"/>
+  <line x1="260" y1="100" x2="260" y2="133" stroke="#c92a2a" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M260,150 L252,132 L268,132 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="260" y1="440" x2="260" y2="327" stroke="#c92a2a" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M260,310 L268,328 L252,328 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="300" y1="100" x2="300" y2="133" stroke="#c92a2a" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M300,150 L292,132 L308,132 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="300" y1="440" x2="300" y2="327" stroke="#c92a2a" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M300,310 L308,328 L292,328 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="340" y1="100" x2="340" y2="133" stroke="#c92a2a" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M340,150 L332,132 L348,132 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="340" y1="440" x2="340" y2="327" stroke="#c92a2a" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M340,310 L348,328 L332,328 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="150" y1="190" x2="203" y2="190" stroke="#c92a2a" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M220,190 L202,198 L202,182 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="450" y1="190" x2="397" y2="190" stroke="#c92a2a" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M380,190 L398,182 L398,198 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="110" y1="270" x2="203" y2="270" stroke="#c92a2a" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M220,270 L202,278 L202,262 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="490" y1="270" x2="397" y2="270" stroke="#c92a2a" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M380,270 L398,262 L398,278 Z" fill="#c92a2a" stroke-linejoin="round"/>
+</svg></figure></div></div></div><aside class="notes"><p>Kysy: miksi sivuvoimat kumoavat toisensa? (Sama syvyys, sama paine.) Kuvan nuolet näyttävät vain paineen kasvua syvyyden mukana.</p></aside></section>
+<section class="slide k-muisti haspen" id="arkhimedes"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Arkhimedeen laki</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p>Noste on kappaleen <b>syrjäyttämän</b> nesteen tai kaasun paino.</p><div class="math key f">$$\qf{F_\text{noste}} = \rho_\text{neste}\,V_\text{syrj}\,g$$</div><p class="f"><span class="nw">$\rho_\text{neste}$:</span> nesteen tai kaasun tiheys</p><p class="f"><span class="nw">$V_\text{syrj}$:</span> nesteen sisällä olevan osan tilavuus</p><p class="f">Ei riipu kappaleen aineesta eikä painosta.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 500" role="img" aria-label="Vasemmalla alumiinikappale veden alla, oikealla samankokoinen nestemöhkäle. Voimakuvioissa noste on kummallakin yhtä suuri; möhkäleen paino on nosteen suuruinen, kappaleen paino suurempi." style="max-width:100%;font-size:34px">
+  <defs><linearGradient id="kal-l1-k8" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="kal-l2-k8" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient></defs>
+  <foreignObject x="5" y="5.5" width="270" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{kappale}$</div></foreignObject>
+  <rect x="60" y="50" width="160" height="130" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
+  <rect x="61.5" y="70" width="157" height="108.5" fill="url(#kal-l1-k8)" stroke="none" stroke-width="0"/>
+  <line x1="61.5" y1="70" x2="218.5" y2="70" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M60,50 V180 H220 V50" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="110" y="100" width="60" height="60" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="100" y="267" width="80" height="46" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="140" y1="290" x2="140" y2="435" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M140,452 L132,434 L148,434 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="150.5" y="425.5" width="43" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="114" y1="373" x2="114" y2="330" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M114,313 L122,331 L106,331 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="20" y="382.5" width="132" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+  <foreignObject x="325" y="5.5" width="270" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$\text{vesimöhkäle}$</div></foreignObject>
+  <rect x="380" y="50" width="160" height="130" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
+  <rect x="381.5" y="70" width="157" height="108.5" fill="url(#kal-l2-k8)" stroke="none" stroke-width="0"/>
+  <line x1="381.5" y1="70" x2="538.5" y2="70" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M380,50 V180 H540 V50" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="430" y="100" width="60" height="60" rx="3" fill="none" stroke="#1f2933" stroke-width="3" stroke-dasharray="7 5"/>
+  <rect x="420" y="267" width="80" height="46" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="460" y1="290" x2="460" y2="333" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M460,350 L452,332 L468,332 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="470.5" y="323.5" width="43" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="434" y1="373" x2="434" y2="330" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M434,313 L442,331 L426,331 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="340" y="382.5" width="132" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+  <line x1="300" y1="20" x2="300" y2="490" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+</svg></figure></div></div></div><aside class="notes"><p>Perustelu: vesimöhkäle pysyy paikallaan, koska ympäröivä vesi kannattelee sen painon. Sama voima kohdistuu mihin tahansa samanmuotoiseen kappaleeseen.</p></aside></section>
+<section class="slide k-ennusta" id="syvyys"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Sama kuutio syvemmällä: muuttuuko noste?</h2></header><div class="cols "><div class="stack"><p>Jäykkä metallikuutio on kokonaan veden alla kahdella syvyydellä. Sen tilavuus ei muutu.</p><p class="f" data-f="eq">Paine kasvaa <b>yhtä paljon</b> sekä ylä- että alapinnalla.</p><p class="f">$V_\text{syrj} = V$ pysyy samana, joten <b>noste ei muutu</b>.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 750 430" role="img" aria-label="Sama metallikuutio langassa kahdella syvyydellä. Molemmissa voimakuvioissa paino alas sekä jännitysvoima ja noste ylös, samanpituisina kuvioiden välillä." style="max-width:100%;font-size:34px">
+  <defs><linearGradient id="kal-d-w-k9" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient></defs>
+  <rect x="30" y="40" width="330" height="370" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
+  <rect x="31.5" y="90" width="327" height="318.5" fill="url(#kal-d-w-k9)" stroke="none" stroke-width="0"/>
+  <line x1="31.5" y1="90" x2="358.5" y2="90" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M30,40 V410 H360 V40" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="130" y1="20" x2="130" y2="130" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="100" y="130" width="60" height="60" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="56" y="138.5" width="40" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$1$</div></foreignObject>
+  <line x1="270" y1="20" x2="270" y2="300" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="240" y="300" width="60" height="60" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="196" y="308.5" width="40" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$2$</div></foreignObject>
+  <foreignObject x="480" y="28.5" width="40" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$1$</div></foreignObject>
+  <g class="f" data-f="eq">
+  <rect x="465" y="178" width="70" height="44" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="500" y1="200" x2="500" y2="293" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M500,310 L492,292 L508,292 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="512.5" y="281.5" width="43" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="518" y1="178" x2="518" y2="125" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M518,108 L526,126 L510,126 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="524.5" y="87.5" width="43" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{T}$</div></foreignObject>
+  <line x1="480" y1="262" x2="480" y2="239" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M480,222 L488,240 L472,240 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="366" y="257.5" width="132" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+  </g>
+  <foreignObject x="660" y="28.5" width="40" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$2$</div></foreignObject>
+  <g class="f" data-f="eq">
+  <rect x="645" y="178" width="70" height="44" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="680" y1="200" x2="680" y2="293" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M680,310 L672,292 L688,292 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="692.5" y="281.5" width="43" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="698" y1="178" x2="698" y2="125" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M698,108 L706,126 L690,126 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="704.5" y="87.5" width="43" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{T}$</div></foreignObject>
+  <line x1="660" y1="262" x2="660" y2="239" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M660,222 L668,240 L652,240 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="546" y="257.5" width="132" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div><aside class="notes"><p>Kysy ensin ja anna äänestää: kasvaako, pieneneekö, pysyykö? Todellisuudessa vesi on lähes kokoonpuristumatonta.</p></aside></section>
+<section class="slide k-muisti haspen" id="saanto"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Muistiinpano</span><h2>Uppoaa, kelluu vai nousee?</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p>Vain paino ja noste (ei lankaa, pohjaa eikä veden vastusta):</p><p class="f"><span class="nw">$\qf{F_\text{noste}} &lt; \qf{G}$:</span> kappale <b>uppoaa</b>.</p><p class="f"><span class="nw">$\qf{F_\text{noste}} &gt; \qf{G}$:</span> kokonaan veden alla oleva kappale <b>nousee</b>.</p><p class="f"><span class="nw">$\qf{F_\text{noste}} = \qf{G}$:</span> levossa oleva kappale <b>kelluu</b> osittain upoksissa.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="-15 0 600 540" role="img" aria-label="Kolme tilannetta vedessä. Uppoava alumiinikappale: noste painoa pienempi. Kelluva puukappale: noste ja paino yhtä suuret. Nouseva puukappale kokonaan veden alla: noste painoa suurempi." style="max-width:100%;font-size:32px">
+  <defs><linearGradient id="kal-s0-k10" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="kal-s200-k10" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="kal-s400-k10" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient></defs>
+  <foreignObject x="5" y="5" width="190" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$\text{uppoaa}$</div></foreignObject>
+  <rect x="30" y="48" width="140" height="130" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
+  <rect x="31.5" y="80" width="137" height="96.5" fill="url(#kal-s0-k10)" stroke="none" stroke-width="0"/>
+  <line x1="31.5" y1="80" x2="168.5" y2="80" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M30,48 V178 H170 V48" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="75" y="100" width="50" height="50" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="65" y="278" width="70" height="44" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="100" y1="300" x2="100" y2="383" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M100,400 L92,382 L108,382 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="117.5" y="375" width="41" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="78" y1="359" x2="78" y2="339" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M78,322 L86,340 L70,340 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="-20" y="364" width="124" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+  <foreignObject x="5" y="494" width="190" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$F_\text{noste} < G$</div></foreignObject>
+  <foreignObject x="205" y="5" width="190" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$\text{kelluu}$</div></foreignObject>
+  <rect x="230" y="48" width="140" height="130" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
+  <rect x="231.5" y="80" width="137" height="96.5" fill="url(#kal-s200-k10)" stroke="none" stroke-width="0"/>
+  <line x1="231.5" y1="80" x2="368.5" y2="80" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M230,48 V178 H370 V48" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="275" y="60" width="50" height="50" fill="#d9b26a" stroke="#1f2933" stroke-width="3"/>
+  <path d="M280,72.5 q12.5,-5 25,0 t15,0" fill="none" stroke="#a97a35" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M280,85 q12.5,-5 25,0 t15,0" fill="none" stroke="#a97a35" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M280,97.5 q12.5,-5 25,0 t15,0" fill="none" stroke="#a97a35" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="265" y="278" width="70" height="44" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="300" y1="300" x2="300" y2="343" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M300,360 L292,342 L308,342 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="317.5" y="335" width="41" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="278" y1="382" x2="278" y2="339" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M278,322 L286,340 L270,340 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="192" y="387" width="124" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+  <foreignObject x="205" y="494" width="190" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$F_\text{noste} = G$</div></foreignObject>
+  <foreignObject x="405" y="5" width="190" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$\text{nousee}$</div></foreignObject>
+  <rect x="430" y="48" width="140" height="130" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
+  <rect x="431.5" y="80" width="137" height="96.5" fill="url(#kal-s400-k10)" stroke="none" stroke-width="0"/>
+  <line x1="431.5" y1="80" x2="568.5" y2="80" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M430,48 V178 H570 V48" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="475" y="106" width="50" height="50" fill="#d9b26a" stroke="#1f2933" stroke-width="3"/>
+  <path d="M480,118.5 q12.5,-5 25,0 t15,0" fill="none" stroke="#a97a35" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M480,131 q12.5,-5 25,0 t15,0" fill="none" stroke="#a97a35" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M480,143.5 q12.5,-5 25,0 t15,0" fill="none" stroke="#a97a35" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="465" y="278" width="70" height="44" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="500" y1="300" x2="500" y2="343" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M500,360 L492,342 L508,342 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="517.5" y="335" width="41" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="478" y1="422" x2="478" y2="339" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M478,322 L486,340 L470,340 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="392" y="427" width="124" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+  <foreignObject x="405" y="494" width="190" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$F_\text{noste} > G$</div></foreignObject>
+  <line x1="200" y1="40" x2="200" y2="520" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <line x1="400" y1="40" x2="400" y2="530" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+</svg></figure></div></div></div><aside class="notes"><p>Nousevan kappaleen noste pienenee, kun se työntyy pinnan yläpuolelle, kunnes se on painon suuruinen. Uppoavan ja nousevan kuvat ovat hetkeltä, jolloin veden vastus on pieni.</p></aside></section>
+<section class="slide k-tilanne" id="kelluva"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Tilanne</span><h2>Kuinka suuri osa on veden alla?</h2></header><div class="cols c46"><div class="stack"><p>Kappale kelluu levossa: vain paino ja noste.</p><div class="math f">$$\qf{F_\text{noste}} = \qf{G}$$</div><div class="math f">$$\rho_\text{neste}V_\text{syrj}g = \rho_\text{kappale}Vg$$</div><div class="math key f">$$\frac{V_\text{syrj}}{V} = \frac{\rho_\text{kappale}}{\rho_\text{neste}}$$</div><p class="f">Kelluu vain, jos <span class="nw">$\rho_\text{kappale} &lt; \rho_\text{neste}$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="14 20 570 380" role="img" aria-label="Puukuutio kelluu levossa: koko tilavuus V ja veden alla oleva tilavuus V syrj. Voimakuviossa paino ja noste yhtä pitkinä." style="max-width:100%;font-size:34px">
+  <defs><linearGradient id="kal-f-w-k11" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient></defs>
+  <rect x="90" y="40" width="260" height="340" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
+  <rect x="91.5" y="170" width="257" height="208.5" fill="url(#kal-f-w-k11)" stroke="none" stroke-width="0"/>
+  <line x1="91.5" y1="170" x2="348.5" y2="170" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M90,40 V380 H350 V40" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="150" y="114" width="140" height="140" fill="#d9b26a" stroke="#1f2933" stroke-width="3"/>
+  <path d="M155,149 q35,-5 70,0 t60,0" fill="none" stroke="#a97a35" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M155,184 q35,-5 70,0 t60,0" fill="none" stroke="#a97a35" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M155,219 q35,-5 70,0 t60,0" fill="none" stroke="#a97a35" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="60" y1="114" x2="60" y2="254" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="50" y1="114" x2="70" y2="114" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="50" y1="254" x2="70" y2="254" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="14" y="162.5" width="40" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px;color:#6b7480">$V$</div></foreignObject>
+  <line x1="375" y1="170" x2="375" y2="254" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="365" y1="170" x2="385" y2="170" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="365" y1="254" x2="385" y2="254" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="375" y="197.5" width="90" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#6b7480">$V_\text{syrj}$</div></foreignObject>
+  <rect x="485" y="162" width="90" height="56" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="530" y1="190" x2="530" y2="283" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M530,300 L522,282 L538,282 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="540.5" y="271.5" width="43" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="504" y1="328" x2="504" y2="235" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M504,218 L512,236 L496,236 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="424" y="341.5" width="132" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Kysy: mitä osuudelle käy, jos sama puu on merivedessä? (Meri on tiheämpää, osuus pienenee.)</p></aside></section>
+<section class="slide k-esim" id="esim1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Esimerkki</span><h2>Kelluva puukuutio</h2></header><div class="cols c64"><div class="stack"><p>Puinen kuutio, jonka sivu on $10{,}0\,\text{cm}$ ja massa <span class="nw">$0{,}640\,\text{kg}$,</span> kelluu levossa vedessä ($\rho = 1000\,\text{kg/m}^3$).</p><p><b>a)</b> Kuinka suuri osa kuution tilavuudesta on veden alla?</p><p><b>b)</b> Kuinka syvällä alapinta on veden pinnan alapuolella?</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="40 -36 380 436" role="img" aria-label="Tilannekuva: puukuutio, jonka sivu on 10,0 senttimetriä, kelluu vedessä. Alapinnan syvyys h on kysytty." style="max-width:100%;font-size:34px">
+  <defs><linearGradient id="kal-c-w-k12" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient></defs>
+  <rect x="60" y="40" width="340" height="340" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
+  <rect x="61.5" y="170" width="337" height="208.5" fill="url(#kal-c-w-k12)" stroke="none" stroke-width="0"/>
+  <line x1="61.5" y1="170" x2="398.5" y2="170" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M60,40 V380 H400 V40" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="140" y="110" width="168" height="168" fill="#d9b26a" stroke="#1f2933" stroke-width="3"/>
+  <path d="M145,152 q42,-5 84,0 t74,0" fill="none" stroke="#a97a35" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M145,194 q42,-5 84,0 t74,0" fill="none" stroke="#a97a35" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M145,236 q42,-5 84,0 t74,0" fill="none" stroke="#a97a35" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="140" y1="30" x2="308" y2="30" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="140" y1="18" x2="140" y2="42" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="308" y1="18" x2="308" y2="42" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <foreignObject x="114" y="-25.5" width="220" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$10{,}0\,\text{cm}$</div></foreignObject>
+  <line x1="335" y1="170" x2="335" y2="278" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="325" y1="170" x2="345" y2="170" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="325" y1="278" x2="345" y2="278" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <foreignObject x="352" y="200" width="40" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:40px">$h$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ratk haspen" id="ratk1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Ratkaisu</span><h2>Ratkaisu: kelluva puukuutio</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><div class="step"><span class="sk" aria-hidden="true">a</span><p class="h f">Levossa, vain paino ja noste</p><div class="math f">$$\rho g V_\text{syrj} = mg \Rightarrow V_\text{syrj} = \frac{m}{\rho}$$</div><div class="math f">$$V_\text{syrj} = \frac{0{,}640\,\text{kg}}{1000\,\text{kg/m}^3} = 6{,}40\cdot 10^{-4}\,\text{m}^3$$</div><div class="math f">$$\frac{V_\text{syrj}}{V} = \frac{6{,}40\cdot 10^{-4}\,\text{m}^3}{(0{,}100\,\text{m})^3} = 0{,}640$$</div></div><div class="step"><span class="sk" aria-hidden="true">b</span><p class="h f">Kuutio on tasapaksu</p><div class="math f">$$h = \frac{V_\text{syrj}}{L^2} = \frac{6{,}40\cdot 10^{-4}\,\text{m}^3}{(0{,}100\,\text{m})^2} = 6{,}40\,\text{cm}$$</div></div><div class="ans f"><span class="ans-l">Vastaus</span> <span class="ul2">Veden alla on $0{,}640$ tilavuudesta, <span class="nw">$h = 6{,}40\,\text{cm}$.</span></span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="140 50 320 300" role="img" aria-label="Voimakuvio: paino G alas ja noste F noste ylös, yhtä pitkinä." style="max-width:100%;font-size:36px">
+  <rect x="235" y="125" width="130" height="70" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="300" y1="160" x2="300" y2="243" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M300,260 L292,242 L308,242 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="313.5" y="230.5" width="45" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="262" y1="295" x2="262" y2="212" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M262,195 L270,213 L254,213 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="168.5" y="307.5" width="139" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Järkevyys: kuution tiheys on 640 kg/m³, pienempi kuin veden, joten sen pitääkin kellua.</p></aside></section>
+<section class="slide k-ennusta" id="laiva"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Miksi teräslaiva kelluu mutta teräskuula uppoaa?</h2></header><div class="stack one"><figure class="fig"><svg class="sfig" viewBox="90 68 1060 472" role="img" aria-label="Kuvitus: tyyni meri ja taivas. Keskellä painava rahtilaiva kelluu veden pinnalla, ja sen rungon alaosa näkyy veden läpi. Oikealla jäävuoren pieni valkoinen huippu nousee pinnan yläpuolelle ja sen paljon suurempi osa on veden alla. Vasemmalla pieni teräspallo vajoaa kohti merenpohjaa ilmakuplien saattelemana." class="fig-hero" style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy417h-sky-k14" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a5d8ff"/><stop offset="1" stop-color="#eef5f9"/></linearGradient><linearGradient id="fy417h-sea-k14" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy417h-hull-k14" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c92a2a"/><stop offset="1" stop-color="#1f2933"/></linearGradient><linearGradient id="fy417h-ball-k14" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c4ccd4"/><stop offset="1" stop-color="#6c757d"/></linearGradient></defs>
+  <rect x="0" y="0" width="1200" height="330" fill="url(#fy417h-sky-k14)"/>
+  <path d="M130,110 Q128,76 168,80 Q184,44 224,56 Q260,36 280,74 Q316,78 312,110 Z" fill="#ffffff" stroke-linejoin="round"/>
+  <path d="M888,146 Q886.5,119 918.5,122 Q931,93 963,103 Q992,87 1008,117 Q1037,120.5 1033.5,146 Z" fill="#ffffff" stroke-linejoin="round"/>
+  <path d="M566,62 Q565,41.5 589,44 Q598.5,22.5 622.5,29.5 Q644,17.5 656,40.5 Q677.5,43 675,62 Z" fill="#ffffff" stroke-linejoin="round" fill-opacity="0.8"/>
+  <rect x="0" y="330" width="1200" height="270" fill="url(#fy417h-sea-k14)" stroke="none" stroke-width="0"/>
+  <path d="M0,330 H1200" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M41,344.5 q20,-8 40,0 t40,0" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M192,346 q20,-8 40,0 t40,0" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M351,345.5 q20,-8 40,0 t40,0" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M500,353.5 q20,-8 40,0 t40,0" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M668,346.5 q20,-8 40,0 t40,0" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M806,346.5 q20,-8 40,0 t40,0" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M957,352 q20,-8 40,0 t40,0" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M1107,355 q20,-8 40,0 t40,0" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M330,300 H830 L790,372 Q780,392 750,392 H400 Q370,392 360,372 Z" fill="url(#fy417h-hull-k14)" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M330,300 H830" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="350" y="250" width="46" height="50" rx="2" fill="#1971c2" stroke="#1f2933" stroke-width="2"/>
+  <rect x="350" y="200" width="46" height="50" rx="2" fill="#2b8a3e" stroke="#1f2933" stroke-width="2"/>
+  <rect x="400" y="250" width="46" height="50" rx="2" fill="#e8590c" stroke="#1f2933" stroke-width="2"/>
+  <rect x="400" y="200" width="46" height="50" rx="2" fill="#1971c2" stroke="#1f2933" stroke-width="2"/>
+  <rect x="450" y="250" width="46" height="50" rx="2" fill="#2b8a3e" stroke="#1f2933" stroke-width="2"/>
+  <rect x="450" y="200" width="46" height="50" rx="2" fill="#c92a2a" stroke="#1f2933" stroke-width="2"/>
+  <rect x="500" y="250" width="46" height="50" rx="2" fill="#e9c98a" stroke="#1f2933" stroke-width="2"/>
+  <rect x="500" y="200" width="46" height="50" rx="2" fill="#e8590c" stroke="#1f2933" stroke-width="2"/>
+  <rect x="550" y="250" width="46" height="50" rx="2" fill="#c92a2a" stroke="#1f2933" stroke-width="2"/>
+  <rect x="550" y="200" width="46" height="50" rx="2" fill="#e9c98a" stroke="#1f2933" stroke-width="2"/>
+  <rect x="600" y="250" width="46" height="50" rx="2" fill="#1971c2" stroke="#1f2933" stroke-width="2"/>
+  <rect x="600" y="200" width="46" height="50" rx="2" fill="#2b8a3e" stroke="#1f2933" stroke-width="2"/>
+  <rect x="650" y="250" width="46" height="50" rx="2" fill="#e8590c" stroke="#1f2933" stroke-width="2"/>
+  <rect x="650" y="200" width="46" height="50" rx="2" fill="#1971c2" stroke="#1f2933" stroke-width="2"/>
+  <rect x="710" y="140" width="96" height="160" rx="3" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <rect x="722" y="154" width="72" height="22" rx="2" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
+  <rect x="722" y="188" width="72" height="16" rx="2" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
+  <rect x="722" y="216" width="72" height="16" rx="2" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
+  <rect x="722" y="244" width="72" height="16" rx="2" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
+  <rect x="742" y="96" width="20" height="44" rx="2" fill="#c92a2a" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M960,334 L990,248 L1020,282 L1050,224 L1100,334 Z" fill="#ffffff" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M960,334 L1100,334 L1140,400 L1120,470 L1040,520 L960,490 L920,420 Z" fill="#a5d8ff" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" fill-opacity="0.8"/>
+  <path d="M1050,224 L1065,262 L1052,300" fill="none" stroke="#d0e6fb" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="170" cy="470" r="34" fill="url(#fy417h-ball-k14)" stroke="#1f2933" stroke-width="3"/>
+  <path d="M150,458 q8,-10 20,-8" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="230" cy="420" r="8" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="244" cy="380" r="6" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="222" cy="346" r="5" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="210" cy="500" r="5" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
+  <path d="M0,560 Q300,540 600,556 T1200,548 V600 H0 Z" fill="#d9b26a" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+</svg></figure><p class="f">Laivan runko on <b>ontto</b>: laiva syrjäyttää valtavan määrän vettä.</p><p class="f">Keskitiheys (massa jaettuna rungon koko tilavuudella, ilma mukana) on pienempi kuin veden.</p></div></div><aside class="notes"><p>Teräs on tiheämpää kuin vesi. Kysy: mitä tapahtuu, jos runkoon tulee reikä ja ilman tilalle vettä?</p></aside></section>
+<section class="slide k-tilanne" id="ilma"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Tilanne</span><h2>Noste ilmassa: pallo katossa</h2></header><div class="cols c46"><div class="stack"><p>Myös ilma aiheuttaa nosteen <span class="nw">$\rho_\text{ilma}Vg$.</span></p><p class="f">Heliumpallo on levossa kattoa vasten: katto työntää sitä alas. <span class="nw">$G$:</span> pallon ja heliumin paino.</p><div class="math f">$$\qf{F_\text{noste}} = \qf{G} + \qf{N}$$</div><p class="f">Ihmisen ($0{,}070\,\text{m}^3$) noste on vain noin <span class="nw">$0{,}9\,\text{N}$,</span> paino noin <span class="nw">$690\,\text{N}$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="Heliumpallo painuu kattoa vasten. Voimakuviossa noste ylös on yhtä suuri kuin paino ja katon tukivoima yhteensä." style="max-width:100%;font-size:34px">
+  <line x1="30" y1="60" x2="270" y2="60" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <line x1="40" y1="60" x2="54" y2="42" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="60" y1="60" x2="74" y2="42" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="80" y1="60" x2="94" y2="42" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="100" y1="60" x2="114" y2="42" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="120" y1="60" x2="134" y2="42" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="140" y1="60" x2="154" y2="42" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="160" y1="60" x2="174" y2="42" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="180" y1="60" x2="194" y2="42" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="200" y1="60" x2="214" y2="42" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="220" y1="60" x2="234" y2="42" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="240" y1="60" x2="254" y2="42" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="260" y1="60" x2="274" y2="42" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt"/>
+  <ellipse cx="150" cy="135" rx="62" ry="73" fill="#e0655a" stroke="#1f2933" stroke-width="3"/>
+  <path d="M140,206 L160,206 L150,218 Z" fill="#c0563a" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M150,218 q-18,40 6,80 t-4,100" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="300" y1="30" x2="300" y2="420" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <rect x="410" y="190" width="100" height="60" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="460" y1="220" x2="460" y2="273" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M460,290 L452,272 L468,272 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="438.5" y="295.5" width="43" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="434" y1="390" x2="434" y2="267" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M434,250 L442,268 L426,268 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="358" y="401.5" width="132" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+  <line x1="494" y1="190" x2="494" y2="243" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M494,260 L486,242 L502,242 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="510.5" y="209.5" width="43" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{N}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Kysy: miksi et huomaa ilman nostetta? Heliumpallo nousee, koska noste on suurempi kuin pallon ja heliumin paino yhteensä.</p></aside></section>
+<section class="slide k-tilanne" id="lanka"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Tilanne</span><h2>Kivi langan varassa vedessä</h2></header><div class="cols c46"><div class="stack"><p>Kivi on levossa kokonaan veden alla.</p><div class="math f" data-f="fbd">$$\qf{T} + \qf{F_\text{noste}} = \qf{G}$$</div><div class="math f">$$\qf{T} = \qf{G} - \qf{F_\text{noste}}$$</div><p class="f">Lanka kannattelee painoa pienemmällä voimalla: <b>jousivaaka näyttää vähemmän</b> kuin ilmassa.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="Kivi roikkuu langassa kokonaan veden alla levossa. Voimakuviossa jännitysvoima ja noste ylös ovat yhteensä yhtä pitkät kuin paino alas." style="max-width:100%;font-size:34px">
+  <defs><linearGradient id="kal-h-w-k16" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient></defs>
+  <line x1="90" y1="40" x2="210" y2="40" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <rect x="40" y="110" width="220" height="310" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
+  <rect x="41.5" y="170" width="217" height="248.5" fill="url(#kal-h-w-k16)" stroke="none" stroke-width="0"/>
+  <line x1="41.5" y1="170" x2="258.5" y2="170" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M40,110 V420 H260 V110" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="150" y1="40" x2="150" y2="260" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M118,268 Q112,250 140,246 Q176,240 188,266 Q196,300 168,310 Q126,318 112,296 Z" fill="#8d96a3" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="290" y1="20" x2="290" y2="430" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <rect x="400" y="190" width="100" height="60" fill="#f6f1e6" stroke="#1f2933" stroke-width="3"/>
+  <g class="f" data-f="fbd">
+  <rect x="400" y="190" width="100" height="60" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="450" y1="220" x2="450" y2="353" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M450,370 L442,352 L458,352 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="464.5" y="341.5" width="43" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="474" y1="190" x2="474" y2="117" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M474,100 L482,118 L466,118 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="484.5" y="79.5" width="43" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{T}$</div></foreignObject>
+  <line x1="424" y1="310" x2="424" y2="267" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M424,250 L432,268 L416,268 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="306" y="301.5" width="132" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div><aside class="notes"><p>Ilman noste jätetään pois. Pyydä piirtämään voimakuvio ennen paljastusta.</p></aside></section>
+<section class="slide k-kokeile" id="simu2"><header class="kh"><span class="badge"><svg class="ik ik-kokeile" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/></svg>Kokeile</span><h2>Vaihda neste: kelluuko teräs?</h2></header><div class="simbox"><figure class="poster-fig"><svg class="sfig" viewBox="0 0 600 450" role="img" aria-label="Kolme tilannetta vedessä, voimat mittakaavassa. Ylhäällä vesiastia ja kappale, alhaalla kappaleen voimakuvio, jossa kappale on suorakulmio. Vasemmalla puukappaletta pienempi alumiinikappale on kokonaan veden alla: sininen nopeusnuoli alas, paino G keskipisteestä alas ja noste F_noste alapinnasta ylös, noin 37 prosenttia painosta, ja oranssi kiihtyvyysnuoli alas. Keskellä puukappale kelluu osittain veden alla levossa: paino alas ja noste ylös yhtä pitkinä, kiihtyvyys on nolla. Oikealla vapautettu puukappale on kokonaan veden alla pohjan lähellä: heti vapautuksen jälkeen noste ylös on painoa pidempi (puun tiheys 600 kg/m³), ja oranssi kiihtyvyysnuoli osoittaa ylös." style="max-width:100%;font-size:30px">
+  <defs><linearGradient id="fy417-t0-k17" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy417-t200-k17" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy417-t400-k17" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient></defs>
+  <line x1="14" y1="190" x2="586" y2="190" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <line x1="200" y1="36" x2="200" y2="440" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="4 6"/>
+  <line x1="400" y1="36" x2="400" y2="440" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="4 6"/>
+  <foreignObject x="54.5" y="7.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{uppoaa}$</div></foreignObject>
+  <rect x="10" y="44" width="130" height="124" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="11" y="78" width="127.5" height="89" fill="url(#fy417-t0-k17)" stroke="none" stroke-width="0"/>
+  <line x1="11" y1="78" x2="139" y2="78" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M10,44 V168 H140 V44" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="57" y="96" width="36" height="36" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="62" y1="102" x2="88" y2="102" stroke="#ffffff" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="148" y1="90" x2="148" y2="138" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M141.5,127 L148,140 L154.5,127" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="156" y="97" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <rect x="64" y="242" width="64" height="40" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="96" y1="262" x2="96" y2="325" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M96,342 L88,324 L104,324 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="122.5" y="324.5" width="35" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="72" y1="311.5" x2="72" y2="299" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M72,282 L80,300 L64,300 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="10.5" y="318" width="103" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+  <line x1="160" y1="236" x2="160" y2="274" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M153.5,263 L160,276 L166.5,263" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="140.5" y="276" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;color:#e8590c">$\overline{a}$</div></foreignObject>
+  <foreignObject x="29.5" y="406" width="133" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$F_\text{noste} < G$</div></foreignObject>
+  <foreignObject x="254.5" y="7.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{kelluu}$</div></foreignObject>
+  <rect x="210" y="44" width="130" height="124" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="211" y="78" width="127.5" height="89" fill="url(#fy417-t200-k17)" stroke="none" stroke-width="0"/>
+  <line x1="211" y1="78" x2="339" y2="78" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M210,44 V168 H340 V44" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="250" y="58" width="50" height="50" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M254,70.5 q12.5,-4 25,0 t17,0" fill="none" stroke="#a97a35" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M254,83 q12.5,-4 25,0 t17,0" fill="none" stroke="#a97a35" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M254,95.5 q12.5,-4 25,0 t17,0" fill="none" stroke="#a97a35" stroke-width="1.5" stroke-linejoin="round"/>
+  <rect x="264" y="242" width="64" height="40" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="296" y1="262" x2="296" y2="293" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M296,310 L288,292 L304,292 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="322.5" y="292.5" width="35" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="272" y1="330" x2="272" y2="299" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M272,282 L280,300 L264,300 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="210.5" y="336.5" width="103" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+  <foreignObject x="332.5" y="196" width="55" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;color:#6b7480">$a = 0$</div></foreignObject>
+  <foreignObject x="229.5" y="406" width="133" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$F_\text{noste} = G$</div></foreignObject>
+  <foreignObject x="454.5" y="7.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{nousee}$</div></foreignObject>
+  <rect x="410" y="44" width="130" height="124" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="411" y="78" width="127.5" height="89" fill="url(#fy417-t400-k17)" stroke="none" stroke-width="0"/>
+  <line x1="411" y1="78" x2="539" y2="78" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M410,44 V168 H540 V44" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="450" y="114" width="50" height="50" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M454,126.5 q12.5,-4 25,0 t17,0" fill="none" stroke="#a97a35" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M454,139 q12.5,-4 25,0 t17,0" fill="none" stroke="#a97a35" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M454,151.5 q12.5,-4 25,0 t17,0" fill="none" stroke="#a97a35" stroke-width="1.5" stroke-linejoin="round"/>
+  <line x1="548" y1="150" x2="548" y2="140" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M554.5,151 L548,138 L541.5,151" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="556" y="126" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <rect x="464" y="242" width="64" height="40" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="496" y1="262" x2="496" y2="293" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M496,310 L488,292 L504,292 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="522.5" y="292.5" width="35" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="472" y1="362" x2="472" y2="299" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M472,282 L480,300 L464,300 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="410.5" y="368.5" width="103" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+  <line x1="560" y1="266" x2="560" y2="232" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M566.5,243 L560,230 L553.5,243" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="540.5" y="186" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;color:#e8590c">$\overline{a}$</div></foreignObject>
+  <foreignObject x="429.5" y="406" width="133" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$F_\text{noste} > G$</div></foreignObject>
+</svg></figure><iframe data-src="fy4-17-sim.html" title="Vaihda neste: kelluuko teräs?"></iframe></div><aside class="notes"><p>Valitse teräs ja kokeile vettä ja elohopeaa. Sano tiheydet: teräs 7800, vesi 1000 ja elohopea 13 530 kg/m³. Kysy ennuste ennen käynnistystä ja perustelu tiheyksillä. Elohopeassa teräksestä on upoksissa noin 58 %.</p></aside></section>
+<section class="slide k-ennusta" id="kertaus"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Pohdi</span><h2>Kertaus: mikä väitteessä on vikana?</h2></header><div class="cols c64"><div class="stack"><p>1. "Kevyt kelluu, raskas uppoaa."</p><p class="f"><b>Ratkaisee tiheys</b>, ei paino.</p><p class="f" data-f="q2">2. "Syvemmällä noste on suurempi."</p><p class="f">Jäykkä kappale kokonaan upoksissa: <b>noste ei muutu</b>.</p><p class="f" data-f="q3">3. "Aina <span class="nw">$\qf{F_\text{noste}} = \qf{G}$."</span></p><p class="f">Vain <b>levossa, ilman muita voimia</b>.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="20 30 580 490" role="img" aria-label="Puukuutio kelluu vedessä levossa. Erillisessä voimakuviossa paino alas ja noste ylös, yhtä pitkinä." style="max-width:100%;font-size:34px">
+  <defs><linearGradient id="kal-t-w-k18" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient></defs>
+  <rect x="30" y="60" width="320" height="430" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
+  <rect x="31.5" y="200" width="317" height="288.5" fill="url(#kal-t-w-k18)" stroke="none" stroke-width="0"/>
+  <line x1="31.5" y1="200" x2="348.5" y2="200" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M30,60 V490 H350 V60" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="100" y="128" width="180" height="180" fill="#d9b26a" stroke="#1f2933" stroke-width="3"/>
+  <path d="M105,173 q45,-5 90,0 t80,0" fill="none" stroke="#a97a35" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M105,218 q45,-5 90,0 t80,0" fill="none" stroke="#a97a35" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M105,263 q45,-5 90,0 t80,0" fill="none" stroke="#a97a35" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="375" y1="30" x2="375" y2="505" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <rect x="430" y="220" width="120" height="80" fill="#f6f1e6" stroke="#1f2933" stroke-width="3"/>
+  <g class="f" data-f="G">
+  <line x1="490" y1="260" x2="490" y2="393" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M490,410 L482,392 L498,392 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="504.5" y="381.5" width="43" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  </g>
+  <g class="f" data-f="F">
+  <line x1="458" y1="450" x2="458" y2="317" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M458,300 L466,318 L450,318 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="382" y="463.5" width="132" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div><aside class="notes"><p>Jokainen korjaa väitteen parin kanssa ennen paljastusta. Lopuksi: mihin syrjäytetty tilavuus liittyy?</p></aside></section>
+</main></div></div>
+<noscript><p>Simulaatiot ja kaavat vaativat JavaScriptin.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+</body></html>

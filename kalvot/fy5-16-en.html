@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="en" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | Noise, acoustics and sound reproduction (lesson slides)</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+<section class="slide dark k-title" id="otsikko"><div class="title-grid"><div><p class="eyebrow">FY5 · chapter 16</p><h1>Noise, acoustics and sound reproduction</h1><ul class="keys"><li><b>Noise</b> and the daily dose</li><li><b>Reverberation</b> and room acoustics</li><li><b>Loudspeaker</b> and microphone</li></ul><p class="penline"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg><span>= write it down</span></p></div><figure class="fig"><svg style="--ar:0.9747" class="sfig" viewBox="215 -190 770 790" role="img" aria-label="Illustration: an open-air concert at dusk. On both sides of the stage are tall speaker towers, from which arcs of sound waves go towards the audience. On the stage a performer raises both hands under the spotlights. In the foreground is an audience seen from behind, and in the middle one listener wears red ear defenders." class="fig-hero" style="max-width:100%;font-size:24px"><rect x="215" y="-192" width="770" height="194" fill="#1971c2"/>
+  <defs><linearGradient id="fy516h-sky-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1971c2"/><stop offset="1" stop-color="#ffc078"/></linearGradient><linearGradient id="fy516h-ground-k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b8a3e"/><stop offset="1" stop-color="#e9c98a"/></linearGradient></defs>
+  <rect x="0" y="0" width="1200" height="600" fill="url(#fy516h-sky-k1)"/>
+  <path d="M0,380 L14,346 L28,380 L48.5,326 L69,380 L86,335 L103.5,380 L116,352 L128,380 L141,349.5 L154,380 L168.5,344 L183.5,380 L205,321 L227,380 L243,339 L259.5,380 L271.5,353 L283.5,380 L300.5,336.5 L317.5,380 L335,334 L353,380 L372.5,328.5 L392,380 L410,332 L428.5,380 L440.5,352.5 L452.5,380 L469,339 L485,380 L500.5,341.5 L516,380 L530.5,345 L544.5,380 L561.5,337.5 L578,380 L593.5,342 L608.5,380 L629.5,323.5 L650.5,380 L671,326 L691,380 L707.5,339 L723.5,380 L745.5,321.5 L767,380 L783.5,339 L799.5,380 L819.5,327 L839.5,380 L856,338.5 L872.5,380 L894,321 L916,380 L932,339.5 L948,380 L965.5,335 L983,380 L1000.5,334.5 L1018.5,380 L1032.5,345 L1047,380 L1063,339.5 L1079,380 L1101,321 L1122.5,380 L1134.5,353 L1146.5,380 L1167,325.5 L1187.5,380 L1206,331.5 L1224.5,380 V410 H0 Z" fill="#6c757d" stroke-linejoin="round"/>
+  <rect x="0" y="380" width="1200" height="220" fill="url(#fy516h-ground-k1)"/>
+  <rect x="360" y="140" width="480" height="26" rx="3" fill="#1f2933"/>
+  <rect x="372" y="166" width="16" height="250" fill="#1f2933"/>
+  <rect x="812" y="166" width="16" height="250" fill="#1f2933"/>
+  <rect x="388" y="166" width="424" height="236" fill="#1f2933" fill-opacity="0.85"/>
+  <path d="M440,166 L360,402 H540 L460,166 Z" fill="#ffc078" stroke-linejoin="round" fill-opacity="0.35"/>
+  <circle cx="450" cy="174" r="9" fill="#ffc078"/>
+  <path d="M590,166 L510,402 H690 L610,166 Z" fill="#ffc078" stroke-linejoin="round" fill-opacity="0.35"/>
+  <circle cx="600" cy="174" r="9" fill="#ffc078"/>
+  <path d="M740,166 L660,402 H840 L760,166 Z" fill="#ffc078" stroke-linejoin="round" fill-opacity="0.35"/>
+  <circle cx="750" cy="174" r="9" fill="#ffc078"/>
+  <rect x="350" y="398" width="500" height="34" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <path d="M584,398 L587.5,305 H612.5 L616,398 H603.5 L600,336 L596.5,398 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <path d="M579,311 Q576.5,243 600,239.5 Q623.5,243 621,311 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M584,251.5 L575,193.5" fill="none" stroke="#c92a2a" stroke-width="13.64" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="575" cy="191" r="6.82" fill="#f1dfb5"/>
+  <path d="M616,251.5 L625,193.5" fill="none" stroke="#c92a2a" stroke-width="13.64" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="625" cy="191" r="6.82" fill="#f1dfb5"/>
+  <rect x="594.5" y="227" width="11" height="15" fill="#f1dfb5"/>
+  <circle cx="600" cy="214.5" r="18.6" fill="#f1dfb5"/>
+  <path d="M581,214.5 Q581.5,192 600,193.5 Q620,193.5 619,212 Q603.5,204.5 581,214.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="230" y="230" width="100" height="64" rx="4" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="280" cy="262" r="22" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="280" cy="262" r="8" fill="#1f2933"/>
+  <rect x="230" y="298" width="100" height="64" rx="4" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="280" cy="330" r="22" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="280" cy="330" r="8" fill="#1f2933"/>
+  <rect x="230" y="366" width="100" height="64" rx="4" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="280" cy="398" r="22" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="280" cy="398" r="8" fill="#1f2933"/>
+  <rect x="870" y="230" width="100" height="64" rx="4" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="920" cy="262" r="22" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="920" cy="262" r="8" fill="#1f2933"/>
+  <rect x="870" y="298" width="100" height="64" rx="4" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="920" cy="330" r="22" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="920" cy="330" r="8" fill="#1f2933"/>
+  <rect x="870" y="366" width="100" height="64" rx="4" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="920" cy="398" r="22" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="920" cy="398" r="8" fill="#1f2933"/>
+  <path d="M325,408 A90,90 0 0 1 235,408" fill="none" stroke="#d0e6fb" stroke-width="6" stroke-linejoin="round" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M350,451 A140,140 0 0 1 210,451" fill="none" stroke="#d0e6fb" stroke-width="6" stroke-linejoin="round" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M375,494.5 A190,190 0 0 1 185,494.5" fill="none" stroke="#d0e6fb" stroke-width="6" stroke-linejoin="round" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M965,408 A90,90 0 0 1 875,408" fill="none" stroke="#d0e6fb" stroke-width="6" stroke-linejoin="round" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M990,451 A140,140 0 0 1 850,451" fill="none" stroke="#d0e6fb" stroke-width="6" stroke-linejoin="round" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M1015,494.5 A190,190 0 0 1 825,494.5" fill="none" stroke="#d0e6fb" stroke-width="6" stroke-linejoin="round" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M-17.5,600 Q-15.5,548 40.5,542 Q96.5,548 98.5,600 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="40.5" cy="508" r="30" fill="#6b7480"/>
+  <path d="M77.5,600 Q79.5,552.5 135.5,546.5 Q191.5,552.5 193.5,600 Z" fill="#6c757d" stroke-linejoin="round"/>
+  <circle cx="135.5" cy="512.5" r="30" fill="#1971c2"/>
+  <path d="M177.5,600 Q179.5,549 235.5,543 Q291.5,549 293.5,600 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <circle cx="235.5" cy="509" r="30" fill="#8a96a3"/>
+  <path d="M270.5,600 Q272.5,567 328.5,561 Q384.5,567 386.5,600 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="328.5" cy="527" r="30" fill="#1f2933"/>
+  <path d="M377,600 Q379,558.5 435,552.5 Q491,558.5 493,600 Z" fill="#8a96a3" stroke-linejoin="round"/>
+  <circle cx="435" cy="518.5" r="30" fill="#1f2933"/>
+  <path d="M463,600 Q465,567 521,561 Q577,567 579,600 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="521" cy="527" r="30" fill="#6c757d"/>
+  <path d="M745.5,600 Q747.5,565.5 803.5,559.5 Q859.5,565.5 861.5,600 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <circle cx="803.5" cy="525.5" r="30" fill="#8a96a3"/>
+  <path d="M839.5,600 Q841.5,542 897.5,536 Q953.5,542 955.5,600 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="897.5" cy="502" r="30" fill="#1f2933"/>
+  <path d="M929.5,600 Q931.5,548.5 987.5,542.5 Q1043.5,548.5 1045.5,600 Z" fill="#8a96a3" stroke-linejoin="round"/>
+  <circle cx="987.5" cy="508.5" r="30" fill="#1f2933"/>
+  <path d="M1034.5,600 Q1036.5,562 1092.5,556 Q1148.5,562 1150.5,600 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="1092.5" cy="522" r="30" fill="#6c757d"/>
+  <path d="M1126,600 Q1128,559 1184,553 Q1240,559 1242,600 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="1184" cy="519" r="30" fill="#6b7480"/>
+  <path d="M560,600 Q562,500 640,494 Q718,500 720,600 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="640" cy="444" r="44" fill="#1f2933"/>
+  <path d="M594,438 Q640,370 686,438" fill="none" stroke="#6b7480" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="595" cy="448" rx="16" ry="26" fill="#c92a2a" stroke="#1f2933" stroke-width="3"/>
+  <ellipse cx="685" cy="448" rx="16" ry="26" fill="#c92a2a" stroke="#1f2933" stroke-width="3"/>
+</svg></figure></div><aside class="notes"><p>Warm-up: after a festival gig your ears ring, but you felt no pain. What decides how much noise an ear can withstand?</p></aside></section>
+<section class="slide k-ennusta" id="ennuste-taso"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Predict</span><h2>How long does it take for the same dose to build up at 94 dB?</h2></header><div class="stack one"><p>The upper action value for noise at work corresponds to $8\,\text{h}$ of exposure at a level of <span class="nw">$85\,\text{dB}$.</span> Roughly how long does it take for the same sound energy to reach the ear at a level of <span class="nw">$94\,\text{dB}$?</span></p><ol class="opts"><li><span class="opt-k">A</span><svg class="sfig" viewBox="150 0 300 300" role="img" aria-label="A clock with seven hours out of eight shaded." style="max-width:100%;font-size:54px">
+  <circle cx="300" cy="112" r="100" fill="#ffffff" stroke="#1f2933" stroke-width="5"/>
+  <path d="M300,112 L300,12 A100,100 0 1 1 229.5,41.5 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="300" y1="24" x2="300" y2="12" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="362" y1="50" x2="370.5" y2="41.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="388" y1="112" x2="400" y2="112" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="362" y1="174" x2="370.5" y2="182.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="300" y1="200" x2="300" y2="212" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="238" y1="174" x2="229.5" y2="182.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="212" y1="112" x2="200" y2="112" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="238" y1="50" x2="229.5" y2="41.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="100" y="226.5" width="400" height="67" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:56px">$7\,\text{h}$</div></foreignObject>
+</svg></li><li><span class="opt-k">B</span><svg class="sfig" viewBox="150 0 300 300" role="img" aria-label="A clock with four hours out of eight shaded." style="max-width:100%;font-size:54px">
+  <circle cx="300" cy="112" r="100" fill="#ffffff" stroke="#1f2933" stroke-width="5"/>
+  <path d="M300,112 L300,12 A100,100 0 0 1 300,212 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="300" y1="24" x2="300" y2="12" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="362" y1="50" x2="370.5" y2="41.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="388" y1="112" x2="400" y2="112" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="362" y1="174" x2="370.5" y2="182.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="300" y1="200" x2="300" y2="212" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="238" y1="174" x2="229.5" y2="182.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="212" y1="112" x2="200" y2="112" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="238" y1="50" x2="229.5" y2="41.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="100" y="226.5" width="400" height="67" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:56px">$4\,\text{h}$</div></foreignObject>
+</svg></li><li data-right="1"><span class="opt-k">C</span><svg class="sfig" viewBox="150 0 300 300" role="img" aria-label="A clock with one hour out of eight shaded." style="max-width:100%;font-size:54px">
+  <circle cx="300" cy="112" r="100" fill="#ffffff" stroke="#1f2933" stroke-width="5"/>
+  <path d="M300,112 L300,12 A100,100 0 0 1 370.5,41.5 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="300" y1="24" x2="300" y2="12" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="362" y1="50" x2="370.5" y2="41.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="388" y1="112" x2="400" y2="112" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="362" y1="174" x2="370.5" y2="182.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="300" y1="200" x2="300" y2="212" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="238" y1="174" x2="229.5" y2="182.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="212" y1="112" x2="200" y2="112" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="238" y1="50" x2="229.5" y2="41.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="100" y="226.5" width="400" height="67" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:56px">$1\,\text{h}$</div></foreignObject>
+</svg></li><li><span class="opt-k">D</span><svg class="sfig" viewBox="150 0 300 300" role="img" aria-label="A clock with fifteen minutes out of eight hours shaded." style="max-width:100%;font-size:54px">
+  <circle cx="300" cy="112" r="100" fill="#ffffff" stroke="#1f2933" stroke-width="5"/>
+  <path d="M300,112 L300,12 A100,100 0 0 1 319.5,14 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="300" y1="24" x2="300" y2="12" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="362" y1="50" x2="370.5" y2="41.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="388" y1="112" x2="400" y2="112" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="362" y1="174" x2="370.5" y2="182.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="300" y1="200" x2="300" y2="212" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="238" y1="174" x2="229.5" y2="182.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="212" y1="112" x2="200" y2="112" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="238" y1="50" x2="229.5" y2="41.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="100" y="226.5" width="400" height="67" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:56px">$15\,\text{min}$</div></foreignObject>
+</svg></li></ol><p class="f"><b>C:</b> $9\,\text{dB}$ is three steps of <span class="nw">$3\,\text{dB}$.</span> The intensity is $8$ times as great, so the time is one eighth.</p></div></div><aside class="notes"><p>Everyone chooses and justifies before the answer is revealed.</p></aside></section>
+<section class="slide k-muisti haspen" id="melu"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Noise and dose</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p><b>Noise</b> is sound that is not wanted or that is harmful.</p><p class="f">The dose that harms hearing depends on the <b>level</b> of the sound and on the <b>time</b>.</p><p class="f">What matters is how much energy the sound brings to the ear during the whole exposure.</p><p class="f">Taste makes no difference: loud music strains hearing just like the sound of a machine.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="40 0 525 372" role="img" aria-label="Schematic figure: a vertical decibel scale from 20 decibels to 130 decibels, drawn to scale. To the right of the scale are typical sound levels: a whisper about 30 dB, a conversation about 60 dB, a lawn mower about 90 dB, a rock concert about 105 dB and the threshold of pain about 120 dB. The upper part of the scale from 85 decibels upwards is coloured red and marked on the left with a bracket: long exposure to such a high level damages hearing." style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy516-ladder-k6" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#b2f2bb"/><stop offset="0.55" stop-color="#ffc078"/><stop offset="1" stop-color="#f2a69c"/></linearGradient></defs>
+  <rect x="300" y="36" width="26" height="308" rx="4" fill="url(#fy516-ladder-k6)" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="302" y="38" width="22" height="124" fill="#c92a2a" fill-opacity="0.55"/>
+  <line x1="292" y1="162" x2="334" y2="162" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="293" y1="344" x2="300" y2="344" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="255" y="329.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$20$</div></foreignObject>
+  <line x1="293" y1="288" x2="300" y2="288" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="255" y="273.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$40$</div></foreignObject>
+  <line x1="293" y1="232" x2="300" y2="232" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="255" y="217.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$60$</div></foreignObject>
+  <line x1="293" y1="120" x2="300" y2="120" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="243" y="105.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$100$</div></foreignObject>
+  <line x1="293" y1="64" x2="300" y2="64" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="243" y="49.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$120$</div></foreignObject>
+  <foreignObject x="255" y="147.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$85$</div></foreignObject>
+  <foreignObject x="218" y="-1" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$L\ (\text{dB})$</div></foreignObject>
+  <path d="M246,162 H236 V36 H246" fill="none" stroke="#c92a2a" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="145" y="72" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$\text{risk of}$</div></foreignObject>
+  <foreignObject x="58" y="102.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$\text{hearing damage}$</div></foreignObject>
+  <line x1="326" y1="316" x2="344" y2="316" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="344" cy="316" r="4" fill="#1f2933"/>
+  <foreignObject x="354" y="301.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{whisper}$</div></foreignObject>
+  <line x1="326" y1="232" x2="344" y2="232" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="344" cy="232" r="4" fill="#1f2933"/>
+  <foreignObject x="354" y="217.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{conversation}$</div></foreignObject>
+  <line x1="326" y1="148" x2="344" y2="148" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="344" cy="148" r="4" fill="#1f2933"/>
+  <foreignObject x="354" y="133.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{lawn mower}$</div></foreignObject>
+  <line x1="326" y1="106" x2="344" y2="106" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="344" cy="106" r="4" fill="#1f2933"/>
+  <foreignObject x="354" y="91.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{rock concert}$</div></foreignObject>
+  <line x1="326" y1="64" x2="344" y2="64" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="344" cy="64" r="4" fill="#1f2933"/>
+  <foreignObject x="354" y="49.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{threshold of pain}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ennusta" id="karvasolut"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>There is no pain. Is your hearing safe?</h2></header><div class="cols c46"><div class="stack"><p>The sound at a concert is loud, but your ears do not hurt.</p><p class="f"><b>No.</b> Pain begins only at a level of about <span class="nw">$120\,\text{dB}$.</span></p><p class="f" data-f="vaur">A loud sound damages the <b>hair cells</b> of the cochlea, and they do not regenerate.</p><p class="f">Repeated strain weakens hearing permanently and can cause <b>tinnitus</b>.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="20 50 560 350" role="img" aria-label="Schematic: hair cells of the inner ear. On the left healthy cells with upright hairs; on the right damaged cells whose hairs are bent and partly broken." style="max-width:100%;font-size:36px">
+  <rect x="30" y="300" width="250" height="24" rx="4" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="45" y="346.5" width="220" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$\text{healthy}$</div></foreignObject>
+  <rect x="40" y="190" width="70" height="112" rx="26" fill="#f1dfb5" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="75" cy="262" r="15" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <line x1="54" y1="190" x2="54" y2="104" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <line x1="68" y1="190" x2="68" y2="94" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <line x1="82" y1="190" x2="82" y2="84" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <line x1="96" y1="190" x2="96" y2="74" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <rect x="120" y="190" width="70" height="112" rx="26" fill="#f1dfb5" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="155" cy="262" r="15" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <line x1="134" y1="190" x2="134" y2="104" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <line x1="148" y1="190" x2="148" y2="94" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <line x1="162" y1="190" x2="162" y2="84" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <line x1="176" y1="190" x2="176" y2="74" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <rect x="200" y="190" width="70" height="112" rx="26" fill="#f1dfb5" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="235" cy="262" r="15" fill="#b8622d" stroke="#1f2933" stroke-width="2"/>
+  <line x1="214" y1="190" x2="214" y2="104" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <line x1="228" y1="190" x2="228" y2="94" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <line x1="242" y1="190" x2="242" y2="84" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <line x1="256" y1="190" x2="256" y2="74" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <g class="f" data-f="vaur">
+  <rect x="320" y="300" width="250" height="24" rx="4" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="330" y="190" width="70" height="112" rx="26" fill="#f1dfb5" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="365" cy="262" r="15" fill="#6b7480" stroke="#1f2933" stroke-width="2"/>
+  <line x1="344" y1="190" x2="348" y2="168" stroke="#c92a2a" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M358,190 q5,-40 26,-44" fill="none" stroke="#c92a2a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M372,190 q8,-40 -24,-44" fill="none" stroke="#c92a2a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="386" y1="190" x2="390" y2="168" stroke="#c92a2a" stroke-width="5" stroke-linecap="butt"/>
+  <rect x="410" y="190" width="70" height="112" rx="26" fill="#f1dfb5" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="445" cy="262" r="15" fill="#6b7480" stroke="#1f2933" stroke-width="2"/>
+  <path d="M424,190 q2,-40 -24,-50" fill="none" stroke="#c92a2a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M438,190 q5,-40 26,-50" fill="none" stroke="#c92a2a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="452" y1="190" x2="456" y2="168" stroke="#c92a2a" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M466,190 q11,-40 26,-50" fill="none" stroke="#c92a2a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="490" y="190" width="70" height="112" rx="26" fill="#f1dfb5" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="525" cy="262" r="15" fill="#6b7480" stroke="#1f2933" stroke-width="2"/>
+  <path d="M504,190 q2,-40 -24,-56" fill="none" stroke="#c92a2a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="518" y1="190" x2="522" y2="168" stroke="#c92a2a" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M532,190 q8,-40 -24,-56" fill="none" stroke="#c92a2a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M546,190 q11,-40 26,-56" fill="none" stroke="#c92a2a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="315" y="346.5" width="260" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px;color:#c92a2a">$\text{damaged}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div><aside class="notes"><p>Ringing in the ears and dulled hearing after a gig are signs of strain, even though they often pass.</p></aside></section>
+<section class="slide k-muisti haspen" id="vertailuaika"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Reference time</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><div class="math key">$$t_\text{ref} = \frac{t_0}{2^{\,n}}, \quad n = \frac{L - L_0}{3\,\text{dB}}$$</div><dl class="sym long f"><div><dt>$t_\text{ref}$</dt><dd>reference time: the time that gives the same dose as $8\,\text{h}$ at $85\,\text{dB}$</dd></div><div><dt>$L$</dt><dd>level at the ear</dd></div><div><dt>$L_0$</dt><dd>$85\,\text{dB}$</dd></div><div><dt>$t_0$</dt><dd>$8\,\text{h}$</dd></div></dl><p class="f">Every rise of $3\,\text{dB}$ <b>halves</b> the time.</p><p class="f">The reference time is neither a safe nor a permitted time.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 340" role="img" aria-label="Bar chart to scale: the daily reference time t_ref in hours as a function of the noise level L. At a noise level of 85 dB the time is 8 hours, at 88 dB 4 hours, at 91 dB 2 hours, at 94 dB 1 hour, at 97 dB 0.5 hours and at 100 dB 0.25 hours. Every rise of three decibels halves the height of the bar." style="max-width:100%;font-size:24px">
+  <line x1="155" y1="300" x2="155" y2="56" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="214" y1="300" x2="214" y2="56" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="273" y1="300" x2="273" y2="56" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="332" y1="300" x2="332" y2="56" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="391.5" y1="300" x2="391.5" y2="56" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="450.5" y1="300" x2="450.5" y2="56" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="246" x2="470" y2="246" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="191.5" x2="470" y2="191.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="137.5" x2="470" y2="137.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="83" x2="470" y2="83" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="95" y1="300" x2="484" y2="300" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M496,300 L483,306 L483,294 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="96" y1="301" x2="96" y2="42" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M96,30 L102,43 L90,43 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="155" y1="300" x2="155" y2="307" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="138.5" y="309.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$85$</div></foreignObject>
+  <line x1="214" y1="300" x2="214" y2="307" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="197.5" y="309.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$88$</div></foreignObject>
+  <line x1="273" y1="300" x2="273" y2="307" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="256.5" y="309.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$91$</div></foreignObject>
+  <line x1="332" y1="300" x2="332" y2="307" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="315.5" y="309.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$94$</div></foreignObject>
+  <line x1="391.5" y1="300" x2="391.5" y2="307" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="375" y="309.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$97$</div></foreignObject>
+  <line x1="450.5" y1="300" x2="450.5" y2="307" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="428" y="309.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$100$</div></foreignObject>
+  <line x1="89" y1="246" x2="96" y2="246" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="64" y="231.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$2$</div></foreignObject>
+  <line x1="89" y1="191.5" x2="96" y2="191.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="64" y="177" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$4$</div></foreignObject>
+  <line x1="89" y1="137.5" x2="96" y2="137.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="64" y="123" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$6$</div></foreignObject>
+  <line x1="89" y1="83" x2="96" y2="83" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="64" y="68.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$8$</div></foreignObject>
+  <foreignObject x="502" y="285.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$L\ (\text{dB})$</div></foreignObject>
+  <foreignObject x="86" y="-0.5" width="99" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t_\text{ref}\ (\text{h})$</div></foreignObject>
+  <rect x="141.5" y="83" width="27.5" height="217" rx="2" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
+  <foreignObject x="145" y="50.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$8$</div></foreignObject>
+  <rect x="200.5" y="191.5" width="27.5" height="108.5" rx="2" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
+  <foreignObject x="204" y="159" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$4$</div></foreignObject>
+  <rect x="259.5" y="246" width="27.5" height="54" rx="2" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
+  <foreignObject x="263" y="213.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$2$</div></foreignObject>
+  <rect x="318.5" y="273" width="27.5" height="27" rx="2" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
+  <foreignObject x="322" y="240.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$1$</div></foreignObject>
+  <rect x="377.5" y="286.5" width="27.5" height="13.5" rx="2" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
+  <foreignObject x="369" y="254" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$0.5$</div></foreignObject>
+  <rect x="436.5" y="293" width="27.5" height="7" rx="2" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
+  <foreignObject x="421.5" y="260.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$0.25$</div></foreignObject>
+  <foreignObject x="296" y="79.5" width="290" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$+3\,\text{dB} \;\Rightarrow\; t_\text{ref} : 2$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Doubling the intensity raises the level by about <span class="nw">$3.01\,\text{dB}$,</span> so $3\,\text{dB}$ is a practical rule of thumb. A-weighting: the meter weights frequencies roughly as the ear does.</p></aside></section>
+<section class="slide k-ennusta" id="tasolla115"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>How quickly is the dose reached at 115 dB?</h2></header><div class="cols c46"><div class="stack"><p>First estimate: an hour, minutes or seconds?</p><div class="math f">$$n = \frac{115\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} = 10$$</div><div class="math f">$$t_\text{ref} = \frac{8\,\text{h}}{2^{10}} \approx 28\,\text{s}$$</div><p class="f">Under half a minute, and there is no warning pain yet.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="25 55 545 330" role="img" aria-label="Schematic: a large loudspeaker sends sound waves towards a listener&#x27;s ear; the noise level at the ear is 115 decibels." style="max-width:100%;font-size:40px">
+  <rect x="40" y="80" width="150" height="250" rx="10" fill="#6c757d" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="115" cy="140" r="36" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="115" cy="140" r="12" fill="#1f2933"/>
+  <circle cx="115" cy="250" r="56" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="115" cy="250" r="20" fill="#1f2933"/>
+  <path d="M229,140.5 A110,110 0 0 1 229,269.5" fill="none" stroke="#1971c2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M269.5,111 A160,160 0 0 1 269.5,299" fill="none" stroke="#1971c2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M310,81.5 A210,210 0 0 1 310,328.5" fill="none" stroke="#1971c2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="480" cy="205" r="62" fill="#f1dfb5" stroke="#1f2933" stroke-width="3.5"/>
+  <ellipse cx="424" cy="212" rx="13" ry="22" fill="#d9b26a" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="350" y="317.5" width="240" height="55" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:46px;color:#c92a2a">$115\,\text{dB}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-muisti k-teoria" id="laki"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Theory</span><h2>Noise at work in law (Decree 85/2006)</h2></header><div class="cols c46"><div class="stack"><p>Daily noise exposure ($8\,\text{h}$):</p><p><span class="nw">$80\,\text{dB(A)}$:</span> protectors made available, information and training.</p><p class="f"><span class="nw">$85\,\text{dB(A)}$:</span> protectors <b>must be used</b>, and noise is reduced according to a plan.</p><p class="f"><span class="nw">$87\,\text{dB(A)}$:</span> the limit value at the ear, taking protectors into account, must not be exceeded.</p><p class="f">The action values <b>are not safety limits</b>.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="25 0 560 410" role="img" aria-label="Schematic: a decibel scale marked with the lower action value for noise at work, 80 dB(A), the upper action value, 85 dB(A), and the limit value, 87 dB(A). Heights to scale." style="max-width:100%;font-size:36px">
+  <rect x="130" y="20.5" width="34" height="280.5" fill="#ffc078"/>
+  <rect x="130" y="301" width="34" height="82.5" fill="#ffffff"/>
+  <rect x="130" y="20.5" width="34" height="115.5" fill="#f2a69c"/>
+  <rect x="130" y="20.5" width="34" height="363" rx="4" fill="none" stroke="#1f2933" stroke-width="3"/>
+  <line x1="112" y1="301" x2="200" y2="301" stroke="#e8590c" stroke-width="5" stroke-linecap="butt"/>
+  <foreignObject x="22" y="279.5" width="80" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px;color:#e8590c">$80$</div></foreignObject>
+  <foreignObject x="212" y="282" width="380" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px;color:#e8590c">$\text{lower action value}$</div></foreignObject>
+  <line x1="112" y1="136" x2="200" y2="136" stroke="#c92a2a" stroke-width="5" stroke-linecap="butt"/>
+  <foreignObject x="22" y="114.5" width="80" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px;color:#c92a2a">$85$</div></foreignObject>
+  <foreignObject x="212" y="117" width="380" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px;color:#c92a2a">$\text{upper action value}$</div></foreignObject>
+  <line x1="112" y1="70" x2="200" y2="70" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <foreignObject x="22" y="48.5" width="80" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:36px">$87$</div></foreignObject>
+  <foreignObject x="212" y="51" width="380" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$\text{limit value}$</div></foreignObject>
+  <foreignObject x="67" y="-28.5" width="160" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$\text{dB(A)}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>The values are daily (eight-hour) exposures. The action values are compared with the exposure without protectors. Peak values have their own C-weighted limits. The law does not set the same limits for concerts and headphones.</p></aside></section>
+<section class="slide k-esim" id="esim1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Example</span><h2>The drummer's practice</h2></header><div class="cols c46"><div class="stack"><p>A drummer practises for $2.0\,\text{h}$ a day, and the noise level at the drummer's ear without protectors is <span class="nw">$100\,\text{dB}$.</span></p><p>By at least how much must the hearing protectors attenuate so that the dose does not exceed the dose corresponding to the upper action value?</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="25 25 530 385" role="img" aria-label="A drummer plays a drum kit wearing hearing protectors. The noise level at the drummer&#x27;s ear is 100 decibels, and the practice lasts 2.0 hours a day." style="max-width:100%;font-size:38px">
+  <path d="M175,330 L188,215 Q230,190 272,215 L285,330 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="230" cy="150" r="46" fill="#f1dfb5" stroke="#1f2933" stroke-width="3"/>
+  <path d="M182,146 Q230,74 278,146" fill="none" stroke="#1f2933" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="182" cy="155" rx="15" ry="27" fill="#c92a2a" stroke="#1f2933" stroke-width="3"/>
+  <ellipse cx="278" cy="155" rx="15" ry="27" fill="#c92a2a" stroke="#1f2933" stroke-width="3"/>
+  <path d="M196,232 L140,268 L112,238" fill="none" stroke="#1f2933" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+  <path d="M264,232 L330,262 L372,238" fill="none" stroke="#1f2933" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+  <line x1="112" y1="238" x2="66" y2="212" stroke="#b8622d" stroke-width="6" stroke-linecap="butt"/>
+  <line x1="372" y1="238" x2="428" y2="220" stroke="#b8622d" stroke-width="6" stroke-linecap="butt"/>
+  <circle cx="230" cy="325" r="66" fill="#c4ccd4" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="230" cy="325" r="48" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="50" y="262" width="92" height="46" rx="8" fill="#c0563a" stroke="#1f2933" stroke-width="3"/>
+  <line x1="96" y1="308" x2="96" y2="390" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <rect x="320" y="262" width="92" height="46" rx="8" fill="#c0563a" stroke="#1f2933" stroke-width="3"/>
+  <line x1="366" y1="308" x2="366" y2="390" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <line x1="455" y1="214" x2="455" y2="390" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <ellipse cx="452" cy="218" rx="56" ry="10" fill="#ffc078" stroke="#1f2933" stroke-width="3"/>
+  <line x1="30" y1="392" x2="540" y2="392" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="270" y="32" width="300" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$\text{without protectors}$</div></foreignObject>
+  <foreignObject x="300" y="65.5" width="240" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px;color:#c92a2a">$100\,\text{dB}$</div></foreignObject>
+  <foreignObject x="300" y="118.5" width="240" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$2.0\,\text{h}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ratk haspen" id="ratk1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Solution</span><h2>Solution: the drummer's protectors</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols "><div class="stack"><p>We look for the level $L_\text{ref}$ at which the reference time is <span class="nw">$2.0\,\text{h}$.</span></p><div class="math f">$$2^{\,n} = \frac{t_0}{t} = \frac{8\,\text{h}}{2.0\,\text{h}} = 4 \;\Rightarrow\; n = 2$$</div><div class="math f">$$L_\text{ref} = 85\,\text{dB} + 2 \cdot 3\,\text{dB} = 91\,\text{dB}$$</div><div class="math key f">$$\Delta L = 100\,\text{dB} - 91\,\text{dB} = 9\,\text{dB}$$</div><div class="ans f"><span class="ans-l">Answer</span> <span class="ul2">at least $9\,\text{dB}$</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="25 25 530 385" role="img" aria-label="A drummer plays a drum kit wearing hearing protectors. The noise level at the drummer&#x27;s ear is 100 decibels, and the practice lasts 2.0 hours a day." style="max-width:100%;font-size:38px">
+  <path d="M175,330 L188,215 Q230,190 272,215 L285,330 Z" fill="#1971c2" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="230" cy="150" r="46" fill="#f1dfb5" stroke="#1f2933" stroke-width="3"/>
+  <path d="M182,146 Q230,74 278,146" fill="none" stroke="#1f2933" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="182" cy="155" rx="15" ry="27" fill="#c92a2a" stroke="#1f2933" stroke-width="3"/>
+  <ellipse cx="278" cy="155" rx="15" ry="27" fill="#c92a2a" stroke="#1f2933" stroke-width="3"/>
+  <path d="M196,232 L140,268 L112,238" fill="none" stroke="#1f2933" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+  <path d="M264,232 L330,262 L372,238" fill="none" stroke="#1f2933" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+  <line x1="112" y1="238" x2="66" y2="212" stroke="#b8622d" stroke-width="6" stroke-linecap="butt"/>
+  <line x1="372" y1="238" x2="428" y2="220" stroke="#b8622d" stroke-width="6" stroke-linecap="butt"/>
+  <circle cx="230" cy="325" r="66" fill="#c4ccd4" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="230" cy="325" r="48" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="50" y="262" width="92" height="46" rx="8" fill="#c0563a" stroke="#1f2933" stroke-width="3"/>
+  <line x1="96" y1="308" x2="96" y2="390" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <rect x="320" y="262" width="92" height="46" rx="8" fill="#c0563a" stroke="#1f2933" stroke-width="3"/>
+  <line x1="366" y1="308" x2="366" y2="390" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <line x1="455" y1="214" x2="455" y2="390" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <ellipse cx="452" cy="218" rx="56" ry="10" fill="#ffc078" stroke="#1f2933" stroke-width="3"/>
+  <line x1="30" y1="392" x2="540" y2="392" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="270" y="32" width="300" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$\text{without protectors}$</div></foreignObject>
+  <foreignObject x="300" y="65.5" width="240" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px;color:#c92a2a">$100\,\text{dB}$</div></foreignObject>
+  <foreignObject x="300" y="118.5" width="240" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$2.0\,\text{h}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Reasonableness: without protectors the reference time would be <span class="nw">$15\,\text{min}$,</span> so two hours is eight times the dose, that is, <span class="nw">$9\,\text{dB}$.</span> Ordinary protectors attenuate by $20$–<span class="nw">$30\,\text{dB}$.</span></p></aside></section>
+<section class="slide k-muisti haspen" id="torjunta"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Noise control</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p><b>Source:</b> a quieter machine, servicing, enclosure. The most effective, because it protects everyone.</p><p class="f"><b>Path:</b> distance and a barrier. Sound bends over the barrier, a low sound more.</p><p class="f"><b>Ear:</b> hearing protectors for the whole exposure.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 330" role="img" aria-label="Schematic figure, not to scale: the three points of noise control from left to right. On the left a machine is inside a casing: the source. In the middle is a noise wall, over which sound waves bend, weakened: the path. On the right a person&#x27;s head has hearing protectors: the ear. Under each point is a measure: enclosure, barrier and distance, hearing protector." style="max-width:100%;font-size:24px">
+  <line x1="200" y1="50" x2="200" y2="316" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <line x1="400" y1="50" x2="400" y2="316" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <foreignObject x="58.5" y="11.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{source}$</div></foreignObject>
+  <foreignObject x="271" y="11.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{path}$</div></foreignObject>
+  <foreignObject x="477.5" y="11.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{ear}$</div></foreignObject>
+  <rect x="40" y="130" width="120" height="130" rx="6" fill="#f1dfb5" stroke="#1f2933" stroke-width="3"/>
+  <rect x="62" y="176" width="76" height="70" rx="4" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="100" cy="211" r="20" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="100" cy="211" r="6" fill="#1f2933"/>
+  <line x1="48" y1="138" x2="48" y2="252" stroke="#a97a35" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="54" y1="138" x2="54" y2="252" stroke="#a97a35" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="60" y1="138" x2="60" y2="252" stroke="#a97a35" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="66" y1="138" x2="66" y2="252" stroke="#a97a35" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M145,141.5 A70,70 0 0 1 169,207" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.9" stroke-linecap="round"/>
+  <path d="M165.5,117 A102,102 0 0 1 200.5,212.5" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.6" stroke-linecap="round"/>
+  <rect x="292" y="120" width="18" height="140" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="214" y1="260" x2="386" y2="260" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M335,120 A34,34 0 0 1 323,146" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.45" stroke-linecap="round"/>
+  <path d="M367,120 A66,66 0 0 1 343.5,170.5" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.45" stroke-linecap="round"/>
+  <path d="M230,110 q12,40 0,80" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M262,110 q12,40 0,80" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-opacity="0.7" stroke-linecap="round"/>
+  <circle cx="500" cy="180" r="52" fill="#f1dfb5" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M452,166 Q500,92 548,166" fill="none" stroke="#1f2933" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="451" cy="186" rx="16" ry="28" fill="#c92a2a" stroke="#1f2933" stroke-width="2.5"/>
+  <ellipse cx="549" cy="186" rx="16" ry="28" fill="#c92a2a" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M484,238 Q500,250 516,238 L522,262 H478 Z" fill="#f1dfb5" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <foreignObject x="40" y="281.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{enclosure}$</div></foreignObject>
+  <foreignObject x="215" y="281.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{wall, distance}$</div></foreignObject>
+  <foreignObject x="421" y="281.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{ear protector}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>At a level of $100\,\text{dB}$ the daily dose builds up in about $15$ minutes, so taking a protector off for a moment cancels a large part of its benefit.</p></aside></section>
+<section class="slide k-muisti k-teoria" id="huone"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Theory</span><h2>Sound in a room</h2></header><div class="cols c46"><div class="stack"><p>The listener receives <b>direct</b> sound and <b>reflected</b> sound.</p><p class="f">Hard, smooth surfaces reflect sound.</p><p class="f">Soft, porous surfaces absorb: the vibration changes into internal energy of the material.</p><p class="f">In a reverberant room the level falls less with distance than outdoors.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="28 8 544 304" role="img" aria-label="Schematic figure of a room from the side, not to scale. On the left a loudspeaker, on the right a listener&#x27;s head at the same height. The direct sound travels horizontally from the loudspeaker to the listener. The reflected sounds travel along dashed lines to the ceiling and the floor and from there along solid arrows to the listener: they are reflected from the surfaces according to the law of reflection and reach the listener after a longer distance, that is, later than the direct sound." style="max-width:100%;font-size:24px">
+  <rect x="40" y="60" width="520" height="240" rx="2" fill="none" stroke="#1f2933" stroke-width="3"/>
+  <rect x="40" y="290" width="520" height="10" fill="#d9b26a" stroke="#1f2933" stroke-width="2"/>
+  <line x1="144" y1="220" x2="300" y2="60" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="8 6"/>
+  <line x1="300" y1="60" x2="430.5" y2="183" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M440,192 L425.5,187 L434,177.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="144" y1="220" x2="300" y2="290" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="8 6"/>
+  <line x1="300" y1="290" x2="428" y2="237.5" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M440,232.5 L429.5,243.5 L424.5,232 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="146" y1="220" x2="421" y2="220" stroke="#1971c2" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M436,220 L420,227 L420,213 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <rect x="96" y="186" width="36" height="68" rx="4" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="114" cy="206" r="10" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="114" cy="234" r="13" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="490" cy="214" r="26" fill="#f1dfb5" stroke="#1f2933" stroke-width="2.5"/>
+  <ellipse cx="465" cy="218" rx="6" ry="10" fill="#d9b26a" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="208.5" y="15.5" width="183" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{reflected sound}$</div></foreignObject>
+  <foreignObject x="227.5" y="229.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{direct sound}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-muisti k-teoria" id="jalkikaiunta"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Theory</span><h2>Reverberation</h2></header><div class="cols c46"><div class="stack"><p>The <b>reverberation time</b> $T$ is the time in which the sound level falls by $60\,\text{dB}$ after the source has fallen silent.</p><p class="f">A long $T$ muddles the syllables of speech, and people raise their voices.</p><p class="f">In a classroom about half a second is aimed for, in a concert hall about two seconds.</p><p class="f">Absorbing panels shorten the time.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="10 0 590 440" role="img" aria-label="Graph: sound level as a function of time after the source has fallen silent. In a classroom with bare surfaces (blue) the level falls from 90 decibels to 30 decibels in 1.2 seconds, with acoustic panels (green) in 0.6 seconds." style="max-width:100%;font-size:30px">
+  <line x1="263" y1="390" x2="263" y2="172" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="425.5" y1="390" x2="425.5" y2="172" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="324.5" x2="480" y2="324.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="259" x2="480" y2="259" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="194" x2="480" y2="194" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="99" y1="390" x2="494" y2="390" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M506,390 L493,396 L493,384 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="100" y1="391" x2="100" y2="158" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M100,146 L106,159 L94,159 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="263" y1="390" x2="263" y2="397" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="235.5" y="396" width="55" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$0.6$</div></foreignObject>
+  <line x1="425.5" y1="390" x2="425.5" y2="397" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="398" y="396" width="55" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$1.2$</div></foreignObject>
+  <line x1="93" y1="324.5" x2="100" y2="324.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="49" y="306.5" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$30$</div></foreignObject>
+  <line x1="93" y1="259" x2="100" y2="259" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="49" y="241" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$60$</div></foreignObject>
+  <line x1="93" y1="194" x2="100" y2="194" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="49" y="176" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$90$</div></foreignObject>
+  <foreignObject x="66" y="392" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$0$</div></foreignObject>
+  <foreignObject x="512" y="372" width="75" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px">$t\ (\text{s})$</div></foreignObject>
+  <foreignObject x="90" y="112" width="91" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px">$L\ (\text{dB})$</div></foreignObject>
+  <polyline points="100,194 425.5,324.5" fill="none" stroke="#1971c2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="425.5" y1="324.5" x2="425.5" y2="390" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="425.5" cy="324.5" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <polyline points="100,194 263,324.5" fill="none" stroke="#2b8a3e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="263" y1="324.5" x2="263" y2="390" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="263" cy="324.5" r="6.5" fill="#2b8a3e" stroke="#ffffff" stroke-width="2"/>
+  <polyline points="100,324.5 425.5,324.5" fill="none" stroke="#6b7480" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <circle cx="100" cy="194" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="90" y="6" width="500" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#1971c2">$\text{bare surfaces: } T = 1.2\,\text{s}$</div></foreignObject>
+  <foreignObject x="90" y="50" width="500" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#2b8a3e">$\text{panels in the ceiling: } T = 0.6\,\text{s}$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-ennusta" id="ennuste-vastamelu"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Predict</span><h2>How does active noise cancelling quieten a hum?</h2></header><div class="stack one"><p>The headphones have a microphone and a small loudspeaker. Which explanation is physically correct? They <b>A</b> play a masking sound, <b>B</b> produce a wave in the opposite phase, <b>C</b> only dampen with the cups.</p><ol class="opts"><li><span class="opt-k">A</span><svg class="sfig" viewBox="60 0 480 290" role="img" aria-label="Icon: a loudspeaker plays another sound that goes over the noise." style="max-width:100%;font-size:40px">
+  <polyline points="80,100 82,96 84.5,92 86.5,88 89,84.5 91,81.5 93,79 95.5,77 97.5,75.5 100,74.5 102,74 104,74.5 106.5,75.5 108.5,77 111,79 113,81.5 115,84.5 117.5,88 119.5,92 122,96 124,100 126,104 128.5,108 130.5,112 133,115.5 135,118.5 137,121 139.5,123 141.5,124.5 144,125.5 146,126 148,125.5 150.5,124.5 152.5,123 155,121 157,118.5 159,115.5 161.5,112 163.5,108 166,104 168,100 170,96 172.5,92 174.5,88 177,84.5 179,81.5 181,79 183.5,77 185.5,75.5 188,74.5 190,74 192,74.5 194.5,75.5 196.5,77 199,79 201,81.5 203,84.5 205.5,88 207.5,92 210,96 212,100 214,104 216.5,108 218.5,112 221,115.5 223,118.5 225,121 227.5,123 229.5,124.5 232,125.5 234,126 236,125.5 238.5,124.5 240.5,123 243,121 245,118.5 247,115.5 249.5,112 251.5,108 254,104 256,100 258,96 260.5,92 262.5,88 265,84.5 267,81.5 269,79 271.5,77 273.5,75.5 276,74.5 278,74 280,74.5 282.5,75.5 284.5,77 287,79 289,81.5 291,84.5 293.5,88 295.5,92 298,96 300,100 302,104 304.5,108 306.5,112 309,115.5 311,118.5 313,121 315.5,123 317.5,124.5 320,125.5 322,126 324,125.5 326.5,124.5 328.5,123 331,121 333,118.5 335,115.5 337.5,112 339.5,108 342,104 344,100 346,96 348.5,92 350.5,88 353,84.5 355,81.5 357,79 359.5,77 361.5,75.5 364,74.5 366,74 368,74.5 370.5,75.5 372.5,77 375,79 377,81.5 379,84.5 381.5,88 383.5,92 386,96 388,100 390,104 392.5,108 394.5,112 397,115.5 399,118.5 401,121 403.5,123 405.5,124.5 408,125.5 410,126 412,125.5 414.5,124.5 416.5,123 419,121 421,118.5 423,115.5 425.5,112 427.5,108 430,104 432,100 434,96 436.5,92 438.5,88 441,84.5 443,81.5 445,79 447.5,77 449.5,75.5 452,74.5 454,74 456,74.5 458.5,75.5 460.5,77 463,79 465,81.5 467,84.5 469.5,88 471.5,92 474,96 476,100 478,104 480.5,108 482.5,112 485,115.5 487,118.5 489,121 491.5,123 493.5,124.5 496,125.5 498,126 500,125.5 502.5,124.5 504.5,123 507,121 509,118.5 511,115.5 513.5,112 515.5,108 518,104 520,100" fill="none" stroke="#1971c2" stroke-width="4" stroke-linejoin="round"/>
+  <polyline points="80,205 82,201.5 84.5,198 86.5,194.5 89,191.5 91,188 93,185 95.5,181.5 97.5,178.5 100,175.5 102,172.5 104,170 106.5,167.5 108.5,165 111,162.5 113,160.5 115,158.5 117.5,157 119.5,155 122,154 124,152.5 126,151.5 128.5,151 130.5,150.5 133,150 135,150 137,150 139.5,150.5 141.5,151 144,151.5 146,152.5 148,154 150.5,155 152.5,157 155,158.5 157,160.5 159,162.5 161.5,165 163.5,167.5 166,170 168,172.5 170,175.5 172.5,178.5 174.5,181.5 177,185 179,188 181,191.5 183.5,194.5 185.5,198 188,201.5 190,205 192,208.5 194.5,212 196.5,215.5 199,218.5 201,222 203,225 205.5,228.5 207.5,231.5 210,234.5 212,237.5 214,240 216.5,242.5 218.5,245 221,247.5 223,249.5 225,251.5 227.5,253 229.5,255 232,256 234,257.5 236,258.5 238.5,259 240.5,259.5 243,260 245,260 247,260 249.5,259.5 251.5,259 254,258.5 256,257.5 258,256 260.5,255 262.5,253 265,251.5 267,249.5 269,247.5 271.5,245 273.5,242.5 276,240 278,237.5 280,234.5 282.5,231.5 284.5,228.5 287,225 289,222 291,218.5 293.5,215.5 295.5,212 298,208.5 300,205 302,201.5 304.5,198 306.5,194.5 309,191.5 311,188 313,185 315.5,181.5 317.5,178.5 320,175.5 322,172.5 324,170 326.5,167.5 328.5,165 331,162.5 333,160.5 335,158.5 337.5,157 339.5,155 342,154 344,152.5 346,151.5 348.5,151 350.5,150.5 353,150 355,150 357,150 359.5,150.5 361.5,151 364,151.5 366,152.5 368,154 370.5,155 372.5,157 375,158.5 377,160.5 379,162.5 381.5,165 383.5,167.5 386,170 388,172.5 390,175.5 392.5,178.5 394.5,181.5 397,185 399,188 401,191.5 403.5,194.5 405.5,198 408,201.5 410,205 412,208.5 414.5,212 416.5,215.5 419,218.5 421,222 423,225 425.5,228.5 427.5,231.5 430,234.5 432,237.5 434,240 436.5,242.5 438.5,245 441,247.5 443,249.5 445,251.5 447.5,253 449.5,255 452,256 454,257.5 456,258.5 458.5,259 460.5,259.5 463,260 465,260 467,260 469.5,259.5 471.5,259 474,258.5 476,257.5 478,256 480.5,255 482.5,253 485,251.5 487,249.5 489,247.5 491.5,245 493.5,242.5 496,240 498,237.5 500,234.5 502.5,231.5 504.5,228.5 507,225 509,222 511,218.5 513.5,215.5 515.5,212 518,208.5 520,205" fill="none" stroke="#2b8a3e" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M280,60 v-28 l40,-10 v30" fill="none" stroke="#2b8a3e" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="271" cy="62" r="11" fill="#2b8a3e"/>
+  <circle cx="311" cy="54" r="11" fill="#2b8a3e"/>
+</svg></li><li data-right="1"><span class="opt-k">B</span><svg class="sfig" viewBox="60 0 480 290" role="img" aria-label="Icon: the wave of the noise and another wave in the opposite phase." style="max-width:100%;font-size:40px">
+  <polyline points="80,85 82,81.5 84.5,78 86.5,74.5 89,71 91,68 93,64.5 95.5,61.5 97.5,58.5 100,56 102,53 104,51 106.5,48.5 108.5,46.5 111,45 113,43.5 115,42 117.5,41 119.5,40.5 122,40 124,40 126,40 128.5,40.5 130.5,41 133,42 135,43.5 137,45 139.5,46.5 141.5,48.5 144,51 146,53 148,56 150.5,58.5 152.5,61.5 155,64.5 157,68 159,71 161.5,74.5 163.5,78 166,81.5 168,85 170,88.5 172.5,92 174.5,95.5 177,99 179,102 181,105.5 183.5,108.5 185.5,111.5 188,114 190,117 192,119 194.5,121.5 196.5,123.5 199,125 201,126.5 203,128 205.5,129 207.5,129.5 210,130 212,130 214,130 216.5,129.5 218.5,129 221,128 223,126.5 225,125 227.5,123.5 229.5,121.5 232,119 234,117 236,114 238.5,111.5 240.5,108.5 243,105.5 245,102 247,99 249.5,95.5 251.5,92 254,88.5 256,85 258,81.5 260.5,78 262.5,74.5 265,71 267,68 269,64.5 271.5,61.5 273.5,58.5 276,56 278,53 280,51 282.5,48.5 284.5,46.5 287,45 289,43.5 291,42 293.5,41 295.5,40.5 298,40 300,40 302,40 304.5,40.5 306.5,41 309,42 311,43.5 313,45 315.5,46.5 317.5,48.5 320,51 322,53 324,56 326.5,58.5 328.5,61.5 331,64.5 333,68 335,71 337.5,74.5 339.5,78 342,81.5 344,85 346,88.5 348.5,92 350.5,95.5 353,99 355,102 357,105.5 359.5,108.5 361.5,111.5 364,114 366,117 368,119 370.5,121.5 372.5,123.5 375,125 377,126.5 379,128 381.5,129 383.5,129.5 386,130 388,130 390,130 392.5,129.5 394.5,129 397,128 399,126.5 401,125 403.5,123.5 405.5,121.5 408,119 410,117 412,114 414.5,111.5 416.5,108.5 419,105.5 421,102 423,99 425.5,95.5 427.5,92 430,88.5 432,85 434,81.5 436.5,78 438.5,74.5 441,71 443,68 445,64.5 447.5,61.5 449.5,58.5 452,56 454,53 456,51 458.5,48.5 460.5,46.5 463,45 465,43.5 467,42 469.5,41 471.5,40.5 474,40 476,40 478,40 480.5,40.5 482.5,41 485,42 487,43.5 489,45 491.5,46.5 493.5,48.5 496,51 498,53 500,56 502.5,58.5 504.5,61.5 507,64.5 509,68 511,71 513.5,74.5 515.5,78 518,81.5 520,85" fill="none" stroke="#1971c2" stroke-width="6" stroke-linejoin="round"/>
+  <polyline points="80,215 82,218.5 84.5,222 86.5,225.5 89,229 91,232 93,235.5 95.5,238.5 97.5,241.5 100,244 102,247 104,249 106.5,251.5 108.5,253.5 111,255 113,256.5 115,258 117.5,259 119.5,259.5 122,260 124,260 126,260 128.5,259.5 130.5,259 133,258 135,256.5 137,255 139.5,253.5 141.5,251.5 144,249 146,247 148,244 150.5,241.5 152.5,238.5 155,235.5 157,232 159,229 161.5,225.5 163.5,222 166,218.5 168,215 170,211.5 172.5,208 174.5,204.5 177,201 179,198 181,194.5 183.5,191.5 185.5,188.5 188,186 190,183 192,181 194.5,178.5 196.5,176.5 199,175 201,173.5 203,172 205.5,171 207.5,170.5 210,170 212,170 214,170 216.5,170.5 218.5,171 221,172 223,173.5 225,175 227.5,176.5 229.5,178.5 232,181 234,183 236,186 238.5,188.5 240.5,191.5 243,194.5 245,198 247,201 249.5,204.5 251.5,208 254,211.5 256,215 258,218.5 260.5,222 262.5,225.5 265,229 267,232 269,235.5 271.5,238.5 273.5,241.5 276,244 278,247 280,249 282.5,251.5 284.5,253.5 287,255 289,256.5 291,258 293.5,259 295.5,259.5 298,260 300,260 302,260 304.5,259.5 306.5,259 309,258 311,256.5 313,255 315.5,253.5 317.5,251.5 320,249 322,247 324,244 326.5,241.5 328.5,238.5 331,235.5 333,232 335,229 337.5,225.5 339.5,222 342,218.5 344,215 346,211.5 348.5,208 350.5,204.5 353,201 355,198 357,194.5 359.5,191.5 361.5,188.5 364,186 366,183 368,181 370.5,178.5 372.5,176.5 375,175 377,173.5 379,172 381.5,171 383.5,170.5 386,170 388,170 390,170 392.5,170.5 394.5,171 397,172 399,173.5 401,175 403.5,176.5 405.5,178.5 408,181 410,183 412,186 414.5,188.5 416.5,191.5 419,194.5 421,198 423,201 425.5,204.5 427.5,208 430,211.5 432,215 434,218.5 436.5,222 438.5,225.5 441,229 443,232 445,235.5 447.5,238.5 449.5,241.5 452,244 454,247 456,249 458.5,251.5 460.5,253.5 463,255 465,256.5 467,258 469.5,259 471.5,259.5 474,260 476,260 478,260 480.5,259.5 482.5,259 485,258 487,256.5 489,255 491.5,253.5 493.5,251.5 496,249 498,247 500,244 502.5,241.5 504.5,238.5 507,235.5 509,232 511,229 513.5,225.5 515.5,222 518,218.5 520,215" fill="none" stroke="#e8590c" stroke-width="6" stroke-linejoin="round" stroke-dasharray="14 8"/>
+</svg></li><li><span class="opt-k">C</span><svg class="sfig" viewBox="80 0 480 290" role="img" aria-label="Icon: a thick headphone cup keeps sound waves from reaching the ear." style="max-width:100%;font-size:40px">
+  <path d="M126.5,105.5 A80,80 0 0 1 126.5,194.5" fill="none" stroke="#1971c2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M168,77.5 A130,130 0 0 1 168,222.5" fill="none" stroke="#1971c2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M209,49.5 A180,180 0 0 1 209,250.5" fill="none" stroke="#1971c2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="335" cy="150" rx="55" ry="115" fill="#6c757d" stroke="#1f2933" stroke-width="5"/>
+  <rect x="370" y="62" width="42" height="176" rx="20" fill="#d9b26a" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="470" cy="150" r="55" fill="#f1dfb5" stroke="#1f2933" stroke-width="4"/>
+</svg></li></ol><p class="f"><b>B:</b> the waves largely cancel each other (destructive interference).</p></div></div></section>
+<section class="slide k-muisti k-teoria" id="vastamelu"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Theory</span><h2>Active noise cancelling</h2></header><div class="cols c46"><div class="stack"><p>The microphone hears the noise, and the loudspeaker plays the signal in the <b>opposite phase</b>.</p><p class="f">Works best for a <b>steady, low</b> hum.</p><p class="f">At high frequencies even a small timing error spoils the cancellation.</p><p class="f">Noise-cancelling headphones do not replace hearing protectors in loud noise.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 330" role="img" aria-label="Schematic figure: three waves one below the other on the same time axis. At the top the blue noise, in the middle the orange anti-noise, which is similar but in the opposite phase: its peak is at the trough of the noise. At the bottom their sum, which is a straight line at zero. A vertical dashed line shows that the peak and the trough coincide at the same moment." style="max-width:100%;font-size:24px">
+  <line x1="170" y1="66" x2="560" y2="66" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt"/>
+  <polyline points="170,66 171.5,64 173,62 175,60 176.5,58 178,56.5 180,54.5 181.5,52.5 183,51 184.5,49.5 186,47.5 188,46 189.5,45 191,43.5 193,42 194.5,41 196,40 197.5,39 199,38.5 201,37.5 202.5,37 204,36.5 206,36.5 207.5,36 209,36 210.5,36 212,36.5 214,36.5 215.5,37 217,37.5 219,38.5 220.5,39 222,40 223.5,41 225,42 227,43.5 228.5,45 230,46 232,47.5 233.5,49.5 235,51 236.5,52.5 238,54.5 240,56.5 241.5,58 243,60 245,62 246.5,64 248,66 249.5,68 251,70 253,72 254.5,74 256,75.5 258,77.5 259.5,79.5 261,81 262.5,82.5 264,84.5 266,86 267.5,87 269,88.5 271,90 272.5,91 274,92 275.5,93 277,93.5 279,94.5 280.5,95 282,95.5 284,95.5 285.5,96 287,96 288.5,96 290,95.5 292,95.5 293.5,95 295,94.5 297,93.5 298.5,93 300,92 301.5,91 303,90 305,88.5 306.5,87 308,86 310,84.5 311.5,82.5 313,81 314.5,79.5 316,77.5 318,75.5 319.5,74 321,72 323,70 324.5,68 326,66 327.5,64 329,62 331,60 332.5,58 334,56.5 336,54.5 337.5,52.5 339,51 340.5,49.5 342,47.5 344,46 345.5,45 347,43.5 349,42 350.5,41 352,40 353.5,39 355,38.5 357,37.5 358.5,37 360,36.5 362,36.5 363.5,36 365,36 366.5,36 368,36.5 370,36.5 371.5,37 373,37.5 375,38.5 376.5,39 378,40 379.5,41 381,42 383,43.5 384.5,45 386,46 388,47.5 389.5,49.5 391,51 392.5,52.5 394,54.5 396,56.5 397.5,58 399,60 401,62 402.5,64 404,66 405.5,68 407,70 409,72 410.5,74 412,75.5 414,77.5 415.5,79.5 417,81 418.5,82.5 420,84.5 422,86 423.5,87 425,88.5 427,90 428.5,91 430,92 431.5,93 433,93.5 435,94.5 436.5,95 438,95.5 440,95.5 441.5,96 443,96 444.5,96 446,95.5 448,95.5 449.5,95 451,94.5 453,93.5 454.5,93 456,92 457.5,91 459,90 461,88.5 462.5,87 464,86 466,84.5 467.5,82.5 469,81 470.5,79.5 472,77.5 474,75.5 475.5,74 477,72 479,70 480.5,68 482,66 483.5,64 485,62 487,60 488.5,58 490,56.5 492,54.5 493.5,52.5 495,51 496.5,49.5 498,47.5 500,46 501.5,45 503,43.5 505,42 506.5,41 508,40 509.5,39 511,38.5 513,37.5 514.5,37 516,36.5 518,36.5 519.5,36 521,36 522.5,36 524,36.5 526,36.5 527.5,37 529,37.5 531,38.5 532.5,39 534,40 535.5,41 537,42 539,43.5 540.5,45 542,46 544,47.5 545.5,49.5 547,51 548.5,52.5 550,54.5 552,56.5 553.5,58 555,60 557,62 558.5,64 560,66" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="80" y="51.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2">$\text{noise}$</div></foreignObject>
+  <line x1="170" y1="166" x2="560" y2="166" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt"/>
+  <polyline points="170,166 171.5,168 173,170 175,172 176.5,174 178,175.5 180,177.5 181.5,179.5 183,181 184.5,182.5 186,184.5 188,186 189.5,187 191,188.5 193,190 194.5,191 196,192 197.5,193 199,193.5 201,194.5 202.5,195 204,195.5 206,195.5 207.5,196 209,196 210.5,196 212,195.5 214,195.5 215.5,195 217,194.5 219,193.5 220.5,193 222,192 223.5,191 225,190 227,188.5 228.5,187 230,186 232,184.5 233.5,182.5 235,181 236.5,179.5 238,177.5 240,175.5 241.5,174 243,172 245,170 246.5,168 248,166 249.5,164 251,162 253,160 254.5,158 256,156.5 258,154.5 259.5,152.5 261,151 262.5,149.5 264,147.5 266,146 267.5,145 269,143.5 271,142 272.5,141 274,140 275.5,139 277,138.5 279,137.5 280.5,137 282,136.5 284,136.5 285.5,136 287,136 288.5,136 290,136.5 292,136.5 293.5,137 295,137.5 297,138.5 298.5,139 300,140 301.5,141 303,142 305,143.5 306.5,145 308,146 310,147.5 311.5,149.5 313,151 314.5,152.5 316,154.5 318,156.5 319.5,158 321,160 323,162 324.5,164 326,166 327.5,168 329,170 331,172 332.5,174 334,175.5 336,177.5 337.5,179.5 339,181 340.5,182.5 342,184.5 344,186 345.5,187 347,188.5 349,190 350.5,191 352,192 353.5,193 355,193.5 357,194.5 358.5,195 360,195.5 362,195.5 363.5,196 365,196 366.5,196 368,195.5 370,195.5 371.5,195 373,194.5 375,193.5 376.5,193 378,192 379.5,191 381,190 383,188.5 384.5,187 386,186 388,184.5 389.5,182.5 391,181 392.5,179.5 394,177.5 396,175.5 397.5,174 399,172 401,170 402.5,168 404,166 405.5,164 407,162 409,160 410.5,158 412,156.5 414,154.5 415.5,152.5 417,151 418.5,149.5 420,147.5 422,146 423.5,145 425,143.5 427,142 428.5,141 430,140 431.5,139 433,138.5 435,137.5 436.5,137 438,136.5 440,136.5 441.5,136 443,136 444.5,136 446,136.5 448,136.5 449.5,137 451,137.5 453,138.5 454.5,139 456,140 457.5,141 459,142 461,143.5 462.5,145 464,146 466,147.5 467.5,149.5 469,151 470.5,152.5 472,154.5 474,156.5 475.5,158 477,160 479,162 480.5,164 482,166 483.5,168 485,170 487,172 488.5,174 490,175.5 492,177.5 493.5,179.5 495,181 496.5,182.5 498,184.5 500,186 501.5,187 503,188.5 505,190 506.5,191 508,192 509.5,193 511,193.5 513,194.5 514.5,195 516,195.5 518,195.5 519.5,196 521,196 522.5,196 524,195.5 526,195.5 527.5,195 529,194.5 531,193.5 532.5,193 534,192 535.5,191 537,190 539,188.5 540.5,187 542,186 544,184.5 545.5,182.5 547,181 548.5,179.5 550,177.5 552,175.5 553.5,174 555,172 557,170 558.5,168 560,166" fill="none" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" stroke-dasharray="10 6"/>
+  <foreignObject x="17" y="151.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#e8590c">$\text{anti-noise}$</div></foreignObject>
+  <line x1="170" y1="276" x2="560" y2="276" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt"/>
+  <polyline points="170,276 171.5,276 173,276 175,276 176.5,276 178,276 180,276 181.5,276 183,276 184.5,276 186,276 188,276 189.5,276 191,276 193,276 194.5,276 196,276 197.5,276 199,276 201,276 202.5,276 204,276 206,276 207.5,276 209,276 210.5,276 212,276 214,276 215.5,276 217,276 219,276 220.5,276 222,276 223.5,276 225,276 227,276 228.5,276 230,276 232,276 233.5,276 235,276 236.5,276 238,276 240,276 241.5,276 243,276 245,276 246.5,276 248,276 249.5,276 251,276 253,276 254.5,276 256,276 258,276 259.5,276 261,276 262.5,276 264,276 266,276 267.5,276 269,276 271,276 272.5,276 274,276 275.5,276 277,276 279,276 280.5,276 282,276 284,276 285.5,276 287,276 288.5,276 290,276 292,276 293.5,276 295,276 297,276 298.5,276 300,276 301.5,276 303,276 305,276 306.5,276 308,276 310,276 311.5,276 313,276 314.5,276 316,276 318,276 319.5,276 321,276 323,276 324.5,276 326,276 327.5,276 329,276 331,276 332.5,276 334,276 336,276 337.5,276 339,276 340.5,276 342,276 344,276 345.5,276 347,276 349,276 350.5,276 352,276 353.5,276 355,276 357,276 358.5,276 360,276 362,276 363.5,276 365,276 366.5,276 368,276 370,276 371.5,276 373,276 375,276 376.5,276 378,276 379.5,276 381,276 383,276 384.5,276 386,276 388,276 389.5,276 391,276 392.5,276 394,276 396,276 397.5,276 399,276 401,276 402.5,276 404,276 405.5,276 407,276 409,276 410.5,276 412,276 414,276 415.5,276 417,276 418.5,276 420,276 422,276 423.5,276 425,276 427,276 428.5,276 430,276 431.5,276 433,276 435,276 436.5,276 438,276 440,276 441.5,276 443,276 444.5,276 446,276 448,276 449.5,276 451,276 453,276 454.5,276 456,276 457.5,276 459,276 461,276 462.5,276 464,276 466,276 467.5,276 469,276 470.5,276 472,276 474,276 475.5,276 477,276 479,276 480.5,276 482,276 483.5,276 485,276 487,276 488.5,276 490,276 492,276 493.5,276 495,276 496.5,276 498,276 500,276 501.5,276 503,276 505,276 506.5,276 508,276 509.5,276 511,276 513,276 514.5,276 516,276 518,276 519.5,276 521,276 522.5,276 524,276 526,276 527.5,276 529,276 531,276 532.5,276 534,276 535.5,276 537,276 539,276 540.5,276 542,276 544,276 545.5,276 547,276 548.5,276 550,276 552,276 553.5,276 555,276 557,276 558.5,276 560,276" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="105" y="261.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{sum}$</div></foreignObject>
+  <line x1="209" y1="24" x2="209" y2="206" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <foreignObject x="130" y="101.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$+$</div></foreignObject>
+  <foreignObject x="130" y="206.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$=$</div></foreignObject>
+</svg></figure></div></div></div></section>
+<section class="slide k-muisti k-teoria" id="kaiutin"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Theory</span><h2>Loudspeaker and microphone</h2></header><div class="cols c46"><div class="stack"><p><b>Loudspeaker:</b> an alternating current in a coil, a changing force from the magnet, and the cone vibrates.</p><p class="f"><b>Microphone</b> (dynamic): sound moves the diaphragm and the coil, and an alternating voltage is produced.</p><p class="f">Loudspeaker: electricity → motion → sound. Microphone: sound → motion → electricity.</p><p class="f">The efficiency is about <span class="nw">$1\,\%$:</span> an electrical power of $50\,\text{W}$ produces a sound power of about <span class="nw">$0.5\,\text{W}$.</span> Most of the energy becomes internal energy of the coil.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 320" role="img" aria-label="Schematic figure, not to scale, in two parts side by side. On the left a loudspeaker from the side: a permanent magnet with a coil around its central pole, and a cone attached to the coil. The wires to the coil bring the alternating current, and a double-headed arrow in front of the cone shows that the cone vibrates. Below, the energy conversion: electricity, motion, sound. On the right a microphone: sound waves arrive from the right at a diaphragm that is attached to a coil around the pole of a magnet, and a voltage is obtained from the wires of the coil. Below: sound, motion, electricity." style="max-width:100%;font-size:24px">
+  <line x1="300" y1="16" x2="300" y2="364" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <rect x="40" y="120" width="60" height="100" rx="3" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="100" y="155" width="26" height="30" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="116" y="145" width="20" height="10" fill="#b8622d" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="116" y="185" width="20" height="10" fill="#b8622d" stroke="#1f2933" stroke-width="1.5"/>
+  <line x1="120" y1="195" x2="120" y2="282" stroke="#b8622d" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="132" y1="195" x2="132" y2="282" stroke="#b8622d" stroke-width="2.5" stroke-linecap="butt"/>
+  <rect x="340" y="120" width="60" height="100" rx="3" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="400" y="155" width="26" height="30" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="416" y="145" width="20" height="10" fill="#b8622d" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="416" y="185" width="20" height="10" fill="#b8622d" stroke="#1f2933" stroke-width="1.5"/>
+  <line x1="420" y1="195" x2="420" y2="282" stroke="#b8622d" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="432" y1="195" x2="432" y2="282" stroke="#b8622d" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M136,145 L240,80 V260 L136,195 Z" fill="#f1dfb5" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="262" y1="170" x2="276" y2="170" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M286,170 L275,175 L275,165 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="270" y1="170" x2="258" y2="170" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M248,170 L259,165 L259,175 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="77.5" y="11.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{loudspeaker}$</div></foreignObject>
+  <foreignObject x="30.5" y="85.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{magnet}$</div></foreignObject>
+  <foreignObject x="203" y="43.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{cone}$</div></foreignObject>
+  <foreignObject x="146" y="247.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{coil}$</div></foreignObject>
+  <foreignObject x="9.5" y="287.5" width="233" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{alternating current}$</div></foreignObject>
+  
+  
+  <rect x="436" y="100" width="8" height="140" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <path d="M578.5,140.5 A56,56 0 0 0 578.5,199.5" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M553,124.5 A86,86 0 0 0 553,215.5" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M527.5,108.5 A116,116 0 0 0 527.5,231.5" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="383.5" y="11.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{microphone}$</div></foreignObject>
+  <foreignObject x="330.5" y="85.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{magnet}$</div></foreignObject>
+  <foreignObject x="452" y="247.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{diaphragm}$</div></foreignObject>
+  <foreignObject x="378.5" y="287.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{voltage}$</div></foreignObject>
+  
+  
+</svg></figure></div></div></div></section>
+<section class="slide k-ennusta" id="tottuminen"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think</span><h2>"The ear gets used to noise." Is the claim true?</h2></header><div class="cols c46"><div class="stack"><p>A friend says that steady noise no longer bothers them.</p><p class="f"><b>It is not.</b> The brain learns to filter out steady sound.</p><p class="f">The strain on the hair cells does not decrease, and the damage accumulates unnoticed.</p><p class="f">Protect yourself in time: earplugs, distance, breaks.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 1200 600" role="img" aria-label="Illustration: an open-air concert at dusk. On both sides of the stage are tall speaker towers, from which arcs of sound waves go towards the audience. On the stage a performer raises both hands under the spotlights. In the foreground is an audience seen from behind, and in the middle one listener wears red ear defenders." class="fig-hero" style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy516h-sky-k21" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1971c2"/><stop offset="1" stop-color="#ffc078"/></linearGradient><linearGradient id="fy516h-ground-k21" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b8a3e"/><stop offset="1" stop-color="#e9c98a"/></linearGradient></defs>
+  <rect x="0" y="0" width="1200" height="600" fill="url(#fy516h-sky-k21)"/>
+  <path d="M0,380 L14,346 L28,380 L48.5,326 L69,380 L86,335 L103.5,380 L116,352 L128,380 L141,349.5 L154,380 L168.5,344 L183.5,380 L205,321 L227,380 L243,339 L259.5,380 L271.5,353 L283.5,380 L300.5,336.5 L317.5,380 L335,334 L353,380 L372.5,328.5 L392,380 L410,332 L428.5,380 L440.5,352.5 L452.5,380 L469,339 L485,380 L500.5,341.5 L516,380 L530.5,345 L544.5,380 L561.5,337.5 L578,380 L593.5,342 L608.5,380 L629.5,323.5 L650.5,380 L671,326 L691,380 L707.5,339 L723.5,380 L745.5,321.5 L767,380 L783.5,339 L799.5,380 L819.5,327 L839.5,380 L856,338.5 L872.5,380 L894,321 L916,380 L932,339.5 L948,380 L965.5,335 L983,380 L1000.5,334.5 L1018.5,380 L1032.5,345 L1047,380 L1063,339.5 L1079,380 L1101,321 L1122.5,380 L1134.5,353 L1146.5,380 L1167,325.5 L1187.5,380 L1206,331.5 L1224.5,380 V410 H0 Z" fill="#6c757d" stroke-linejoin="round"/>
+  <rect x="0" y="380" width="1200" height="220" fill="url(#fy516h-ground-k21)"/>
+  <rect x="360" y="140" width="480" height="26" rx="3" fill="#1f2933"/>
+  <rect x="372" y="166" width="16" height="250" fill="#1f2933"/>
+  <rect x="812" y="166" width="16" height="250" fill="#1f2933"/>
+  <rect x="388" y="166" width="424" height="236" fill="#1f2933" fill-opacity="0.85"/>
+  <path d="M440,166 L360,402 H540 L460,166 Z" fill="#ffc078" stroke-linejoin="round" fill-opacity="0.35"/>
+  <circle cx="450" cy="174" r="9" fill="#ffc078"/>
+  <path d="M590,166 L510,402 H690 L610,166 Z" fill="#ffc078" stroke-linejoin="round" fill-opacity="0.35"/>
+  <circle cx="600" cy="174" r="9" fill="#ffc078"/>
+  <path d="M740,166 L660,402 H840 L760,166 Z" fill="#ffc078" stroke-linejoin="round" fill-opacity="0.35"/>
+  <circle cx="750" cy="174" r="9" fill="#ffc078"/>
+  <rect x="350" y="398" width="500" height="34" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <path d="M584,398 L587.5,305 H612.5 L616,398 H603.5 L600,336 L596.5,398 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <path d="M579,311 Q576.5,243 600,239.5 Q623.5,243 621,311 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M584,251.5 L575,193.5" fill="none" stroke="#c92a2a" stroke-width="13.64" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="575" cy="191" r="6.82" fill="#f1dfb5"/>
+  <path d="M616,251.5 L625,193.5" fill="none" stroke="#c92a2a" stroke-width="13.64" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="625" cy="191" r="6.82" fill="#f1dfb5"/>
+  <rect x="594.5" y="227" width="11" height="15" fill="#f1dfb5"/>
+  <circle cx="600" cy="214.5" r="18.6" fill="#f1dfb5"/>
+  <path d="M581,214.5 Q581.5,192 600,193.5 Q620,193.5 619,212 Q603.5,204.5 581,214.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <rect x="230" y="230" width="100" height="64" rx="4" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="280" cy="262" r="22" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="280" cy="262" r="8" fill="#1f2933"/>
+  <rect x="230" y="298" width="100" height="64" rx="4" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="280" cy="330" r="22" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="280" cy="330" r="8" fill="#1f2933"/>
+  <rect x="230" y="366" width="100" height="64" rx="4" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="280" cy="398" r="22" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="280" cy="398" r="8" fill="#1f2933"/>
+  <rect x="870" y="230" width="100" height="64" rx="4" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="920" cy="262" r="22" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="920" cy="262" r="8" fill="#1f2933"/>
+  <rect x="870" y="298" width="100" height="64" rx="4" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="920" cy="330" r="22" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="920" cy="330" r="8" fill="#1f2933"/>
+  <rect x="870" y="366" width="100" height="64" rx="4" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="920" cy="398" r="22" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="920" cy="398" r="8" fill="#1f2933"/>
+  <path d="M325,408 A90,90 0 0 1 235,408" fill="none" stroke="#d0e6fb" stroke-width="6" stroke-linejoin="round" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M350,451 A140,140 0 0 1 210,451" fill="none" stroke="#d0e6fb" stroke-width="6" stroke-linejoin="round" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M375,494.5 A190,190 0 0 1 185,494.5" fill="none" stroke="#d0e6fb" stroke-width="6" stroke-linejoin="round" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M965,408 A90,90 0 0 1 875,408" fill="none" stroke="#d0e6fb" stroke-width="6" stroke-linejoin="round" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M990,451 A140,140 0 0 1 850,451" fill="none" stroke="#d0e6fb" stroke-width="6" stroke-linejoin="round" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M1015,494.5 A190,190 0 0 1 825,494.5" fill="none" stroke="#d0e6fb" stroke-width="6" stroke-linejoin="round" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M-17.5,600 Q-15.5,548 40.5,542 Q96.5,548 98.5,600 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="40.5" cy="508" r="30" fill="#6b7480"/>
+  <path d="M77.5,600 Q79.5,552.5 135.5,546.5 Q191.5,552.5 193.5,600 Z" fill="#6c757d" stroke-linejoin="round"/>
+  <circle cx="135.5" cy="512.5" r="30" fill="#1971c2"/>
+  <path d="M177.5,600 Q179.5,549 235.5,543 Q291.5,549 293.5,600 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <circle cx="235.5" cy="509" r="30" fill="#8a96a3"/>
+  <path d="M270.5,600 Q272.5,567 328.5,561 Q384.5,567 386.5,600 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="328.5" cy="527" r="30" fill="#1f2933"/>
+  <path d="M377,600 Q379,558.5 435,552.5 Q491,558.5 493,600 Z" fill="#8a96a3" stroke-linejoin="round"/>
+  <circle cx="435" cy="518.5" r="30" fill="#1f2933"/>
+  <path d="M463,600 Q465,567 521,561 Q577,567 579,600 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="521" cy="527" r="30" fill="#6c757d"/>
+  <path d="M745.5,600 Q747.5,565.5 803.5,559.5 Q859.5,565.5 861.5,600 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <circle cx="803.5" cy="525.5" r="30" fill="#8a96a3"/>
+  <path d="M839.5,600 Q841.5,542 897.5,536 Q953.5,542 955.5,600 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="897.5" cy="502" r="30" fill="#1f2933"/>
+  <path d="M929.5,600 Q931.5,548.5 987.5,542.5 Q1043.5,548.5 1045.5,600 Z" fill="#8a96a3" stroke-linejoin="round"/>
+  <circle cx="987.5" cy="508.5" r="30" fill="#1f2933"/>
+  <path d="M1034.5,600 Q1036.5,562 1092.5,556 Q1148.5,562 1150.5,600 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="1092.5" cy="522" r="30" fill="#6c757d"/>
+  <path d="M1126,600 Q1128,559 1184,553 Q1240,559 1242,600 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="1184" cy="519" r="30" fill="#6b7480"/>
+  <path d="M560,600 Q562,500 640,494 Q718,500 720,600 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="640" cy="444" r="44" fill="#1f2933"/>
+  <path d="M594,438 Q640,370 686,438" fill="none" stroke="#6b7480" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="595" cy="448" rx="16" ry="26" fill="#c92a2a" stroke="#1f2933" stroke-width="3"/>
+  <ellipse cx="685" cy="448" rx="16" ry="26" fill="#c92a2a" stroke="#1f2933" stroke-width="3"/>
+</svg></figure></div></div></div><aside class="notes"><p>To finish: what means could you use at a gig to protect your hearing?</p></aside></section>
+</main></div></div>
+<noscript><p>The simulations and formulas need JavaScript.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+</body></html>

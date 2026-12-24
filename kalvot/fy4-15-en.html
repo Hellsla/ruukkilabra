@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | Hydro and wind power as energy converters (lesson slides)</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+<section class="slide dark k-title" id="otsikko"><div class="title-grid"><div><p class="eyebrow">FY4 · chapter 15</p><h1>Hydro and wind power as energy converters</h1><ul class="keys"><li><b>Hydropower:</b> from potential energy to electricity</li><li><b>Wind power:</b> from kinetic energy to electricity</li><li><b>Power</b> and <b>efficiency</b> $\eta$</li></ul><p class="penline"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg><span>= write it down</span></p></div><figure class="fig"><svg style="--ar:1.0000" class="sfig" viewBox="0 0 600 600" role="img" aria-label="A hydropower plant at a dam and wind turbines on a ridge." style="max-width:100%;font-size:24px">
+  <rect x="0" y="0" width="600" height="600" fill="#a5d8ff"/>
+  <circle cx="90" cy="70" r="26" fill="#ffffff"/>
+  <circle cx="122" cy="58" r="34" fill="#ffffff"/>
+  <circle cx="158" cy="70" r="26" fill="#ffffff"/>
+  <circle cx="420" cy="50" r="26" fill="#ffffff"/>
+  <circle cx="452" cy="38" r="34" fill="#ffffff"/>
+  <circle cx="488" cy="50" r="26" fill="#ffffff"/>
+  <path d="M0,300 Q150,230 320,270 T600,250 V600 H0 Z" fill="#b2f2bb" stroke-linejoin="round"/>
+  <path d="M120,165 L114,275 H136 L130,165 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M125,165 L134,132 L125,70 L121.5,132 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M125,165 L91.5,174 L42.5,212.5 L98,184.5 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M125,165 L149.5,189.5 L207.5,212.5 L155.5,178.5 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="125" cy="165" r="10" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M315,135 L309,275 H331 L325,135 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M320,135 L329,95 L320,20 L316.5,95 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M320,135 L280.5,147.5 L220.5,192.5 L287,158 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M320,135 L350.5,163 L419.5,192.5 L356.5,152 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="320" cy="135" r="10" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M495,180 L489,275 H511 L505,180 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M500,180 L509,150 L500,95 L496.5,150 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M500,180 L469.5,187 L426.5,222.5 L476,198 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M500,180 L521.5,202.5 L573.5,222.5 L527.5,192 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="500" cy="180" r="10" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M0,330 Q200,300 300,330 T600,320 V600 H0 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <path d="M70,372 Q120,330 200,328 H430 Q500,332 540,372 Z" fill="#a9d1f0" stroke-linejoin="round"/>
+  <path d="M175,460 H430 L560,600 H40 Z" fill="#a9d1f0" stroke-linejoin="round"/>
+  <path d="M60,370 H540 L522,470 H78 Z" fill="#c4ccd4" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="140" y="270" width="320" height="102" rx="4" fill="#f1dfb5" stroke="#1f2933" stroke-width="3"/>
+  <path d="M128,272 L150,232 H450 L472,272 Z" fill="#c92a2a" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M160,352 V310 Q174,286 188,310 V352 Z" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M210,352 V310 Q224,286 238,310 V352 Z" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M260,352 V310 Q274,286 288,310 V352 Z" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M310,352 V310 Q324,286 338,310 V352 Z" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M360,352 V310 Q374,286 388,310 V352 Z" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M410,352 V310 Q424,286 438,310 V352 Z" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M146,470 Q146,426 180,426 Q214,426 214,470 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="148" cy="478" r="17" fill="#ffffff"/>
+  <circle cx="164" cy="485" r="17" fill="#ffffff"/>
+  <circle cx="180" cy="478" r="17" fill="#ffffff"/>
+  <circle cx="196" cy="485" r="17" fill="#ffffff"/>
+  <circle cx="212" cy="478" r="17" fill="#ffffff"/>
+  <path d="M266,470 Q266,426 300,426 Q334,426 334,470 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="268" cy="478" r="17" fill="#ffffff"/>
+  <circle cx="284" cy="485" r="17" fill="#ffffff"/>
+  <circle cx="300" cy="478" r="17" fill="#ffffff"/>
+  <circle cx="316" cy="485" r="17" fill="#ffffff"/>
+  <circle cx="332" cy="478" r="17" fill="#ffffff"/>
+  <path d="M386,470 Q386,426 420,426 Q454,426 454,470 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="388" cy="478" r="17" fill="#ffffff"/>
+  <circle cx="404" cy="485" r="17" fill="#ffffff"/>
+  <circle cx="420" cy="478" r="17" fill="#ffffff"/>
+  <circle cx="436" cy="485" r="17" fill="#ffffff"/>
+  <circle cx="452" cy="478" r="17" fill="#ffffff"/>
+  <path d="M150,540 q18,-9 36,0 t36,0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M320,560 q18,-9 36,0 t36,0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M400,520 q18,-9 36,0 t36,0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+</svg></figure></div><aside class="notes"><p>Ask: what do the power plants in the picture do to energy? Do they produce it out of nothing?</p></aside></section>
+<section class="slide k-ennusta" id="vuoksi"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think about it</span><h2>Same water, three times the power. Why?</h2></header><div class="cols c46"><div class="stack"><p>The water of the Vuoksi flows first through the <b>Tainionkoski</b> and then through the <b>Imatra</b> power plant. So the flow rate is almost the same.</p><p class="f" data-f="h">Heads: <span class="nw">$24\,\text{m} : 7.8\,\text{m} \approx 3.1$.</span></p><p class="f">Same flow rate and almost the same <span class="nw">$\eta$:</span> the power is proportional to the head <span class="nw">$h$.</span> Powers: <span class="nw">$192 : 62 \approx 3.1$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 460" role="img" aria-label="The heads of the Tainionkoski and Imatra power plants to the same scale, 7.8 m and 24 m. The flow rate is almost the same. Powers 62 MW and 192 MW." style="max-width:100%;font-size:30px">
+  <rect x="175" y="350" width="105" height="50" fill="#a9d1f0"/>
+  <line x1="20" y1="400" x2="280" y2="400" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <foreignObject x="30" y="11" width="240" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$\text{Tainionkoski}$</div></foreignObject>
+  <foreignObject x="60" y="417.5" width="180" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$62\,\text{MW}$</div></foreignObject>
+  <g class="f" data-f="h">
+  <rect x="20" y="272" width="90" height="128" fill="#a9d1f0"/>
+  <path d="M110,258.0 H140 L175,400 H110 Z" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="20" y1="400" x2="110" y2="400" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="140" y1="272" x2="245" y2="272" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="7 5"/>
+  <line x1="225" y1="272" x2="225" y2="350" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="213" y1="272" x2="237" y2="272" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="213" y1="350" x2="237" y2="350" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="150" y="213" width="140" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$7.8\,\text{m}$</div></foreignObject>
+  </g>
+  <rect x="475" y="350" width="105" height="50" fill="#a9d1f0"/>
+  <line x1="320" y1="400" x2="580" y2="400" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <foreignObject x="330" y="11" width="240" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$\text{Imatra}$</div></foreignObject>
+  <foreignObject x="360" y="417.5" width="180" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$192\,\text{MW}$</div></foreignObject>
+  <g class="f" data-f="h">
+  <rect x="320" y="110" width="90" height="290" fill="#a9d1f0"/>
+  <path d="M410,96 H440 L475,400 H410 Z" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="320" y1="400" x2="410" y2="400" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="440" y1="110" x2="545" y2="110" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="7 5"/>
+  <line x1="525" y1="110" x2="525" y2="350" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="513" y1="110" x2="537" y2="110" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="513" y1="350" x2="537" y2="350" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="450" y="51" width="140" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$24\,\text{m}$</div></foreignObject>
+  </g>
+</svg></figure></div></div></div><aside class="notes"><p>Everyone guesses the explanation to a partner before the reveal. Ask: why can the flow rate not be the explanation?</p></aside></section>
+<section class="slide k-tilanne" id="ketju"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Situation</span><h2>A hydropower plant converts energy</h2></header><div class="cols c46"><div class="stack"><p class="f">In the upper water <span class="nw">$E_\text{p} = mgh$:</span> <b>potential energy</b></p><p class="f">→ in the pipe <b>kinetic energy</b></p><p class="f">→ the turbine and the generator rotate</p><p class="f">→ <b>electricity</b></p><p class="f">The <b>head</b> $h$ is the difference in height between the upper and lower water surfaces.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 30 600 325" role="img" aria-label="Schematic cross-section of a hydropower plant, not to scale. On the left, behind the dam, is the upper reservoir with its surface high up. Water flows down a pipe through the dam to a turbine, which turns a generator through a shaft. After the turbine the water is discharged to the right into the tailwater. The difference in height between the upper and lower water surfaces is the head h. The potential energy of the water turns into kinetic energy in the pipe, into energy of rotation in the turbine and into electricity in the generator, shown by the orange arrow." style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy415-vvw-k3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy415-vvg-k3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1dfb5"/><stop offset="1" stop-color="#d9b26a"/></linearGradient><linearGradient id="fy415-vvc-k3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c4ccd4"/><stop offset="1" stop-color="#8a96a3"/></linearGradient><linearGradient id="fy415-vve-k3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffc078"/><stop offset="1" stop-color="#e8590c"/></linearGradient></defs>
+  <path d="M12,250 H200 V346 H12 Z" fill="url(#fy415-vvg-k3)" stroke-linejoin="round"/>
+  <path d="M12,92 Q40,86 70,92 T130,92 T190,92 L200,92 V250 H12 Z" fill="url(#fy415-vvw-k3)" stroke-linejoin="round"/>
+  <path d="M16,92 Q40,86 70,92 T130,92 T196,92" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.85"/>
+  <path d="M200,64 H250 L330,180 H468 V346 H200 Z" fill="url(#fy415-vvc-k3)" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M468,290 Q500,284 530,290 T588,290 V346 H468 Z" fill="url(#fy415-vvw-k3)" stroke-linejoin="round"/>
+  <path d="M472,290 Q500,284 530,290 T584,290" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.85"/>
+  <path d="M200,214 L338,292" fill="none" stroke="#1f2933" stroke-width="28" stroke-linejoin="round" stroke-linecap="butt"/>
+  <path d="M200,214 L338,292" fill="none" stroke="#2f74b5" stroke-width="22" stroke-linejoin="round" stroke-linecap="butt"/>
+  <path d="M372,300 L468,312" fill="none" stroke="#1f2933" stroke-width="28" stroke-linejoin="round"/>
+  <path d="M372,300 L470,312" fill="none" stroke="#2f74b5" stroke-width="22" stroke-linejoin="round"/>
+  <line x1="358" y1="268" x2="358" y2="222" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <circle cx="358" cy="296" r="27" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M364,296 Q377.5,306.5 373,315" fill="none" stroke="#c4ccd4" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M361,301 Q358.5,318 349,318.5" fill="none" stroke="#c4ccd4" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M355,301 Q339,307.5 334.5,299.5" fill="none" stroke="#c4ccd4" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M352,296 Q338.5,285.5 343,277" fill="none" stroke="#c4ccd4" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M355,291 Q357.5,274 367,273.5" fill="none" stroke="#c4ccd4" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M361,291 Q377,284.5 381.5,292.5" fill="none" stroke="#c4ccd4" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="358" cy="296" r="6" fill="#c4ccd4" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="330" y="190" width="56" height="34" rx="4" fill="#b8622d" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="338" y1="194" x2="338" y2="220" stroke="#e9c98a" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="350" y1="194" x2="350" y2="220" stroke="#e9c98a" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="362" y1="194" x2="362" y2="220" stroke="#e9c98a" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="374" y1="194" x2="374" y2="220" stroke="#e9c98a" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M390,214 L466,214 L466,222 L488,207 L466,192 L466,200 L390,200 Z" fill="url(#fy415-vve-k3)" stroke-linejoin="round"/>
+  <foreignObject x="496" y="192.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$P_\text{a}$</div></foreignObject>
+  <line x1="272" y1="92" x2="578" y2="92" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <path d="M570,92 H578 V290 H570" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="542" y="185.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$h$</div></foreignObject>
+  <foreignObject x="14.5" y="45.5" width="183" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{upper reservoir}$</div></foreignObject>
+  <foreignObject x="21" y="145.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$E_\text{p} = mgh$</span></div></foreignObject>
+  <foreignObject x="217.5" y="271.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$E_\text{k}$</span></div></foreignObject>
+  <foreignObject x="340" y="145.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{generator}$</div></foreignObject>
+  <foreignObject x="223" y="307.5" width="130" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{turbine}$</span></div></foreignObject>
+  <foreignObject x="460" y="307.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{tailwater}$</span></div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Theory slide. Ask at each stage: which form is the energy in now?</p></aside></section>
+<section class="slide k-muisti haspen" id="hyotysuhde"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Efficiency</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p><b>Efficiency</b> is the ratio of the output power to the input power (<span class="nw">$P_\text{a}$:</span> output power, <span class="nw">$P_\text{o}$:</span> input power; $W$ likewise for work):</p><div class="math key f">$$\eta = \frac{W_\text{a}}{W_\text{o}} = \frac{P_\text{a}}{P_\text{o}}$$</div><p class="f"><span class="nw">$\eta \le 100\,\%$.</span> For a large hydropower plant about <span class="nw">$90\,\%$.</span></p><p class="f">The rest: into internal energy, which is transferred to the surroundings as heat, and into the kinetic energy of the tailwater.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 440" role="img" aria-label="Energy flow: a power of 100 MW is taken from the water, the electric power is 90 MW and 10 MW ends up elsewhere. The widths of the arrows are to scale." style="max-width:100%;font-size:32px">
+  <rect x="20" y="90" width="250" height="200" fill="#a9d1f0"/>
+  <path d="M270,90 H420 V60 L580,180 L420,300 V270 H270 Z" fill="#ffc078" stroke-linejoin="round"/>
+  <path d="M270,270 H300 Q350,270 350,320 V350 H330 V320 Q330,290 300,290 H270 Z" fill="#c4ccd4" stroke-linejoin="round"/>
+  <path d="M318,350 H362 L340,378 Z" fill="#c4ccd4" stroke-linejoin="round"/>
+  <foreignObject x="10" y="171" width="270" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$P_\text{o} = 100\,\text{MW}$</div></foreignObject>
+  <foreignObject x="260" y="161" width="260" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$P_\text{a} = 90\,\text{MW}$</div></foreignObject>
+  <foreignObject x="190" y="391" width="300" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$10\,\text{MW}\text{: losses}$</div></foreignObject>
+  <foreignObject x="70" y="36" width="150" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$\text{water}$</div></foreignObject>
+  <foreignObject x="430" y="21" width="150" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$\text{electricity}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Ask first: where does the $10\,\text{MW}$ go if energy does not disappear?</p></aside></section>
+<section class="slide k-muisti haspen" id="vesiteho"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Power of a hydropower plant</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><p>In time <span class="nw">$t$:</span> <span class="nw">$m = \rho V = \rho Q t$,</span> so <span class="nw">$P_\text{o} = \dfrac{mgh}{t} = \rho Q g h$.</span></p><div class="math key f">$$P = \eta \rho Q g h$$</div><dl class="sym f"><div><dt>$Q$</dt><dd>flow rate</dd></div><div><dt>$h$</dt><dd>head</dd></div><div><dt>$\rho$</dt><dd>density of water</dd></div><div><dt>$\eta$</dt><dd>efficiency</dd></div></dl><p class="f"><b>Model:</b> the kinetic energy of the water is small in the upper and lower water.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 460" role="img" aria-label="Schematic: in time t a volume of water V = Qt flows through the turbines and falls the head h from the upper reservoir to the tailwater." style="max-width:100%;font-size:34px">
+  <rect x="20" y="120" width="200" height="300" fill="#a9d1f0"/>
+  <path d="M220,90 H270 L350,420 H220 Z" fill="#c4ccd4" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="350" y="350" width="230" height="70" fill="#a9d1f0"/>
+  <line x1="20" y1="420" x2="580" y2="420" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="40" y="130" width="160" height="70" rx="6" fill="#2f74b5" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="50" y="147" width="140" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;color:#ffffff">$V = Qt$</div></foreignObject>
+  <line x1="270" y1="120" x2="525" y2="120" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="8 6"/>
+  <line x1="490" y1="120" x2="490" y2="350" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="474" y1="120" x2="506" y2="120" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="474" y1="350" x2="506" y2="350" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="515" y="208.5" width="31" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:44px">$h$</div></foreignObject>
+  <foreignObject x="30" y="41" width="180" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$\text{upper reservoir}$</div></foreignObject>
+  <foreignObject x="375" y="371" width="180" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$\text{tailwater}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Ask: which two things increase the power? The flow rate and the head.</p></aside></section>
+<section class="slide k-ennusta" id="esim2"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Extra example</span><h2>Power and energy of a small hydropower plant</h2></header><div class="cols c64"><div class="stack"><p><span class="nw">$h = 5.5\,\text{m}$,</span> <span class="nw">$Q = 18\,\text{m}^3/\text{s}$,</span> <span class="nw">$\eta = 0.88$.</span> Assume that the flow rate and the power stay constant. Calculate the electric power and the energy obtained in a day ($24\,\text{h}$).</p><div class="math f">$$P = \eta\rho Q g h$$</div><div class="math f" data-f="s">$$P = 0.88 \cdot 1000\,\tfrac{\text{kg}}{\text{m}^3} \cdot 18\,\tfrac{\text{m}^3}{\text{s}} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} \cdot 5.5\,\text{m}$$</div><div class="math f" data-f="s">$$P \approx 0.8546\,\text{MW} \approx 0.85\,\text{MW}$$</div><div class="math f">$$E = Pt = 0.8546\,\text{MW} \cdot 24\,\text{h} \approx 21\,\text{MWh}$$</div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 420" role="img" aria-label="Situation: a small hydropower plant at a dam. The head is 5.5 m and the flow rate 18 cubic metres per second." style="max-width:100%;font-size:34px">
+  <rect x="0" y="0" width="600" height="420" rx="14" fill="#eef5f9"/>
+  <rect x="0" y="150" width="225" height="230" fill="#a9d1f0"/>
+  <path d="M220,135 H265 L310,380 H220 Z" fill="#c4ccd4" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="290" y="310" width="310" height="70" fill="#a9d1f0"/>
+  <rect x="315" y="225" width="120" height="85" rx="4" fill="#f1dfb5" stroke="#1f2933" stroke-width="3"/>
+  <path d="M305,225 L375,175 L445,225 Z" fill="#c92a2a" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="358" y="255" width="36" height="55" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
+  <rect x="0" y="380" width="600" height="40" fill="#d9b26a"/>
+  <line x1="30" y1="250" x2="158" y2="250" stroke="#1971c2" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M185,250 L157,262.5 L157,237.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="0" y="71" width="220" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$Q = 18\,\text{m}^3/\text{s}$</div></foreignObject>
+  <line x1="225" y1="150" x2="565" y2="150" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="8 6"/>
+  <line x1="520" y1="150" x2="520" y2="310" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="504" y1="150" x2="536" y2="150" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="504" y1="310" x2="536" y2="310" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="380" y="79.5" width="190" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$h = 5.5\,\text{m}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Calculate it yourselves before the reveal. Point out: power (MW) and energy (MWh) are different quantities.</p></aside></section>
+<section class="slide k-tilanne" id="tuuli"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Situation</span><h2>Wind carries kinetic energy</h2></header><div class="cols c46"><div class="stack"><p>The source of energy of a wind turbine is the <b>kinetic energy</b> of moving air.</p><p class="f">Air is light: a cubic metre has a mass of about <span class="nw">$1.25\,\text{kg}$.</span> This is why the rotor has to be <b>large</b>.</p><p class="f">The rotor cannot stop the air: the air must be able to flow away behind it.</p><p class="f">Even an ideal rotor can capture only about $59\,\%$ of the power of the undisturbed wind through the swept area.</p></div><div class="stack side"><figure class="fig photo credited"><img src="../pics/fy4/middelgrunden-wind-farm.webp" alt="White wind turbines at sea behind a breakwater."><figcaption>Photo: Kritzolina, CC BY-SA 4.0</figcaption></figure></div></div></div><aside class="notes"><p>Theory slide. Ask: why can the air not be stopped completely?</p></aside></section>
+<section class="slide k-ennusta" id="ennuste"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Predict</span><h2>The wind speed doubles. What happens to the power?</h2></header><div class="cols c46"><div class="stack"><p>The same turbine, the efficiency stays the same and the power stays below the rated power.</p><ul><li><b>A:</b> it doubles</li><li><b>B:</b> it becomes four times as large</li><li><b>C:</b> it becomes eight times as large</li></ul><p class="f"><b>C:</b> $2$ times as much air flows per second, and each kilogram has $4$ times as much kinetic energy: <span class="nw">$2 \cdot 4 = 2^3 = 8$.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 500" role="img" aria-label="The same rotor in two winds: above the wind speed v, below 2v. The lengths of the arrows are in the ratio 1 : 2." style="max-width:100%;font-size:36px">
+  <line x1="40" y1="125" x2="141" y2="125" stroke="#1971c2" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M170,125 L140,138.5 L140,111.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="45" y="53.5" width="120" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <path d="M472,130 L466,237 H494 L488,130 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M460,125 Q444,70 457,20 H467 Q472,70 460,125 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M460,125 Q444,180 457,230 H467 Q472,180 460,125 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="460" y="112" width="60" height="26" rx="8" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="460" cy="125" r="10" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="40" y1="375" x2="271" y2="375" stroke="#1971c2" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M300,375 L270,388.5 L270,361.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="110" y="303.5" width="120" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px;color:#1971c2">$2\overline{v}$</div></foreignObject>
+  <path d="M472,380 L466,487 H494 L488,380 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M460,375 Q444,320 457,270 H467 Q472,320 460,375 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M460,375 Q444,430 457,480 H467 Q472,430 460,375 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="460" y="362" width="60" height="26" rx="8" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="460" cy="375" r="10" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+</svg></figure></div></div></div><aside class="notes"><p>Everyone chooses and justifies the choice to a partner before the reveal.</p></aside></section>
+<section class="slide k-tilanne" id="lierio"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Situation</span><h2>How much air flows through the rotor?</h2></header><div class="cols c46"><div class="stack"><p>The <b>undisturbed wind</b> would carry through the swept area $A$ in time $t$ a cylinder of length <span class="nw">$\qv{v} t$:</span></p><div class="math f" data-f="m">$$m = \rho A \qv{v} t$$</div><div class="math f">$$E_\text{k} = \tfrac12 m \qv{v}^2 = \tfrac12 \rho A \qv{v}^3 t$$</div><div class="math key f">$$P_\text{wind} = \tfrac12 \rho A \qv{v}^3$$</div><p class="f">Reference power: the rotor slows the air down, so the real mass flow is smaller.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="10 55 590 300" role="img" aria-label="Schematic, not to scale: the wind blows from the left towards the rotor of a wind turbine. In time t the undisturbed wind would carry air through the area swept by the rotor, and this air would fill a cylinder. The cross-sectional area of the cylinder is the area swept by the rotor, A = πr², and its length is s = vt, so the mass of the air would be m = ρAvt. The blue arrow is the wind speed v." style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy415-ilc-k8" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef5f9"/><stop offset="1" stop-color="#d0e6fb"/></linearGradient></defs>
+  <path d="M150,70 H420 V270 H150 Z" fill="url(#fy415-ilc-k8)" stroke-linejoin="round"/>
+  <ellipse cx="150" cy="170" rx="24" ry="100" fill="#d0e6fb" stroke="#1971c2" stroke-width="2"/>
+  <line x1="150" y1="70" x2="420" y2="70" stroke="#1971c2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="8 6"/>
+  <line x1="150" y1="270" x2="420" y2="270" stroke="#1971c2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="8 6"/>
+  <circle cx="231" cy="143.5" r="3" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
+  <circle cx="260" cy="245.5" r="3" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
+  <circle cx="236.5" cy="122.5" r="3" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
+  <circle cx="351.5" cy="127" r="3" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
+  <circle cx="297.5" cy="93" r="3" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
+  <circle cx="352" cy="101" r="3" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
+  <circle cx="310.5" cy="183.5" r="3" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
+  <circle cx="203" cy="229.5" r="3" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
+  <circle cx="340.5" cy="178.5" r="3" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
+  <circle cx="191" cy="102.5" r="3" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
+  <circle cx="234.5" cy="188" r="3" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
+  <circle cx="321" cy="127" r="3" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
+  <circle cx="300" cy="169" r="3" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
+  <circle cx="205.5" cy="110" r="3" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
+  <circle cx="192" cy="124.5" r="3" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
+  <circle cx="219.5" cy="194" r="3" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
+  <circle cx="273" cy="171" r="3" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
+  <circle cx="263.5" cy="249.5" r="3" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
+  <path d="M434,182 L428,340 H452 L446,182 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="420" cy="170" rx="10" ry="100" fill="none" stroke="#1971c2" stroke-width="2" stroke-dasharray="8 6"/>
+  <path d="M420,166 Q412,118 418,70 L424,70 Q428,120 424,166 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M420,174 Q412,222 418,270 L424,270 Q428,220 424,174 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="424" y="158" width="52" height="24" rx="6" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="421" cy="170" r="9" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <line x1="12" y1="340" x2="588" y2="340" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="24" y1="170" x2="101" y2="170" stroke="#1971c2" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M116,170 L100,177 L100,163 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="53.5" y="125.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <path d="M150,288 V300 H420 V288" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <foreignObject x="220" y="309.5" width="130" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$s = vt$</div></foreignObject>
+  <g class="f" data-f="m"><foreignObject x="195" y="155.5" width="180" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$m = \rho A v t$</span></div></foreignObject></g>
+  <line x1="400" y1="170" x2="400" y2="74" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="372" y="107.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$r$</span></div></foreignObject>
+  <foreignObject x="484" y="93.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$A = \pi r^2$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Theory slide. Ask before the reveal: what is the volume of the cylinder?</p></aside></section>
+<section class="slide k-muisti haspen" id="tuuliteho"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Notes</span><h2>Power of a wind turbine</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c46"><div class="stack"><div class="math key">$$P = \tfrac12 \eta \rho A \qv{v}^3$$</div><dl class="sym long f"><div><dt>$\eta$</dt><dd>efficiency $P : P_\text{wind}$</dd></div><div><dt>$\rho$</dt><dd>density of air</dd></div><div><dt>$A$</dt><dd>swept area $\pi r^2$</dd></div><div><dt>$\qv{v}$</dt><dd>speed of the undisturbed wind</dd></div></dl><p class="f">When $\eta$ stays the same, the power is proportional to $A$ and <span class="nw">$\qv{v}^3$.</span></p><p class="f">The <b>model</b> fits approximately when the turbine is running and the power is clearly below the <b>rated power</b>.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 500" role="img" aria-label="The rotor of a wind turbine seen from the front: the circle swept by the blades, with radius r and area A = πr²." style="max-width:100%;font-size:34px">
+  <circle cx="300" cy="220" r="180" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <path d="M295,220 L289,480 H311 L305,220 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M300,220 L310,157 L300,40 L296,157 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M300,220 L240.5,243 L144,310 L247.5,255 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M300,220 L349.5,260 L456,310 L356.5,248 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="300" cy="220" r="10" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="300" y1="220" x2="480" y2="220" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="300" cy="220" r="6" fill="#1f2933"/>
+  <foreignObject x="385" y="169" width="30" height="50" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:42px">$r$</div></foreignObject>
+  <foreignObject x="128" y="136.5" width="160" height="43" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:36px">$A = \pi r^2$</div></foreignObject>
+  <line x1="40" y1="480" x2="560" y2="480" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+</svg></figure></div></div></div><aside class="notes"><p>Stress: $v$ is the speed of the undisturbed wind, not the speed at the rotor.</p></aside></section>
+<section class="slide k-tilanne" id="tehokayra"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tilanne" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>Situation</span><h2>A real turbine: the power curve</h2></header><div class="cols c46"><div class="stack"><p class="f">Below about <span class="nw">$3\text{–}4\,\text{m/s}$:</span> no electricity.</p><p class="f"><span class="nw">$5 \to 10\,\text{m/s}$:</span> the power becomes $8.9$ times as large (the efficiency improves slightly).</p><p class="f">From about $13\,\text{m/s}$ on, the <b>rated power</b> <span class="nw">$1650\,\text{kW}$:</span> the blades are turned.</p><p class="f">In a storm the turbine is stopped: power <span class="nw">$0$.</span></p><p class="f">Model: <span class="nw">$\eta = 0.45$,</span> <span class="nw">$\rho = 1.25\,\text{kg/m}^3$.</span> The comparison is approximate.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 670 480" role="img" aria-label="The power curve of the Vestas V82 wind turbine (black dots) and the model curve ½ηρAv³ (dashed line, η = 0.45). The dots level off at 1650 kilowatts from a wind of about 13 m/s." style="max-width:100%;font-size:30px">
+  <line x1="192" y1="410" x2="192" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="274" y1="410" x2="274" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="356" y1="410" x2="356" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="438" y1="410" x2="438" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="520" y1="410" x2="520" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="110" y1="332" x2="520" y2="332" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="110" y1="254.5" x2="520" y2="254.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="110" y1="176.5" x2="520" y2="176.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="110" y1="99" x2="520" y2="99" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="109" y1="410" x2="534" y2="410" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M546,410 L533,416 L533,404 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="110" y1="411" x2="110" y2="46" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M110,34 L116,47 L104,47 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="192" y1="410" x2="192" y2="417" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="180" y="416" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$4$</div></foreignObject>
+  <line x1="274" y1="410" x2="274" y2="417" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="262" y="416" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$8$</div></foreignObject>
+  <line x1="356" y1="410" x2="356" y2="417" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="336.5" y="416" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$12$</div></foreignObject>
+  <line x1="438" y1="410" x2="438" y2="417" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="418.5" y="416" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$16$</div></foreignObject>
+  <line x1="520" y1="410" x2="520" y2="417" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="500.5" y="416" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$20$</div></foreignObject>
+  <line x1="103" y1="332" x2="110" y2="332" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="43" y="314" width="55" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$400$</div></foreignObject>
+  <line x1="103" y1="254.5" x2="110" y2="254.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="43" y="236.5" width="55" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$800$</div></foreignObject>
+  <line x1="103" y1="176.5" x2="110" y2="176.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="28" y="158.5" width="70" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$1200$</div></foreignObject>
+  <line x1="103" y1="99" x2="110" y2="99" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="28" y="81" width="70" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$1600$</div></foreignObject>
+  <foreignObject x="76" y="412" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$0$</div></foreignObject>
+  <foreignObject x="552" y="392" width="106" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px">$v\ (\text{m/s})$</div></foreignObject>
+  <foreignObject x="100" y="0" width="91" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px">$P\ (\text{kW})$</div></foreignObject>
+  <polyline points="110,410 112,410 113.5,410 115.5,410 117.5,410 119,410 121,410 122.5,410 124.5,410 126.5,410 128,410 130,409.5 132,409.5 133.5,409.5 135.5,409.5 137.5,409.5 139,409 141,409 143,409 144.5,408.5 146.5,408.5 148,408 150,408 152,407.5 153.5,407 155.5,407 157.5,406.5 159,406 161,405.5 163,405 164.5,404.5 166.5,404 168.5,403.5 170,402.5 172,402 173.5,401.5 175.5,400.5 177.5,399.5 179,399 181,398 183,397 184.5,396 186.5,395 188.5,394 190,392.5 192,391.5 194,390.5 195.5,389 197.5,387.5 199,386 201,384.5 203,383 204.5,381.5 206.5,380 208.5,378 210,376.5 212,374.5 214,372.5 215.5,370.5 217.5,368.5 219.5,366 221,364 223,361.5 224.5,359.5 226.5,357 228.5,354.5 230,352 232,349 234,346.5 235.5,343.5 237.5,340.5 239.5,337.5 241,334.5 243,331 245,328 246.5,324.5 248.5,321 250,317.5 252,314 254,310 255.5,306.5 257.5,302.5 259.5,298.5 261,294 263,290 265,285.5 266.5,281 268.5,276.5 270.5,272 272,267 274,262.5 275.5,257.5 277.5,252.5 279.5,247 281,242 283,236.5 285,231 286.5,225 288.5,219.5 290.5,213.5 292,207.5 294,201.5 296,195 297.5,188.5 299.5,182 301,175.5 303,169 305,162 306.5,155 308.5,147.5 310.5,140.5 312,133 314,125.5 316,117.5 317.5,110 319.5,102 321.5,94 323,85.5 325,77 326.5,68.5 328.5,60" fill="none" stroke="#e8590c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 7"/>
+  <foreignObject x="202.5" y="50" width="110" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px;color:#e8590c"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{model}$</span></div></foreignObject>
+  <circle cx="171.5" cy="410" r="8" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="192" cy="404.5" r="8" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="212.5" cy="382" r="8" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="233" cy="350" r="8" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="253.5" cy="310.5" r="8" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="274" cy="262.5" r="8" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="294.5" cy="212.5" r="8" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="315" cy="160" r="8" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="335.5" cy="117.5" r="8" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="356" cy="91.5" r="8" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="376.5" cy="89" r="8" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="397" cy="89" r="8" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="417.5" cy="89" r="8" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="438" cy="89" r="8" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="458.5" cy="89" r="8" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="479" cy="89" r="8" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="499.5" cy="89" r="8" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="520" cy="89" r="8" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="343" y="114" width="190" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{power curve}$</span></div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Theory slide. Vestas V82, rotor diameter <span class="nw">$82\,\text{m}$.</span> Ask: where does the model stop being valid?</p></aside></section>
+<section class="slide k-esim" id="esim1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-esim" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Example</span><h2>Power of a large wind turbine</h2></header><div class="cols c46"><div class="stack"><p>The rotor of a wind turbine has a diameter of <span class="nw">$120\,\text{m}$.</span> The wind speed is $9.0\,\text{m/s}$ and the density of air is <span class="nw">$1.25\,\text{kg/m}^3$.</span></p><p>The turbine converts into electricity $45\,\%$ of the power of the undisturbed wind through the swept area.</p><p>What is the electric power of the turbine?</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 540" role="img" aria-label="A wind turbine with a rotor diameter of 120 m in a wind of speed 9.0 m/s." style="max-width:100%;font-size:34px">
+  <circle cx="390" cy="190" r="160" fill="none" stroke="#6b7480" stroke-width="2.5"/>
+  <path d="M385,190 L379,420 H401 L395,190 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M390,190 L400,134 L390,30 L386,134 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M390,190 L336.5,209.5 L251.5,270 L343.5,221.5 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M390,190 L433.5,226.5 L528.5,270 L440.5,214.5 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="390" cy="190" r="10" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="30" y1="420" x2="580" y2="420" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="230" y1="460" x2="550" y2="460" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="230" y1="446" x2="230" y2="474" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="230" y1="190" x2="230" y2="446" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="7 6"/>
+  <line x1="550" y1="446" x2="550" y2="474" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="550" y1="190" x2="550" y2="446" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="7 6"/>
+  <foreignObject x="275" y="484.5" width="230" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$d = 120\,\text{m}$</div></foreignObject>
+  <line x1="20" y1="140" x2="153" y2="140" stroke="#1971c2" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M180,140 L152,152.5 L152,127.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="10" y="74.5" width="180" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#1971c2">$9.0\,\text{m/s}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Give 4 min to work alone: knowns, principle, formula, substitution.</p></aside></section>
+<section class="slide k-ratk haspen" id="ratk1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ratk" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Solution</span><h2>Solution: power of a wind turbine</h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="cols c64"><div class="stack"><p><span class="nw">$r = 60\,\text{m}$,</span> <span class="nw">$\eta = 0.45$.</span> Model: the rated power has not been reached.</p><div class="math key f">$$P = \tfrac12 \eta\rho A \qv{v}^3, \quad A = \pi r^2$$</div><div class="math f">$$A = \pi \cdot (60\,\text{m})^2 \approx 1.131 \cdot 10^4\,\text{m}^2$$</div><div class="math f" data-f="s">$$P = 0.5 \cdot 0.45 \cdot 1.25\,\tfrac{\text{kg}}{\text{m}^3} \cdot 1.131 \cdot 10^4\,\text{m}^2 \cdot (9.0\,\tfrac{\text{m}}{\text{s}})^3$$</div><div class="math f" data-f="s">$$P \approx 2.32\,\text{MW}$$</div><div class="ans f"><span class="ans-l">Answer</span> <span class="ul2">$P \approx 2.3\,\text{MW}$</span></div></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 540" role="img" aria-label="A wind turbine with a rotor diameter of 120 m in a wind of speed 9.0 m/s." style="max-width:100%;font-size:34px">
+  <circle cx="390" cy="190" r="160" fill="none" stroke="#6b7480" stroke-width="2.5"/>
+  <path d="M385,190 L379,420 H401 L395,190 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M390,190 L400,134 L390,30 L386,134 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M390,190 L336.5,209.5 L251.5,270 L343.5,221.5 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M390,190 L433.5,226.5 L528.5,270 L440.5,214.5 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="390" cy="190" r="10" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="30" y1="420" x2="580" y2="420" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="230" y1="460" x2="550" y2="460" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="230" y1="446" x2="230" y2="474" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="230" y1="190" x2="230" y2="446" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="7 6"/>
+  <line x1="550" y1="446" x2="550" y2="474" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="550" y1="190" x2="550" y2="446" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="7 6"/>
+  <foreignObject x="275" y="484.5" width="230" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$d = 120\,\text{m}$</div></foreignObject>
+  <line x1="20" y1="140" x2="153" y2="140" stroke="#1971c2" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M180,140 L152,152.5 L152,127.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="10" y="74.5" width="180" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;color:#1971c2">$9.0\,\text{m/s}$</div></foreignObject>
+</svg></figure></div></div></div><aside class="notes"><p>Reasonableness: the power of the undisturbed wind is <span class="nw">$5.2\,\text{MW}$,</span> and less than half of it becomes electricity. Two significant figures, because $v$ and $\eta$ are given to two.</p></aside></section>
+<section class="slide k-ennusta" id="energia"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think about it</span><h2>Does a power plant produce energy?</h2></header><div class="cols c46"><div class="stack"><p>People say that a power plant “produces” electricity. Where does the energy come from?</p><p class="f">A power plant <b>converts</b> energy: a hydropower plant the $E_\text{p}$ of water, a wind turbine the $E_\text{k}$ of the wind.</p><p class="f"><b>Power</b> is not the same thing as <b>energy</b>: <span class="nw">$E = Pt$.</span></p><div class="math f">$$2.0\,\text{MW} \cdot 5.0\,\text{h} = 10\,\text{MWh}$$</div></div><div class="stack side"><figure class="fig photo"><img src="../pics/fy4/fy4-15-hero.webp" alt="A hydropower plant in a river valley, wind turbines and a power line."></figure></div></div></div><aside class="notes"><p>Ask: where in the picture is the energy before the power plant, and where does it go?</p></aside></section>
+<section class="slide k-ennusta" id="kertaus"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg>Think about it</span><h2>Review: what is doubled?</h2></header><div class="cols c46"><div class="stack"><p>By what factor does the power grow when the other quantities and $\eta$ stay the same?</p><p class="f">Hydropower plant, <span class="nw">$h \to 2h$:</span> the power <b>doubles</b> ($P \propto h$).</p><p class="f">Wind turbine, <span class="nw">$\qv{v} \to 2\qv{v}$:</span> the power becomes <b>eight times</b> as large ($P \propto \qv{v}^3$), below the rated power.</p><p class="f">Wind turbine, <span class="nw">$d \to 2d$:</span> the power becomes <b>four times</b> as large ($P \propto A \propto d^2$), below the rated power.</p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 600 540" role="img" aria-label="Three changes to scale: the head doubled, the wind speed doubled and the rotor diameter doubled." style="max-width:100%;font-size:36px">
+  <foreignObject x="20" y="66" width="180" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px">$h \to 2h$</div></foreignObject>
+  <foreignObject x="20" y="246" width="180" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px">$v \to 2v$</div></foreignObject>
+  <foreignObject x="20" y="426" width="180" height="48" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:40px">$d \to 2d$</div></foreignObject>
+  <rect x="270" y="90" width="60" height="60" fill="#a9d1f0" stroke="#1f2933" stroke-width="3"/>
+  <rect x="420" y="30" width="60" height="120" fill="#a9d1f0" stroke="#1f2933" stroke-width="3"/>
+  <line x1="260" y1="245" x2="323" y2="245" stroke="#1971c2" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M350,245 L322,257.5 L322,232.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="260" y1="300" x2="413" y2="300" stroke="#1971c2" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M440,300 L412,312.5 L412,287.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="290" cy="450" r="40" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <line x1="250" y1="450" x2="330" y2="450" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="290" cy="450" r="6" fill="#1f2933"/>
+  <circle cx="450" cy="450" r="80" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <line x1="370" y1="450" x2="530" y2="450" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="450" cy="450" r="6" fill="#1f2933"/>
+  <line x1="20" y1="180" x2="580" y2="180" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="20" y1="350" x2="580" y2="350" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt"/>
+</svg></figure></div></div></div><aside class="notes"><p>Finally: tell a partner why $v$ is raised to the third power.</p></aside></section>
+</main></div></div>
+<noscript><p>The simulations and formulas need JavaScript.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+</body></html>
