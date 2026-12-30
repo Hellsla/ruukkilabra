@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="en" data-kalvot="notes window" data-kv-index="index.html" data-kv-lesson="../en/fy14-global-fusion-explorer.html"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | Global Fusion Explorer (lesson slides)</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+<script>if(/^https?:$/.test(location.protocol)&&/\.html$/.test(location.pathname)){try{history.replaceState(null,"",location.pathname.replace(/index\.html$/,"").replace(/\.html$/,"")+location.search+location.hash)}catch(e){}}</script></head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+<section class="slide dark k-title sb" id="title"><div class="title-grid"><div><p class="eyebrow"><span class="en">FY14 · Road to Fusion</span></p><h1><span class="en">Global Fusion Explorer</span><span class="fi" lang="fi">Maailman fuusiokartta</span></h1><ul class="keys"><li><span class="en"><b><b class="key-term">Facilities</b></b> on a map</span><span class="fi" lang="fi"><b>Laitteet</b> kartalla</span></li><li><span class="en">From secrecy to <b><b class="key-term">collaboration</b></b></span><span class="fi" lang="fi">Salaisuudesta <b>yhteistyöhön</b></span></li><li><span class="en">Read the data critically</span><span class="fi" lang="fi">Lue tietoja kriittisesti</span></li></ul><p class="penline"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down / Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg><span>= <span class="en">write it down</span><span class="fi" lang="fi">kirjoita vihkoon</span></span></p></div><figure class="fig"><svg style="--ar:2.0000" class="sfig" viewBox="0 0 1200 600" role="img" aria-label="Illustration: the Earth seen from space against a dark, starry sky. Small glowing yellow points mark places on the continents, and thin bright arcs rise above the globe to join many of the points into a web, like flight routes on an airline map. Around the Earth a faint ring of light suggests a fusion plasma." class="fig-hero" style="max-width:100%;font-size:24px"><svg x="0" y="0" width="1200" height="600" viewBox="0 0 1200 600">
+  <defs><radialGradient id="gfe-ocean-k1" cx="0.35" cy="0.35" r="0.8"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></radialGradient><clipPath id="gfe-clip-k1"><circle cx="600" cy="330" r="240"/></clipPath></defs>
+  <rect x="0" y="0" width="1200" height="600" fill="#1f2933"/>
+  <circle cx="67.5" cy="505" r="1.98799" fill="#ffffff"/>
+  <circle cx="187" cy="322" r="2.14204" fill="#ffffff"/>
+  <circle cx="134" cy="264" r="2.04599" fill="#ffffff"/>
+  <circle cx="972.5" cy="304.5" r="2.59818" fill="#ffffff"/>
+  <circle cx="238.5" cy="285" r="2.37104" fill="#ffffff"/>
+  <circle cx="225.5" cy="416.5" r="1.42013" fill="#ffffff"/>
+  <circle cx="816.5" cy="514" r="1.12816" fill="#ffffff"/>
+  <circle cx="1118" cy="373.5" r="1.90319" fill="#ffffff"/>
+  <circle cx="806" cy="25.5" r="2.48986" fill="#ffffff"/>
+  <circle cx="1170.5" cy="22" r="2.35893" fill="#ffffff"/>
+  <circle cx="1046" cy="438.5" r="1.28271" fill="#ffffff"/>
+  <circle cx="633.5" cy="168.5" r="1.84923" fill="#ffffff"/>
+  <circle cx="1105.5" cy="210" r="1.43977" fill="#ffffff"/>
+  <circle cx="630.5" cy="180.5" r="2.1425" fill="#ffffff"/>
+  <circle cx="383.5" cy="598.5" r="1.66809" fill="#ffffff"/>
+  <circle cx="822" cy="157" r="1.47143" fill="#ffffff"/>
+  <circle cx="647.5" cy="318.5" r="1.65812" fill="#ffffff"/>
+  <circle cx="560" cy="359" r="2.43201" fill="#ffffff"/>
+  <circle cx="47" cy="101.5" r="2.58983" fill="#ffffff"/>
+  <circle cx="1080" cy="547.5" r="1.77716" fill="#ffffff"/>
+  <circle cx="1126.5" cy="350" r="2.38642" fill="#ffffff"/>
+  <circle cx="742" cy="66" r="2.16655" fill="#ffffff"/>
+  <circle cx="933.5" cy="89" r="1.07208" fill="#ffffff"/>
+  <circle cx="746.5" cy="528.5" r="1.72868" fill="#ffffff"/>
+  <circle cx="927" cy="273.5" r="1.39826" fill="#ffffff"/>
+  <circle cx="984" cy="56.5" r="2.45777" fill="#ffffff"/>
+  <circle cx="381" cy="85.5" r="1.36642" fill="#ffffff"/>
+  <circle cx="209" cy="567" r="1.22555" fill="#ffffff"/>
+  <circle cx="1132" cy="393.5" r="2.36878" fill="#ffffff"/>
+  <circle cx="1189" cy="558.5" r="1.63937" fill="#ffffff"/>
+  <circle cx="782" cy="416.5" r="2.32138" fill="#ffffff"/>
+  <circle cx="1119" cy="553" r="1.24454" fill="#ffffff"/>
+  <circle cx="704.5" cy="108" r="1.29287" fill="#ffffff"/>
+  <circle cx="809" cy="522.5" r="2.38228" fill="#ffffff"/>
+  <circle cx="769" cy="546" r="1.91026" fill="#ffffff"/>
+  <circle cx="277.5" cy="186" r="2.29025" fill="#ffffff"/>
+  <circle cx="933.5" cy="464" r="1.90999" fill="#ffffff"/>
+  <circle cx="1045" cy="258" r="2.3768" fill="#ffffff"/>
+  <circle cx="1133" cy="210" r="1.57841" fill="#ffffff"/>
+  <circle cx="318.5" cy="54.5" r="1.87647" fill="#ffffff"/>
+  <circle cx="63.5" cy="125" r="1.68473" fill="#ffffff"/>
+  <circle cx="1033" cy="79" r="2.35796" fill="#ffffff"/>
+  <circle cx="550" cy="348" r="2.12188" fill="#ffffff"/>
+  <circle cx="110.5" cy="165" r="2.34158" fill="#ffffff"/>
+  <circle cx="268.5" cy="450.5" r="2.24686" fill="#ffffff"/>
+  <circle cx="1062" cy="312" r="2.38072" fill="#ffffff"/>
+  <circle cx="902" cy="82.5" r="1.08375" fill="#ffffff"/>
+  <circle cx="83" cy="34.5" r="1.87482" fill="#ffffff"/>
+  <circle cx="529" cy="536.5" r="2.35132" fill="#ffffff"/>
+  <circle cx="1024" cy="207.5" r="1.43538" fill="#ffffff"/>
+  <circle cx="996.5" cy="327.5" r="1.05211" fill="#ffffff"/>
+  <circle cx="428.5" cy="292.5" r="1.26588" fill="#ffffff"/>
+  <circle cx="894.5" cy="226.5" r="1.05571" fill="#ffffff"/>
+  <circle cx="499.5" cy="206.5" r="1.29294" fill="#ffffff"/>
+  <circle cx="476" cy="221.5" r="1.63826" fill="#ffffff"/>
+  <circle cx="546" cy="502" r="1.14065" fill="#ffffff"/>
+  <circle cx="360" cy="481.5" r="1.72271" fill="#ffffff"/>
+  <circle cx="747.5" cy="582" r="1.75368" fill="#ffffff"/>
+  <circle cx="806.5" cy="264.5" r="1.58355" fill="#ffffff"/>
+  <circle cx="44.5" cy="400.5" r="1.32571" fill="#ffffff"/>
+  <circle cx="296.5" cy="576.5" r="2.04034" fill="#ffffff"/>
+  <circle cx="239" cy="506" r="1.3272" fill="#ffffff"/>
+  <circle cx="5.5" cy="417" r="1.61965" fill="#ffffff"/>
+  <circle cx="223" cy="220" r="2.38962" fill="#ffffff"/>
+  <circle cx="831" cy="27.5" r="2.05846" fill="#ffffff"/>
+  <circle cx="1052" cy="508" r="1.70297" fill="#ffffff"/>
+  <circle cx="828.5" cy="333" r="2.45481" fill="#ffffff"/>
+  <circle cx="1185.5" cy="131.5" r="1.23121" fill="#ffffff"/>
+  <circle cx="1139" cy="410.5" r="2.02484" fill="#ffffff"/>
+  <circle cx="573.5" cy="157.5" r="1.38892" fill="#ffffff"/>
+  <circle cx="752.5" cy="592" r="2.08505" fill="#ffffff"/>
+  <circle cx="1068" cy="469" r="1.42588" fill="#ffffff"/>
+  <circle cx="6.5" cy="539.5" r="1.0317" fill="#ffffff"/>
+  <circle cx="197.5" cy="397.5" r="1.39014" fill="#ffffff"/>
+  <circle cx="458.5" cy="249" r="2.02288" fill="#ffffff"/>
+  <circle cx="627.5" cy="83.5" r="1.13414" fill="#ffffff"/>
+  <circle cx="267.5" cy="4" r="2.19897" fill="#ffffff"/>
+  <circle cx="1110.5" cy="122.5" r="1.85855" fill="#ffffff"/>
+  <circle cx="973.5" cy="173.5" r="1.97425" fill="#ffffff"/>
+  <circle cx="1170" cy="470.5" r="2.15567" fill="#ffffff"/>
+  <circle cx="1004.5" cy="374" r="2.37011" fill="#ffffff"/>
+  <circle cx="267.5" cy="535" r="2.55557" fill="#ffffff"/>
+  <circle cx="284.5" cy="269.5" r="1.42345" fill="#ffffff"/>
+  <circle cx="739.5" cy="34.5" r="1.92314" fill="#ffffff"/>
+  <circle cx="287" cy="139" r="1.39416" fill="#ffffff"/>
+  <circle cx="1134.5" cy="523" r="1.57953" fill="#ffffff"/>
+  <circle cx="75.5" cy="457" r="2.05264" fill="#ffffff"/>
+  <circle cx="585.5" cy="142.5" r="2.5483" fill="#ffffff"/>
+  <circle cx="1038.5" cy="430" r="1.66823" fill="#ffffff"/>
+  <circle cx="185" cy="184.5" r="1.67186" fill="#ffffff"/>
+  <ellipse cx="600" cy="330" rx="372.0" ry="100.8" fill="none" stroke="#b197fc" stroke-width="6" stroke-opacity="0.35" transform="rotate(-12 600 330)"/>
+  <circle cx="600" cy="330" r="257" fill="#a5d8ff" fill-opacity="0.35"/>
+  <circle cx="600" cy="330" r="240" fill="url(#gfe-ocean-k1)"/>
+  <g clip-path="url(#gfe-clip-k1)">
+  <path d="M432,186 Q528,114 612,181 Q648,258 576,306 Q588,402 528,474 Q480,378 456,318 Q384,258 432,186 Z" fill="#e9c98a" stroke-linejoin="round"/>
+  <path d="M672,354 Q768,318 804,402 Q768,498 696,474 Q648,426 672,354 Z" fill="#e9c98a" stroke-linejoin="round"/>
+  <path d="M504,138 q84,-19 168,0" fill="none" stroke="#ffffff" stroke-width="16.8" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
+  <path d="M696,234 q72,-19 144,0" fill="none" stroke="#ffffff" stroke-width="16.8" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
+  <path d="M408,402 q60,-19 120,0" fill="none" stroke="#ffffff" stroke-width="16.8" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
+  <path d="M624,522 q96,-19 192,0" fill="none" stroke="#ffffff" stroke-width="16.8" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
+  <path d="M744,498 q48,-19 96,0" fill="none" stroke="#ffffff" stroke-width="16.8" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
+  </g>
+  <path d="M451,205 Q583,83 715,390" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M492,246 Q620.5,126 749,366" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M528,186 Q648,72 768,426" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M557,229 Q632.5,146.5 708,450" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M504,306 Q609.5,202 715,390" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M468,354 Q608.5,225.5 749,366" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M451,205 Q504,138 557,229" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M492,246 Q516,199 540,402" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M581,198 Q674.5,102.5 768,426" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M432,282 Q480,122.5 528,186" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M612,215 Q660,151 708,450" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M540,402 Q644.5,263 749,366" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M557,229 Q584.5,165.5 612,215" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M468,354 Q450,239.5 432,282" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <circle cx="451" cy="205" r="13" fill="#ffc078"/>
+  <circle cx="451" cy="205" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="492" cy="246" r="13" fill="#ffc078"/>
+  <circle cx="492" cy="246" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="528" cy="186" r="13" fill="#ffc078"/>
+  <circle cx="528" cy="186" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="557" cy="229" r="13" fill="#ffc078"/>
+  <circle cx="557" cy="229" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="504" cy="306" r="13" fill="#ffc078"/>
+  <circle cx="504" cy="306" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="468" cy="354" r="13" fill="#ffc078"/>
+  <circle cx="468" cy="354" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="540" cy="402" r="13" fill="#ffc078"/>
+  <circle cx="540" cy="402" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="581" cy="198" r="13" fill="#ffc078"/>
+  <circle cx="581" cy="198" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="715" cy="390" r="13" fill="#ffc078"/>
+  <circle cx="715" cy="390" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="749" cy="366" r="13" fill="#ffc078"/>
+  <circle cx="749" cy="366" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="768" cy="426" r="13" fill="#ffc078"/>
+  <circle cx="768" cy="426" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="708" cy="450" r="13" fill="#ffc078"/>
+  <circle cx="708" cy="450" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="432" cy="282" r="13" fill="#ffc078"/>
+  <circle cx="432" cy="282" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="612" cy="215" r="13" fill="#ffc078"/>
+  <circle cx="612" cy="215" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <ellipse cx="600" cy="330" rx="372.0" ry="100.8" fill="none" stroke="#b197fc" stroke-width="6" stroke-opacity="0.6" stroke-dasharray="576 2400" stroke-dashoffset="-48" transform="rotate(-12 600 330)"/>
+</svg></svg></figure></div><div class="vbar"><span class="vt"><span class="ve key-term">facility</span> <span class="vf" lang="fi">tutkimuslaite</span></span><span class="vt"><span class="ve key-term">collaboration</span> <span class="vf" lang="fi">yhteistyö</span></span></div></section>
+<section class="slide k-ilmio lay lay-hero sb" id="why"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ilmio" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 20Q20 3 37 20Q20 37 3 20Z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><circle cx="20" cy="20" r="6" fill="currentColor"/></svg><span class="en">Phenomenon</span><span class="fi" lang="fi">Ilmiö</span></span><h2><span class="en">A map of politics</span><span class="fi" lang="fi">Politiikan kartta</span></h2></header><div class="stack one"><figure class="fig"><svg class="sfig" viewBox="0 0 1200 600" role="img" aria-label="Illustration: the Earth seen from space against a dark, starry sky. Small glowing yellow points mark places on the continents, and thin bright arcs rise above the globe to join many of the points into a web, like flight routes on an airline map. Around the Earth a faint ring of light suggests a fusion plasma." class="fig-hero" style="max-width:100%;font-size:24px"><svg x="0" y="0" width="1200" height="600" viewBox="0 0 1200 600">
+  <defs><radialGradient id="gfe-ocean-k2" cx="0.35" cy="0.35" r="0.8"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></radialGradient><clipPath id="gfe-clip-k2"><circle cx="600" cy="330" r="240"/></clipPath></defs>
+  <rect x="0" y="0" width="1200" height="600" fill="#1f2933"/>
+  <circle cx="67.5" cy="505" r="1.98799" fill="#ffffff"/>
+  <circle cx="187" cy="322" r="2.14204" fill="#ffffff"/>
+  <circle cx="134" cy="264" r="2.04599" fill="#ffffff"/>
+  <circle cx="972.5" cy="304.5" r="2.59818" fill="#ffffff"/>
+  <circle cx="238.5" cy="285" r="2.37104" fill="#ffffff"/>
+  <circle cx="225.5" cy="416.5" r="1.42013" fill="#ffffff"/>
+  <circle cx="816.5" cy="514" r="1.12816" fill="#ffffff"/>
+  <circle cx="1118" cy="373.5" r="1.90319" fill="#ffffff"/>
+  <circle cx="806" cy="25.5" r="2.48986" fill="#ffffff"/>
+  <circle cx="1170.5" cy="22" r="2.35893" fill="#ffffff"/>
+  <circle cx="1046" cy="438.5" r="1.28271" fill="#ffffff"/>
+  <circle cx="633.5" cy="168.5" r="1.84923" fill="#ffffff"/>
+  <circle cx="1105.5" cy="210" r="1.43977" fill="#ffffff"/>
+  <circle cx="630.5" cy="180.5" r="2.1425" fill="#ffffff"/>
+  <circle cx="383.5" cy="598.5" r="1.66809" fill="#ffffff"/>
+  <circle cx="822" cy="157" r="1.47143" fill="#ffffff"/>
+  <circle cx="647.5" cy="318.5" r="1.65812" fill="#ffffff"/>
+  <circle cx="560" cy="359" r="2.43201" fill="#ffffff"/>
+  <circle cx="47" cy="101.5" r="2.58983" fill="#ffffff"/>
+  <circle cx="1080" cy="547.5" r="1.77716" fill="#ffffff"/>
+  <circle cx="1126.5" cy="350" r="2.38642" fill="#ffffff"/>
+  <circle cx="742" cy="66" r="2.16655" fill="#ffffff"/>
+  <circle cx="933.5" cy="89" r="1.07208" fill="#ffffff"/>
+  <circle cx="746.5" cy="528.5" r="1.72868" fill="#ffffff"/>
+  <circle cx="927" cy="273.5" r="1.39826" fill="#ffffff"/>
+  <circle cx="984" cy="56.5" r="2.45777" fill="#ffffff"/>
+  <circle cx="381" cy="85.5" r="1.36642" fill="#ffffff"/>
+  <circle cx="209" cy="567" r="1.22555" fill="#ffffff"/>
+  <circle cx="1132" cy="393.5" r="2.36878" fill="#ffffff"/>
+  <circle cx="1189" cy="558.5" r="1.63937" fill="#ffffff"/>
+  <circle cx="782" cy="416.5" r="2.32138" fill="#ffffff"/>
+  <circle cx="1119" cy="553" r="1.24454" fill="#ffffff"/>
+  <circle cx="704.5" cy="108" r="1.29287" fill="#ffffff"/>
+  <circle cx="809" cy="522.5" r="2.38228" fill="#ffffff"/>
+  <circle cx="769" cy="546" r="1.91026" fill="#ffffff"/>
+  <circle cx="277.5" cy="186" r="2.29025" fill="#ffffff"/>
+  <circle cx="933.5" cy="464" r="1.90999" fill="#ffffff"/>
+  <circle cx="1045" cy="258" r="2.3768" fill="#ffffff"/>
+  <circle cx="1133" cy="210" r="1.57841" fill="#ffffff"/>
+  <circle cx="318.5" cy="54.5" r="1.87647" fill="#ffffff"/>
+  <circle cx="63.5" cy="125" r="1.68473" fill="#ffffff"/>
+  <circle cx="1033" cy="79" r="2.35796" fill="#ffffff"/>
+  <circle cx="550" cy="348" r="2.12188" fill="#ffffff"/>
+  <circle cx="110.5" cy="165" r="2.34158" fill="#ffffff"/>
+  <circle cx="268.5" cy="450.5" r="2.24686" fill="#ffffff"/>
+  <circle cx="1062" cy="312" r="2.38072" fill="#ffffff"/>
+  <circle cx="902" cy="82.5" r="1.08375" fill="#ffffff"/>
+  <circle cx="83" cy="34.5" r="1.87482" fill="#ffffff"/>
+  <circle cx="529" cy="536.5" r="2.35132" fill="#ffffff"/>
+  <circle cx="1024" cy="207.5" r="1.43538" fill="#ffffff"/>
+  <circle cx="996.5" cy="327.5" r="1.05211" fill="#ffffff"/>
+  <circle cx="428.5" cy="292.5" r="1.26588" fill="#ffffff"/>
+  <circle cx="894.5" cy="226.5" r="1.05571" fill="#ffffff"/>
+  <circle cx="499.5" cy="206.5" r="1.29294" fill="#ffffff"/>
+  <circle cx="476" cy="221.5" r="1.63826" fill="#ffffff"/>
+  <circle cx="546" cy="502" r="1.14065" fill="#ffffff"/>
+  <circle cx="360" cy="481.5" r="1.72271" fill="#ffffff"/>
+  <circle cx="747.5" cy="582" r="1.75368" fill="#ffffff"/>
+  <circle cx="806.5" cy="264.5" r="1.58355" fill="#ffffff"/>
+  <circle cx="44.5" cy="400.5" r="1.32571" fill="#ffffff"/>
+  <circle cx="296.5" cy="576.5" r="2.04034" fill="#ffffff"/>
+  <circle cx="239" cy="506" r="1.3272" fill="#ffffff"/>
+  <circle cx="5.5" cy="417" r="1.61965" fill="#ffffff"/>
+  <circle cx="223" cy="220" r="2.38962" fill="#ffffff"/>
+  <circle cx="831" cy="27.5" r="2.05846" fill="#ffffff"/>
+  <circle cx="1052" cy="508" r="1.70297" fill="#ffffff"/>
+  <circle cx="828.5" cy="333" r="2.45481" fill="#ffffff"/>
+  <circle cx="1185.5" cy="131.5" r="1.23121" fill="#ffffff"/>
+  <circle cx="1139" cy="410.5" r="2.02484" fill="#ffffff"/>
+  <circle cx="573.5" cy="157.5" r="1.38892" fill="#ffffff"/>
+  <circle cx="752.5" cy="592" r="2.08505" fill="#ffffff"/>
+  <circle cx="1068" cy="469" r="1.42588" fill="#ffffff"/>
+  <circle cx="6.5" cy="539.5" r="1.0317" fill="#ffffff"/>
+  <circle cx="197.5" cy="397.5" r="1.39014" fill="#ffffff"/>
+  <circle cx="458.5" cy="249" r="2.02288" fill="#ffffff"/>
+  <circle cx="627.5" cy="83.5" r="1.13414" fill="#ffffff"/>
+  <circle cx="267.5" cy="4" r="2.19897" fill="#ffffff"/>
+  <circle cx="1110.5" cy="122.5" r="1.85855" fill="#ffffff"/>
+  <circle cx="973.5" cy="173.5" r="1.97425" fill="#ffffff"/>
+  <circle cx="1170" cy="470.5" r="2.15567" fill="#ffffff"/>
+  <circle cx="1004.5" cy="374" r="2.37011" fill="#ffffff"/>
+  <circle cx="267.5" cy="535" r="2.55557" fill="#ffffff"/>
+  <circle cx="284.5" cy="269.5" r="1.42345" fill="#ffffff"/>
+  <circle cx="739.5" cy="34.5" r="1.92314" fill="#ffffff"/>
+  <circle cx="287" cy="139" r="1.39416" fill="#ffffff"/>
+  <circle cx="1134.5" cy="523" r="1.57953" fill="#ffffff"/>
+  <circle cx="75.5" cy="457" r="2.05264" fill="#ffffff"/>
+  <circle cx="585.5" cy="142.5" r="2.5483" fill="#ffffff"/>
+  <circle cx="1038.5" cy="430" r="1.66823" fill="#ffffff"/>
+  <circle cx="185" cy="184.5" r="1.67186" fill="#ffffff"/>
+  <ellipse cx="600" cy="330" rx="372.0" ry="100.8" fill="none" stroke="#b197fc" stroke-width="6" stroke-opacity="0.35" transform="rotate(-12 600 330)"/>
+  <circle cx="600" cy="330" r="257" fill="#a5d8ff" fill-opacity="0.35"/>
+  <circle cx="600" cy="330" r="240" fill="url(#gfe-ocean-k2)"/>
+  <g clip-path="url(#gfe-clip-k2)">
+  <path d="M432,186 Q528,114 612,181 Q648,258 576,306 Q588,402 528,474 Q480,378 456,318 Q384,258 432,186 Z" fill="#e9c98a" stroke-linejoin="round"/>
+  <path d="M672,354 Q768,318 804,402 Q768,498 696,474 Q648,426 672,354 Z" fill="#e9c98a" stroke-linejoin="round"/>
+  <path d="M504,138 q84,-19 168,0" fill="none" stroke="#ffffff" stroke-width="16.8" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
+  <path d="M696,234 q72,-19 144,0" fill="none" stroke="#ffffff" stroke-width="16.8" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
+  <path d="M408,402 q60,-19 120,0" fill="none" stroke="#ffffff" stroke-width="16.8" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
+  <path d="M624,522 q96,-19 192,0" fill="none" stroke="#ffffff" stroke-width="16.8" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
+  <path d="M744,498 q48,-19 96,0" fill="none" stroke="#ffffff" stroke-width="16.8" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
+  </g>
+  <path d="M451,205 Q583,83 715,390" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M492,246 Q620.5,126 749,366" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M528,186 Q648,72 768,426" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M557,229 Q632.5,146.5 708,450" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M504,306 Q609.5,202 715,390" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M468,354 Q608.5,225.5 749,366" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M451,205 Q504,138 557,229" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M492,246 Q516,199 540,402" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M581,198 Q674.5,102.5 768,426" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M432,282 Q480,122.5 528,186" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M612,215 Q660,151 708,450" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M540,402 Q644.5,263 749,366" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M557,229 Q584.5,165.5 612,215" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M468,354 Q450,239.5 432,282" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <circle cx="451" cy="205" r="13" fill="#ffc078"/>
+  <circle cx="451" cy="205" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="492" cy="246" r="13" fill="#ffc078"/>
+  <circle cx="492" cy="246" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="528" cy="186" r="13" fill="#ffc078"/>
+  <circle cx="528" cy="186" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="557" cy="229" r="13" fill="#ffc078"/>
+  <circle cx="557" cy="229" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="504" cy="306" r="13" fill="#ffc078"/>
+  <circle cx="504" cy="306" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="468" cy="354" r="13" fill="#ffc078"/>
+  <circle cx="468" cy="354" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="540" cy="402" r="13" fill="#ffc078"/>
+  <circle cx="540" cy="402" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="581" cy="198" r="13" fill="#ffc078"/>
+  <circle cx="581" cy="198" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="715" cy="390" r="13" fill="#ffc078"/>
+  <circle cx="715" cy="390" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="749" cy="366" r="13" fill="#ffc078"/>
+  <circle cx="749" cy="366" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="768" cy="426" r="13" fill="#ffc078"/>
+  <circle cx="768" cy="426" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="708" cy="450" r="13" fill="#ffc078"/>
+  <circle cx="708" cy="450" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="432" cy="282" r="13" fill="#ffc078"/>
+  <circle cx="432" cy="282" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="612" cy="215" r="13" fill="#ffc078"/>
+  <circle cx="612" cy="215" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <ellipse cx="600" cy="330" rx="372.0" ry="100.8" fill="none" stroke="#b197fc" stroke-width="6" stroke-opacity="0.6" stroke-dasharray="576 2400" stroke-dashoffset="-48" transform="rotate(-12 600 330)"/>
+</svg></svg></figure><p><span class="en"><b>Why does a map of fusion machines tell a story about politics as well as about physics?</b></span><span class="fi" lang="fi"><b>Miksi fuusiokoneiden kartta kertoo fysiikan lisäksi myös politiikasta?</b></span></p></div></div><div class="vbar"><span class="vt"><span class="ve key-term">facility</span> <span class="vf" lang="fi">tutkimuslaite</span></span></div><aside class="notes"><p><span class="en">In 1955 a fusion physicist in Princeton could not tell a colleague in Moscow what she was working on. Today physicists from many countries build one machine together.</span><span class="fi" lang="fi">Vuonna 1955 Princetonin fuusiofyysikko ei voinut kertoa moskovalaiselle kollegalle työstään. Nykyään monen maan fyysikot rakentavat yhtä konetta yhdessä.</span></p></aside></section>
+<section class="slide k-muisti k-teoria lay lay-side sb" id="read"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><span class="en">Theory</span><span class="fi" lang="fi">Teoria</span></span><h2><span class="en">Reading the explorer</span><span class="fi" lang="fi">Kartan lukeminen</span></h2></header><div class="cols c55"><div class="stack"><p><span class="en">$63$ fusion <b><b class="key-term">facilities</b></b>; each marker is a site. Filters: country, type, status and year.</span><span class="fi" lang="fi">$63$ fuusio<b>laitetta</b>; jokainen merkki on paikka. Suodattimet: maa, tyyppi, tila ja vuosi.</span></p><p class="f" data-f="g1"><span class="en">It is a <b>selection</b>, and <i>country</i> means today's country.</span><span class="fi" lang="fi">Se on <b>valikoima</b>, ja <i>maa</i> tarkoittaa nykyistä maata.</span></p><p class="f" data-f="g2"><span class="en">Unknown end years, company reports and planned dates need care.</span><span class="fi" lang="fi">Tuntemattomat loppuvuodet, yritysten ilmoitukset ja suunnitellut vuodet vaativat varovaisuutta.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 800 500" role="img" aria-label="A facility panel of the explorer: Model A, 1953 to question mark, type, status and sources." style="max-width:100%;font-size:24px">
+  <rect x="40" y="20" width="720" height="460" rx="24" fill="#f8f9fa" stroke="#1f2933" stroke-width="5"/>
+  <foreignObject x="70.0" y="45.0" width="660" height="90"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:56px;color:#1f2933;white-space:nowrap">$\text{Model A, 1953–?}$</div></foreignObject>
+  <foreignObject x="130.0" y="160.0" width="540" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:42px;color:#1f2933;white-space:nowrap">$\text{type and status}$</div></foreignObject>
+  <foreignObject x="130.0" y="230.0" width="540" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:42px;color:#1f2933;white-space:nowrap">$\text{years}$</div></foreignObject>
+  <foreignObject x="130.0" y="300.0" width="540" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:42px;color:#1f2933;white-space:nowrap">$\text{achievements}$</div></foreignObject>
+  <foreignObject x="130.0" y="370.0" width="540" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:42px;color:#1f2933;white-space:nowrap">$\text{sources and date checked}$</div></foreignObject>
+</svg></figure></div></div></div><div class="vbar"><span class="vt"><span class="ve key-term">facility</span> <span class="vf" lang="fi">tutkimuslaite</span></span></div></section>
+<section class="slide k-ennusta sb" id="p1"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg><span class="en">Predict</span><span class="fi" lang="fi">Ennusta</span></span><h2><span class="en">The early map</span><span class="fi" lang="fi">Varhainen kartta</span></h2></header><div class="cols c55"><div class="stack"><p><span class="en"><b>In how many countries does the explorer show machines that started before 1970?</b></span><span class="fi" lang="fi"><b>Monessako maassa kartta näyttää ennen vuotta 1970 käynnistyneitä koneita?</b></span></p><ol class="opts text"><li data-right="1"><span class="opt-k">A</span><span class="opt-t"><span class="en">3 countries</span><span class="fi" lang="fi">3 maassa</span></span></li><li><span class="opt-k">B</span><span class="opt-t"><span class="en">7 countries</span><span class="fi" lang="fi">7 maassa</span></span></li><li><span class="opt-k">C</span><span class="opt-t"><span class="en">12 countries</span><span class="fi" lang="fi">12 maassa</span></span></li></ol><p class="f"><span class="en"><b>A.</b> The USA, the UK and the Soviet Union, the three nuclear powers.</span><span class="fi" lang="fi">USA, Britannia ja Neuvostoliitto, kolme ydinasevaltaa.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 800 420" role="img" aria-label="A map marker with a question mark." style="max-width:100%;font-size:24px">
+  <path d="M400,270 C320,170 355,100 400,100 C445,100 480,170 400,270 Z" fill="#1971c2" stroke="#1f2933" stroke-width="5"/>
+  <circle cx="400" cy="155" r="22" fill="#ffffff"/>
+  <foreignObject x="335.0" y="275.0" width="130" height="130"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:100px;color:#1f2933;white-space:nowrap">$?$</div></foreignObject>
+</svg></figure></div></div></div><div class="vbar"><span class="vt"><span class="ve key-term">facility</span> <span class="vf" lang="fi">tutkimuslaite</span></span></div><aside class="notes"><p><span class="en">The selection leaves out, for example, West Germany's first Wendelstein stellarators of 1960.</span><span class="fi" lang="fi">Valikoimasta puuttuvat esimerkiksi Länsi-Saksan ensimmäiset Wendelstein-stellaraattorit vuodelta 1960.</span></p></aside></section>
+<section class="slide k-muisti haspen lay lay-hero sb" id="secrecy"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><span class="en">Notes</span><span class="fi" lang="fi">Muistiinpano</span></span><h2><span class="en">Secrecy ends</span><span class="fi" lang="fi">Salailu päättyy</span></h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down / Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="stack one"><figure class="fig"><svg class="sfig" viewBox="0 0 900 190" role="img" aria-label="Three countries that ran secret fusion programmes: the United States, the United Kingdom and the Soviet Union." style="max-width:100%;font-size:24px">
+  <rect x="22.5" y="10" width="270" height="170" rx="14" fill="none" stroke="#1971c2" stroke-width="6"/>
+  <foreignObject x="26.5" y="40.0" width="262" height="54"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:36px;color:#1971c2;white-space:nowrap">$\text{USA}$</div></foreignObject>
+  <foreignObject x="26.5" y="96.0" width="262" height="54"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:36px;color:#1f2933;white-space:nowrap">$\text{secret}$</div></foreignObject>
+  <rect x="315.0" y="10" width="270" height="170" rx="14" fill="none" stroke="#2f9e44" stroke-width="6"/>
+  <foreignObject x="319.0" y="40.0" width="262" height="54"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:36px;color:#2f9e44;white-space:nowrap">$\text{UK}$</div></foreignObject>
+  <foreignObject x="319.0" y="96.0" width="262" height="54"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:36px;color:#1f2933;white-space:nowrap">$\text{secret}$</div></foreignObject>
+  <rect x="607.5" y="10" width="270" height="170" rx="14" fill="none" stroke="#7048e8" stroke-width="6"/>
+  <foreignObject x="611.5" y="40.0" width="262" height="54"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:36px;color:#7048e8;white-space:nowrap">$\text{USSR}$</div></foreignObject>
+  <foreignObject x="611.5" y="96.0" width="262" height="54"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:36px;color:#1f2933;white-space:nowrap">$\text{secret}$</div></foreignObject>
+</svg></figure><p><span class="en">In the early 1950s each worked alone. In September 1958 in Geneva the three <b><b class="key-term">declassified</b></b> their research.</span><span class="fi" lang="fi">1950-luvun alussa jokainen työskenteli yksin. Syyskuussa 1958 Genevessä nämä kolme <b>purkivat tutkimustensa salassapidon</b>.</span></p><p class="f" data-f="g1"><span class="en">All of them had met the same unstable, leaky plasmas.</span><span class="fi" lang="fi">Kaikki olivat törmänneet samaan: plasmat olivat epävakaita ja vuotivat.</span></p></div></div><div class="vbar"><span class="vt"><span class="ve key-term">declassification</span> <span class="vf" lang="fi">salassapidon purkaminen</span></span><span class="vt"><span class="ve key-term">instability</span> <span class="vf" lang="fi">epävakaus</span></span></div><aside class="notes"><p><span class="en">In the explorer the year filter for 1958 shows six machines in these three countries.</span><span class="fi" lang="fi">Vuoden 1958 suodatin näyttää kartalla kuusi konetta näissä kolmessa maassa.</span></p></aside></section>
+<section class="slide k-ennusta lay lay-hero sb" id="t3"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg><span class="en">Think</span><span class="fi" lang="fi">Pohdi</span></span><h2><span class="en">Checking a surprise</span><span class="fi" lang="fi">Yllätyksen tarkistus</span></h2></header><div class="stack one"><figure class="fig"><svg class="sfig" viewBox="0 0 900 420" role="img" aria-label="A laser beam goes into the ring-shaped plasma of the Soviet T-3 tokamak to measure its temperature." style="max-width:100%;font-size:24px">
+  <ellipse cx="600" cy="185" rx="230" ry="120" fill="none" stroke="#ffc9c9" stroke-width="90" />
+  <rect x="20" y="145" width="160" height="90" rx="14" fill="#495057" stroke="#1f2933" stroke-width="5"/>
+  <foreignObject x="25.0" y="160.0" width="150" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:40px;color:#ffffff;white-space:nowrap">$\text{laser}$</div></foreignObject>
+  <line x1="180" y1="190" x2="364.5" y2="190" stroke="#c92a2a" stroke-width="10" stroke-linecap="butt"/>
+  <path d="M385.0,190.0 L351.0,208.7 L351.0,171.3 Z" fill="#c92a2a"/>
+  <foreignObject x="500.0" y="145.0" width="200" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:54px;color:#1f2933;white-space:nowrap">$\text{T-3}$</div></foreignObject>
+  <foreignObject x="150.0" y="365.0" width="600" height="50"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:44px;color:#1f2933;white-space:nowrap">$\text{about } 10\ \text{million K}$</div></foreignObject>
+</svg></figure><p><span class="en">1968: Soviet scientists reported about ten million degrees in T-3. <b>Why did the British laser measurement of 1969 matter?</b></span><span class="fi" lang="fi">Vuonna 1968 neuvostotutkijat ilmoittivat noin kymmenen miljoonaa astetta T-3:ssa. <b>Miksi brittien lasermittaus 1969 oli tärkeä?</b></span></p><p class="f" data-f="t-left3"><span class="en">It was an <b>independent</b> check, so others believed it and started building <b class="key-term">tokamaks</b>.</span><span class="fi" lang="fi">Se oli <b>riippumaton</b> tarkistus, joten muut uskoivat ja alkoivat rakentaa tokamakeja.</span></p></div></div><div class="vbar"><span class="vt"><span class="ve key-term">independent verification</span> <span class="vf" lang="fi">riippumaton varmistus</span></span><span class="vt f" data-f="t-left3"><span class="ve key-term">tokamak</span> <span class="vf" lang="fi">tokamak</span></span></div><aside class="notes"><p><span class="en">A team from Culham took a laser to Moscow. In the explorer, France's TFR and West Germany's Pulsator both started in 1973.</span><span class="fi" lang="fi">Culhamin ryhmä vei laserin Moskovaan. Kartalla Ranskan TFR ja Länsi-Saksan Pulsator käynnistyivät molemmat 1973.</span></p></aside></section>
+<section class="slide k-muisti haspen lay lay-hero sb" id="sharing"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-muisti" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><span class="en">Notes</span><span class="fi" lang="fi">Muistiinpano</span></span><h2><span class="en">Sharing machines</span><span class="fi" lang="fi">Yhteiset koneet</span></h2><span class="pen"><svg class="ik ik-pen" viewBox="0 0 40 40" role="img" aria-label="Write it down / Kirjoita vihkoon"><g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g></svg></span></header><div class="stack one"><figure class="fig"><svg class="sfig" viewBox="0 0 900 250" role="img" aria-label="Three steps: 1978 JET Joint Undertaking, 1985 Geneva proposal, 2006 ITER Agreement." style="max-width:100%;font-size:24px">
+  <rect x="15.0" y="10" width="280" height="230" rx="14" fill="none" stroke="#1971c2" stroke-width="6"/>
+  <foreignObject x="19.0" y="42.0" width="272" height="54"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:36px;color:#1971c2;white-space:nowrap">$\text{1978}$</div></foreignObject>
+  <foreignObject x="19.0" y="98.0" width="272" height="54"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:36px;color:#1f2933;white-space:nowrap">$\text{JET}$</div></foreignObject>
+  <foreignObject x="19.0" y="154.0" width="272" height="54"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:36px;color:#1f2933;white-space:nowrap">$\text{shared}$</div></foreignObject>
+  <rect x="310.0" y="10" width="280" height="230" rx="14" fill="none" stroke="#2f9e44" stroke-width="6"/>
+  <foreignObject x="314.0" y="42.0" width="272" height="54"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:36px;color:#2f9e44;white-space:nowrap">$\text{1985}$</div></foreignObject>
+  <foreignObject x="314.0" y="98.0" width="272" height="54"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:36px;color:#1f2933;white-space:nowrap">$\text{Geneva}$</div></foreignObject>
+  <foreignObject x="314.0" y="154.0" width="272" height="54"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:36px;color:#1f2933;white-space:nowrap">$\text{proposal}$</div></foreignObject>
+  <rect x="605.0" y="10" width="280" height="230" rx="14" fill="none" stroke="#7048e8" stroke-width="6"/>
+  <foreignObject x="609.0" y="42.0" width="272" height="54"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:36px;color:#7048e8;white-space:nowrap">$\text{2006}$</div></foreignObject>
+  <foreignObject x="609.0" y="98.0" width="272" height="54"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:36px;color:#1f2933;white-space:nowrap">$\text{ITER}$</div></foreignObject>
+  <foreignObject x="609.0" y="154.0" width="272" height="54"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:36px;color:#1f2933;white-space:nowrap">$\text{agreement}$</div></foreignObject>
+</svg></figure><p><span class="en"><b>JET</b>: a European Joint Undertaking at Culham. ITER: seven members signed in 2006.</span><span class="fi" lang="fi"><b>JET</b>: eurooppalainen yhteisyritys Culhamissa. ITER: seitsemän jäsentä allekirjoitti 2006.</span></p><p class="f" data-f="g1"><span class="en">Machines cross borders: ASDEX became China's HL-2A; COMPASS moved to Prague; Japan and Europe built JT-60SA.</span><span class="fi" lang="fi">Koneet ylittävät rajoja: ASDEXista tuli Kiinan HL-2A; COMPASS muutti Prahaan; Japani ja Eurooppa rakensivat JT-60SA:n.</span></p></div></div><div class="vbar"><span class="vt"><span class="ve key-term">summit</span> <span class="vf" lang="fi">huippukokous</span></span><span class="vt"><span class="ve key-term">collaboration</span> <span class="vf" lang="fi">yhteistyö</span></span></div></section>
+<section class="slide k-ennusta sb" id="p2"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg><span class="en">Predict</span><span class="fi" lang="fi">Ennusta</span></span><h2><span class="en">The map today</span><span class="fi" lang="fi">Kartta nyt</span></h2></header><div class="cols c55"><div class="stack"><p><span class="en"><b>In how many countries, on how many continents, are <b class="key-term">facilities</b> operating in 2026?</b></span><span class="fi" lang="fi"><b>Kuinka monessa maassa ja kuinka monella mantereella on käytössä olevia laitteita vuonna 2026?</b></span></p><ol class="opts text"><li><span class="opt-k">A</span><span class="opt-t"><span class="en">4 countries, 2 continents</span><span class="fi" lang="fi">4 maata, 2 mannerta</span></span></li><li data-right="1"><span class="opt-k">B</span><span class="opt-t"><span class="en">12 countries, 3 continents</span><span class="fi" lang="fi">12 maata, 3 mannerta</span></span></li><li><span class="opt-k">C</span><span class="opt-t"><span class="en">25 countries, 5 continents</span><span class="fi" lang="fi">25 maata, 5 mannerta</span></span></li></ol><p class="f"><span class="en"><b>B.</b> From Canada to South Korea, many linked to ITER.</span><span class="fi" lang="fi">Kanadasta Etelä-Koreaan, moni liittyy ITERiin.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 800 420" role="img" aria-label="A map marker with a question mark." style="max-width:100%;font-size:24px">
+  <path d="M400,270 C320,170 355,100 400,100 C445,100 480,170 400,270 Z" fill="#1971c2" stroke="#1f2933" stroke-width="5"/>
+  <circle cx="400" cy="155" r="22" fill="#ffffff"/>
+  <foreignObject x="335.0" y="275.0" width="130" height="130"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:100px;color:#1f2933;white-space:nowrap">$?$</div></foreignObject>
+</svg></figure></div></div></div><div class="vbar"><span class="vt"><span class="ve key-term">facility</span> <span class="vf" lang="fi">tutkimuslaite</span></span></div><aside class="notes"><p><span class="en">The countries: USA, Canada, UK, France, Germany, Switzerland, Spain, Russia, China, Japan, South Korea and India. Private companies have added new sites since the 2010s.</span><span class="fi" lang="fi">Maat: USA, Kanada, Britannia, Ranska, Saksa, Sveitsi, Espanja, Venäjä, Kiina, Japani, Etelä-Korea ja Intia. Yksityiset yritykset ovat lisänneet uusia paikkoja 2010-luvulta.</span></p></aside></section>
+<section class="slide k-tulkitse lay lay-hero sb" id="count"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-tulkitse" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 5v29h29" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path d="M10 28L18 19L24 23L33 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="en">Read the graph</span><span class="fi" lang="fi">Tulkitse</span></span><h2><span class="en">Counting the network</span><span class="fi" lang="fi">Verkoston laskeminen</span></h2></header><div class="stack one"><figure class="fig"><svg class="sfig" viewBox="0 0 900 520" role="img" aria-label="Bar chart: facilities that the explorer&#x27;s year filter shows: 6 in 1958, 8 in 1985 and 24 operating in 2026. The number of countries is given under each year: 3, 6 and 12." style="max-width:100%;font-size:24px">
+  <line x1="80" y1="390" x2="870" y2="390" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <rect x="160" y="312" width="140" height="78" rx="6" fill="#1971c2"/>
+  <foreignObject x="150.0" y="247.0" width="160" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:44px;color:#1f2933;white-space:nowrap">$6$</div></foreignObject>
+  <foreignObject x="150.0" y="400.0" width="160" height="50"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:40px;color:#1f2933;white-space:nowrap">$1958$</div></foreignObject>
+  <foreignObject x="115.0" y="455.0" width="230" height="50"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:36px;color:#1f2933;white-space:nowrap">$\text{3 countries}$</div></foreignObject>
+  <rect x="400" y="286" width="140" height="104" rx="6" fill="#1971c2"/>
+  <foreignObject x="390.0" y="221.0" width="160" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:44px;color:#1f2933;white-space:nowrap">$8$</div></foreignObject>
+  <foreignObject x="390.0" y="400.0" width="160" height="50"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:40px;color:#1f2933;white-space:nowrap">$1985$</div></foreignObject>
+  <foreignObject x="355.0" y="455.0" width="230" height="50"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:36px;color:#1f2933;white-space:nowrap">$\text{6 countries}$</div></foreignObject>
+  <rect x="640" y="78" width="140" height="312" rx="6" fill="#1971c2"/>
+  <foreignObject x="630.0" y="13.0" width="160" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:44px;color:#1f2933;white-space:nowrap">$24$</div></foreignObject>
+  <foreignObject x="630.0" y="400.0" width="160" height="50"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:40px;color:#1f2933;white-space:nowrap">$2026$</div></foreignObject>
+  <foreignObject x="595.0" y="455.0" width="230" height="50"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:36px;color:#1f2933;white-space:nowrap">$\text{12 countries}$</div></foreignObject>
+  <foreignObject x="120.0" y="15.0" width="260" height="50"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:38px;color:#1f2933;white-space:nowrap">$\text{facilities}$</div></foreignObject>
+</svg></figure><p><span class="en"><b>How did the number of countries change from 1958 to 2026?</b></span><span class="fi" lang="fi"><b>Miten maiden määrä muuttui vuodesta 1958 vuoteen 2026?</b></span></p><p class="f"><span class="en">From $3$ to <span class="nw">$12$:</span> four times as many.</span><span class="fi" lang="fi"><span class="nw">$3$:sta</span> <span class="nw">$12$:een:</span> nelinkertaiseksi.</span></p></div></div><div class="vbar"><span class="vt"><span class="ve key-term">facility</span> <span class="vf" lang="fi">tutkimuslaite</span></span></div><aside class="notes"><p><span class="en">In 1985 the list shows eight machines in six countries; JET in the UK was shared by European countries.</span><span class="fi" lang="fi">Vuonna 1985 luettelossa on kahdeksan konetta kuudessa maassa; Britannian JET oli Euroopan maiden yhteinen.</span></p></aside></section>
+<section class="slide k-ennusta lay lay-hero sb" id="drivers"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg><span class="en">Think</span><span class="fi" lang="fi">Pohdi</span></span><h2><span class="en">What drove the change?</span><span class="fi" lang="fi">Mikä ajoi muutosta?</span></h2></header><div class="stack one"><figure class="fig"><svg class="sfig" viewBox="0 0 800 520" role="img" aria-label="Points joined by lines into a network, like facilities in different countries working together." style="max-width:100%;font-size:24px">
+  <line x1="100" y1="110" x2="300" y2="60" stroke="#adb5bd" stroke-width="6" stroke-linecap="butt"/>
+  <line x1="300" y1="60" x2="520" y2="100" stroke="#adb5bd" stroke-width="6" stroke-linecap="butt"/>
+  <line x1="520" y1="100" x2="700" y2="200" stroke="#adb5bd" stroke-width="6" stroke-linecap="butt"/>
+  <line x1="100" y1="110" x2="160" y2="330" stroke="#adb5bd" stroke-width="6" stroke-linecap="butt"/>
+  <line x1="300" y1="60" x2="400" y2="260" stroke="#adb5bd" stroke-width="6" stroke-linecap="butt"/>
+  <line x1="520" y1="100" x2="400" y2="260" stroke="#adb5bd" stroke-width="6" stroke-linecap="butt"/>
+  <line x1="700" y1="200" x2="610" y2="400" stroke="#adb5bd" stroke-width="6" stroke-linecap="butt"/>
+  <line x1="400" y1="260" x2="610" y2="400" stroke="#adb5bd" stroke-width="6" stroke-linecap="butt"/>
+  <line x1="160" y1="330" x2="400" y2="260" stroke="#adb5bd" stroke-width="6" stroke-linecap="butt"/>
+  <line x1="160" y1="330" x2="320" y2="440" stroke="#adb5bd" stroke-width="6" stroke-linecap="butt"/>
+  <line x1="400" y1="260" x2="320" y2="440" stroke="#adb5bd" stroke-width="6" stroke-linecap="butt"/>
+  <line x1="610" y1="400" x2="320" y2="440" stroke="#adb5bd" stroke-width="6" stroke-linecap="butt"/>
+  <line x1="160" y1="330" x2="90" y2="450" stroke="#adb5bd" stroke-width="6" stroke-linecap="butt"/>
+  <circle cx="100" cy="110" r="26" fill="#1971c2" stroke="#ffffff" stroke-width="5"/>
+  <circle cx="300" cy="60" r="26" fill="#1971c2" stroke="#ffffff" stroke-width="5"/>
+  <circle cx="520" cy="100" r="26" fill="#1971c2" stroke="#ffffff" stroke-width="5"/>
+  <circle cx="700" cy="200" r="26" fill="#1971c2" stroke="#ffffff" stroke-width="5"/>
+  <circle cx="160" cy="330" r="26" fill="#1971c2" stroke="#ffffff" stroke-width="5"/>
+  <circle cx="400" cy="260" r="26" fill="#1971c2" stroke="#ffffff" stroke-width="5"/>
+  <circle cx="610" cy="400" r="26" fill="#1971c2" stroke="#ffffff" stroke-width="5"/>
+  <circle cx="320" cy="440" r="26" fill="#1971c2" stroke="#ffffff" stroke-width="5"/>
+  <circle cx="90" cy="450" r="26" fill="#1971c2" stroke="#ffffff" stroke-width="5"/>
+</svg></figure><p><span class="en"><b>Which three things turned rival secret programmes into a network?</b></span><span class="fi" lang="fi"><b>Mitkä kolme asiaa muuttivat salaiset kilpailevat ohjelmat verkostoksi?</b></span></p><p class="f" data-f="t-left3"><span class="en"><b class="key-term">Declassification</b> (1958), independent checks of surprising results, and machines too costly for one country.</span><span class="fi" lang="fi">Salassapidon purkaminen (1958), yllättävien tulosten riippumattomat tarkistukset ja yhdelle maalle liian kalliit koneet.</span></p></div></div><div class="vbar two"><span class="vt"><span class="ve key-term">collaboration</span> <span class="vf" lang="fi">yhteistyö</span></span><span class="vt f" data-f="t-left3"><span class="ve key-term">declassification</span> <span class="vf" lang="fi">salassapidon purkaminen</span></span></div><aside class="notes"><p><span class="en">Competition did not disappear: countries and companies still race for records. But they share data, people and parts.</span><span class="fi" lang="fi">Kilpailu ei hävinnyt: maat ja yritykset kilpailevat yhä ennätyksistä. Mutta ne jakavat tietoa, ihmisiä ja osia.</span></p></aside></section>
+<section class="slide k-sovella lay lay-hero sb" id="unknown"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-sovella" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 32L30 10M17 9h14v14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="en">Apply</span><span class="fi" lang="fi">Sovella</span></span><h2><span class="en">What does ? mean?</span><span class="fi" lang="fi">Mitä ? tarkoittaa?</span></h2></header><div class="stack one"><figure class="fig"><svg class="sfig" viewBox="0 0 800 500" role="img" aria-label="A facility panel of the explorer: Model A, 1953 to question mark, type, status and sources." style="max-width:100%;font-size:24px">
+  <rect x="40" y="20" width="720" height="460" rx="24" fill="#f8f9fa" stroke="#1f2933" stroke-width="5"/>
+  <foreignObject x="70.0" y="45.0" width="660" height="90"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:56px;color:#1f2933;white-space:nowrap">$\text{Model A, 1953–?}$</div></foreignObject>
+  <foreignObject x="130.0" y="160.0" width="540" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:42px;color:#1f2933;white-space:nowrap">$\text{type and status}$</div></foreignObject>
+  <foreignObject x="130.0" y="230.0" width="540" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:42px;color:#1f2933;white-space:nowrap">$\text{years}$</div></foreignObject>
+  <foreignObject x="130.0" y="300.0" width="540" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:42px;color:#1f2933;white-space:nowrap">$\text{achievements}$</div></foreignObject>
+  <foreignObject x="130.0" y="370.0" width="540" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:42px;color:#1f2933;white-space:nowrap">$\text{sources and date checked}$</div></foreignObject>
+</svg></figure><p><span class="en">The list shows "Model A, 1953–?". <b>What does the question mark mean, and how does the year filter treat it?</b></span><span class="fi" lang="fi">Luettelossa on ”Model A, 1953–?”. <b>Mitä kysymysmerkki tarkoittaa, ja miten vuosisuodatin käsittelee sen?</b></span></p><p class="f"><span class="en">No source gives the end year, so it is counted only up to 1963. A guess, not a fact.</span><span class="fi" lang="fi">Mikään lähde ei kerro loppuvuotta, joten se lasketaan vain vuoteen 1963. Arvaus, ei tieto.</span></p></div></div><div class="vbar"><span class="vt"><span class="ve key-term">facility</span> <span class="vf" lang="fi">tutkimuslaite</span></span></div></section>
+<section class="slide k-ennusta lay lay-hero sb" id="company"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg><span class="en">Think</span><span class="fi" lang="fi">Pohdi</span></span><h2><span class="en">Company-reported</span><span class="fi" lang="fi">Yrityksen ilmoittama</span></h2></header><div class="stack one"><figure class="fig"><svg class="sfig" viewBox="0 0 760 200" role="img" aria-label="A facility panel says: company-reported." style="max-width:100%;font-size:24px">
+  <rect x="60.0" y="10" width="640" height="180" rx="14" fill="none" stroke="#7048e8" stroke-width="6"/>
+  <foreignObject x="64.0" y="45.0" width="632" height="54"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:44px;color:#7048e8;white-space:nowrap">$\text{Company record}$</div></foreignObject>
+  <foreignObject x="64.0" y="101.0" width="632" height="54"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:44px;color:#1f2933;white-space:nowrap">$\text{company-reported}$</div></foreignObject>
+</svg></figure><p><span class="en"><b>A private company reports a record. Why is it labelled company-reported, not simply a result?</b></span><span class="fi" lang="fi"><b>Yksityinen yritys ilmoittaa ennätyksestä. Miksi se merkitään yrityksen ilmoittamaksi eikä vain tulokseksi?</b></span></p><p class="f" data-f="t-left3"><span class="en">Only the company has checked it: until independent experts see the data, it is a <b><b class="key-term">claim</b></b>.</span><span class="fi" lang="fi">Vain yritys on tarkistanut sen: kunnes riippumattomat asiantuntijat näkevät aineiston, se on <b>väite</b>.</span></p></div></div><div class="vbar"><span class="vt f" data-f="t-left3"><span class="ve key-term">claim</span> <span class="vf" lang="fi">väite</span></span><span class="vt"><span class="ve key-term">independent verification</span> <span class="vf" lang="fi">riippumaton varmistus</span></span></div></section>
+<section class="slide k-ennusta lay lay-side sb" id="error"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-ennusta" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/></svg><span class="en">Think</span><span class="fi" lang="fi">Pohdi</span></span><h2><span class="en">Find the error</span><span class="fi" lang="fi">Etsi virhe</span></h2></header><div class="cols c55"><div class="stack"><p><span class="en">"In 1965 only three countries in the world did fusion research: the list shows only American, British and Soviet machines."</span><span class="fi" lang="fi">”Vuonna 1965 vain kolmessa maassa tutkittiin fuusiota: luettelossa on vain amerikkalaisia, brittiläisiä ja neuvostokoneita.”</span></p><p><span class="en"><b>What is wrong with this conclusion?</b></span><span class="fi" lang="fi"><b>Mikä päätelmässä on vialla?</b></span></p><p class="f" data-f="t-left3"><span class="en">The explorer is a selection: IPP in Germany was founded in 1960, and its first <b class="key-term">stellarators</b> ran from 1960.</span><span class="fi" lang="fi">Kartta on valikoima: Saksan IPP perustettiin 1960, ja sen ensimmäiset stellaraattorit toimivat vuodesta 1960.</span></p></div><div class="stack side"><figure class="fig"><svg class="sfig" viewBox="0 0 800 420" role="img" aria-label="A map marker with a question mark." style="max-width:100%;font-size:24px">
+  <path d="M400,270 C320,170 355,100 400,100 C445,100 480,170 400,270 Z" fill="#1971c2" stroke="#1f2933" stroke-width="5"/>
+  <circle cx="400" cy="155" r="22" fill="#ffffff"/>
+  <foreignObject x="335.0" y="275.0" width="130" height="130"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:100px;color:#1f2933;white-space:nowrap">$?$</div></foreignObject>
+</svg></figure></div></div></div><div class="vbar"><span class="vt f" data-f="t-left3"><span class="ve key-term">stellarator</span> <span class="vf" lang="fi">stellaraattori</span></span></div></section>
+<section class="slide k-sovella lay lay-hero sb" id="mission"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-sovella" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 32L30 10M17 9h14v14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="en">Apply</span><span class="fi" lang="fi">Sovella</span></span><h2><span class="en">Explore the map</span><span class="fi" lang="fi">Tutki karttaa</span></h2></header><div class="stack one"><figure class="fig"><svg class="sfig" viewBox="0 0 800 420" role="img" aria-label="A map marker with a question mark." style="max-width:100%;font-size:24px">
+  <path d="M400,270 C320,170 355,100 400,100 C445,100 480,170 400,270 Z" fill="#1971c2" stroke="#1f2933" stroke-width="5"/>
+  <circle cx="400" cy="155" r="22" fill="#ffffff"/>
+  <foreignObject x="335.0" y="275.0" width="130" height="130"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:100px;color:#1f2933;white-space:nowrap">$?$</div></foreignObject>
+</svg></figure><p><span class="en">In pairs, set the year to <b>1958</b>, then <b>1985</b>, then <b>2026</b>. Count <b class="key-term">facilities</b> and countries. Which is shared?</span><span class="fi" lang="fi">Parin kanssa: aseta vuosi <b>1958</b>, sitten <b>1985</b> ja <b>2026</b>. Laske laitteet ja maat. Mikä on yhteinen?</span></p><p class="f"><span class="en">The list gives the same answer without the map. Record what you find.</span><span class="fi" lang="fi">Luettelo antaa saman vastauksen ilman karttaa. Kirjaa löydöt.</span></p></div></div><div class="vbar"><span class="vt"><span class="ve key-term">facility</span> <span class="vf" lang="fi">tutkimuslaite</span></span></div><aside class="notes"><p><span class="en">Untick any year before moving the slider. The map background comes from OpenStreetMap and needs an internet connection; the list and panels work without it. Open ZETA and T-1 for 1958.</span><span class="fi" lang="fi">Poista rasti kohdasta mikä tahansa vuosi ennen liukusäädintä. Karttapohja tulee OpenStreetMapista ja vaatii verkkoyhteyden; luettelo ja paneelit toimivat ilman sitä. Avaa vuonna 1958 ZETA ja T-1.</span></p></aside></section>
+<section class="slide k-sovella lay lay-hero sb" id="best"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-sovella" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 32L30 10M17 9h14v14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="en">Apply</span><span class="fi" lang="fi">Sovella</span></span><h2><span class="en">Which shows collaboration?</span><span class="fi" lang="fi">Mikä näyttää yhteistyön?</span></h2></header><div class="stack one"><figure class="fig"><svg class="sfig" viewBox="0 0 900 170" role="img" aria-label="Three facilities: JT-60SA, ZETA and T-1." style="max-width:100%;font-size:24px">
+  <rect x="22.5" y="10" width="270" height="150" rx="14" fill="none" stroke="#1971c2" stroke-width="6"/>
+  <foreignObject x="26.5" y="58.0" width="262" height="54"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:44px;color:#1971c2;white-space:nowrap">$\text{JT-60SA}$</div></foreignObject>
+  <rect x="315.0" y="10" width="270" height="150" rx="14" fill="none" stroke="#2f9e44" stroke-width="6"/>
+  <foreignObject x="319.0" y="58.0" width="262" height="54"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:44px;color:#2f9e44;white-space:nowrap">$\text{ZETA}$</div></foreignObject>
+  <rect x="607.5" y="10" width="270" height="150" rx="14" fill="none" stroke="#7048e8" stroke-width="6"/>
+  <foreignObject x="611.5" y="58.0" width="262" height="54"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:44px;color:#7048e8;white-space:nowrap">$\text{T-1}$</div></foreignObject>
+</svg></figure><p><span class="en"><b>Which is the best example of countries building one machine together?</b></span><span class="fi" lang="fi"><b>Mikä on paras esimerkki siitä, että maat rakentavat yhden koneen yhdessä?</b></span></p><p class="f"><span class="en">JT-60SA at Naka, built and run by Japan and the EU. ITER, JET and HL-2A too.</span><span class="fi" lang="fi">JT-60SA Nakassa, Japanin ja EU:n rakentama ja käyttämä. Myös ITER, JET ja HL-2A.</span></p></div></div><div class="vbar"><span class="vt"><span class="ve key-term">collaboration</span> <span class="vf" lang="fi">yhteistyö</span></span></div></section>
+<section class="slide k-sovella lay lay-hero sb" id="write"><div class="kbox"><header class="bh"><span class="badge"><svg class="ik ik-sovella" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 32L30 10M17 9h14v14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="en">Apply</span><span class="fi" lang="fi">Sovella</span></span><h2><span class="en">From competition to collaboration</span><span class="fi" lang="fi">Kilpailusta yhteistyöhön</span></h2></header><div class="stack one"><p><span class="en"><b>Compare the map before 1970 with today. Give two pieces of evidence, one reason for the change and one limit of the data.</b></span><span class="fi" lang="fi"><b>Vertaa karttaa ennen vuotta 1970 nykyiseen. Anna kaksi todistetta, yksi muutoksen syy ja yksi aineiston rajoitus.</b></span></p><figure class="fig"><svg class="sfig" viewBox="0 0 1200 600" role="img" aria-label="Illustration: the Earth seen from space against a dark, starry sky. Small glowing yellow points mark places on the continents, and thin bright arcs rise above the globe to join many of the points into a web, like flight routes on an airline map. Around the Earth a faint ring of light suggests a fusion plasma." class="fig-hero" style="max-width:100%;font-size:24px"><svg x="0" y="0" width="1200" height="600" viewBox="0 0 1200 600">
+  <defs><radialGradient id="gfe-ocean-k16" cx="0.35" cy="0.35" r="0.8"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></radialGradient><clipPath id="gfe-clip-k16"><circle cx="600" cy="330" r="240"/></clipPath></defs>
+  <rect x="0" y="0" width="1200" height="600" fill="#1f2933"/>
+  <circle cx="67.5" cy="505" r="1.98799" fill="#ffffff"/>
+  <circle cx="187" cy="322" r="2.14204" fill="#ffffff"/>
+  <circle cx="134" cy="264" r="2.04599" fill="#ffffff"/>
+  <circle cx="972.5" cy="304.5" r="2.59818" fill="#ffffff"/>
+  <circle cx="238.5" cy="285" r="2.37104" fill="#ffffff"/>
+  <circle cx="225.5" cy="416.5" r="1.42013" fill="#ffffff"/>
+  <circle cx="816.5" cy="514" r="1.12816" fill="#ffffff"/>
+  <circle cx="1118" cy="373.5" r="1.90319" fill="#ffffff"/>
+  <circle cx="806" cy="25.5" r="2.48986" fill="#ffffff"/>
+  <circle cx="1170.5" cy="22" r="2.35893" fill="#ffffff"/>
+  <circle cx="1046" cy="438.5" r="1.28271" fill="#ffffff"/>
+  <circle cx="633.5" cy="168.5" r="1.84923" fill="#ffffff"/>
+  <circle cx="1105.5" cy="210" r="1.43977" fill="#ffffff"/>
+  <circle cx="630.5" cy="180.5" r="2.1425" fill="#ffffff"/>
+  <circle cx="383.5" cy="598.5" r="1.66809" fill="#ffffff"/>
+  <circle cx="822" cy="157" r="1.47143" fill="#ffffff"/>
+  <circle cx="647.5" cy="318.5" r="1.65812" fill="#ffffff"/>
+  <circle cx="560" cy="359" r="2.43201" fill="#ffffff"/>
+  <circle cx="47" cy="101.5" r="2.58983" fill="#ffffff"/>
+  <circle cx="1080" cy="547.5" r="1.77716" fill="#ffffff"/>
+  <circle cx="1126.5" cy="350" r="2.38642" fill="#ffffff"/>
+  <circle cx="742" cy="66" r="2.16655" fill="#ffffff"/>
+  <circle cx="933.5" cy="89" r="1.07208" fill="#ffffff"/>
+  <circle cx="746.5" cy="528.5" r="1.72868" fill="#ffffff"/>
+  <circle cx="927" cy="273.5" r="1.39826" fill="#ffffff"/>
+  <circle cx="984" cy="56.5" r="2.45777" fill="#ffffff"/>
+  <circle cx="381" cy="85.5" r="1.36642" fill="#ffffff"/>
+  <circle cx="209" cy="567" r="1.22555" fill="#ffffff"/>
+  <circle cx="1132" cy="393.5" r="2.36878" fill="#ffffff"/>
+  <circle cx="1189" cy="558.5" r="1.63937" fill="#ffffff"/>
+  <circle cx="782" cy="416.5" r="2.32138" fill="#ffffff"/>
+  <circle cx="1119" cy="553" r="1.24454" fill="#ffffff"/>
+  <circle cx="704.5" cy="108" r="1.29287" fill="#ffffff"/>
+  <circle cx="809" cy="522.5" r="2.38228" fill="#ffffff"/>
+  <circle cx="769" cy="546" r="1.91026" fill="#ffffff"/>
+  <circle cx="277.5" cy="186" r="2.29025" fill="#ffffff"/>
+  <circle cx="933.5" cy="464" r="1.90999" fill="#ffffff"/>
+  <circle cx="1045" cy="258" r="2.3768" fill="#ffffff"/>
+  <circle cx="1133" cy="210" r="1.57841" fill="#ffffff"/>
+  <circle cx="318.5" cy="54.5" r="1.87647" fill="#ffffff"/>
+  <circle cx="63.5" cy="125" r="1.68473" fill="#ffffff"/>
+  <circle cx="1033" cy="79" r="2.35796" fill="#ffffff"/>
+  <circle cx="550" cy="348" r="2.12188" fill="#ffffff"/>
+  <circle cx="110.5" cy="165" r="2.34158" fill="#ffffff"/>
+  <circle cx="268.5" cy="450.5" r="2.24686" fill="#ffffff"/>
+  <circle cx="1062" cy="312" r="2.38072" fill="#ffffff"/>
+  <circle cx="902" cy="82.5" r="1.08375" fill="#ffffff"/>
+  <circle cx="83" cy="34.5" r="1.87482" fill="#ffffff"/>
+  <circle cx="529" cy="536.5" r="2.35132" fill="#ffffff"/>
+  <circle cx="1024" cy="207.5" r="1.43538" fill="#ffffff"/>
+  <circle cx="996.5" cy="327.5" r="1.05211" fill="#ffffff"/>
+  <circle cx="428.5" cy="292.5" r="1.26588" fill="#ffffff"/>
+  <circle cx="894.5" cy="226.5" r="1.05571" fill="#ffffff"/>
+  <circle cx="499.5" cy="206.5" r="1.29294" fill="#ffffff"/>
+  <circle cx="476" cy="221.5" r="1.63826" fill="#ffffff"/>
+  <circle cx="546" cy="502" r="1.14065" fill="#ffffff"/>
+  <circle cx="360" cy="481.5" r="1.72271" fill="#ffffff"/>
+  <circle cx="747.5" cy="582" r="1.75368" fill="#ffffff"/>
+  <circle cx="806.5" cy="264.5" r="1.58355" fill="#ffffff"/>
+  <circle cx="44.5" cy="400.5" r="1.32571" fill="#ffffff"/>
+  <circle cx="296.5" cy="576.5" r="2.04034" fill="#ffffff"/>
+  <circle cx="239" cy="506" r="1.3272" fill="#ffffff"/>
+  <circle cx="5.5" cy="417" r="1.61965" fill="#ffffff"/>
+  <circle cx="223" cy="220" r="2.38962" fill="#ffffff"/>
+  <circle cx="831" cy="27.5" r="2.05846" fill="#ffffff"/>
+  <circle cx="1052" cy="508" r="1.70297" fill="#ffffff"/>
+  <circle cx="828.5" cy="333" r="2.45481" fill="#ffffff"/>
+  <circle cx="1185.5" cy="131.5" r="1.23121" fill="#ffffff"/>
+  <circle cx="1139" cy="410.5" r="2.02484" fill="#ffffff"/>
+  <circle cx="573.5" cy="157.5" r="1.38892" fill="#ffffff"/>
+  <circle cx="752.5" cy="592" r="2.08505" fill="#ffffff"/>
+  <circle cx="1068" cy="469" r="1.42588" fill="#ffffff"/>
+  <circle cx="6.5" cy="539.5" r="1.0317" fill="#ffffff"/>
+  <circle cx="197.5" cy="397.5" r="1.39014" fill="#ffffff"/>
+  <circle cx="458.5" cy="249" r="2.02288" fill="#ffffff"/>
+  <circle cx="627.5" cy="83.5" r="1.13414" fill="#ffffff"/>
+  <circle cx="267.5" cy="4" r="2.19897" fill="#ffffff"/>
+  <circle cx="1110.5" cy="122.5" r="1.85855" fill="#ffffff"/>
+  <circle cx="973.5" cy="173.5" r="1.97425" fill="#ffffff"/>
+  <circle cx="1170" cy="470.5" r="2.15567" fill="#ffffff"/>
+  <circle cx="1004.5" cy="374" r="2.37011" fill="#ffffff"/>
+  <circle cx="267.5" cy="535" r="2.55557" fill="#ffffff"/>
+  <circle cx="284.5" cy="269.5" r="1.42345" fill="#ffffff"/>
+  <circle cx="739.5" cy="34.5" r="1.92314" fill="#ffffff"/>
+  <circle cx="287" cy="139" r="1.39416" fill="#ffffff"/>
+  <circle cx="1134.5" cy="523" r="1.57953" fill="#ffffff"/>
+  <circle cx="75.5" cy="457" r="2.05264" fill="#ffffff"/>
+  <circle cx="585.5" cy="142.5" r="2.5483" fill="#ffffff"/>
+  <circle cx="1038.5" cy="430" r="1.66823" fill="#ffffff"/>
+  <circle cx="185" cy="184.5" r="1.67186" fill="#ffffff"/>
+  <ellipse cx="600" cy="330" rx="372.0" ry="100.8" fill="none" stroke="#b197fc" stroke-width="6" stroke-opacity="0.35" transform="rotate(-12 600 330)"/>
+  <circle cx="600" cy="330" r="257" fill="#a5d8ff" fill-opacity="0.35"/>
+  <circle cx="600" cy="330" r="240" fill="url(#gfe-ocean-k16)"/>
+  <g clip-path="url(#gfe-clip-k16)">
+  <path d="M432,186 Q528,114 612,181 Q648,258 576,306 Q588,402 528,474 Q480,378 456,318 Q384,258 432,186 Z" fill="#e9c98a" stroke-linejoin="round"/>
+  <path d="M672,354 Q768,318 804,402 Q768,498 696,474 Q648,426 672,354 Z" fill="#e9c98a" stroke-linejoin="round"/>
+  <path d="M504,138 q84,-19 168,0" fill="none" stroke="#ffffff" stroke-width="16.8" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
+  <path d="M696,234 q72,-19 144,0" fill="none" stroke="#ffffff" stroke-width="16.8" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
+  <path d="M408,402 q60,-19 120,0" fill="none" stroke="#ffffff" stroke-width="16.8" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
+  <path d="M624,522 q96,-19 192,0" fill="none" stroke="#ffffff" stroke-width="16.8" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
+  <path d="M744,498 q48,-19 96,0" fill="none" stroke="#ffffff" stroke-width="16.8" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
+  </g>
+  <path d="M451,205 Q583,83 715,390" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M492,246 Q620.5,126 749,366" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M528,186 Q648,72 768,426" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M557,229 Q632.5,146.5 708,450" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M504,306 Q609.5,202 715,390" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M468,354 Q608.5,225.5 749,366" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M451,205 Q504,138 557,229" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M492,246 Q516,199 540,402" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M581,198 Q674.5,102.5 768,426" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M432,282 Q480,122.5 528,186" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M612,215 Q660,151 708,450" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M540,402 Q644.5,263 749,366" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M557,229 Q584.5,165.5 612,215" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M468,354 Q450,239.5 432,282" fill="none" stroke="#ffd43b" stroke-width="2.5" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <circle cx="451" cy="205" r="13" fill="#ffc078"/>
+  <circle cx="451" cy="205" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="492" cy="246" r="13" fill="#ffc078"/>
+  <circle cx="492" cy="246" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="528" cy="186" r="13" fill="#ffc078"/>
+  <circle cx="528" cy="186" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="557" cy="229" r="13" fill="#ffc078"/>
+  <circle cx="557" cy="229" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="504" cy="306" r="13" fill="#ffc078"/>
+  <circle cx="504" cy="306" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="468" cy="354" r="13" fill="#ffc078"/>
+  <circle cx="468" cy="354" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="540" cy="402" r="13" fill="#ffc078"/>
+  <circle cx="540" cy="402" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="581" cy="198" r="13" fill="#ffc078"/>
+  <circle cx="581" cy="198" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="715" cy="390" r="13" fill="#ffc078"/>
+  <circle cx="715" cy="390" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="749" cy="366" r="13" fill="#ffc078"/>
+  <circle cx="749" cy="366" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="768" cy="426" r="13" fill="#ffc078"/>
+  <circle cx="768" cy="426" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="708" cy="450" r="13" fill="#ffc078"/>
+  <circle cx="708" cy="450" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="432" cy="282" r="13" fill="#ffc078"/>
+  <circle cx="432" cy="282" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="612" cy="215" r="13" fill="#ffc078"/>
+  <circle cx="612" cy="215" r="6" fill="#ffd43b" stroke="#e8590c" stroke-width="1.5"/>
+  <ellipse cx="600" cy="330" rx="372.0" ry="100.8" fill="none" stroke="#b197fc" stroke-width="6" stroke-opacity="0.6" stroke-dasharray="576 2400" stroke-dashoffset="-48" transform="rotate(-12 600 330)"/>
+</svg></svg></figure><p class="f"><span class="en">Three countries then, twelve now; shared machines such as ITER; the explorer is only a selection.</span><span class="fi" lang="fi">Silloin kolme maata, nyt kaksitoista; yhteisiä koneita kuten ITER; kartta on vain valikoima.</span></p></div></div><div class="vbar"><span class="vt"><span class="ve key-term">collaboration</span> <span class="vf" lang="fi">yhteistyö</span></span><span class="vt"><span class="ve key-term">facility</span> <span class="vf" lang="fi">tutkimuslaite</span></span></div></section>
+</main></div></div>
+<noscript><p>The simulations and formulas need JavaScript.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';}});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+<script src="sanasto.js"></script>
+</body></html>
